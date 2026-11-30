@@ -1,0 +1,554 @@
+{
+  "title": "Lễ Tri Ân người hâm mộ",
+  "jptitle": "ファン感謝祭",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Daring Tact đã công bố tạm nghỉ thi đấu dài hạn. Tin tức với dòng thông báo \"chưa xác định thời điểm trở lại\" ấy đã làm dậy sóng dư luận, đặc biệt là trên các mạng xã hội",
+      "jpname": "モノローグ",
+      "jptext": "デアリングタクトは長期休養を発表した。\n復帰時期は未定とするそのニュースは、\nSNSを中心に世間を騒がせた。"
+    },
+    {
+      "name": "Fan đua ngựa A",
+      "text": "Hả! Tact nghỉ thi đấu á!? Thật không vậy trời! Mà cái chấn thương này... nghe quen quen sao ấy...",
+      "jpname": "レースファンA",
+      "jptext": "ええっ！　タクト休養！？　マジかよ！\nてかこの症例……\nなんか聞いたことあるような……。"
+    },
+    {
+      "name": "Fan đua ngựa B",
+      "text": "Kìa, nhớ không nhầm thì Epiphaneia cũng từng bị cái này... Vậy nghĩa là, chẳng lẽ Tact-chan cũng...?",
+      "jpname": "レースファンB",
+      "jptext": "ほら、エピファネイアも確かこれで……。\nってことは、もしかしてタクトちゃんも……？"
+    },
+    {
+      "name": "Fan đua ngựa A",
+      "text": "Nh-Nhưng mà nghe bảo chỉ ở mức độ nhẹ thôi mà? ...Dù có thể sẽ không còn chạy được như trước nữa, nhưng mà...",
+      "jpname": "レースファンA",
+      "jptext": "で、でも軽度なんだろ？\n……前みたいな走りでは、\nなくなるかも、だけど……。"
+    },
+    {
+      "name": "Fan đua ngựa A",
+      "text": "Đang lúc sự nghiệp còn cả một chặng đường dài phía trước thế này...!",
+      "jpname": "レースファンA",
+      "jptext": "まだまだ、これからって時になぁ……！"
+    },
+    {
+      "name": "Mạng xã hội",
+      "text": "\"Daring Tact thông báo tạm nghỉ thi đấu!?\" \"Chưa xác định ngày trở lại... nói dối đúng không?\" \"Tact-chan... liệu em ấy có ổn không đây\"",
+      "jpname": "SNS",
+      "jptext": "『デアリングタクト休養発表！？』\n『復帰時期未定って……嘘だよね？』\n『タクトちゃん……大丈夫かなぁ』"
+    },
+    {
+      "name": "Fan đua ngựa C",
+      "text": "...Sao thấy ấm ức quá đi mất. Em ấy đã mang lại cho mình biết bao niềm vui, vậy mà cuối cùng mình vẫn chưa kịp trực tiếp đến cổ vũ lần nào...",
+      "jpname": "レースファンC",
+      "jptext": "……なんか、悔しいなぁ。\nたくさん楽しませてもらったのに、\n結局、直接応援もできないままで……。"
+    },
+    {
+      "name": "Fan đua ngựa C",
+      "text": "...Ơ, khoan đã? Nhắc mới nhớ, tầm này là sắp tới――",
+      "jpname": "レースファンC",
+      "jptext": "……ん、待てよ？\nそういえば、この時期って――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "――Lễ hội Tri ân người hâm mộ ạ...?",
+      "jpname": "デアリングタクト",
+      "jptext": "――ファン大感謝祭、ですか……。",
+      "choice_data_list": [
+        "Ừ",
+        "Ừm"
+      ],
+      "jpchoice_data_list": [
+        "ああ",
+        "うん"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sắp tới sẽ diễn ra Lễ hội Tri ân người hâm mộ mùa xuân. Để đáp lại tình cảm của các fan luôn ủng hộ thường ngày, các Mã Nương sẽ chiêu đãi họ bằng đủ loại bộ môn thi đấu",
+      "jpname": "モノローグ",
+      "jptext": "もうすぐ、春のファン大感謝祭が始まる。\n日頃応援してくれるファンのために、\nウマ娘たちが様々な競技でもてなすのだ。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Năm nay có thể tổ chức được rồi nhỉ. Nhớ không nhầm thì năm ngoái do ảnh hưởng của dịch bệnh nên...",
+      "jpname": "デアリングタクト",
+      "jptext": "今年は開催できるのですね。\n去年は確か、感染症の影響で……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Chắc chắn các fan đang vui mừng lắm đấy ạ.",
+      "jpname": "デアリングタクト",
+      "jptext": "きっとファンの方は、\n喜んで下さっていますよね。",
+      "choice_data_list": [
+        "Chuyện là, về cơ bản thì ai cũng bắt buộc tham gia, nhưng mà..."
+      ],
+      "jpchoice_data_list": [
+        "それで、基本は参加必須なんだけど……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Xét tình hình chấn thương hiện tại, tôi đã nhận được thông báo từ Học viện Tracen rằng em ấy có thể được miễn tham gia sự kiện lần này vì chủ yếu là các môn thi đấu vận động",
+      "jpname": "モノローグ",
+      "jptext": "ケガの状況もあり、競技メインである\n今回のイベントへの参加を免除してもいいと、\nトレセン学園から連絡は受けていた。",
+      "choice_data_list": [
+        "Tact muốn làm thế nào?"
+      ],
+      "jpchoice_data_list": [
+        "タクトはどうしたい？"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "... Đúng là em nên tránh mấy môn thi đấu vận động thật",
+      "jpname": "デアリングタクト",
+      "jptext": "……。\n競技は確かに、避けた方がいいとは思います。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Hơn nữa... với tình trạng hiện tại của em, nếu xuất hiện trước mọi người, biết đâu lại khiến họ thất vọng mất",
+      "jpname": "デアリングタクト",
+      "jptext": "それに……今の私が出ていっても、\nみなさんをがっかりさせてしまう\nかもしれません。",
+      "choice_data_list": [
+        "(Tuyệt đối không có chuyện đó đâu)"
+      ],
+      "jpchoice_data_list": [
+        "（絶対に、そんなことはない）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tất cả các fan chắc chắn đều đang rất mong chờ cơ hội được gặp em ấy. Và... điều đó cũng sẽ mang lại ảnh hưởng tích cực cho chính em ấy nữa",
+      "jpname": "モノローグ",
+      "jptext": "ファンはみんな、彼女に会える機会を\n楽しみにしているはずだ。そして……\nそれは彼女にとっても、いい影響がある。",
+      "choice_data_list": [
+        "(...Đúng rồi, nếu là một hoạt động không phải thi đấu vận động thì――)"
+      ],
+      "jpchoice_data_list": [
+        "（……そうだ、競技じゃない内容なら――）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Và rồi ngày diễn ra Lễ hội Tri ân người hâm mộ cũng tới――Dù quy mô có thu hẹp lại do ảnh hưởng của dịch bệnh, nhưng vẫn có rất đông người hâm mộ đến tham dự. Giữa dòng người ấy...",
+      "jpname": "モノローグ",
+      "jptext": "そして迎えた、ファン大感謝祭当日――\n感染症の影響で規模は縮小しているものの、\n多くのファンが集まった。その中で……。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "A!! Cậu đằng kia, cậu là fan của Tact đúng không! Tiếng gọi của định mệnh cũng đang nói thế đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "あ！！　そこのキミ、タクトのファンだろう！\n運命の声もそう言ってる！"
+    },
+    {
+      "name": "Fan của Tact A",
+      "text": "Hả!? Mình đã để cái túi ita-bag ở nhà rồi cơ mà...! Sao lại bị lộ được chứ!?",
+      "jpname": "タクトのファンA",
+      "jptext": "え！？　痛バ置いてきたのに……！\nどこでバレた！？"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Cái kẹp tóc đó giống hệt cái của Tact còn gì! Cho chính chủ xem là em ấy mừng lên cho mà coi!",
+      "jpname": "エピファネイア",
+      "jptext": "そのヘアピン、タクトのやつと似てるよな！\n本人にも見せてあげたらきっと喜ぶ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Tact ở đằng này! Đi theo chị nào!!",
+      "jpname": "エピファネイア",
+      "jptext": "タクトはこっちだ！\nついてこい！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Chị dẫn tới rồi đây!!",
+      "jpname": "エピファネイア",
+      "jptext": "連れてきたぞ！！",
+      "choice_data_list": [
+        "Ơ, có thấy ai đâu..."
+      ],
+      "jpchoice_data_list": [
+        "え、誰もいないけど……"
+      ]
+    },
+    {
+      "name": "Fan của Tact A",
+      "text": "Hộc... hộc...! E-Em ở ngay đây ạ! ...Ủa, chỗ này là...",
+      "jpname": "タクトのファンA",
+      "jptext": "ぜえ……ぜえ……っ！　こ、ここにいます！\n……あれ、この場所は……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Chào mừng bạn đã đến với gian hàng vẽ chân dung của Daring Tact",
+      "jpname": "デアリングタクト",
+      "jptext": "ようこそ、いらっしゃいました。\nデアリングタクトの似顔絵コーナーへ。"
+    },
+    {
+      "name": "Fan của Tact A",
+      "text": "............Hảảảảảảảảả!? Đ-Đ-Đ-Được Tact-chan vẽ chân dung cho sao!?",
+      "jpname": "タクトのファンA",
+      "jptext": "…………ぇぇぇぇええええっ！？\nたたたたタクトちゃんに、\n似顔絵描いてもらえるの！？"
+    },
+    {
+      "name": "",
+      "text": "Hoạt động mà tôi đề xuất chính là mở gian hàng vẽ chân dung—vừa giúp Daring Tact giao lưu với fan mà không phải gắng sức, vừa phát huy được sở trường của em ấy",
+      "jpname": "モノローグ",
+      "jptext": "自分が提案したのは、デアリングタクトが\n無理なくファンと交流できて、かつ\n彼女の持ち味を活かせる似顔絵作成だった。",
+      "choice_data_list": [
+        "(May quá vì Tact đã đồng ý...)"
+      ],
+      "jpchoice_data_list": [
+        "（タクトが受けてくれてよかった……）"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Tact vẽ ký họa đỉnh lắm đấy nhé! Tận hưởng đi nào!",
+      "jpname": "エピファネイア",
+      "jptext": "タクトはスケッチが得意だからな！\n楽しんでくれ！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Em cảm ơn Epi-senpai nhiều ạ! Vậy xin mời bạn ngồi vào ghế",
+      "jpname": "デアリングタクト",
+      "jptext": "エピ先輩、ありがとうございます！\nそれでは、お席へどうぞ。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Nào! Đi lôi thêm thật nhiều fan của Tact tới đây thôi!",
+      "jpname": "エピファネイア",
+      "jptext": "さて！\nもっとタクトのファンを連れてこよう！",
+      "choice_data_list": [
+        "À này, sao em lại nhiệt tình giúp tụi anh thế?",
+        "À ừm, tại sao em lại giúp tụi anh vậy?"
+      ],
+      "jpchoice_data_list": [
+        "あの、どうして手伝ってくれるんだ？",
+        "あの、どうして手伝ってくれるの？"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Tại sao á? Còn phải hỏi nữa sao!",
+      "jpname": "エピファネイア",
+      "jptext": "どうして？\n決まってる！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Vì em ấy là định mệnh của em mà! ――Chỉ bấy nhiêu thôi là quá đủ đối với em rồi!",
+      "jpname": "エピファネイア",
+      "jptext": "あの子はアタシの運命だからだ！\n――それだけで、アタシには十分なんだよ！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "............",
+      "jpname": "デアリングタクト",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Fan của Tact A",
+      "text": "...À, ừm, Tact-chan ơi. Chuyện em phải tạm nghỉ thi đấu, thật sự đáng tiếc quá...",
+      "jpname": "タクトのファンA",
+      "jptext": "……あ、あの、タクトちゃん。\n休養になっちゃって、本当に残念です……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ư",
+      "jpname": "デアリングタクト",
+      "jptext": "っ。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(...Quả nhiên là vậy. Mình đã khiến họ thất vọng rồi――)",
+      "jpname": "デアリングタクト",
+      "jptext": "（……やっぱり。\nがっかりさせてしまっている――）"
+    },
+    {
+      "name": "Fan của Tact A",
+      "text": "――Chính vì vậy, chị sẽ cổ vũ em nhiều hơn cả trước đây nữa! Với tất cả lòng biết ơn dành cho Tact-chan...!",
+      "jpname": "タクトのファンA",
+      "jptext": "――だから、今まで以上に、応援します！\nタクトちゃんへの、感謝を込めて……！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...! Hả...?",
+      "jpname": "デアリングタクト",
+      "jptext": "……！\nえ……。"
+    },
+    {
+      "name": "Fan của Tact A",
+      "text": "Chị là học viên đại học... nhưng vì ảnh hưởng của dịch bệnh mà suốt thời gian dài không thể đến trường được, chị đã thấy vô cùng khổ sở",
+      "jpname": "タクトのファンA",
+      "jptext": "私、大学生なんですけど……\n感染症の影響で大学に行けない日が続いて、\nすごく辛かったんです。"
+    },
+    {
+      "name": "Fan của Tact A",
+      "text": "Cảm giác như cả thanh xuân của mình bị tước đoạt sạch sẽ... chị cứ mãi đếm đi đếm lại những thứ chẳng thể nào lấy lại được. ...Cứ như thể đang lạc trong một màn đêm bất tận vậy",
+      "jpname": "タクトのファンA",
+      "jptext": "私の青春、丸ごと奪われて……\n取り戻せないものばっかり、数えちゃって。\n……ずっと続く、暗闇にいるみたいだった。"
+    },
+    {
+      "name": "Fan của Tact A",
+      "text": "Thế nhưng, danh hiệu Triple Tiara của Tact-chan đã dẫn lối cho chị! Như muốn nói rằng \"Không sao đâu, ở đây có ánh sáng này!\"...",
+      "jpname": "タクトのファンA",
+      "jptext": "でもね、タクトちゃんの\nトリプルティアラが導いてくれたの！\n『大丈夫、ここに光があるよ！』って……。"
+    },
+    {
+      "name": "Fan của Tact A",
+      "text": "――Hệt như một ánh lửa nhỏ vậy...",
+      "jpname": "タクトのファンA",
+      "jptext": "――まるでともしびみたいに……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "............!",
+      "jpname": "デアリングタクト",
+      "jptext": "…………！"
+    },
+    {
+      "name": "Fan của Tact A",
+      "text": "Chị tự nhủ mình cũng phải cố gắng như Tact-chan, thế là đăng ký học quá trời lớp online luôn! Nhờ vậy mà giờ đây... cuộc sống của chị cũng khá trọn vẹn rồi",
+      "jpname": "タクトのファンA",
+      "jptext": "私もタクトちゃんみたいに頑張ろうって、\nオンラインの授業、とりまくってて！\nおかげで今は……けっこう、充実してます。"
+    },
+    {
+      "name": "Fan của Tact A",
+      "text": "Nên là, nếu lúc này Tact-chan đang gặp khó khăn, chị muốn cổ vũ em thật hết mình! Vậy nên, vậy nên... chị sẽ luôn chờ em quay trở lại!",
+      "jpname": "タクトのファンA",
+      "jptext": "だから、今タクトちゃんが苦しいなら、\nめいっぱい応援したいんです！\nだから、だから……いつまでも、待ってます！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "............ Em cảm ơn chị... nhiều lắm ạ...",
+      "jpname": "デアリングタクト",
+      "jptext": "…………。\nありがとう、ございます……。",
+      "choice_data_list": [
+        "...Tact, bức chân dung đâu rồi em?"
+      ],
+      "jpchoice_data_list": [
+        "……タクト、似顔絵は？"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "A... đ-đúng rồi ạ. Xin gửi chị bức tranh này",
+      "jpname": "デアリングタクト",
+      "jptext": "あ……っ、そ、そうですね。\nこちらです。"
+    },
+    {
+      "name": "Fan của Tact A",
+      "text": "Hự, chi tiết đến phát sợ luôn...!! Từng đường nét khung xương luôn kìa... ...Cảm ơn em nhé, chị sẽ giữ gìn nó thật cẩn thận!",
+      "jpname": "タクトのファンA",
+      "jptext": "エ゛ッ、めっちゃ精緻……！！　骨格が……。\n……ありがとう、大切にします！"
+    },
+    {
+      "name": "",
+      "text": "Sang đến buổi chiều, ngay cả khi chúng tôi đổi địa điểm để tiếp tục sự kiện... bất kỳ ai ghé qua cũng đều lần lượt bày tỏ \"lòng biết ơn\" đối với em ấy",
+      "jpname": "モノローグ",
+      "jptext": "午後になり、場所を変えてイベントを\n続けている間も……来てくれた方は口々に、\n彼女への“感謝”を告げてくれた。"
+    },
+    {
+      "name": "Fan đua ngựa A",
+      "text": "――Thật sự là phấn khích tột độ luôn đấy! Trận Japan Cup cũng hiên ngang cực kỳ, phô diễn trọn vẹn sức mạnh trước cả Almond Eye cơ mà!",
+      "jpname": "レースファンA",
+      "jptext": "――本当、めっちゃアガりました！\n『ジャパンC』も超堂々として、\nあのアーモンドアイ相手に強さを見せてたし！"
+    },
+    {
+      "name": "Fan đua ngựa A",
+      "text": "Cảm ơn em rất nhiều vì đã mang lại cảm xúc rực lửa ấy trong khoảng thời gian khó khăn đó!",
+      "jpname": "レースファンA",
+      "jptext": "あの時期に、熱い気持ちをくれて……\nマジありがとうございます！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Không có gì đâu ạ...",
+      "jpname": "デアリングタクト",
+      "jptext": "……いえ……。"
+    },
+    {
+      "name": "Fan đua ngựa C",
+      "text": "――Nhưng nhờ có Tact-san mà mình lại có cảm giác háo hức chờ mong tương lai rồi đấy!",
+      "jpname": "レースファンC",
+      "jptext": "――でもタクトさんのおかげで、\n未来にワクワクする気持ち、生まれたんす！"
+    },
+    {
+      "name": "Fan đua ngựa C",
+      "text": "Bây giờ mình tin rằng rồi mọi người sẽ lại được tụ họp rộn ràng như xưa. Nên đến lúc đó... mình sẽ dùng tiếng hò reo to nhất để gửi lời cảm ơn đến em nhé!",
+      "jpname": "レースファンC",
+      "jptext": "またみんなでワイワイできるって、\n今は信じられてます。だからその時は……\n特大の大声援で、感謝を届けますよ！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "............――",
+      "jpname": "デアリングタクト",
+      "jptext": "…………――"
+    },
+    {
+      "name": "",
+      "text": "Và rồi, Lễ hội Tri ân người hâm mộ cũng dần đi đến hồi kết. Vị khách nữ do Epiphaneia dẫn tới là người cuối cùng kịp giờ",
+      "jpname": "モノローグ",
+      "jptext": "そして、ファン大感謝祭も終わりの時間が\n近づいてきた。エピファネイアが連れてきた\n女性が、時間的に最後の方だ。"
+    },
+    {
+      "name": "Fan của Tact B",
+      "text": "...À ừm, về bức chân dung ấy... không vẽ mình mà vẽ tranh tự họa của chính Tact-chan thì có được không?",
+      "jpname": "タクトのファンB",
+      "jptext": "……あの、似顔絵なんですけど……\n私じゃなくて、タクトちゃん自身の\n自画像って、ありですか？"
+    },
+    {
+      "name": "Fan của Tact B",
+      "text": "A! Nếu được thì vẽ chung cả Trainer-san nữa...",
+      "jpname": "タクトのファンB",
+      "jptext": "あ！\n可能であれば、トレーナーさんも一緒に……。",
+      "choice_data_list": [
+        "...Hả, cả anh nữa á!?",
+        "...Hả, vẽ cả anh luôn sao!?"
+      ],
+      "jpchoice_data_list": [
+        "……え、俺も！？",
+        "……え、私も！？"
+      ]
+    },
+    {
+      "name": "Fan của Tact B",
+      "text": "Tại mình thích cái không khí cặp đôi của hai người lắm... Không được sao ạ?",
+      "jpname": "タクトのファンB",
+      "jptext": "ふたりのペア感が好きっていうか……\nやっぱりダメですかね？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Không đâu ạ, để em thử xem sao. Trainer-san, mời anh lại đây",
+      "jpname": "デアリングタクト",
+      "jptext": "……いえ、やってみましょう。\nトレーナーさん、こちらへ。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Được rồi",
+      "jpname": "デアリングタクト",
+      "jptext": "……よし。"
+    },
+    {
+      "name": "",
+      "text": "Đón nhận ánh mắt sắc bén của Daring Tact, tim tôi hơi giật thót một cái. Đây có phải là cảm giác của con ếch bị rắn nhìn chằm chằm không nhỉ...",
+      "jpname": "モノローグ",
+      "jptext": "デアリングタクトの鋭い眼差しを受けて、\n少しドキッとした。これが、\n蛇に睨まれた蛙ということだろうか……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Xong rồi ạ. Tiếp theo là vẽ chính em nhỉ",
+      "jpname": "デアリングタクト",
+      "jptext": "……できました。\n次は私自身ですね。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "――Hoàn thành rồi ạ. Bức này... bạn thấy thế nào?",
+      "jpname": "デアリングタクト",
+      "jptext": "――完成しました。\nこちらで……いかがでしょうか？"
+    },
+    {
+      "name": "Fan của Tact B",
+      "text": "Đ-Đây là...!",
+      "jpname": "タクトのファンB",
+      "jptext": "こ、これは……！"
+    },
+    {
+      "name": "Fan của Tact B",
+      "text": "Đôi mắt của Trainer-san đáng sợ quá!! Nét vẽ chi tiết một cách bất thường luôn...!",
+      "jpname": "タクトのファンB",
+      "jptext": "トレーナーさんの目が、怖い！！\n書き込みが尋常じゃない……！",
+      "choice_data_list": [
+        "Ánh mắt áp lực quá trời luôn... sao lại ra nông nỗi này...?"
+      ],
+      "jpchoice_data_list": [
+        "目の圧がすごい……なぜ……？"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "V-Vậy sao ạ? Em xin lỗi...",
+      "jpname": "デアリングタクト",
+      "jptext": "そ、そうでしょうか？\nすみません……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Chắc tại suốt lúc em vẽ, anh cứ nhìn chằm chằm vào em nên ấn tượng về đôi mắt nó hơi bị mạnh quá...",
+      "jpname": "デアリングタクト",
+      "jptext": "描いている間、じっと見つめられていたので、\n瞳の印象が強くなってしまったのかも……。"
+    },
+    {
+      "name": "Fan của Tact B",
+      "text": "...Nhưng mà mình vui lắm luôn! Mình sẽ giữ gìn thật cẩn thận!",
+      "jpname": "タクトのファンB",
+      "jptext": "……でも、めっちゃ嬉しいです！\n大切にします！"
+    },
+    {
+      "name": "",
+      "text": "Dù sao đi nữa, Lễ hội Tri ân người hâm mộ cũng đã khép lại một cách tốt đẹp",
+      "jpname": "モノローグ",
+      "jptext": "何はともあれ、ファン大感謝祭は\n無事に終わったのだった。"
+    },
+    {
+      "name": "Fan của Tact B",
+      "text": "Đ-Đ-Đỉnh quá trời luôn...! Hai oshi siêu chân thực của mình... đang ở ngay đây...!",
+      "jpname": "タクトのファンB",
+      "jptext": "すすす、すごい……！\n超リアルな推しふたりが……いる……！",
+      "choice_data_list": [
+        "(Cảm giác mình được vẽ hơi bị đẹp quá đà rồi thì phải...)"
+      ],
+      "jpchoice_data_list": [
+        "（上手に描かれすぎている気も……）"
+      ]
+    },
+    {
+      "name": "Fan của Tact B",
+      "text": "Nhưng mà, sao lại là bố cục Tact-chan đang chạy còn Trainer-san thì đứng dõi theo thế ạ?",
+      "jpname": "タクトのファンB",
+      "jptext": "でも、どうしてタクトちゃんが走ってて、\nトレーナーさんが見守ってる構図なんですか？"
+    },
+    {
+      "name": "",
+      "text": "Đúng thật, từ trước đến nay Daring Tact chỉ chuyên quan sát tỉ mỉ và vẽ lại những thứ ngay trước mắt. Lần này xét theo một khía cạnh nào đó lại là một khung cảnh tưởng tượng",
+      "jpname": "モノローグ",
+      "jptext": "確かに、デアリングタクトはこれまで、\n目の前にあるものを精緻に捉え、描いてきた。\n今回はある意味、イメージシーンだ。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Để nắm bắt cảm giác khi chạy, trước đây em từng ký họa lại video tập luyện của chính mình rồi ạ",
+      "jpname": "デアリングタクト",
+      "jptext": "走りの感覚を捉えるために、\n一度自分のトレーニング映像を\nスケッチしたことがあるんです。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Nên em nghĩ vẽ tự họa kiểu này sẽ nhanh hơn, với lại...",
+      "jpname": "デアリングタクト",
+      "jptext": "なので、自画像として\nすぐ描けそうだったのと……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Khi em đang chạy trên đường đua, lúc nào em cũng muốn... có Trainer-san đứng dõi theo mình",
+      "jpname": "デアリングタクト",
+      "jptext": "走っている私のことは、いつだって……\nトレーナーさんに見守っていてほしくて。",
+      "choice_data_list": [
+        "Tact... dĩ nhiên là anh sẽ luôn dõi theo em rồi!",
+        "Tact... tất nhiên là anh luôn dõi theo em mà!"
+      ],
+      "jpchoice_data_list": [
+        "タクト……もちろん、見守ってるぞ！",
+        "タクト……もちろん、見守ってるよ！"
+      ]
+    },
+    {
+      "name": "Fan của Tact B",
+      "text": "C-Cái gì đây hai người này... Đáng để đu quá đi mất...!",
+      "jpname": "タクトのファンB",
+      "jptext": "な、なにこのふたり……\n推せすぎる……！"
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, Lễ hội Tri ân người hâm mộ đã kết thúc trọn vẹn. Bức tranh chân dung của Daring Tact sau đó còn được đăng lên mạng xã hội và trở thành chủ đề bàn tán sôi nổi",
+      "jpname": "モノローグ",
+      "jptext": "こうして、ファン大感謝祭は無事に終わった。\nデアリングタクトの似顔絵は、SNSにも\nアップされて、話題となったのだった。"
+    }
+  ]
+}

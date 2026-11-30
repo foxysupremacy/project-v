@@ -1,0 +1,676 @@
+{
+  "title": "Hướng tới Victoria Mile",
+  "jptitle": "ヴィクトリアマイルにむけて",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Để chuẩn bị xuất chiến tại giải Victoria Mile, cường độ tập luyện đã được tăng dần từng bước một, thế nhưng......",
+      "jpname": "モノローグ",
+      "jptext": "『ヴィクトリアマイル』出走に向けて、\n段階的にトレーニング強度を\n上げていたのだが……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Hộc...... hộc......! Hự......!",
+      "jpname": "デアリングタクト",
+      "jptext": "はぁ……っ、はぁ……っ！\nく……っ！",
+      "choice_data_list": [
+        "(Quả nhiên mọi thứ không thể lập tức trở lại như trước sao......)"
+      ],
+      "jpchoice_data_list": [
+        "（やはり全て元通りとはいかないか……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Không rõ là do ảnh hưởng từ chấn thương, hay do cách phát triển cơ bắp đã thay đổi sau thời gian dài nghỉ dưỡng...... nhưng với lối chạy trước đây, trông em ấy có vẻ hơi chật vật.",
+      "jpname": "モノローグ",
+      "jptext": "ケガの影響か、休養を経て筋肉のつき方が\n変わったのか……今までの走り方では、\n彼女はどこか走りづらそうに見えた。",
+      "choice_data_list": [
+        "Tact, em có sao không?",
+        "Tact à, em có ổn không?"
+      ],
+      "jpchoice_data_list": [
+        "タクト、大丈夫か？",
+        "タクト、大丈夫？"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Em không sao ạ. Nhưng mà...... em xin lỗi, trông em chạy gượng gạo lắm đúng không anh......",
+      "jpname": "デアリングタクト",
+      "jptext": "大丈夫です。でも……\nすみません、ぎこちないですよね……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "......Có lẽ nào, em nên thay đổi cách chạy của mình chăng?",
+      "jpname": "デアリングタクト",
+      "jptext": "……もしかすると、\n走り方を変えるべきなのでしょうか。",
+      "choice_data_list": [
+        "......Có lẽ là vậy đấy",
+        "......Anh nghĩ có thể là thế đấy"
+      ],
+      "jpchoice_data_list": [
+        "……そうかもしれないな",
+        "……そうかもしれないね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dẫu cũng có lúc bị ảnh hưởng bởi tình trạng mặt sân hay diễn biến trận đấu, nhưng thông thường, lối chạy bẩm sinh là thứ khó lòng thay đổi trong ngày một ngày hai. Thế nhưng......",
+      "jpname": "モノローグ",
+      "jptext": "バ場状態や局面に左右されることもある\nとはいえ、通常、生来の走り方というのは\nそう簡単には変わらない。だが……。"
+    },
+    {
+      "name": "",
+      "text": "Daring Tact đã trở lại để giành chiến thắng. Để mạnh mẽ hơn cả trước kia, em cần nắm vững dáng chạy tối ưu nhất cho bản thân ở thời điểm hiện tại.",
+      "jpname": "モノローグ",
+      "jptext": "デアリングタクトは勝つために戻ってきた。\n前よりもパワーアップするためには、\n今の彼女にベストな形を身につけるべきだ。",
+      "choice_data_list": [
+        "Hãy cùng hoàn thiện \"dáng chạy mới\" nhé!"
+      ],
+      "jpchoice_data_list": [
+        "“新たな走りの形”を整えよう！"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Một dáng chạy mới...... Tự dưng em lại nhớ đến kỳ thi tuyển sinh ngày trước quá.",
+      "jpname": "デアリングタクト",
+      "jptext": "新たな形……。\nなんだか、入試のことを思い出しますね。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Lúc đó cũng chính Trainer-san là người đã giúp em chỉnh sửa lại dáng chạy.",
+      "jpname": "デアリングタクト",
+      "jptext": "あの時も、トレーナーさんに\n走りの形を整えていただきました。",
+      "choice_data_list": [
+        "Hồi đó cũng từng có chuyện như vậy nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "そんなこともあったなぁ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Khi ấy, sau khi xem băng ghi hình của Daring Tact, tôi đã để em điều chỉnh theo dáng chạy mà mình cho là tốt nhất. Nhưng giờ đây thì――",
+      "jpname": "モノローグ",
+      "jptext": "あの時は、デアリングタクトの映像を見て、\n自分がベストだと思った走り方に\n合わせてもらった。けれど今は――",
+      "choice_data_list": [
+        "......Tact"
+      ],
+      "jpchoice_data_list": [
+        "……タクト"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vâng ạ.",
+      "jpname": "デアリングタクト",
+      "jptext": "はい。",
+      "choice_data_list": [
+        "Hãy tỉ mỉ căn chỉnh từng chút một để hoàn thiện nó――hai chúng ta cùng nhau!"
+      ],
+      "jpchoice_data_list": [
+        "細かく調整して完成させよう――ふたりで！"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vâng ạ! Dáng chạy mới của hai chúng ta......!",
+      "jpname": "デアリングタクト",
+      "jptext": "はいっ！\n私たちの、新たな走りの形を……！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Hộc...... hộc......",
+      "jpname": "デアリングタクト",
+      "jptext": "はぁ……はぁ……。",
+      "choice_data_list": [
+        "Độ rộng sải bước vừa rồi, em thấy thế nào?"
+      ],
+      "jpchoice_data_list": [
+        "今のストライド幅、どうだった？"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Để xem ạ, em cảm giác chân hơi bị trượt một chút. ......Có lẽ lực đạp đất không còn ăn khớp như trước nữa.",
+      "jpname": "デアリングタクト",
+      "jptext": "そうですね、少し脚が滑る気がしました。\n……以前より、踏み込みが効かないのかも。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Quả nhiên lúc xuất phát, chia nhỏ guồng chân ra một chút vẫn sẽ tốt hơn anh nhỉ.",
+      "jpname": "デアリングタクト",
+      "jptext": "やはりスタートは、もう少し\n細かく刻んだ方がよさそうですね。",
+      "choice_data_list": [
+        "Vậy lần tới thử ở cự ly 800m nhé"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ次は800mで試してみようか"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cứ thế vừa tinh tế đối chiếu với cảm giác của Daring Tact, tôi vừa giúp em hoàn thiện dáng chạy phù hợp nhất với cơ thể lúc này. Và rồi――",
+      "jpname": "モノローグ",
+      "jptext": "こうしてデアリングタクトの感覚と\n繊細にすり合わせながら、今の彼女に\n一番合う形を整えていく。そして――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "――......Hự, em xuất phát đây ạ! Hự............!!",
+      "jpname": "デアリングタクト",
+      "jptext": "――……っ、行きます！\nふ…………っ！！！！",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Ngay từ lúc xuất phát, Daring Tact bắt đầu di chuyển bằng những bước chạy gọn ghẽ linh hoạt. Lối chạy ấy có đôi chút khác với hình ảnh sải cánh rộng tung bay ngút trời trước kia của em, thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "スタートから、デアリングタクトが細かく\n動き出す。それは今までの、雄大な翼を\n広げて飛ぶような走りとは少し異なるが――"
+    },
+    {
+      "name": "",
+      "text": "Khả năng xoay xở linh hoạt, dễ dàng bắt nhịp tốc độ, và ứng biến nhanh nhạy với mọi tình huống――đó đích thực là lối chạy để \"sinh tồn\".",
+      "jpname": "モノローグ",
+      "jptext": "小回りが利き、スピードに乗りやすく、\nどんな状況にも対応しやすい――まさに、\n“生き残る”ための走りだった。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Trainer-san, vừa rồi......! Cảm giác cực kỳ dễ chạy luôn ạ!",
+      "jpname": "デアリングタクト",
+      "jptext": "トレーナーさん、今……！\nすごく走りやすかったです！",
+      "choice_data_list": [
+        "Được rồi, chạy thử một trận mô phỏng để kiểm tra lần cuối nào"
+      ],
+      "jpchoice_data_list": [
+        "よし、模擬レースで最終確認しよう"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế là tôi liền huy động các bạn hỗ trợ, gấp rút tổ chức một trận đua mô phỏng ở cự ly 1.600m giống hệt Victoria Mile, nhưng mà――",
+      "jpname": "モノローグ",
+      "jptext": "そこで協力者を募り、急遽、\n『ヴィクトリアマイル』と同じ1600mで\n模擬レースを組んだのだが――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "......Đoạn cuối cùng, em vẫn không thể bứt tốc hết cỡ được.",
+      "jpname": "デアリングタクト",
+      "jptext": "……最後、伸びきれませんでした。"
+    },
+    {
+      "name": "",
+      "text": "Daring Tact về đích ở hạng 6. Khoảng cách với hạng nhất gần như chẳng đáng kể, xét đến việc vừa hồi phục sau chấn thương thì đây đã là màn thể hiện rất đáng khen rồi, nhưng mà......",
+      "jpname": "モノローグ",
+      "jptext": "デアリングタクトは6着に終わった。\n1着との着差はほぼなく、ケガのことも\n考えるとかなり健闘したほうだが……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Để hoàn thiện \"dáng chạy mới\" này, có lẽ...... em vẫn còn thiếu một điều gì đó.",
+      "jpname": "デアリングタクト",
+      "jptext": "“新たな走りの形”を完成させるには、\nまだ、なにかが足りないのかもしれません。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Nếu khỏa lấp được mảnh ghép ấy, em tin chắc mình sẽ có thể tạo nên màn trình diễn khiến bản thân hài lòng......",
+      "jpname": "デアリングタクト",
+      "jptext": "それが埋まればきっと、\n納得いくパフォーマンスができるはず……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "......Em có một thỉnh cầu. Anh cho phép em lên núi rèn luyện riêng vài ngày được không ạ?",
+      "jpname": "デアリングタクト",
+      "jptext": "……お願いがあります。\n数日、山籠もりをさせて下さいませんか？",
+      "choice_data_list": [
+        "Chuyến đi đó...... là để tìm kiếm mảnh ghép còn thiếu sao?"
+      ],
+      "jpchoice_data_list": [
+        "それは……足りない何かを埋めるために？"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "......Thú thật, em không chắc chắn 100% rằng mình sẽ tìm thấy nó.",
+      "jpname": "デアリングタクト",
+      "jptext": "……正直、それができる、\nという確信はありません。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Thế nhưng...... từ trước tới nay, thiên nhiên luôn mang lại cho em rất nhiều bài học quý giá.",
+      "jpname": "デアリングタクト",
+      "jptext": "ですが……自然はこれまで、\n私にたくさんの気づきを与えてくれました。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Về sự sống, về vòng tuần hoàn của vạn vật...... Biết đâu lần này thiên nhiên cũng sẽ chỉ dẫn cho em điều em đang cần.",
+      "jpname": "デアリングタクト",
+      "jptext": "命のこと、循環のこと……きっと今回も、\n必要なことを教えてくれるかもしれません。",
+      "choice_data_list": [
+        "(Có thể đúng là vậy. Nhưng mà......)"
+      ],
+      "jpchoice_data_list": [
+        "（そうなのかもしれない。でも……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dù biết em vốn quen thuộc với rừng núi, nhưng lúc này em chỉ mới hồi phục thể trạng. Trong tình hình này, nhỡ chẳng may lại gặp thêm chấn thương nữa thì......",
+      "jpname": "モノローグ",
+      "jptext": "彼女が山に慣れているとはいえ、今はまだ\n復調したばかりだ。この状況でもし、\n更なるケガを重ねてしまったら……。",
+      "choice_data_list": [
+        "(Nếu vậy thì, để mình đi cùng――)",
+        "(Nếu thế thì, mình sẽ theo sát――)"
+      ],
+      "jpchoice_data_list": [
+        "（なら、俺がついて――）",
+        "（なら、私がついて――）"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "――Hey! Chuyện đó, giao cho chị lo được không?",
+      "jpname": "デアリングハート",
+      "jptext": "――Hey!\nその話、私に任せてくれない？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Heart-san......!",
+      "jpname": "デアリングタクト",
+      "jptext": "ハートさん……！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Nếu là chị, chị có thể theo sát trông chừng Tact, và lúc nào cũng sẵn sàng hỗ trợ cho em ấy.",
+      "jpname": "デアリングハート",
+      "jptext": "私なら、タクトをきっちり見守れるし、\nどんな時も助けてあげられるわ。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Tuyệt đối sẽ không để em ấy gắng quá sức đâu. Chị thề đấy. Vậy nên...... anh thấy sao?",
+      "jpname": "デアリングハート",
+      "jptext": "絶対に無理はさせない。\n誓うわ。だから……どうかしら？"
+    },
+    {
+      "name": "",
+      "text": "Quả thực so với tôi, một người am hiểu núi rừng như Daring Heart sẽ thích hợp hơn nhiều. ......Hơn nữa, tôi cũng cảm giác dường như cô ấy đang có chủ ý gì đó.",
+      "jpname": "モノローグ",
+      "jptext": "確かに自分よりも、山に精通した\nデアリングハートのほうが適任だろう。\n……それに何か、意図があるようにも感じる。",
+      "choice_data_list": [
+        "......Anh hiểu rồi, nhưng tuyệt đối không được gắng sức quá đâu đấy",
+        "......Anh hiểu rồi, nhớ đừng liều lĩnh quá sức nhé"
+      ],
+      "jpchoice_data_list": [
+        "……わかった、絶対に無理はしないでくれ",
+        "……わかった、絶対に無理はしないでね"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vâng, dĩ nhiên rồi ạ! Em xin phép mượn thêm sức mạnh từ thiên nhiên nhé.",
+      "jpname": "デアリングタクト",
+      "jptext": "はい、もちろんです！\n自然の力を、お借りしてきます。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "――Nào! Hôm nay chúng mình dừng ăn trưa ở đây nhé.",
+      "jpname": "デアリングハート",
+      "jptext": "――さて！\n今日はここでお昼にしましょうか。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Này Tact, quả trên cây kia có phải dâu tằm...... không nhỉ?",
+      "jpname": "デアリングハート",
+      "jptext": "ねえタクト、\nあの木の実、クワ……かしら？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vâng, đúng rồi ạ! Đó là loại quả rất giàu dinh dưỡng. Chúng ta cũng đã được phép rồi, cùng hái thôi chị.",
+      "jpname": "デアリングタクト",
+      "jptext": "はい、そうですね！\nとても栄養価の高い実です。\n許可は頂いていますし、採集しましょう。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Được rồi, để đấy cho chị! Làm món dâu tằm cake thì sao nhỉ?",
+      "jpname": "デアリングハート",
+      "jptext": "よーし、任せて！\nクワcakeなんてどうかしら？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ưm, loại quả này dễ dập lắm nên hơi khó làm bánh đấy ạ. ......Hihi.",
+      "jpname": "デアリングタクト",
+      "jptext": "うーん、傷みやすいので難しそうです。\n……ふふ。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(......Có Heart-san ở bên, lòng mình cảm thấy bình yên đến lạ)",
+      "jpname": "デアリングタクト",
+      "jptext": "（……ハートさんが一緒だと、\nとても心が穏やかでいられる）"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(Thế nhưng...... \"mảnh ghép\" mình cần ấy, liệu có ở đâu đó...... hay nơi này không hề có chăng?)",
+      "jpname": "デアリングタクト",
+      "jptext": "（けれど……必要な“なにか”は、\nどこにも……ここには、ないのかしら？）"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "............",
+      "jpname": "デアリングハート",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Này, Tact. Chị vừa thấy đằng kia có khoảng đất trống bằng phẳng đấy. Qua đó xem thử không?",
+      "jpname": "デアリングハート",
+      "jptext": "……ね、タクト。\n向こうに平地を見つけたの。行ってみない？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "――Nào! Chạy thử một chút nhé!",
+      "jpname": "デアリングハート",
+      "jptext": "――さて！\n走りましょうか！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ơ......",
+      "jpname": "デアリングタクト",
+      "jptext": "え……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Ở đây ít chướng ngại vật nên an toàn lắm. Chúng ta thi chạy 2 furlong thôi nhé?",
+      "jpname": "デアリングハート",
+      "jptext": "障害物も少ないし、大丈夫よ。\n2ハロンだけ、競走しましょう？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Chị sẽ chạy trước dẫn nhịp. Về sở trường phong cách thì không vấn đề gì đúng không nào?",
+      "jpname": "デアリングハート",
+      "jptext": "私が先行するわ。\nタイプ的にも問題ないわよね？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "......Em hiểu rồi ạ. Vậy thì em sẽ đuổi theo sau chị.",
+      "jpname": "デアリングタクト",
+      "jptext": "……わかりました。\nでは、私が追いかけます。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(Heart-san bị sao vậy nhỉ? Tự dưng lại rủ thi chạy thế này――)",
+      "jpname": "デアリングタクト",
+      "jptext": "（ハートさん、どうしたのかしら？\n急に競走だなんて――）"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "――Tact, Let's see those survival skills! ............Hự!!",
+      "jpname": "デアリングハート",
+      "jptext": "――タクト、Let's see\nthose survival skills!\n…………ふっっっ！！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(......! Áp lực này là sao......!!)",
+      "jpname": "デアリングタクト",
+      "jptext": "（……！\nこのプレッシャー……！！）"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(Khác hẳn với Heart-san mà mình từng biết! Khí thế này, cảm giác này là......――)",
+      "jpname": "デアリングタクト",
+      "jptext": "（私の知ってるハートさんとは違う！\nこの気配、この感じは……――）"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(――Bị kẻ săn mồi mạnh hơn truy đuổi, nhưng vẫn liều chết chống trả đến hơi thở cuối cùng...... Khí phách của con chuột bị dồn vào đường cùng!)",
+      "jpname": "デアリングタクト",
+      "jptext": "（――自分より強い獣に追われ、\nそれでも最後の抵抗をしようとする……\n窮鼠の迫力！）"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(Quyết liệt, lấm lem bùn đất...... mà lại đẹp đến nao lòng. Sự bám víu mãnh liệt lấy sự sống――)",
+      "jpname": "デアリングタクト",
+      "jptext": "（必死で、泥臭くて……美しい。\n生命への、執着――）"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Heart-san...... Chị rốt cuộc là......――",
+      "jpname": "デアリングタクト",
+      "jptext": "ハートさん……。\nあなたは……――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Tact. Em thật sự rất tuyệt vời. Em là một Mã Nương vô cùng mạnh mẽ đã lập nên biết bao kỳ tích phi thường.",
+      "jpname": "デアリングハート",
+      "jptext": "……タクト。あなたは本当に素晴らしいわ。\nとんでもない偉業を成した、強いウマ娘よ。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Đó là sức mạnh của chính bản thân em. Là điều phi thường của riêng em. Nếu đem so sánh thì thứ chị có thể trao cho em...... có lẽ chẳng đáng là bao.",
+      "jpname": "デアリングハート",
+      "jptext": "それはあなた自身の力。あなたの、すごさ。\n比べたら、私が与えられるものなんて……\n微々たるものかもしれない。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Thế nhưng...... chắc chắn lúc này chính là thời khắc của chị. Bởi thứ mà em hiện tại còn thiếu, thì chị lại có thừa.",
+      "jpname": "デアリングハート",
+      "jptext": "でもね……きっと、今が私の出番。\n今のあなたに足りないもの、私にはあるから。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "......! Thứ đó chẳng lẽ là......――",
+      "jpname": "デアリングタクト",
+      "jptext": "……！\nそれって……――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "\"The will to survive\" ――Ý chí kiên cường để sinh tồn đấy.",
+      "jpname": "デアリングハート",
+      "jptext": "“The will to survive”\n――生き残るための、強い心よ。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "......!",
+      "jpname": "デアリングタクト",
+      "jptext": "……！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "――Ở Triple Tiara, chị đã không thể giành chiến thắng. Chị đã liên tục phải nhìn bóng lưng những người bạn đồng trang lứa......",
+      "jpname": "デアリングハート",
+      "jptext": "――トリプルティアラでは、勝てなかった。\n同期の後塵を拝し続けた……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Dẫu vậy, giữa thế giới khắc nghiệt này...... chị vẫn sống sót trụ vững đến tận cùng. Em có biết vì sao không?",
+      "jpname": "デアリングハート",
+      "jptext": "それでも、過酷なこの世界で……\n私は生き残り続けられた。なぜだかわかる？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Because I've got this \"daring heart\"――\"Trái tim quả cảm\".",
+      "jpname": "デアリングハート",
+      "jptext": "Because I've got this\n“daring heart”――“勇敢な心”。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Trái tim mạnh mẽ biết tự hào về bản thân dù có lấm lem bùn đất...... chính là vũ khí của chị. Là lý do giúp chị sống sót đến ngày hôm nay......",
+      "jpname": "デアリングハート",
+      "jptext": "泥だらけの自分を誇る、この強い心が……\n私の武器。私が生き残り続けられた理由……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Tact à, khi đã thay đổi cách bay...... em có thể sẽ vướng vào những bụi cây thấp mà trước kia em chưa từng thấy bao giờ.",
+      "jpname": "デアリングハート",
+      "jptext": "タクト、飛び方を変えたあなたは……\nこれまで見えていなかった低木に、\n引っかかってしまうかもしれない。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Khi đó hãy vùng vẫy hết mình đi em. Hướng về phía trái tim chị soi đường――dẫu có bị thương, dẫu có đổ máu...... hãy cứ vùng vẫy mà bay tiếp!",
+      "jpname": "デアリングハート",
+      "jptext": "その時はもがくのよ。私の心が照らす方へ――\n傷ついても、血が流れても……\nもがいて、飛び続けなさい！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Heart-san......",
+      "jpname": "デアリングタクト",
+      "jptext": "ハートさん……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "......Vì sao Heart-san lại luôn dành trọn tấm lòng quan tâm đến em như vậy ạ?",
+      "jpname": "デアリングタクト",
+      "jptext": "……ハートさんはどうして、\n私に心を寄せて下さるのですか？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vì sao chị lại làm cho em nhiều đến thế......",
+      "jpname": "デアリングタクト",
+      "jptext": "どうして、そこまで……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Bởi vì chính em đã ngưỡng mộ chị...... mà bắt đầu bước đi trên con đường này còn gì.",
+      "jpname": "デアリングハート",
+      "jptext": "だってあなたは、私に憧れて……\nこの道を始めてくれたじゃない。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Em đã mang lại cho chị biết bao nhiêu niềm vui lớn lao cơ mà. Thế nên Tact à――",
+      "jpname": "デアリングハート",
+      "jptext": "大きな喜びを、私にたくさんくれたじゃない。\nだからね、タクト――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "――Em nhất định sẽ lại nở rộ rực rỡ thêm lần nữa.",
+      "jpname": "デアリングハート",
+      "jptext": "――あなたはまた、咲き誇れるわ。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(Một cảm xúc ấm áp đang lan tỏa vào lòng. ......Đây chính là ngọn nguồn sức mạnh của Heart-san)",
+      "jpname": "デアリングタクト",
+      "jptext": "（温かな気持ちが、流れ込んでくる。\n……これが、ハートさんの強さの源）"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(Đây chính là――thứ mà mình lúc này còn thiếu. Quyết tâm hướng về chiến thắng từ vị thế của kẻ \"bám đuổi\")",
+      "jpname": "デアリングタクト",
+      "jptext": "（これが――今の私に足りなかったもの。\n“追う”側としての、勝利への覚悟）"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "......Em cảm ơn chị rất nhiều ạ. Giờ thì đã hoàn thiện rồi.",
+      "jpname": "デアリングタクト",
+      "jptext": "……ありがとうございます。\nこれで、完成しました。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Mình sẽ thích nghi với mọi hoàn cảnh để sống sót. Cùng với \"trái tim quả cảm\" này――",
+      "jpname": "デアリングタクト",
+      "jptext": "どんな環境にも適応して、生き残るわ。\nこの“勇敢な心”とともに――"
+    },
+    {
+      "name": "",
+      "text": "Đã lĩnh hội được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』が宿った",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "――Vậy thì, em đi đây ạ!",
+      "jpname": "デアリングタクト",
+      "jptext": "――では、行ってきます！",
+      "choice_data_list": [
+        "Ừ, lên đường bình an nhé em!",
+        "Ừm, đi rồi chiến thắng trở về nhé em!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、行ってらっしゃい！",
+        "うん、行ってらっしゃい！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Ngày diễn ra giải Victoria Mile. Cuối cùng cũng đã đến được sân khấu đánh dấu sự trở lại――nét mặt Daring Tact toát lên vẻ uy nghiêm thanh thoát.",
+      "jpname": "モノローグ",
+      "jptext": "『ヴィクトリアマイル』当日。\n無事に辿りついた、復活の舞台――\nデアリングタクトの表情は、凜としていた。"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "\"Tiếp theo đây là Mã Nương này! Sở hữu những nét đặc trưng nổi bật cùng thực lực vững vàng, Mã Nương thần tượng mới nổi hội tụ bao nét quyến rũ――\"",
+      "jpname": "実況",
+      "jptext": "『続いてはこのウマ娘！　際立つ特徴と\n確かな実力、多くの魅力を兼ね備えた\n新進気鋭のアイドルウマ娘――』"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(......Trong lúc mình nghỉ ngơi, đã có rất nhiều chân chạy thực lực mới xuất hiện)",
+      "jpname": "デアリングタクト",
+      "jptext": "（……休んでいる間に、新たな実力者が\nたくさん出てきているわ）"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(Lúc này đây, mình đang ở vị thế...... bám đuổi họ)",
+      "jpname": "デアリングタクト",
+      "jptext": "（今の私は、彼女たちを……\n追う立場なのね）"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(......Dẫu vậy, mình nhất định sẽ sống sót trụ vững. Mình làm được, bởi vì......)",
+      "jpname": "デアリングタクト",
+      "jptext": "（……それでも、生き残る。\n私ならできる、だって……）"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "\"――Và tiếp theo đây là Daring Tact! Đã bình phục ngoạn mục sau chấn thương và trở lại với thảm cỏ xanh!\"",
+      "jpname": "実況",
+      "jptext": "『――続いては、デアリングタクト！\nケガから見事復活し、\nターフに戻ってきました！』"
+    },
+    {
+      "name": "",
+      "text": "(Bốp bốp bốp bốp......!)",
+      "jpname": "モノローグ",
+      "jptext": "（パチパチパチパチ……！）"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "......!",
+      "jpname": "デアリングタクト",
+      "jptext": "……！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "\"Ồ, tiếng vỗ tay vang dội hơn hẳn! Đã có biết bao nhiêu người ngóng chờ ngày trở lại của Mã Nương Triple Tiara......!\"",
+      "jpname": "実況",
+      "jptext": "『おお、一段と大きな拍手です！\nトリプルティアラウマ娘の復活を、\n多くの人が待っていました……！』"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "\"Thật mừng vì em đã trở lại! Ở chương khởi đầu mới này, em sẽ cho chúng ta thấy bước chạy như thế nào đây...... thật đáng mong chờ!\"",
+      "jpname": "実況",
+      "jptext": "『よく、復帰してくれました！\n新たな始まりに、どんな走りを\n見せてくれるのか……楽しみですね！』"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "......Không sao hết. Mình...... nhất định làm được.",
+      "jpname": "デアリングタクト",
+      "jptext": "……大丈夫。私なら……できる。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Bởi vì mình có trái tim quả cảm này――và có tất cả mọi người đang cổ vũ phía sau!",
+      "jpname": "デアリングタクト",
+      "jptext": "勇敢なこの心と――\n応援してくれるみんながいるから！"
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "title": "Đồng điệu kéo gần khoảng cách",
+  "jptitle": "距離を縮めるシンパシー",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Sau chuyến ra ngoài cùng Daring Tact, tôi cùng em ấy ghé qua công viên giải trí. Đó là để thực hiện mong muốn được giao lưu kết bạn với nhiều người hơn của em.",
+      "jpname": "モノローグ",
+      "jptext": "デアリングタクトと出かけたあと、彼女と\n遊園地へやって来た。もっといろいろな人と\n交流したいという彼女の願いを叶えるためだ。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ôi chao, giao lưu ở công viên giải trí sao ạ? Ý anh là... vừa chơi vừa kết bạn đúng không anh?",
+      "jpname": "デアリングタクト",
+      "jptext": "まあ、遊園地で交流を？\n遊びながら……ということでしょうか。",
+      "choice_data_list": [
+        "Ừm. Một trò chơi giải đố nhập vai đấy em!"
+      ],
+      "jpchoice_data_list": [
+        "うん。なりきり謎解きアトラクションでね！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Một trò chơi trải nghiệm kịch nghệ tương tác, nơi người tham gia hóa thân vào nhân vật rồi cùng nhau giải đố. Để vượt qua thử thách, bắt buộc phải giao tiếp cùng NPC và những người chơi khác.",
+      "jpname": "モノローグ",
+      "jptext": "物語の登場人物になりきって謎を解き明かす、\n劇場型アトラクション。クリアするためには\nNPCや他の参加者との交流が必要となる。",
+      "choice_data_list": [
+        "Anh nghĩ đây là dịp tốt để em mở rộng giao lưu"
+      ],
+      "jpchoice_data_list": [
+        "交流を広げるにはいいかなと思って"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Oa, em vui lắm ạ! Dù có chút hồi hộp nhưng em sẽ cố gắng hết mình...!",
+      "jpname": "デアリングタクト",
+      "jptext": "わぁ、嬉しいです！\n少し緊張もいたしますが、頑張ります……！"
+    },
+    {
+      "name": "",
+      "text": "Trò chơi giải đố này chuẩn bị chu đáo cả trang phục phù hợp với từng vai diễn, trông chuyên nghiệp ra trò. Trong lúc hai người đứng chờ đồng đội cùng nhóm thì――",
+      "jpname": "モノローグ",
+      "jptext": "謎解きアトラクションは役に合った衣装まで\n用意されているらしく、なかなかに本格的だ。\n同じチームとなる参加者を待っていると――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "...Ôi chao, Tact-san đấy ư? Thật là trùng hợp quá đi mất...! Rất mong nhận được sự giúp đỡ từ em với tư cách đồng đội nhé.",
+      "jpname": "エアメサイア",
+      "jptext": "……まあ、タクトさん？\nなんと、偶然ですね……！\nチームメイトとしてよろしくお願いします。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Tiền bối Messiah!? Chính em mới là người phải nhờ chị chỉ bảo nhiều hơn ạ...!",
+      "jpname": "デアリングタクト",
+      "jptext": "メサイア先輩！？　こちらこそ、\nどうぞよろしくお願いいたします……！",
+      "choice_data_list": [
+        "Nhờ hai em nhé! Không để mất thời gian, các em có chọn vai nào chưa?",
+        "Nhờ hai em nhé! Vào việc luôn nào, các em có vai diễn nào muốn nhận không?"
+      ],
+      "jpchoice_data_list": [
+        "よろしくな！早速だけど、希望の役はある？",
+        "よろしくね！早速だけど、希望の役はある？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nếu được thì tôi xin nhận vai phóng viên báo chí nhé. Đã là giải đố thì vai trò thu thập thông tin sẽ vô cùng quan trọng mà.",
+      "jpname": "エアメサイア",
+      "jptext": "よろしければ新聞記者を。謎解きならば、\n情報収集役は重要かと思いますので。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Đúng thế thật ạ...! Quả không hổ danh là tiền bối Messiah. Vậy thì em muốn nhận vai bác sĩ ạ.",
+      "jpname": "デアリングタクト",
+      "jptext": "確かに……！　さすがメサイア先輩です。\nでは私は、お医者様役をやりたいです。",
+      "choice_data_list": [
+        "Vậy thì để anh nhận vai thương nhân nhé",
+        "Thế thì để anh đóng vai thương nhân xem sao"
+      ],
+      "jpchoice_data_list": [
+        "なら、俺は商人にしようかな",
+        "なら、私は商人にしようかな"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "...Phân vai xong xuôi nhanh chóng ghê nhỉ. Tôi có cảm giác mọi chuyện tiếp theo sẽ thuận buồm xuôi gió lắm đây.",
+      "jpname": "エアメサイア",
+      "jptext": "……配役、あっさり決まりましたね。\n今後もスムーズにいける気がしてきました。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Đúng thế chị nhỉ...!",
+      "jpname": "デアリングタクト",
+      "jptext": "ですね……！"
+    },
+    {
+      "name": "",
+      "text": "Không hiểu sao trông nét mặt cả hai đều có vẻ hơi gượng gạo. Daring Tact và Air Messiah vốn quen biết nhau từ trước rồi cơ mà, tại sao nhỉ.",
+      "jpname": "モノローグ",
+      "jptext": "心なしか、ふたりとも表情が硬い。\nデアリングタクトとエアメサイアは\nそれなりに面識があるはずだが、なぜだろう。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Dạ vâng, tụi em thường nói chuyện khi có chị Heart ở cùng, chứ riêng hai người trò chuyện riêng tư thì hầu như chưa có bao giờ ạ...",
+      "jpname": "デアリングタクト",
+      "jptext": "ええ、ハートさんと一緒にお話しさせて\nいただくことはよくあるのですが。\nふたりで個人的な会話というのはあまり……。",
+      "choice_data_list": [
+        "Ra là vậy, em ít khi trò chuyện thân mật với người khác nhỉ...",
+        "Hóa ra là thế, em chưa có nhiều dịp kết thân sâu sắc nhỉ..."
+      ],
+      "jpchoice_data_list": [
+        "なるほど、密な交流は多くないわけか……",
+        "なるほど、密な交流は多くないわけね……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nếu đã vậy thì hôm nay nhân cơ hội này giúp hai đứa kết thân hơn cũng tốt. Tôi phải hỗ trợ các em ấy mới được!",
+      "jpname": "モノローグ",
+      "jptext": "そういうことなら、今日はエアメサイアとの\n親密な交流を目指すのもよいかもしれない。\nそのサポートをしてあげよう！",
+      "choice_data_list": [
+        "(Trước tiên mình phải tạo bầu không khí thật thoải mái dễ nói chuyện đã!)"
+      ],
+      "jpchoice_data_list": [
+        "（まずは、話しやすい雰囲気にしないと！）"
+      ]
+    },
+    {
+      "name": "NPC Steampunk",
+      "text": "――Hãy trả lại cuốn sách đó cho ta! Đó là di vật do chính nhà giả kim thuật thiên tài để lại... Kẻ ngoại đạo các ngươi cầm nó cũng chẳng có ích gì đâu!",
+      "jpname": "スチームパンクNPC",
+      "jptext": "――その本を返してくれ！\nそれは彼の天才錬金術師が残したもの……\n素人が持っていても意味がないだろう！",
+      "choice_data_list": [
+        "Được thôi. Miễn là các người trả thù lao tương xứng"
+      ],
+      "jpchoice_data_list": [
+        "いいですよ。相応の額をいただけるのなら"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "! Trai... à không, ngài thương nhân ơi! Nếu ngài đem bán cuốn sách này thì...!",
+      "jpname": "デアリングタクト",
+      "jptext": "！　トレ……じゃない、商人さん！\nこの本を売ってしまっては……！",
+      "choice_data_list": [
+        "Nhưng mà, liệu các người có trả nổi không đây? Ứ hi hi hi!"
+      ],
+      "jpchoice_data_list": [
+        "が、果たして払えますかねぇ？イーヒッヒ！"
+      ]
+    },
+    {
+      "name": "NPC Steampunk",
+      "text": "Hự... dám thừa cơ ép giá ta sao. Đồ thương nhân bất lương gian xảo kia! Cứ nhớ mặt ta đấy!",
+      "jpname": "スチームパンクNPC",
+      "jptext": "くっ……足許見やがって。\nこの悪徳商人め！　覚えてろよ！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Thương nhân... độc ác... Phì, fufufufu!",
+      "jpname": "エアメサイア",
+      "jptext": "…………悪徳、商人……\nふ、ふふふふっ！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ufufufu! Trainer-san ơi, anh bị người ta gọi là thương nhân độc ác rồi kìa!",
+      "jpname": "デアリングタクト",
+      "jptext": "うふふふっ！　トレーナーさん、\n悪徳商人にされちゃいましたね！",
+      "choice_data_list": [
+        "Vâng, ta coi đó là lời khen đấy nhé. Ứ hi hi hi!"
+      ],
+      "jpchoice_data_list": [
+        "ええ、褒め言葉ですね。イーッヒッヒ！"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Đ-điệu cười đó... Fufu, anh diễn vai thương nhân độc ác xuất sắc thật đấy...",
+      "jpname": "エアメサイア",
+      "jptext": "そ、その笑い方……\nふふっ、悪徳商人役、お上手です……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "...Đúng vậy nhỉ. Bản thân tôi... cũng nghĩ rằng nếu nhập tâm vào vai diễn thì có thể phá vỡ lớp vỏ bọc ngượng ngùng của mình nên mới đến đây.",
+      "jpname": "エアメサイア",
+      "jptext": "……そうですね。私も……\n役になりきれば、殻を破れるような気がして、\nここに来たのでした。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ừm...―― Hai người có muốn cùng tới tòa soạn báo nơi tôi làm việc để thu thập tin tức không nào?",
+      "jpname": "エアメサイア",
+      "jptext": "うん……――おふたりとも、\n僕の勤める新聞社で情報収集をしませんか？",
+      "choice_data_list": [
+        "! ...Ý hay đấy chứ, hỡi cậu bé ký giả"
+      ],
+      "jpchoice_data_list": [
+        "！……それはよい考えですねぇ、少年記者殿"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "! Em cũng――... ơ kìa, để xem... Mình là bác sĩ, mình là bác sĩ, mình là bác sĩ...!",
+      "jpname": "デアリングタクト",
+      "jptext": "！　私も――……えっと、ええと……\n私は医者、私は医者、私は医者……！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Hừm hừm... Bệnh án này xem qua chẳng có gì bất thường cả. Hay là do kiến thức y khoa của mình chưa đủ sâu rộng nhỉ...",
+      "jpname": "デアリングタクト",
+      "jptext": "むむむ……診断書におかしな点はありません。\n私の医療知識が足りないのでしょうか……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hừm... Cái tên này. Em thấy quen không? Nhìn xem, trong bài báo ở tòa soạn khi nãy có nhắc tới――",
+      "jpname": "エアメサイア",
+      "jptext": "ふむ……この名前。見覚えがありませんか？\nほら、先ほどの新聞社で見た記事に――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "A, đúng rồi, có bài đó ạ. Ẩu đả ở quán rượu dẫn tới bị thương nặng... A! Nếu thế thì chắc chắn phải có hồ sơ bệnh án!",
+      "jpname": "デアリングタクト",
+      "jptext": "あっ、はい、ありました。\n酒場で揉めて大ケガを……ああっ！\nなら、カルテがあるはずです！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "! Nhất định là nó rồi! Chúng ta đến bệnh viện ngay thôi.",
+      "jpname": "エアメサイア",
+      "jptext": "！　きっとそれです！\n行きましょう、病院へ。"
+    },
+    {
+      "name": "NPC Steampunk",
+      "text": "Không trả đủ số tiền ta yêu cầu thì đừng mong ta nhượng lại. Ta cần tiền phẫu thuật cho đứa con gái đang bạo bệnh... Tóm lại là phải có tiền! Hiểu chứ hả, lão thương nhân độc ác kia?",
+      "jpname": "スチームパンクNPC",
+      "jptext": "要求の金額が出せないなら、譲れないな。\n病気の娘の手術費が必要なんだよ……。\nとにかく金だ！　わかるだろ、悪徳商人さん？",
+      "choice_data_list": [
+        "Hự... không ngờ chuyện lúc nãy lại gậy ông đập lưng ông thế này"
+      ],
+      "jpchoice_data_list": [
+        "ぐっ……あの時の対応がこう返ってくるとは"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Hóa ra là con gái của ông bị ốm sao... Nếu vậy thì để tôi chữa trị cho cháu bé! Bởi tôi là bác sĩ. Tôi có thể làm phẫu thuật được!",
+      "jpname": "デアリングタクト",
+      "jptext": "娘さんがご病気だったのですね……\nでしたら、私が娘さんを治療します！\n私は医者ですから。手術できます！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "! ...Nếu là chứng bệnh nan y phức tạp, tôi sẽ đi thu thập tài liệu về phương pháp điều trị. Để hỗ trợ bác sĩ tiến hành phẫu thuật một cách thuận lợi nhất.",
+      "jpname": "エアメサイア",
+      "jptext": "！　……もし難しい病気なら、\n僕が治療法に関する情報を集めましょう。\nお医者様が手術できるよう計らいます。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Xin hãy cho phép chúng tôi được giúp đỡ gia đình ông nhé?",
+      "jpname": "デアリングタクト",
+      "jptext": "私に、力にならせていただけませんか？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "――Nhờ chữa bệnh mà chúng ta được tặng viên đá quý làm quà cảm tạ rồi này. Tiền bối Messiah bọc lót tuyệt chiêu quá đi mất!",
+      "jpname": "デアリングタクト",
+      "jptext": "――治療のお礼で、宝石をいただけましたね。\n絶妙なフォローでした、メサイア先輩！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Đó là nhờ Tact-san đã chủ động đề nghị chữa bệnh đấy chứ. Tôi chỉ nghĩ rằng nếu cứu được cô bé thì sẽ mở ra lối thoát thôi...!",
+      "jpname": "エアメサイア",
+      "jptext": "タクトさんが治療を提案されたからです。\n治療できれば道が開けるのではないかと……！",
+      "choice_data_list": [
+        "Sự nhanh trí của hai em đã cứu nguy cho anh rồi!"
+      ],
+      "jpchoice_data_list": [
+        "ふたりの機転に救われたよ！"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Nào, mang theo viên ngọc quý này cùng cuốn sách của giả kim thuật sư, chúng ta đi giải mã câu đố cuối cùng thôi!",
+      "jpname": "デアリングタクト",
+      "jptext": "さあ、この宝石と錬金術師の書を持って、\n最後の謎を解き明かしにいきましょう！"
+    },
+    {
+      "name": "NPC Steampunk",
+      "text": "Đây chính là ngọn lửa vĩnh cửu được tạo ra từ thuật giả kim... Lời giải mà bấy lâu nay chúng ta mải miết kiếm tìm...! ――Chúc mừng các vị đã phá giải toàn bộ câu đố thành công!",
+      "jpname": "スチームパンクNPC",
+      "jptext": "これが、錬金術で生み出された永遠の炎……\n我々が探し求めていた解なのですね……！\n――謎解きクリア、おめでとうございます！"
+    },
+    {
+      "name": "Tact & Messiah",
+      "text": "Oa, tuyệt quá điii! Fufu, chúng ta vượt ải rồi!",
+      "jpname": "タクト＆メサイア",
+      "jptext": "わあっ、やったぁ！\nふふっ、クリアですよ！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vui quá chừng luôn ạ...! Có lẽ nhờ nhập tâm vào nhân vật nên cả câu chuyện lẫn câu đố em đều hòa mình vào hết sức tự nhiên!",
+      "jpname": "デアリングタクト",
+      "jptext": "とても楽しかったです……！\n登場人物になりきったからか、\n謎解きにもお話にも、すごく入り込めました！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Tôi cũng vậy... cứ say sưa phá án trong vai một cậu phóng viên nhiệt huyết.",
+      "jpname": "エアメサイア",
+      "jptext": "私も……夢中で\n新聞記者として謎を追っておりました。",
+      "choice_data_list": [
+        "Em chính là bộ não giải đố của cả nhóm đấy!"
+      ],
+      "jpchoice_data_list": [
+        "謎解きのブレーンだったよ！"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ngay cả ngoài lúc giải đố thì chị cũng giống phóng viên lắm luôn á. Còn tranh thủ phỏng vấn cả tụi em nữa cơ mà. Fufu!",
+      "jpname": "デアリングタクト",
+      "jptext": "謎解き以外でも記者さんらしかったですよね。\n私たちを取材して下さったり。ふふっ！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Có lẽ đó là linh hồn của người làm báo chăng, nhân dịp này tôi muốn làm sáng tỏ mọi ngóc ngách thắc mắc ấy mà...",
+      "jpname": "エアメサイア",
+      "jptext": "記者魂というのでしょうか、この際、\n疑問は全て明らかにしたくなって……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Nhờ thế mà chúng em tâm sự được bao nhiêu chuyện luôn! Cảm giác hai chị em thân thiết hơn trước rất nhiều ạ...!",
+      "jpname": "デアリングタクト",
+      "jptext": "おかげで、いろいろな話ができました！\n今まで以上に親しくなれた気がします……！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Fufu, ừm. Chị cũng cảm thấy vậy đấy.",
+      "jpname": "エアメサイア",
+      "jptext": "ふふっ、ええ。私もです。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Trước đây em cứ bối rối không biết nên giữ khoảng cách như thế nào khi giao tiếp với người khác――",
+      "jpname": "デアリングタクト",
+      "jptext": "……私、交流をする時の相手との距離を\n測りかねていたのですが――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Nhưng khi cùng nhau trải qua một điều gì đó và sẻ chia cảm xúc, việc kéo gần khoảng cách lại trở nên dễ dàng hơn nhiều anh nhỉ.",
+      "jpname": "デアリングタクト",
+      "jptext": "同じ体験をしたり、感動を共有すると、\n距離は縮めやすいのかもしれませんね。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Lần tới, dù không có sẵn một kịch bản như trò chơi giải đố này, em nghĩ mình vẫn có thể tự tin kết bạn giao lưu được ạ...!",
+      "jpname": "デアリングタクト",
+      "jptext": "次は、謎解きのようなお膳立てがなくても、\n交流を広げられそうな気がします……！",
+      "choice_data_list": [
+        "Cố lên em! Nhưng nhớ phải đề phòng với người lạ đấy nhé",
+        "Em đã lên thêm một cấp độ rồi đấy"
+      ],
+      "jpchoice_data_list": [
+        "頑張れ！でも知らない相手には要注意だよ",
+        "ひとつレベルアップだね"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vâng ạ, em sẽ cẩn thận. Các bác ở quê cũng thường dặn em phải quan sát kỹ lưỡng xem đối phương có phải người đáng tin cậy để mở lòng hay không.",
+      "jpname": "デアリングタクト",
+      "jptext": "はい、気をつけます。\n地元の人たちにも、気を許してよい相手か\n見極めるよう、よく言われました。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Nếu có điều gì còn phân vân do dự... em sẽ hỏi ý kiến Trainer-san ngay ạ!",
+      "jpname": "デアリングタクト",
+      "jptext": "もし、迷うことがあれば……\nトレーナーさんに相談します！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Tất cả đều là nhờ có Trainer-san giúp đỡ em đấy ạ. Không chỉ nghĩ ra phương pháp giao tiếp cho em, mà còn――",
+      "jpname": "デアリングタクト",
+      "jptext": "トレーナーさんのおかげです。\n交流の方法を考えてくれたこともですが――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Một trò chơi đậm chất thành thị thế này làm em thấy phấn khích ghê luôn! Fufu, về phải kể cho các em gái nghe mới được.",
+      "jpname": "デアリングタクト",
+      "jptext": "すごく都会的な遊びで、ワクワクできました！\nふふ、妹たちにも教えてあげようっと。"
+    }
+  ]
+}

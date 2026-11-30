@@ -1,0 +1,596 @@
+{
+  "title": "Vệt hằn tìm thấy trên cánh đồng tuyết trắng",
+  "jptitle": "まっしろな雪原に見つけたわだち",
+  "text_block_list": [
+    {
+      "name": "Daring Tact",
+      "text": "Em rõ rồi ạ. Vậy buổi chiều em sẽ đi thẳng ra đường chạy nhé",
+      "jpname": "デアリングタクト",
+      "jptext": "承知しました。\nでは、午後はまっすぐコースへ向かいますね。",
+      "choice_data_list": [
+        "Ừ, trông cậy vào em đấy",
+        "Ừm, hẹn gặp em buổi chiều nhé"
+      ],
+      "jpchoice_data_list": [
+        "ああ、よろしくな",
+        "うん、よろしくね"
+      ]
+    },
+    {
+      "name": "Bạn cùng lớp A",
+      "text": "Tact-chan ơi? Đi thôi, kẻo hết chỗ bây giờ!",
+      "jpname": "クラスメイトA",
+      "jptext": "タクトちゃーん？\n行こう、席なくなっちゃう！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "A, mình ra ngay đây! Vậy em xin phép đi trước ạ!",
+      "jpname": "デアリングタクト",
+      "jptext": "あ、はい！\nでは、失礼します！",
+      "choice_data_list": [
+        "Em đi cẩn thận nhé"
+      ],
+      "jpchoice_data_list": [
+        "行ってらっしゃい"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Daring Tact có vẻ cũng đã quen dần với Học viện Tracen rồi, dạo này tôi bắt đầu thường xuyên thấy em ấy đi cùng bạn bè",
+      "jpname": "モノローグ",
+      "jptext": "デアリングタクトはトレセン学園にも\n少し慣れてきたようで、友だちと\n一緒のところも見かけるようになった。",
+      "choice_data_list": [
+        "(Được rồi, mình cũng phải cố gắng làm việc thôi!)",
+        "(Nào, mình cũng phải nỗ lực làm việc thôi!)"
+      ],
+      "jpchoice_data_list": [
+        "（よし、俺も仕事を頑張ろう！）",
+        "（よし、私も仕事を頑張ろう！）"
+      ]
+    },
+    {
+      "name": "Bạn cùng lớp A",
+      "text": "Ực... này này, nói chuyện nghiêm túc đi! Sau khi ra mắt, mọi người định hướng sẽ đi theo con đường thế nào đấy?",
+      "jpname": "クラスメイトA",
+      "jptext": "ごくん……っ、ねね、真面目な話！\nみんなはさ、デビューしたら\nどんな感じでやっていきたいの？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Đi theo con đường thế nào... ý cậu là sao?",
+      "jpname": "デアリングタクト",
+      "jptext": "どんな感じ……と、仰いますと？"
+    },
+    {
+      "name": "Bạn cùng lớp A",
+      "text": "Thì kiểu như cậu muốn đi lộ trình nào, hay tương lai muốn đạt được điều gì ấy!",
+      "jpname": "クラスメイトA",
+      "jptext": "ほら、どの路線に行きたいかとか、\n将来的にどうしたいかとか！"
+    },
+    {
+      "name": "Bạn cùng lớp B",
+      "text": "Mình dĩ nhiên là nhắm tới lộ trình Classic Triple Crown rồi! ――Và giành chiến thắng ở Japan Derby!",
+      "jpname": "クラスメイトB",
+      "jptext": "アタシはもちろん、クラシック三冠路線志望！\n――で、『日本ダービー』を勝つ！",
+      "color_text_info_list": [
+        "lộ trình Classic Triple Crown",
+        "Japan Derby"
+      ],
+      "jpcolor_text_info_list": [
+        "クラシック三冠路線",
+        "日本ダービー"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(Lộ trình Classic Triple Crown... một trong những lộ trình chủ chốt mà chỉ các Mã Nương hạng Classic mới có thể thử sức)",
+      "jpname": "デアリングタクト",
+      "jptext": "（クラシック三冠路線……\nクラシック級のウマ娘だけが挑める、\n主要路線のひとつね）",
+      "color_text_info_list": [
+        "hạng Classic"
+      ],
+      "jpcolor_text_info_list": [
+        "クラシック級"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(Gồm 3 giải đấu là Satsuki Sho, Japan Derby và Kikuka Sho. Trong đó, chiến thắng Japan Derby được xem là vinh dự tối cao...)",
+      "jpname": "デアリングタクト",
+      "jptext": "（『皐月賞』『日本ダービー』『菊花賞』\nから成る3レース。中でも、ダービーを\n勝つことは最高の栄誉といわれている……）",
+      "color_text_info_list": [
+        "Satsuki Sho",
+        "Japan Derby",
+        "Kikuka Sho"
+      ],
+      "jpcolor_text_info_list": [
+        "皐月賞",
+        "日本ダービー",
+        "菊花賞"
+      ]
+    },
+    {
+      "name": "Bạn cùng lớp C",
+      "text": "Mình thì muốn phá kỷ lục đường chạy. Ghi danh tên mình bằng một kỷ lục không ai có thể xô đổ!",
+      "jpname": "クラスメイトC",
+      "jptext": "ウチはコースレコードを更新したいかな。\n誰にも塗り替えられない記録で、名を残すの！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ra là vậy, cũng có những mục tiêu như thế nữa...",
+      "jpname": "デアリングタクト",
+      "jptext": "なるほど、そういった指標も……。"
+    },
+    {
+      "name": "Bạn cùng lớp A",
+      "text": "Còn mình thì... muốn thử sức ở đấu trường quốc tế! Với tư cách một Mã Nương Nhật Bản, giành chiến thắng tại Prix de l'Arc de Triomphe... hoàn thành tâm nguyện lớn lao ấy!",
+      "jpname": "クラスメイトA",
+      "jptext": "私はね……海外挑戦したい！\n日本のウマ娘として、\n『凱旋門賞』を勝って……悲願を果たす！",
+      "color_text_info_list": [
+        "Prix de l'Arc de Triomphe"
+      ],
+      "jpcolor_text_info_list": [
+        "凱旋門賞"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "(Prix de l'Arc de Triomphe...! Giải G1 danh giá bậc nhất nước Pháp. Các Mã Nương Nhật Bản đã nhiều lần thách thức... nhưng đến nay vẫn chưa ai giành được chiến thắng)",
+      "jpname": "デアリングタクト",
+      "jptext": "（『凱旋門賞』……！　フランスの\n最高峰のGⅠレース。日本のウマ娘も何度も\n挑戦しているけれど……いまだ勝てていない）",
+      "color_text_info_list": [
+        "G1"
+      ],
+      "jpcolor_text_info_list": [
+        "GⅠ"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Mọi người ai cũng có những mục tiêu thật cao xa nhỉ",
+      "jpname": "デアリングタクト",
+      "jptext": "……みなさん、\n高い目標を持っていらっしゃるのですね。"
+    },
+    {
+      "name": "Bạn cùng lớp D",
+      "text": "Dĩ nhiên rồi. Cậu xem, ở đây toàn những bạn siêu xuất sắc không mà! Nào là xuất thân từ câu lạc bộ danh tiếng, nào là thực lực vượt trội...",
+      "jpname": "クラスメイトD",
+      "jptext": "そりゃね～。ほら、ここにいるの、\n超優秀な子ばっかじゃん！\n有名クラブ出身だったり、実力あったり……。"
+    },
+    {
+      "name": "Bạn cùng lớp D",
+      "text": "Cơ mà! Tính trong đám mình ở đây thì Tact-chan mới là người đỉnh nhất còn gì?",
+      "jpname": "クラスメイトD",
+      "jptext": "でもさ！　この中だったらタクトちゃんが、\n一番すごいんじゃない？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Hả... nhưng mình đâu có tham gia câu lạc bộ bồi dưỡng nào đâu...",
+      "jpname": "デアリングタクト",
+      "jptext": "え……ですが私は、\n育成クラブも入っていませんでしたし……。"
+    },
+    {
+      "name": "Bạn cùng lớp D",
+      "text": "Vậy mà cậu vẫn đỗ vào Học viện Tracen, lại còn có Trainer dẫn dắt rồi nữa! Quá đỉnh luôn còn gì!",
+      "jpname": "クラスメイトD",
+      "jptext": "それでもトレセン学園に入学できたわけで、\nしかもトレーナーがもうついてる！\nすごすぎるでしょ～！"
+    },
+    {
+      "name": "Bạn cùng lớp D",
+      "text": "Không biết một người như Tact-chan sẽ chọn bước đi trên con đường nào đây... tò mò quá đi mất♪",
+      "jpname": "クラスメイトD",
+      "jptext": "そんなタクトちゃんが、\nどんな道を進むのか……気になるなぁ♪"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Con đường của mình...――",
+      "jpname": "デアリングタクト",
+      "jptext": "私の、道……――"
+    },
+    {
+      "name": "",
+      "text": "Buổi chiều, tôi nhận được tin nhắn từ Daring Tact bảo có chuyện muốn bàn trước giờ tập luyện. Và điều em ấy chia sẻ là――",
+      "jpname": "モノローグ",
+      "jptext": "午後、トレーニングの前に相談があると\nデアリングタクトから連絡を受けた。\nそこで彼女が話してくれたのは――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "\"Trở thành một Mã Nương lưu danh sử sách, chứng minh sự tuyệt vời của quê hương mình\"...",
+      "jpname": "デアリングタクト",
+      "jptext": "『歴史に残るウマ娘となって、\n故郷の素晴らしさを証明する』……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Đó chắc chắn không sai lệch đi đâu được, chính là ước mơ của em. Thế nhưng, em lại chưa từng suy nghĩ thấu đáo xem mình phải đi con đường nào để chạm tới đích",
+      "jpname": "デアリングタクト",
+      "jptext": "まごうことなき、私の夢です。\nけれど、どの道を行けば辿りつけるのかまで、\nしっかり考えてはいませんでした。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Trước mắt em lúc này... chỉ là một cánh đồng tuyết trắng trải dài chẳng có lấy một dấu chân",
+      "jpname": "デアリングタクト",
+      "jptext": "私の前には……足跡ひとつない雪原が、\nただ広がっているばかりなのです。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Trainer-san nghĩ em nên đi theo con đường nào là tốt nhất ạ?",
+      "jpname": "デアリングタクト",
+      "jptext": "トレーナーさんは、どの道に行くのが\n一番よいと思いますか？",
+      "choice_data_list": [
+        "Để xem nào..."
+      ],
+      "jpchoice_data_list": [
+        "そうだなぁ……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Em ấy chỉ mới bắt đầu tập luyện bài bản gần đây thôi. Đợi sau khi ra mắt rồi tính cũng chẳng hề muộn, nhưng mà...",
+      "jpname": "モノローグ",
+      "jptext": "彼女はまだ本格的なトレーニングを\n始めたばかりだ。デビューしてから考えても、\n決して遅くはないと思うが……。",
+      "choice_data_list": [
+        "(Có mục tiêu rõ ràng là một điều rất tốt!)"
+      ],
+      "jpchoice_data_list": [
+        "（目標があるのはいいことだ！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi tự quyết định cũng được, nhưng đã mất công thì tôi muốn cho em ấy một gợi ý để chính em ấy tự tìm ra con đường của riêng mình",
+      "jpname": "モノローグ",
+      "jptext": "自分が決めてもいいが、せっかくなら、\n彼女自身が道を見出せるような\nヒントを与えてあげたい。",
+      "choice_data_list": [
+        "Tact có giải đấu nào mà em ngưỡng mộ không?"
+      ],
+      "jpchoice_data_list": [
+        "タクトは憧れのレースとか、ある？"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Để xem ạ... có lẽ em không có giải đấu cụ thể nào cả",
+      "jpname": "デアリングタクト",
+      "jptext": "そうですね……。\n特定のレースはないかもしれません。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Bởi vì trước đây em luôn nghĩ mọi giải đấu đều thuộc về một thế giới xa xôi bên kia màn hình tivi",
+      "jpname": "デアリングタクト",
+      "jptext": "全てのレースが、画面の向こうの、\n遠い世界のものだと思っていましたので。",
+      "choice_data_list": [
+        "Vậy thì... có Mã Nương nào mà em ngưỡng mộ không?"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ……憧れのウマ娘は？"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Mã Nương... mà em ngưỡng mộ...",
+      "jpname": "デアリングタクト",
+      "jptext": "憧れの、ウマ娘……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "............A.",
+      "jpname": "デアリングタクト",
+      "jptext": "…………あ。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Heart-san ạ",
+      "jpname": "デアリングタクト",
+      "jptext": "……ハートさん。",
+      "choice_data_list": [
+        "Daring Heart sao?"
+      ],
+      "jpchoice_data_list": [
+        "デアリングハート？"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vâng. Heart-san... là đàn chị đầu tiên mà em quen biết ở Học viện Tracen...",
+      "jpname": "デアリングタクト",
+      "jptext": "はい。ハートさんは……\n私にとって、トレセン学園でできた\n初めての先輩で……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Dù mang phong thái rất thành thị nhưng chị ấy lại am hiểu cả về núi rừng, vừa thông minh lại vừa bản lĩnh――chị ấy là hình mẫu em rất ngưỡng mộ",
+      "jpname": "デアリングタクト",
+      "jptext": "都会的な方でありながら、山にもお詳しく、\n聡明でタフで――私の憧れです。",
+      "choice_data_list": [
+        "Vậy mình cùng xem thử một trận đua của Heart nhé"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ、ハートのレースを観てみようか"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Có lẽ đây là lần đầu tiên em ngồi xem thật kỹ một trận đua của Heart-san đấy ạ",
+      "jpname": "デアリングタクト",
+      "jptext": "ハートさんのレースをしっかり観るの、\n初めてかもしれません。",
+      "choice_data_list": [
+        "Dạo này em ấy cũng đang tạm nghỉ thi đấu một thời gian mà",
+        "Dạo gần đây em ấy cũng đang tạm nghỉ đua nữa nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "しばらくレースもお休みしてるしな",
+        "しばらくレースもお休みしてるしね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vừa trò chuyện, tôi vừa chọn video. Lọt vào mắt tôi là một trận đấu thuộc giai đoạn đầu trong sự nghiệp dài của em ấy――trận mở màn hạng Classic, Oka Sho",
+      "jpname": "モノローグ",
+      "jptext": "話しながら映像を選ぶ。目に留まったのは、\n彼女の長いキャリアの中では初期のほう――\nクラシックレース初戦、『桜花賞』だ。",
+      "color_text_info_list": [
+        "Oka Sho",
+        "hạng Classic"
+      ],
+      "jpcolor_text_info_list": [
+        "桜花賞",
+        "クラシックレース"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ôi, là Oka Sho ạ. Trận này, Heart-san... nhớ không nhầm thì về đích ở hạng 3 đúng không ạ?",
+      "jpname": "デアリングタクト",
+      "jptext": "あら、『桜花賞』ですか。このレース、\nハートさんは……確か3着でしたよね。",
+      "choice_data_list": [
+        "Ừ, em ấy không thắng. Nhưng trận này mới là lựa chọn tốt nhất",
+        "Ừm, em ấy không về nhất. Nhưng xem trận này mới đúng ý anh"
+      ],
+      "jpchoice_data_list": [
+        "ああ、勝ってはいない。でも、これがいい",
+        "うん、勝ってはいない。でも、これがいい"
+      ]
+    },
+    {
+      "name": "Nhóm Heart",
+      "text": "\"HaaaaaAAAAAAAaaaaaaa!!\"",
+      "jpname": "ハートたち",
+      "jptext": "『はあああああああああああああっっっ！！』"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "............!! Khí thế này là sao chứ...!",
+      "jpname": "デアリングタクト",
+      "jptext": "…………！！\nこの、気迫は……！"
+    },
+    {
+      "name": "",
+      "text": "Trận Oka Sho này là nơi hội tụ tất cả những đối thủ lớn nhất của Daring Heart. Có lẽ chính vì thế mà nó đã để lại ấn tượng sâu sắc đến vậy――",
+      "jpname": "モノローグ",
+      "jptext": "この『桜花賞』は、デアリングハートの\n最高のライバルたちが一堂に会したレース。\nだからだろうか、印象に残っていたのだ――",
+      "choice_data_list": [
+        "Em hãy nhìn biểu cảm của Heart kìa",
+        "Nhìn gương mặt của Heart đi em"
+      ],
+      "jpchoice_data_list": [
+        "ハートの表情を見てくれ",
+        "ハートの表情を見て"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "\"Hà..., hà...!\"",
+      "jpname": "デアリングハート",
+      "jptext": "『はぁ……っ、はぁ……っ！』"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "\"――...Hehe!\"",
+      "jpname": "デアリングハート",
+      "jptext": "『――……フフッ！』"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...!",
+      "jpname": "デアリングタクト",
+      "jptext": "……！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Đẹp... đến nhường nào...――",
+      "jpname": "デアリングタクト",
+      "jptext": "なんて、美しい……――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Trainer-san. Anh có thể phát lại từ đầu một lần nữa giúp em được không ạ?",
+      "jpname": "デアリングタクト",
+      "jptext": "……トレーナーさん。\nもう一度、頭から再生してもらえませんか？",
+      "choice_data_list": [
+        "Ừ, dĩ nhiên rồi",
+        "Ừm, tất nhiên là được chứ"
+      ],
+      "jpchoice_data_list": [
+        "ああ、もちろん",
+        "うん、もちろん"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau đó một lúc lâu, Daring Tact cứ dán mắt theo dõi video trận đua của Daring Heart không rời. Và rồi――",
+      "jpname": "モノローグ",
+      "jptext": "その後しばらく、デアリングタクトは\n食い入るようにして、デアリングハートの\nレース映像を見続けた。そして――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Trainer-san",
+      "jpname": "デアリングタクト",
+      "jptext": "……トレーナーさん。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Em――muốn đi theo lộ trình Triple Tiara",
+      "jpname": "デアリングタクト",
+      "jptext": "私――トリプルティアラ路線に、\n進みたいです。",
+      "color_text_info_list": [
+        "lộ trình Triple Tiara"
+      ],
+      "jpcolor_text_info_list": [
+        "トリプルティアラ路線"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Lộ trình Triple Tiara có thể xem là đối trọng với lộ trình Classic Triple Crown, là một lộ trình chủ chốt khác của hạng Classic",
+      "jpname": "モノローグ",
+      "jptext": "トリプルティアラ路線は、\nクラシック三冠路線と対を成すと言っていい、\nもうひとつのクラシック級の主要路線。"
+    },
+    {
+      "name": "",
+      "text": "Oka Sho, Oaks, Shuka Sho――hành trình chinh phục trọn vẹn 3 giải đấu này",
+      "jpname": "モノローグ",
+      "jptext": "『桜花賞』『オークス』『秋華賞』――\nこの3つのレースを駆け抜けていく。",
+      "color_text_info_list": [
+        "Oka Sho",
+        "Oaks",
+        "Shuka Sho"
+      ],
+      "jpcolor_text_info_list": [
+        "桜花賞",
+        "オークス",
+        "秋華賞"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ngày xưa, bất kỳ giải đấu nào em xem qua tivi cũng đều tỏa sáng rực rỡ trong mắt em",
+      "jpname": "デアリングタクト",
+      "jptext": "あの頃、テレビで見るレースは全て、\n私には輝いて見えていました。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Thế nhưng, trận đua của Heart-san... còn mãnh liệt hơn thế nữa――khiến người ta không thể chớp mắt lấy một giây",
+      "jpname": "デアリングタクト",
+      "jptext": "でも、ハートさんのレースは……\nもっと強烈で――瞬きを許さない。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Em muốn chạy trên cùng một con đường, và khoác lên mình ánh hào quang... giống hệt như chị ấy!",
+      "jpname": "デアリングタクト",
+      "jptext": "同じ道を駆けて、纏いたいんです。\n彼女と同じ、輝きを……！",
+      "choice_data_list": [
+        "Quyết định vậy đi. Mình cùng nhắm tới lộ trình Tiara nào!",
+        "Chốt luôn nhé. Mình cùng hướng tới lộ trình Tiara nào!"
+      ],
+      "jpchoice_data_list": [
+        "決まったな。ティアラ路線を目指そう！",
+        "決まったね。ティアラ路線を目指そう！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, Daring Tact đã tự mình chọn lấy con đường riêng... như thể đang đuổi theo bóng lưng của người mà em ấy hằng ngưỡng mộ",
+      "jpname": "モノローグ",
+      "jptext": "こうして、デアリングタクトは……\n憧れの背中を追うようにして、\n自分の道を決めた。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Wow, thật luôn á!?",
+      "jpname": "デアリングハート",
+      "jptext": "Wow, really!?"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "...Hehe, ra là vậy. Em cũng đi theo lộ trình Tiara sao...",
+      "jpname": "デアリングハート",
+      "jptext": "……フフ、そう。\nあなたも、ティアラ路線に……。",
+      "choice_data_list": [
+        "Cơ mà, mấy viên xúc xắc kia là...?"
+      ],
+      "jpchoice_data_list": [
+        "というか、そのサイコロは……？"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Đừng để ý, tụi em chỉ đang tổ chức một bữa tiệc nhỏ xíu thôi mà!",
+      "jpname": "デアリングハート",
+      "jptext": "気にしないで、ちょっとしたパーティーを\nしていただけだから！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Hey, mọi người nghe này! Bé này bảo muốn đi theo lộ trình Tiara đấy! ――Đuổi theo bóng lưng của mình luôn cơ!",
+      "jpname": "デアリングハート",
+      "jptext": "Hey、みんな聞いてよ！\nこの子、ティアラ路線に進みたいんですって！\n――私の背中を追って！"
+    },
+    {
+      "name": "Bạn bè của Heart",
+      "text": "\"Đúng là Heart có khác, chuẩn gu luôn♪\" \"Tuyệt quá trời luôn♡\" \"Tact-chan có gu thẩm mỹ đỉnh thật đấy!\"",
+      "jpname": "ハートの友人たち",
+      "jptext": "『さっすがハート、そういうとこ～♪』\n『最高じゃーん♡』『タクトちゃん、\n超いい感性してるね～！』"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "E-Em cảm ơn ạ",
+      "jpname": "デアリングタクト",
+      "jptext": "あ、ありがとうございます。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Ôi trời ơi, chị vui không tả nổi luôn ấy! Cảm ơn em nhiều lắm, Tact!",
+      "jpname": "デアリングハート",
+      "jptext": "ああもう、さいっこうに嬉しいわ！\n本当にありがとう、タクト！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Có bất cứ chuyện gì chị làm được, em cứ nói thẳng nhé! Chị sẽ hỗ trợ em hết mình luôn!",
+      "jpname": "デアリングハート",
+      "jptext": "私にできることなら、なんでも言って！\nどんなサポートもするわよ！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Hehe, có chị nói vậy em yên tâm quá. Nhưng trước mắt em chỉ định sang báo tin cho chị biết thôi――",
+      "jpname": "デアリングタクト",
+      "jptext": "ふふ、心強いです。\nですが、まずは報告をと思っただけで――"
+    },
+    {
+      "name": "Bạn của Heart A",
+      "text": "Đừng ngại, cứ hỏi tuốt tuồn tuột đi! Heart siêu đỉnh luôn đấy, cứ dựa dẫm vào cậu ấy đi!",
+      "jpname": "ハートの友人A",
+      "jptext": "遠慮しないで、なんでも聞いちゃいなよっ！\nハートってば超すごいんだし、頼っちゃえ！"
+    },
+    {
+      "name": "Bạn của Heart B",
+      "text": "Đúng đúng! Dù sao cậu ấy cũng là siêu tinh anh xuất thân từ Học viện Hillesta mà♡",
+      "jpname": "ハートの友人B",
+      "jptext": "そうそう！　ヒルエスタ・アカデミー出身の、\n超エリートだしね♡",
+      "choice_data_list": [
+        "Học viện Hillesta... \"nổi tiếng\" đó sao!"
+      ],
+      "jpchoice_data_list": [
+        "“あの”ヒルエスタ・アカデミーの……！"
+      ],
+      "color_text_info_list": [
+        "Học viện Hillesta"
+      ],
+      "jpcolor_text_info_list": [
+        "ヒルエスタ・アカデミー"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Đó là câu lạc bộ bồi dưỡng danh tiếng đúng không ạ. Trong lớp em cũng có vài bạn xuất thân từ đó... Ra là vậy, Heart-san cũng...",
+      "jpname": "デアリングタクト",
+      "jptext": "有名な育成クラブ、ですよね。\nクラスにも何人かいますが……\nそっか、ハートさんも……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "...Gì thế, trông em có vẻ hứng thú lắm nhỉ? Ừm, để xem nào...",
+      "jpname": "デアリングハート",
+      "jptext": "……なぁに、興味ありって感じ？\nんー、そうね……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Okay, nếu vậy thì――chị sẽ dẫn em đến đó xem thử!",
+      "jpname": "デアリングハート",
+      "jptext": "Okay、それじゃあ――連れていってあげる！"
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "title": "Trở nên trắng xóa",
+  "jptitle": "まっしろになる",
+  "text_block_list": [
+    {
+      "name": "Tiếng tivi",
+      "text": "\"――Đầu tiên là bản tin này. Trước tình hình dịch bệnh lây lan trên toàn cầu――\"",
+      "jpname": "テレビの音声",
+      "jptext": "『――まずはこちらのニュースです。\n感染症の世界的な流行を受け――』",
+      "choice_data_list": [
+        "(Dịch bệnh đang bùng phát sao...)"
+      ],
+      "jpchoice_data_list": [
+        "（感染症が流行ってるのか……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "――Ban đầu, tôi vẫn cảm thấy đó giống như một chuyện gì đó xảy ra ở tận nơi xa xôi",
+      "jpname": "モノローグ",
+      "jptext": "――最初はどこか、\n遠いところの出来事のように感じていた。"
+    },
+    {
+      "name": "Little Cocon",
+      "text": "Ủa... cậu bị làm sao thế?",
+      "jpname": "リトルココン",
+      "jptext": "あれ……アンタ、どうしたの？"
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "Khụ... hình như tớ bị cảm rồi. Tớ xin về sớm đây...",
+      "jpname": "ビターグラッセ",
+      "jptext": "ゴホッ……風邪ひいちゃったみたいで。\nもう早退する……。"
+    },
+    {
+      "name": "Little Cocon",
+      "text": "Ừ, cậu nên thế đấy. Nghe bảo dịch bệnh cũng đang lây lan nữa... Lúc sức đề kháng yếu thế này thì phải nghỉ ngơi cho đàng hoàng",
+      "jpname": "リトルココン",
+      "jptext": "うん、そうしな。\n感染症も流行ってるみたいだし……。\n免疫落ちてる時は、しっかり休まないと。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Dạo này em thấy có rất nhiều người đeo khẩu trang",
+      "jpname": "デアリングタクト",
+      "jptext": "……最近、マスク姿の方を\nよく見かける気がします。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Có cả tin tức về dịch bệnh nữa... chúng ta cũng phải cẩn thận mới được ạ",
+      "jpname": "デアリングタクト",
+      "jptext": "感染症のニュースもありますし……\n気をつけないといけませんね。",
+      "choice_data_list": [
+        "Ừ, đúng là thế...",
+        "Ừm, phải cẩn thận thật đấy..."
+      ],
+      "jpchoice_data_list": [
+        "ああ、そうだな……",
+        "うん、そうだね……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "\"Cẩn thận\"... tôi thậm chí còn từng nghĩ rằng chỉ cần làm vậy thôi thì bầu không khí bất an này sẽ nhanh chóng qua đi.",
+      "jpname": "モノローグ",
+      "jptext": "“気をつける”……そうしていれば、\n不穏さはすぐに過ぎ去っていくとさえ、\n考えていた。"
+    },
+    {
+      "name": "Tiếng tivi",
+      "text": "\"――Trong tình hình hiện tại vẫn chưa rõ khi nào mới chấm dứt, các sự kiện quy mô lớn cả trong và ngoài nước đều có xu hướng tự nguyện hạn chế――\"",
+      "jpname": "テレビの音声",
+      "jptext": "『――収束の目途が立たない今、\n国内外問わず大型イベントは自粛傾向――』"
+    },
+    {
+      "name": "Tiếng tivi",
+      "text": "\"――Trước tình huống chưa từng có tiền lệ này, cuộc sống của người dân cũng buộc phải thay đổi――\"",
+      "jpname": "テレビの音声",
+      "jptext": "『――未曽有の事態に対し、\n人々の生活も変化を強いられ――』"
+    },
+    {
+      "name": "Trainer A",
+      "text": "Gay go quá đi. Quán cơm hộp tôi hay mua bảo từ hôm nay tạm nghỉ rồi. Từ giờ tôi biết mua cơm đậu phụ Tứ Xuyên ở đâu đây...",
+      "jpname": "トレーナーA",
+      "jptext": "困ったよ～。いつもお弁当買ってるとこ、\n今日から臨時休業だって。私はこれから、\nどこでマーボー丼を買えばいいんだ……。",
+      "choice_data_list": [
+        "Là do ảnh hưởng của dịch bệnh sao..."
+      ],
+      "jpchoice_data_list": [
+        "感染症の影響か……"
+      ]
+    },
+    {
+      "name": "Trainer B",
+      "text": "Đã bắt đầu có những giải thể thao bị hủy bỏ rồi đấy. ...Bên mình chẳng lẽ cũng――",
+      "jpname": "トレーナーB",
+      "jptext": "開催中止になるスポーツも出てきてるしなぁ。\n……うちも、もしかしたら――"
+    },
+    {
+      "name": "Trainer C",
+      "text": "Ơi! Tất cả mọi người tập trung ở nhà thi đấu ngay! ――Hiệu trưởng có chuyện muốn thông báo đấy!",
+      "jpname": "トレーナーC",
+      "jptext": "おーい！　全員、体育館に集合だ！\n――理事長から話があるってよ！"
+    },
+    {
+      "name": "Hiệu trưởng Akikawa",
+      "text": "Thông báo! Tất cả các giải đua diễn ra từ nay về sau... ――đều sẽ được tổ chức không có khán giả!",
+      "jpname": "秋川理事長",
+      "jptext": "報告ッ！　これより行われるレースは……\n――全て、無観客での開催となるっ！",
+      "choice_data_list": [
+        "(Không khán giả...!?)"
+      ],
+      "jpchoice_data_list": [
+        "（無観客……！？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "――Đó là thông báo chưa từng có tiền lệ kể từ khi Twinkle Series được thành lập đến nay",
+      "jpname": "モノローグ",
+      "jptext": "――それはトゥインクル・シリーズが\n始まって以来、初めての通達だった。"
+    },
+    {
+      "name": "Hiệu trưởng Akikawa",
+      "text": "Trong bối cảnh dịch bệnh đang lây lan trên toàn cầu, chúng ta bắt buộc phải tránh tụ tập đông người. Dĩ nhiên, tại các trường đua cũng không ngoại lệ",
+      "jpname": "秋川理事長",
+      "jptext": "世界的に感染症が流行している今、\n人の密集は避けなければならない。\n無論、レース場においてもだ。"
+    },
+    {
+      "name": "Hiệu trưởng Akikawa",
+      "text": "Thế nhưng, có khán giả mới tạo nên một cuộc đua trọn vẹn. Trong nội bộ URA cũng đã có nhiều ý kiến trái chiều, bao gồm cả việc hủy bỏ. Kết luận cuối cùng được đưa ra là, trên cơ sở thực hiện triệt để các biện pháp phòng dịch――",
+      "jpname": "秋川理事長",
+      "jptext": "しかし観客があってこそのレースだ。\nURA内でも、中止も含め様々な意見が出た。\n最終的な結論は、感染対策を徹底した上で――",
+      "color_text_info_list": [
+        "URA"
+      ],
+      "jpcolor_text_info_list": [
+        "URA"
+      ]
+    },
+    {
+      "name": "Hiệu trưởng Akikawa",
+      "text": "Chúng ta sẽ không dừng các cuộc đua lại! Để làm được điều đó, phương châm của chúng ta là áp dụng mọi biện pháp phòng ngừa có thể!",
+      "jpname": "秋川理事長",
+      "jptext": "レースを止めない！　そのために、\nできる対策を全て行っていく方針となった！"
+    },
+    {
+      "name": "Trainer A",
+      "text": "Ra là vậy... không, thế chẳng phải là tốt rồi sao. Dù sao thì các em ấy vẫn có thể tiếp tục chạy mà.",
+      "jpname": "トレーナーA",
+      "jptext": "そっか～……いや、よかったんじゃないの。\n一応、走り続けることはできるんだから。"
+    },
+    {
+      "name": "Trainer B",
+      "text": "Đúng thế. Các giải Classic sắp tới chỉ có thể thử sức duy nhất một lần trong đời... Dù có bị hạn chế, nhưng còn có cơ hội để chạy đã là...",
+      "jpname": "トレーナーB",
+      "jptext": "だなぁ。これから始まるクラシックレースは、\n生涯で一度しか挑めない……\n制限があっても、機会があるだけまだ……。",
+      "choice_data_list": [
+        "(Có lẽ vậy. Thế nhưng...)"
+      ],
+      "jpchoice_data_list": [
+        "（かもしれない。それでも……）"
+      ]
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Hả... vậy là chúng ta... sẽ thi đấu ở nơi chẳng có ai xem sao?",
+      "jpname": "ウマ娘A",
+      "jptext": "え……じゃあ、私たち……\n誰も見てないところで、レースするの？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...!",
+      "jpname": "デアリングタクト",
+      "jptext": "……！"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "...Đúng, nhỉ. Thành ra là như vậy đấy...",
+      "jpname": "ウインマリリン",
+      "jptext": "……そう、ね。\nそういうことに、なるのよね……。"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "――Cái bầu không khí cuồng nhiệt ấy... chúng ta... sẽ không thể cảm nhận được...",
+      "jpname": "ウインマリリン",
+      "jptext": "――あの熱狂を……\n私たちは……感じられない……。"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "Trên sân khấu mà mình hằng mơ ước... lại chẳng có lấy một ánh nhìn nào hướng về mình sao?",
+      "jpname": "ウインマリリン",
+      "jptext": "憧れた舞台で……\n眼差しひとつも、ないなんて？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Marilyn-san",
+      "jpname": "デアリングタクト",
+      "jptext": "……マリリンさん。"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "...Ư. Ôi trời, xin lỗi nhé",
+      "jpname": "ウインマリリン",
+      "jptext": "……っ。\nやだ、ごめんなさい。"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "...Bỏ chuyện đó sang một bên đi, trước hết phải tập luyện đã! Dù sao cũng đã có gì chắc chắn rằng tụi mình sẽ bước được vào các giải Classic đâu.",
+      "jpname": "ウインマリリン",
+      "jptext": "……そんなことより、まずはトレーニングね！\nクラシックレースに向かえる確約は、\nまだないんだから。"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "Với lại chắc chắn sẽ có phát sóng trực tiếp mà... Không sao đâu, chỉ cần được chạy thôi là đủ rồi",
+      "jpname": "ウインマリリン",
+      "jptext": "それにきっと、配信はあるだろうし……\n大丈夫、走れるだけ十分よ。"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "...Đúng không nào?",
+      "jpname": "ウインマリリン",
+      "jptext": "……そうでしょう？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "――Quả nhiên là mọi người không thể đến Hyogo được ạ...",
+      "jpname": "デアリングタクト",
+      "jptext": "――兵庫には、\nやっぱり来られないですか……。"
+    },
+    {
+      "name": "Người đàn ông trông nghiêm túc",
+      "text": "\"Đúng là vậy... xin lỗi con nhé, Tact-chan. Chú cũng muốn ít nhất đến gặp con một chuyến, nhưng tình hình hiện tại đang thế này...\"",
+      "jpname": "真面目そうな男性",
+      "jptext": "『そうなんだよ……ごめんな、タクトちゃん。\nせめて会いには行きたかったけど、\n今、こういう状況だからさ……』"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Vâng, đúng là vậy ạ. Con hiểu mà",
+      "jpname": "デアリングタクト",
+      "jptext": "……はい、そうですよね。\nわかってます。"
+    },
+    {
+      "name": "Người phụ nữ vui vẻ",
+      "text": "\"Tact-chan... cô thật sự xin lỗi con nhé. Tụi cô cũng đã cùng nhau bàn bạc, thu xếp thời gian hết cả rồi, nhưng mà...\"",
+      "jpname": "明るい女性",
+      "jptext": "『タクトちゃん……本当にごめんね。\n私たちも、いろいろ協力し合って、\n都合もつけてたんだけど……』"
+    },
+    {
+      "name": "Người phụ nữ vui vẻ",
+      "text": "\"Nhưng kìa! Bây giờ tiện lợi lắm rồi mà. Có thể xem trọn vẹn qua phát sóng trực tiếp hết đấy! Tụi cô sẽ cổ vũ hết mình qua màn hình nhé!\"",
+      "jpname": "明るい女性",
+      "jptext": "『でも、ほら！　今は便利よねぇ。\n配信で全部見られるんだから！\nそっちで全力で応援するよ！』"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Con cảm ơn cô ạ",
+      "jpname": "デアリングタクト",
+      "jptext": "ありがとうございます。"
+    },
+    {
+      "name": "Người đàn ông hiền hậu",
+      "text": "\"Video trận ra mắt của Tact-chan, mọi người đã xem đi xem lại bao nhiêu lần, còn tập dượt cổ vũ nữa cơ. Còn đặt may cả áo happi đồng phục nữa đấy?\"",
+      "jpname": "穏やかな男性",
+      "jptext": "『タクトちゃんのデビューの映像、\nみんなで何度も見て、応援の練習もしたんだ。\n揃いの法被も作ってもらってなぁ？』"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Áo happi đồng phục sao...! Oa, con nhất định muốn được nhìn thấy nó ạ!",
+      "jpname": "デアリングタクト",
+      "jptext": "お揃いの法被……！\nわぁ、ぜひ見てみたいです！"
+    },
+    {
+      "name": "Người đàn ông hiền hậu",
+      "text": "\"...Cảm ơn con. Chú đã muốn cho con thấy tận mắt cơ...\"",
+      "jpname": "穏やかな男性",
+      "jptext": "『……ありがとう。\n直接見てもらいたかったよ……』"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Ư. A――",
+      "jpname": "デアリングタクト",
+      "jptext": "……っ。\nあ――"
+    },
+    {
+      "name": "Người đàn ông trông nghiêm túc",
+      "text": "\"Này, trước mặt Tact-chan mà lại... xin lỗi con nhé, ông này đang buồn vì đến cả mấy đứa cháu gái cũng không gặp được ấy mà...\"",
+      "jpname": "真面目そうな男性",
+      "jptext": "『こら、タクトちゃんの前で……ごめんな、\nこいつ孫娘たちにも会えなくなったって、\n落ち込んでて……』"
+    },
+    {
+      "name": "Người đàn ông trông nghiêm túc",
+      "text": "\"Thôi chú cúp máy đây. Không sao đâu Tact-chan, bây giờ là lúc phải kiên nhẫn chịu đựng. Rồi tình hình sẽ sớm khá lên thôi. Cho đến lúc đó con cứ cố gắng hết mình nhé!\"",
+      "jpname": "真面目そうな男性",
+      "jptext": "『もう切るよ。大丈夫だタクトちゃん、\n今は耐える時だ。またすぐ状況もよくなるさ。\nそれまで頑張ってな！』"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Vâng ạ. Cảm ơn mọi người đã gọi cho con.",
+      "jpname": "デアリングタクト",
+      "jptext": "……はい。\nご連絡、ありがとうございます。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "............",
+      "jpname": "デアリングタクト",
+      "jptext": "…………。",
+      "choice_data_list": [
+        "...Chuyện trở nên căng thẳng quá nhỉ",
+        "...Mọi chuyện thành ra nghiêm trọng quá rồi"
+      ],
+      "jpchoice_data_list": [
+        "……大変なことになっちゃったな",
+        "……大変なことになっちゃったね"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Vâng ạ.",
+      "jpname": "デアリングタクト",
+      "jptext": "……はい。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Giữa lúc có nhiều giải đấu bị hủy bỏ, việc vẫn có thể tiếp tục chạy... em nghĩ đó đã là một điều vô cùng may mắn rồi",
+      "jpname": "デアリングタクト",
+      "jptext": "中止になる大会などもある中で、\n走り続けられることは……\nとても幸運だと思います。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Nhưng mà... em lo cho mọi người ở Hidaka quá. Nghe giọng có vẻ mọi người đang hoang mang lắm",
+      "jpname": "デアリングタクト",
+      "jptext": "でも……日高のみなさんが心配です。\n随分、動揺なさっているようでした。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Cũng phải thôi ạ. Ở giữa làn sương mù chẳng biết bao giờ mới tan thế này thì...",
+      "jpname": "デアリングタクト",
+      "jptext": "そうですよね。いつ晴れるともわからない、\nこんな靄の中では……。",
+      "choice_data_list": [
+        "Bản thân em có ổn không đấy?",
+        "Chính em có ổn không, Tact?"
+      ],
+      "jpchoice_data_list": [
+        "君自身は大丈夫なのか？",
+        "貴方自身は大丈夫なの？"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vâng... một khi tình hình đã trở nên thế này rồi thì chỉ còn cách thích nghi thôi ạ",
+      "jpname": "デアリングタクト",
+      "jptext": "ええ……こういった状況になった以上、\n適応していくしかありませんから。"
+    },
+    {
+      "name": "",
+      "text": "Daring Tact dứt khoát nói ra một cách nhẹ nhàng. Đúng vậy, bản chất vốn có của em ấy là thế. Em ấy luôn nhìn nhận chuyện sinh tồn bằng một ánh mắt vô cùng thực tế và sắc bén",
+      "jpname": "モノローグ",
+      "jptext": "さらっと言い切ったデアリングタクト。\nそう、本来の彼女はこうなのだ。\n生きることについて、シビアな眼差しを持つ。",
+      "choice_data_list": [
+        "Em thật sự rất mạnh mẽ đấy",
+        "Em mạnh mẽ thật đấy, Tact"
+      ],
+      "jpchoice_data_list": [
+        "君は強いな",
+        "貴方は強いね"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "... Nếu em thật sự là một Mã Nương mạnh mẽ...",
+      "jpname": "デアリングタクト",
+      "jptext": "……。\n私が真に、強いウマ娘なら……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Thì điều em có thể làm cho quê hương lúc này――chỉ có duy nhất một việc",
+      "jpname": "デアリングタクト",
+      "jptext": "今、故郷のためにできることは――\nただひとつ。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Đó là hoàn thành Triple Tiara",
+      "jpname": "デアリングタクト",
+      "jptext": "トリプルティアラを成すこと。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Đáp lại tất cả những kỳ vọng và sự cổ vũ mà mọi người đang đặt nơi em――",
+      "jpname": "デアリングタクト",
+      "jptext": "みなさんが私に懸けて下さっている、\n期待や応援に応えて――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Với tư cách là một Mã Nương Triple Tiara, em sẽ mang hy vọng về cho Hidaka",
+      "jpname": "デアリングタクト",
+      "jptext": "トリプルティアラウマ娘として、\n日高に希望を届けることです。",
+      "choice_data_list": [
+        "Ừ, nếu là em thì làm được",
+        "Ừm, em nhất định sẽ làm được"
+      ],
+      "jpchoice_data_list": [
+        "ああ、君ならできる",
+        "うん、貴方ならできる"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Vâng ạ!",
+      "jpname": "デアリングタクト",
+      "jptext": "……はい！"
+    },
+    {
+      "name": "",
+      "text": "Những chuyện đang xảy ra trên thế giới lúc này không phải là thứ một cá nhân có thể tự xoay chuyển. Thế nhưng――tấm lòng của em ấy chắc chắn sẽ chạm tới mọi người",
+      "jpname": "モノローグ",
+      "jptext": "今世界で起きていることは、いち個人で\nどうにかできることではない。それでも――\n彼女の想いは、きっと届く。"
+    },
+    {
+      "name": "",
+      "text": "Chiến thắng của Daring Tact chắc chắn sẽ trở thành niềm hy vọng to lớn cho người dân Hidaka. Tin vào điều đó――chúng tôi bước vào thử thách với quyết tâm tất thắng",
+      "jpname": "モノローグ",
+      "jptext": "デアリングタクトの勝利は、\n日高の方々にとって大きな希望となるだろう。\nそう信じて――必勝の覚悟で挑む。"
+    }
+  ]
+}

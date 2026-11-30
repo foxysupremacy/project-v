@@ -1,0 +1,466 @@
+{
+  "title": "Valentine",
+  "jptitle": "バレンタイン",
+  "text_block_list": [
+    {
+      "name": "Giáo viên",
+      "text": "――Vậy nhé, hẹn gặp lại các em vào ngày mai. Chào các em...",
+      "jpname": "先生",
+      "jptext": "――それじゃあ、みなさんまた明日。\nさようなら～。"
+    },
+    {
+      "name": "Tact & các bạn cùng lớp",
+      "text": "Em chào cô ạ. Chào cô ạ",
+      "jpname": "タクト＆クラスの子",
+      "jptext": "さようならー。\nさようなら。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Này này Tact! Ngày mai cậu có rảnh không?",
+      "jpname": "ヴィブロス",
+      "jptext": "ねーねータクト！\n明日って暇～？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Để xem... vì là ngày nghỉ ngơi nên mình cũng không lên kế hoạch gì đặc biệt cả",
+      "jpname": "デアリングタクト",
+      "jptext": "そうですね……休養日なので、\n特に予定は入れていませんでした。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Thật á! Vậy Tact cũng làm chung đi! ――Sô-cô-la Valentine♡",
+      "jpname": "ヴィブロス",
+      "jptext": "ほんと！　じゃあタクトもいっしょに作ろ！\n――バレンタインチョコ♡"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Nguyên liệu tới nơi rồi ạ!",
+      "jpname": "ニシノフラワー",
+      "jptext": "材料、届きましたっ！"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "Từ sô-cô-la đến đồ trang trí... có cả đống luôn này. Giờ thì xông pha làm tới bến thôi nào!",
+      "jpname": "ウインマリリン",
+      "jptext": "チョコに、トッピングに……\nたっぷりあるわよ。\nこれでガンガン、作っていきましょう！"
+    },
+    {
+      "name": "Marche Lorraine",
+      "text": "\"Hay lắm hay lắm, tới bến luôn đi! Valentine sắp tới sát nút rồi đó♪\"",
+      "jpname": "マルシュロレーヌ",
+      "jptext": "『いいねいいね、ガンガンいこう！\nバレンタインはもうすぐそこだよ～♪』"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Flower-san, Marilyn-san, cả Marche-san nữa... Hôm nay mọi người cùng nhau làm sô-cô-la ạ?",
+      "jpname": "デアリングタクト",
+      "jptext": "フラワーさんに、マリリンさん、\nそれにマルシュさんも……\n今日はこのみなさんで、チョコづくりですか？",
+      "color_text_info_list": [
+        "Flower",
+        "Marche"
+      ],
+      "jpcolor_text_info_list": [
+        "フラワー",
+        "マルシュ"
+      ]
+    },
+    {
+      "name": "Marche Lorraine",
+      "text": "\"Đúng rồi đó! Tụi mình nhờ Flower-san làm cô giáo chỉ dạy để làm ra món sô-cô-la hoàn hảo nhất đấy!\"",
+      "jpname": "マルシュロレーヌ",
+      "jptext": "『そうだよ～！\nフラワーさんに先生をやってもらって、\n完璧なチョコを作るの！』"
+    },
+    {
+      "name": "Marche Lorraine",
+      "text": "\"Mình muốn tặng món đặc biệt nhất cho Love-chan yêu quý mà☆\"",
+      "jpname": "マルシュロレーヌ",
+      "jptext": "『大好きなラヴちゃんに、\nとっておきをあげたいんだ～☆』"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hiểu luôn♡ Mình cũng muốn được chị hai với Cheva-chi khen ngợi cơ! Kiểu như \"Làm được quá trời luôn nè\" ấy♪",
+      "jpname": "ヴィブロス",
+      "jptext": "わかるぅ♡　私もお姉ちゃんと\nシュヴァちに、褒めてもらいたいの！\nやればできるじゃーんって♪",
+      "color_text_info_list": [
+        "Cheva-chi"
+      ],
+      "jpcolor_text_info_list": [
+        "シュヴァち"
+      ]
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "Hehe, ai cũng có người quan trọng của riêng mình nhỉ",
+      "jpname": "ウインマリリン",
+      "jptext": "ふふ、みんな大切なひとがいるのね。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Marilyn-san cũng có người muốn tặng sao?",
+      "jpname": "デアリングタクト",
+      "jptext": "マリリンさんも、お渡ししたい方が\nいらっしゃるのですか？"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "Nói đúng hơn thì... đây là một phần trong việc nhập vai thôi. Mình ít khi có cơ hội trải nghiệm mấy sự kiện vui vẻ cùng bạn đồng trang lứa thế này lắm, nên đã lặn lội từ Miho sang đây luôn đấy♪",
+      "jpname": "ウインマリリン",
+      "jptext": "というよりも……役作りの一環ね。\nこういう同世代で楽しむイベントごとって、\nあまり経験ないから、美浦から来ちゃった♪"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "Còn cậu thì sao, Tact? Sao cậu lại ở đây?",
+      "jpname": "ウインマリリン",
+      "jptext": "タクト、貴方は？\nどうしてここに？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Mình được Vivlos-san rủ rê...",
+      "jpname": "デアリングタクト",
+      "jptext": "私は、ヴィブロスさんに\n声をかけていただいて……。",
+      "color_text_info_list": [
+        "Vivlos"
+      ],
+      "jpcolor_text_info_list": [
+        "ヴィブロス"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Rồi cứ thế ngơ ngác đi theo tới đây luôn",
+      "jpname": "デアリングタクト",
+      "jptext": "……ぼんやり、来てしまいました。"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "...Hiểu rồi. Mọi người ơi, tập hợp lại đây chút nào!",
+      "jpname": "ウインマリリン",
+      "jptext": "……わかったわ。\nみんな、いったん集合よ！"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "Trước tiên, hãy bắt đầu từ buổi tư vấn tâm lý cho Tact nhé",
+      "jpname": "ウインマリリン",
+      "jptext": "まずはタクトの、\nカウンセリングから始めましょう。"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "Cơ mà trước giờ vào dịp Valentine, Tact thường làm gì thế?",
+      "jpname": "ウインマリリン",
+      "jptext": "そもそもタクトって、\n今までバレンタインはどうしていたの？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Để xem... Mình chưa từng để ý nhiều đến ngày này lắm",
+      "jpname": "デアリングタクト",
+      "jptext": "そうですね……。\nあまり意識したことがありませんでした。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Hình như cũng có vài lần sang nhà ai đó chơi rồi được mời ăn bánh kem sô-cô-la thì phải...?",
+      "jpname": "デアリングタクト",
+      "jptext": "どなたかのおうちに遊びに行って、\nそこでチョコケーキをいただくことなどは、\nあったような……？"
+    },
+    {
+      "name": "Marche Lorraine",
+      "text": "\"Ồ! Vậy biết đâu hôm nay chính là lần đầu tiên cậu chính thức tham chiến Valentine đó!? Ááá, hồi hộp quá đi☆\"",
+      "jpname": "マルシュロレーヌ",
+      "jptext": "『へー！　じゃあ今日が、\n本格的なバレンタイン参戦なのかも！？\nきゃー、ドキドキだね☆』"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hừm hừm, nghe này nghe này? Valentine là ngày siêuuu siêuuu quan trọng luôn đấy nhé?",
+      "jpname": "ヴィブロス",
+      "jptext": "ふふ～ん、あのねあのね？\nバレンタインは、ちょーちょー大事なんだよ？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Là dịp để dùng sô-cô-la gửi gắm tâm tư đến người quan trọng đó! Cái yếu tố \"sô-cô-la\" mới là mấu chốt đấy♪ Chắc thế!",
+      "jpname": "ヴィブロス",
+      "jptext": "大切な人に、チョコで想いを伝えるの！\nチョコっていうのが重要なんだよ♪\nたぶん！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ra là vậy sao?",
+      "jpname": "デアリングタクト",
+      "jptext": "そうなんですか？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "............Cô giáo Flower ơi!",
+      "jpname": "ヴィブロス",
+      "jptext": "…………フラワーせんせいっ！"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Ơ! À ừm... chuyện là, em nghĩ có rất nhiều người thích sô-cô-la... nên xét theo nghĩa đó thì sô-cô-la cũng quan trọng thật ạ",
+      "jpname": "ニシノフラワー",
+      "jptext": "え！　ええと……その、きっとチョコは、\nお好きなかたも多いと思うので……\nそういう意味では、チョコも大事かもです。"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Nhưng mà, điều quan trọng nhất chắc hẳn vẫn là... tấm lòng mà mình muốn gửi gắm",
+      "jpname": "ニシノフラワー",
+      "jptext": "ただ、一番はきっと……\n伝えたい想いなのかなって。"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Tại sao mình lại muốn tặng cho người ấy, và mình mong người ấy sẽ có cảm xúc thế nào...",
+      "jpname": "ニシノフラワー",
+      "jptext": "どうしてそのかたにあげたいのか、\nどういう気持ちになってほしいのか……。"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Nếu mình gửi gắm tất cả những tâm tình đó vào lúc làm, thì món gì cũng sẽ trở nên thật ngon lành đấy",
+      "jpname": "ニシノフラワー",
+      "jptext": "そんなふうに、気持ちを込めて作ると、\nなんでもおいしくなっちゃうんですよ。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Flower-san... ...Trông cậu lúc này cứ như đang tỏa sáng lấp lánh vậy",
+      "jpname": "デアリングタクト",
+      "jptext": "フラワーさん……。\n……なんだかすごく、キラキラして見えます。"
+    },
+    {
+      "name": "Marche Lorraine",
+      "text": "\"Đúng thật đấy! Chắc chắn Flower-san cũng có một người khiến cậu ấy muốn gửi gắm tâm tình như thế đúng không♪\"",
+      "jpname": "マルシュロレーヌ",
+      "jptext": "『本当にっ！　きっとフラワーさんには、\nそんな気持ちになったひとがいるんだね♪』"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hả!? Ai thế ai thế!? Kể nghe đi kể nghe đi!!",
+      "jpname": "ヴィブロス",
+      "jptext": "ええっ！？　だれだれ！？\n教えて教えて！！"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "Thôi nào thôi nào, đang nói chuyện của Tact cơ mà!",
+      "jpname": "ウインマリリン",
+      "jptext": "ほらほら、今はタクトの話でしょ！"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "Tóm lại thì... trước hết là chọn xem cậu muốn tặng cho ai nhỉ? Dĩ nhiên là nếu cậu có người muốn tặng",
+      "jpname": "ウインマリリン",
+      "jptext": "まとめると……\nまずは誰宛にするかから、かしら？\n渡したいひとがいれば、だけれど。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Trainer-san",
+      "jpname": "デアリングタクト",
+      "jptext": "……トレーナーさん。"
+    },
+    {
+      "name": "Win Marilyn",
+      "text": "Hửm?",
+      "jpname": "ウインマリリン",
+      "jptext": "うん？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Mình muốn tặng cho Trainer-san. Món quà Valentine của mình!",
+      "jpname": "デアリングタクト",
+      "jptext": "トレーナーさんにあげたいです。\n私のバレンタイン！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Flower-san. Cậu có thể tư vấn giúp mình về món sô-cô-la được không?",
+      "jpname": "デアリングタクト",
+      "jptext": "フラワーさん。チョコの相談に、\nのっていただけませんか？"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Dĩ nhiên rồi! Mình đi thôi!",
+      "jpname": "ニシノフラワー",
+      "jptext": "もちろんですっ。\n行きましょう！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "...Marche ơi, lúc nãy trông Tact có phải siêuuuuu lấp lánh luôn không?",
+      "jpname": "ヴィブロス",
+      "jptext": "……マルシュ、さっきのタクトさ、\nちょ～～～～キラキラじゃなかった？"
+    },
+    {
+      "name": "Marche Lorraine",
+      "text": "\"Siêuuuuu lấp lánh luôn ấy chứ!? Hơn nữa ánh mắt còn cực kỳ thẳng thắn nữa... Tact-san đúng là kiểu người siêu cấp chân thành luôn...!\"",
+      "jpname": "マルシュロレーヌ",
+      "jptext": "『ちょ～～～～キラキラだったね！？\nしかも、とっても真っすぐな眼差しで……\nタクトさんって、ハイパー素直……！』"
+    },
+    {
+      "name": "",
+      "text": "Vào một buổi chiều nọ, nhận được tin nhắn từ Daring Tact, tôi tìm đến địa điểm đã hẹn thì――",
+      "jpname": "モノローグ",
+      "jptext": "ある日の夕方、デアリングタクトから\n連絡を受けて、指定した場所に向かうと――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Trainer-san! Chúc mừng ngày Valentine ạ!",
+      "jpname": "デアリングタクト",
+      "jptext": "トレーナーさん！\nハッピーバレンタインです！",
+      "choice_data_list": [
+        "Valentine...!"
+      ],
+      "jpchoice_data_list": [
+        "バレンタイン……！"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vâng! Em đã cùng các bạn thử làm sô-cô-la cốc đấy ạ",
+      "jpname": "デアリングタクト",
+      "jptext": "はい！　お友だちと一緒に、\nカップチョコを作ってみました。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Lấy cảm hứng từ khu rừng, em có rắc thêm bột trà xanh lên trên nữa. Để anh có thể cảm thấy thật sảng khoái khi thưởng thức",
+      "jpname": "デアリングタクト",
+      "jptext": "森をイメージして、\n抹茶などをまぶしてみたんです。\n爽やかな気持ちになっていただけるように。",
+      "choice_data_list": [
+        "Cảm ơn em đã cất công chuẩn bị...!"
+      ],
+      "jpchoice_data_list": [
+        "わざわざありがとう……！"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "...Khi nghĩ đến người mà em muốn tặng quà, hình ảnh Trainer-san đã hiện lên đầu tiên ạ",
+      "jpname": "デアリングタクト",
+      "jptext": "……なにかをお渡ししたい相手として、\nトレーナーさんが真っ先に浮かんだんです。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Em muốn người luôn ở ngay bên cạnh nâng đỡ em có thể cảm thấy thật vui vẻ...",
+      "jpname": "デアリングタクト",
+      "jptext": "いつもすぐ傍で支えて下さる方に、\n楽しい気持ちになってほしくて……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Có một dịp tuyệt vời như Valentine thật tốt quá ạ! Cảm ơn anh vì tất cả.",
+      "jpname": "デアリングタクト",
+      "jptext": "バレンタインという素敵な機会があって、\nよかったです！\nいつもありがとうございます。",
+      "choice_data_list": [
+        "Anh mới là người phải cảm ơn em!"
+      ],
+      "jpchoice_data_list": [
+        "こちらこそありがとう！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chạm vào sự dịu dàng của Daring Tact, tôi đã có một ngày Valentine thật ấm áp",
+      "jpname": "モノローグ",
+      "jptext": "デアリングタクトの優しさに触れて、\n温かな気持ちになったバレンタインだった。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Trainer-san! Chúc mừng ngày Valentine ạ!",
+      "jpname": "デアリングタクト",
+      "jptext": "トレーナーさん！\nハッピーバレンタインです！",
+      "choice_data_list": [
+        "Cảm ơn em...! Mà nó to quá đi!"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう……！そして大きい！"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Đúng vậy ạ. Thật ra... đây là bánh kem sô-cô-la quả rừng đấy ạ!",
+      "jpname": "デアリングタクト",
+      "jptext": "そうなんです。実は……\nこちら、木の実チョコケーキなんです！",
+      "choice_data_list": [
+        "Bánh kem sô-cô-la quả rừng á?"
+      ],
+      "jpchoice_data_list": [
+        "木の実チョコケーキ？"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vâng! Không chỉ là một chiếc bánh kem sô-cô-la bình thường, em muốn làm một món gì đó mang đậm dấu ấn của riêng em",
+      "jpname": "デアリングタクト",
+      "jptext": "はい！　ただのチョコケーキではなく、\n私らしいものにしたかったんです。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Khi em hỏi xem có thể dùng các loại quả rừng để làm món gì đó mang không khí Valentine không... thì Flower-san đã nghĩ ra một công thức tuyệt vời lắm ạ",
+      "jpname": "デアリングタクト",
+      "jptext": "木の実を用いて、バレンタインらしいものが\n作れないか相談したら……フラワーさんが、\n素晴らしいレシピを作って下さって。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vì đang là mùa đông nên cũng hơi khó tìm... nhưng em đã gom góp được dâu rừng mùa đông và các loại hạt được sấy khô bảo quản――",
+      "jpname": "デアリングタクト",
+      "jptext": "冬なので難しかったですが……フユイチゴや、\n乾燥保存されていた堅果類をかき集めて――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Cuối cùng cũng hoàn thành được hương vị lý tưởng rồi ạ!",
+      "jpname": "デアリングタクト",
+      "jptext": "なんとか、理想の味に\n仕上げることができました！",
+      "choice_data_list": [
+        "Em đã kỳ công đến thế cơ à...",
+        "Em đã dồn nhiều tâm huyết vào nó quá nhỉ..."
+      ],
+      "jpchoice_data_list": [
+        "こだわってくれたんだな……",
+        "こだわってくれたんだね……"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Tất nhiên rồi ạ. Bởi vì... đây là món quà em làm để tặng Trainer-san mà!",
+      "jpname": "デアリングタクト",
+      "jptext": "もちろんです。だって……\nトレーナーさんにお渡しするものですから！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Valentine là dịp để dùng sô-cô-la gửi gắm tâm tư của mình đến người muốn tặng...",
+      "jpname": "デアリングタクト",
+      "jptext": "バレンタインは、お渡ししたい方に、\nチョコで自分の想いを伝えるイベント……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Nghe vậy xong, gương mặt của Trainer-san liền hiện lên trong đầu em ngay lập tức!",
+      "jpname": "デアリングタクト",
+      "jptext": "そう聞いて、すぐにトレーナーさんの顔が\n思い浮かんだんです！",
+      "choice_data_list": [
+        "Hả..."
+      ],
+      "jpchoice_data_list": [
+        "え……"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Em luôn mong Trainer-san lúc nào cũng được no đủ và trọn vẹn",
+      "jpname": "デアリングタクト",
+      "jptext": "トレーナーさんには、\nいつも満たされていてほしいと思っています。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Để cả chiếc bụng lẫn trái tim của anh... sẽ chẳng bao giờ phải chịu đói khát. Nếu có chuyện gì xảy ra, em nhất định sẽ đến giúp anh",
+      "jpname": "デアリングタクト",
+      "jptext": "あなたのお腹も、心も……\n決して飢えることのないように。\nなにかあれば、私が必ず助けます。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Em đã gửi gắm tâm tình đó vào chiếc bánh này. Nếu anh không ngại thì xin hãy nhận lấy nhé",
+      "jpname": "デアリングタクト",
+      "jptext": "そんな想いを込めて、作りました。\nもしよければ受け取って下さい。",
+      "choice_data_list": [
+        "Tact... cảm ơn em nhiều lắm!"
+      ],
+      "jpchoice_data_list": [
+        "タクト……ありがとう！"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vâng ạ!",
+      "jpname": "デアリングタクト",
+      "jptext": "はいっ！"
+    }
+  ]
+}
