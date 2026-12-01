@@ -1,0 +1,338 @@
+{
+  "title": "Khởi đầu việc thủ công",
+  "jptitle": "手仕事はじめ",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ. Tôi được mời đến buổi tiệc tổng kết trại huấn luyện tổ chức tại một nhà hàng bao trọn sảnh, và rơi vào cảnh bị bao vây bởi rất nhiều Trainer kỳ cựu――",
+      "jpname": "モノローグ",
+      "jptext": "ある日。店を貸し切って行われた合宿打ち上げの席に呼んでもらえ、\nたくさんのベテラントレーナーに囲まれることとなったのだが――",
+      "choice_data_list": [
+        "X-Xin chân thành cảm ơn vì đã mời tôi đến……!"
+      ],
+      "jpchoice_data_list": [
+        "こ、このたびはお招きいただき……！"
+      ]
+    },
+    {
+      "name": "Trainer kỳ cựu A",
+      "text": "……Cậu đang căng thẳng lắm à? Haha, đúng là kiểu hiện hết lên mặt rồi đấy. Đừng gồng cứng thế chứ, chúng tôi đâu có vây lại để mắng mỏ cậu đâu.",
+      "jpname": "ベテラントレーナーA",
+      "jptext": "……君、かなり緊張してるか？　はは、顔に出るタイプなんだな。\nそう強張らないでくれ、何も囲んで叱ろうっていうんじゃないんだ。"
+    },
+    {
+      "name": "Trainer kỳ cựu B",
+      "text": "Đúng đấy, chúng tôi chỉ muốn nói chuyện một chút thôi. Về cô bé mà cậu cũng để tâm lắm ấy―― về chuyện của Believe cơ.",
+      "jpname": "ベテラントレーナーB",
+      "jptext": "そうよ～、ただお話ししたかったの、私たち。あなたもかなり\n気にかけてた子――ビリーヴのことについてなんだけどね。",
+      "choice_data_list": [
+        "Ơ…… Em ấy xảy ra chuyện gì sao ạ?"
+      ],
+      "jpchoice_data_list": [
+        "えっ……彼女が、どうかしたんですか？"
+      ]
+    },
+    {
+      "name": "Trainer kỳ cựu C",
+      "text": "……Nói thẳng ra thì thế này. Cậu nhận chăm sóc cho Believe một thời gian được không?",
+      "jpname": "ベテラントレーナーC",
+      "jptext": "……率直に言うと、だ。\n君、ビリーヴのこと、少し見てやってくれないか。",
+      "choice_data_list": [
+        "Hả, tôi sao ạ――!?",
+        "Hả, tôi sao ạ――!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ、俺が――！？",
+        "えっ、私が――！？"
+      ]
+    },
+    {
+      "name": "Believe",
+      "text": "À…… Trainer-san. Từ hôm nay bắt đầu hợp đồng tạm thời, mong được anh giúp đỡ ạ.",
+      "jpname": "ビリーヴ",
+      "jptext": "あ……トレーナーさん。\n今日から仮契約、よろしくお願いします。"
+    },
+    {
+      "name": "Believe",
+      "text": "Tôi đã khởi động xong xuôi rồi. Xin anh cho chỉ thị thực đơn tập luyện ạ.",
+      "jpname": "ビリーヴ",
+      "jptext": "アップは済ませておきました。\nメニュー指示、お願いします。",
+      "choice_data_list": [
+        "À, ừ! Vậy trước khi bắt đầu thì――",
+        "À, ừ! Vậy trước khi bắt đầu thì――"
+      ],
+      "jpchoice_data_list": [
+        "あ、ああ！じゃあ、その前に――",
+        "う、うん！じゃあ、その前に――"
+      ]
+    },
+    {
+      "name": "Believe",
+      "text": "Vâng.",
+      "jpname": "ビリーヴ",
+      "jptext": "はい。",
+      "choice_data_list": [
+        "Bản thân em muốn trở thành Mã Nương như thế nào?",
+        "Bản thân em muốn trở thành Mã Nương như thế nào?"
+      ],
+      "jpchoice_data_list": [
+        "君自身は、どうなっていきたい？",
+        "貴方自身は、どうなっていきたい？"
+      ]
+    },
+    {
+      "name": "Believe",
+      "text": "Tôi muốn trở nên nhanh hơn ạ.",
+      "jpname": "ビリーヴ",
+      "jptext": "速くなりたいです。"
+    },
+    {
+      "name": "Believe",
+      "text": "Tôi muốn nhanh hơn nữa. ……Đó là điều quan trọng nhất ạ.",
+      "jpname": "ビリーヴ",
+      "jptext": "僕は、速くなりたい。……それが一番、です。"
+    },
+    {
+      "name": "Believe",
+      "text": "………………À, chỉ có thế thôi ạ.",
+      "jpname": "ビリーヴ",
+      "jptext": "………………あの、以上です。",
+      "choice_data_list": [
+        "……Anh hiểu rồi! Vậy chúng ta bắt đầu nhé."
+      ],
+      "jpchoice_data_list": [
+        "……わかった！じゃあ、始めていこうか"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi đáp lời em ấy, nhưng trong lòng lại thầm nghĩ \"quả nhiên là thế\" rồi nhớ lại câu chuyện đã nghe từ các Trainer kỳ cựu hôm nọ.",
+      "jpname": "モノローグ",
+      "jptext": "と、答えつつも……やはりか、という思いで、\n先日ベテラントレーナー陣から聞いた話を回想する。"
+    },
+    {
+      "name": "Trainer kỳ cựu B",
+      "text": "Thật ra là thế này. Mỗi người bọn tôi đều từng ký hợp đồng tạm thời với con bé một lần rồi đấy. Thế nhưng chẳng hiểu sao…… bọn tôi lại không thể dẫn dắt em ấy cho tốt được.",
+      "jpname": "ベテラントレーナーB",
+      "jptext": "実はね。私たちそれぞれ一度ずつ、あの子と仮契約を交わしたのよ。\nけれど、どうにも……うまく導いてあげられなくてね。"
+    },
+    {
+      "name": "Trainer kỳ cựu C",
+      "text": "……Thái độ tập luyện của em ấy thì không chê vào đâu được. Ở trại huấn luyện cậu cũng thấy rồi đấy. Hiếm có đứa trẻ nào giữ được thái độ tận tụy đến thế.",
+      "jpname": "ベテラントレーナーC",
+      "jptext": "……トレーニングぶりは、申し分ないんだ。合宿で君も見ただろう。\nあれほどひたむきな姿勢を持った子は、そういない。"
+    },
+    {
+      "name": "Trainer kỳ cựu A",
+      "text": "Chỉ là, hơi quá tận tụy…… nói sao nhỉ. ……Em ấy chẳng bao giờ chịu nêu ý kiến, chứ đừng nói là phàn nàn lấy một lời.",
+      "jpname": "ベテラントレーナーA",
+      "jptext": "ただ、ひたむきすぎるというか……そうだなぁ。……意見も、\nましてや文句でさえ、何も言わなすぎるんだよな、あの子は。"
+    },
+    {
+      "name": "Trainer kỳ cựu A",
+      "text": "\"Nhìn em ấy chạy, tôi cứ thấy phảng phất nét của những cái tên từng tung hoành ở tuyến đường trung bình chính thống như Bubble Gum Fellow ấy.\"",
+      "jpname": "ベテラントレーナーA",
+      "jptext": "『彼女、王道の中距離路線で活躍した、バブルガムフェローとかを\nどこか彷彿とさせるような走りをしてるふうに見えてね』"
+    },
+    {
+      "name": "Trainer kỳ cựu A",
+      "text": "\"Thế nên tôi thử xếp các trận đua mô phỏng ở cự ly dài hơn một chút, tầm 1600m đến 1800m để rèn luyện…… nhưng kết quả lại chẳng mấy khả quan.\"",
+      "jpname": "ベテラントレーナーA",
+      "jptext": "『だから少し長めの、1600m～1800m辺りの距離で模擬レースを\n組んで鍛えてみたんだが……結果は、あまり揮わなかったんだ』"
+    },
+    {
+      "name": "Trainer kỳ cựu A",
+      "text": "\"Rồi đúng ra từ đó phải đối chiếu thêm với cảm giác của bản thân em ấy để dò xem sở trường thực sự là gì, nhưng mà――\"",
+      "jpname": "ベテラントレーナーA",
+      "jptext": "『で、本来なら、そこから本人の感覚なんかともすり合わせて、\n適性を探っていくって話になるはずなんだが――』"
+    },
+    {
+      "name": "Believe",
+      "text": "Hà, hà, hà, hà……! ……Hự――!!",
+      "jpname": "ビリーヴ",
+      "jptext": "ハァ、ハァ、ハァ、ハァ……！\n……～ッ――！！"
+    },
+    {
+      "name": "Believe",
+      "text": "……Xin lỗi anh. Đua mô phỏng, tôi chỉ về hạng 8 thôi.",
+      "jpname": "ビリーヴ",
+      "jptext": "……すみません。\n模擬レース、8着でした。",
+      "choice_data_list": [
+        "Anh xin lỗi! 1800m có lẽ hơi dài quá với em rồi nhỉ."
+      ],
+      "jpchoice_data_list": [
+        "ごめん！1800mは、少し長すぎたかな"
+      ]
+    },
+    {
+      "name": "Believe",
+      "text": "Không đâu ạ.",
+      "jpname": "ビリーヴ",
+      "jptext": "いえ。"
+    },
+    {
+      "name": "Believe",
+      "text": "Chạy là công việc của tôi. Cho nên chạy kém là trách nhiệm của tôi ạ.",
+      "jpname": "ビリーヴ",
+      "jptext": "走りは僕の仕事です。\nだから拙かったのは、僕の責任です。"
+    },
+    {
+      "name": "Believe",
+      "text": "……Tôi sẽ mài giũa kỹ năng thêm nữa. Xin cho tôi tăng thêm khối lượng tự tập một chút.",
+      "jpname": "ビリーヴ",
+      "jptext": "……もっと、業を磨きます。\n自主トレの量、少し増やさせてください。"
+    },
+    {
+      "name": "Believe",
+      "text": "……Phải nhanh hơn nữa. Nhanh hơn, nhanh hơn nữa――",
+      "jpname": "ビリーヴ",
+      "jptext": "……速くならなきゃ。もっと、もっと――"
+    },
+    {
+      "name": "",
+      "text": "……Đúng hệt như những gì tôi đã được nghe kể. Tinh thần tập luyện chẳng có gì để chê. Thế nhưng kết quả lại mãi không khởi sắc. Và rồi――",
+      "jpname": "モノローグ",
+      "jptext": "……本当に、聞いていたとおりだった。文句なしの取り組みぶり。\nその一方で、どうしても揮わない結果。そして――",
+      "choice_data_list": [
+        "(Em ấy…… lúc nào cũng ôm hết mọi thứ vào một mình)"
+      ],
+      "jpchoice_data_list": [
+        "（全部……独りで背負いこんでしまう）"
+      ]
+    },
+    {
+      "name": "Trainer kỳ cựu C",
+      "text": "Ở chỗ chúng tôi, chúng tôi đã không thể khơi gợi được tâm tư của em ấy. Thú thật là điều đó khiến tôi thấy day dứt lắm. ……Thế nhưng, hơn cả thế.",
+      "jpname": "ベテラントレーナーC",
+      "jptext": "私たちでは、彼女の気持ちを引き出せなかった。\n正直そのことが、悔しくはある。……だが、それ以上に。"
+    },
+    {
+      "name": "Trainer kỳ cựu C",
+      "text": "Chúng tôi tuyệt đối không muốn để tài năng từng khiến mình phải say mê ấy bị chôn vùi. Vậy nên mới ngồi đây nói chuyện này với cậu.",
+      "jpname": "ベテラントレーナーC",
+      "jptext": "一度は惚れこんだあの才能を、絶対に埋もれさせたくはない。\nだからこうして、君と話をしている。"
+    },
+    {
+      "name": "Trainer kỳ cựu A",
+      "text": "Thế nào, cậu nhận lời giao phó này giúp chúng tôi được không? Cậu cũng đang để tâm đến Believe lắm phải không.",
+      "jpname": "ベテラントレーナーA",
+      "jptext": "どうだろう、託されてはもらえないかな。\n君も気になっているんだろう、ビリーヴのことが。"
+    },
+    {
+      "name": "Trainer kỳ cựu B",
+      "text": "Có những điều mà chỉ cậu―― người đang thực sự rung động trước đứa trẻ ấy―― mới làm được thôi. ……Nhờ cậu nhé? Trainer-san tân binh đầy triển vọng.",
+      "jpname": "ベテラントレーナーB",
+      "jptext": "あの子に今、心惹かれているあなたにしか、できないことがあるわ。\n……お願いできる？　期待の新人トレーナーさん。"
+    },
+    {
+      "name": "",
+      "text": "――Hôm nay cũng vậy, Believe vẫn làm đúng theo chỉ thị của tôi, miệt mài tập luyện không ngừng nghỉ. Nhìn dáng vẻ ấy, tôi thầm nghĩ.",
+      "jpname": "モノローグ",
+      "jptext": "――今日もビリーヴは、自分の指示どおり、ひたすら懸命に\nトレーニングし続けてくれている。その姿を見つめ、思う。",
+      "choice_data_list": [
+        "(Điều tôi có thể làm cho em ấy――!)",
+        "(Điều tôi có thể làm cho em ấy――!)"
+      ],
+      "jpchoice_data_list": [
+        "（俺が、この子にしてやれること――！）",
+        "（私が、この子にしてやれること――！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Về kỹ thuật chuyên môn, đương nhiên các tiền bối kỳ cựu phải hơn hẳn tôi rồi. Vậy nên không phải ở chỗ đó. Điều mà một Trainer tân binh như tôi có thể làm cho em ấy―― phải rồi, ví dụ như.",
+      "jpname": "モノローグ",
+      "jptext": "技術はベテラン陣のほうが当然、上だろう。だからそこではなく。\n新人トレーナーである自分がしてあげられること――そう、例えば。"
+    },
+    {
+      "name": "",
+      "text": "Không dẫn dắt một đội quy mô lớn như các anh chị ấy, mà bắt đầu từ mối quan hệ một đối một, điều mà chỉ một Trainer mới toanh như tôi mới có thể làm được――",
+      "jpname": "モノローグ",
+      "jptext": "彼らのように大規模チームを担当しておらず、一対一の関係から\n始めるような、ド新人トレーナーの自分だからこそ、できること――",
+      "choice_data_list": [
+        "(Dùng \"tất cả\" của tôi để đối diện với em ấy!)",
+        "(Dùng \"tất cả\" của tôi để đối diện với em ấy!)"
+      ],
+      "jpchoice_data_list": [
+        "（俺の『全部』で、彼女と向き合うこと！）",
+        "（私の『全部』で、彼女と向き合うこと！）"
+      ]
+    },
+    {
+      "name": "Believe",
+      "text": "Ngày nghỉ sắp tới ạ……?",
+      "jpname": "ビリーヴ",
+      "jptext": "今度の休日……？"
+    },
+    {
+      "name": "Believe",
+      "text": "……Tôi định sẽ đi bộ dạo một vòng. ……Sao anh lại hỏi thế ạ?",
+      "jpname": "ビリーヴ",
+      "jptext": "……歩きに行こうと思ってますが。\n……なんでですか？",
+      "choice_data_list": [
+        "Chuyện đó, anh đi cùng em được không?",
+        "Chuyện đó, anh đi cùng em được không?"
+      ],
+      "jpchoice_data_list": [
+        "それ、俺も一緒にいいかな？",
+        "それ、私も一緒にいいかな？"
+      ]
+    },
+    {
+      "name": "Believe",
+      "text": "Hả?",
+      "jpname": "ビリーヴ",
+      "jptext": "え？",
+      "choice_data_list": [
+        "Nếu thấy phiền thì em cứ từ chối thẳng nhé."
+      ],
+      "jpchoice_data_list": [
+        "迷惑なら、全然断ってくれていいから"
+      ]
+    },
+    {
+      "name": "Believe",
+      "text": "Không, không hẳn là phiền ạ. …………",
+      "jpname": "ビリーヴ",
+      "jptext": "いや、迷惑というか。\n…………。"
+    },
+    {
+      "name": "Believe",
+      "text": "……Tôi không hiểu lắm. Để làm gì cơ ạ?",
+      "jpname": "ビリーヴ",
+      "jptext": "……よくわからないです。\n何のために？"
+    },
+    {
+      "name": "Believe",
+      "text": "Bởi vì―― đó cũng là ngày nghỉ của anh mà.",
+      "jpname": "ビリーヴ",
+      "jptext": "だって――休日ですよね、あなたも。",
+      "choice_data_list": [
+        "Anh muốn nói chuyện với em nhiều hơn.",
+        "Anh muốn nói chuyện với em nhiều hơn."
+      ],
+      "jpchoice_data_list": [
+        "君と、もっと話がしたいんだ",
+        "貴方と、もっと話がしたいの"
+      ]
+    },
+    {
+      "name": "Believe",
+      "text": "…………………… ……………………?",
+      "jpname": "ビリーヴ",
+      "jptext": "……………………。\n……………………？"
+    },
+    {
+      "name": "Believe",
+      "text": "――Chuyện đó.",
+      "jpname": "ビリーヴ",
+      "jptext": "――その。"
+    },
+    {
+      "name": "Believe",
+      "text": "Tôi nghĩ…… chắc không vui đâu ạ, có lẽ thế.",
+      "jpname": "ビリーヴ",
+      "jptext": "楽しくは……ないと思いますよ、多分。"
+    }
+  ]
+}

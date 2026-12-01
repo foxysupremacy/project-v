@@ -1,0 +1,418 @@
+{
+  "title": "Mã Nương võ tướng, tiến bước xuất trận!",
+  "jptitle": "武将ウマ娘、推して参る！",
+  "text_block_list": [
+    {
+      "name": "No Reason",
+      "text": "Mưa dầm tháng năm, là sương hay lệ, hỡi chim đỗ quyên? Hãy vang danh ta, vút lên tận tầng mây cao!",
+      "jpname": "ノーリーズン",
+      "jptext": "五月雨は　露か涙か　ほととぎす　我が名をあげよ　雲の上まで"
+    },
+    {
+      "name": "No Reason",
+      "text": "Thắng làm vua, thua làm giặc. Nếu vậy thì chỉ có thắng...... để đoạt lấy thiên hạ mà thôi. Và rồi ta sẽ khắc tên tuổi mình, khắc trọn đạo sống của ta lưu truyền tới tận hậu thế!",
+      "jpname": "ノーリーズン",
+      "jptext": "勝てば官軍、負ければ賊軍。ならば勝って……天下を取るまで。\nそして我が名を、生き様を。後世にまで残してみせようぞ！"
+    },
+    {
+      "name": "",
+      "text": "――Được một Trainer tiền bối nhờ vả, tôi đành nhận chuyến công tác này. Không có Mã Nương phụ trách thì mấy việc lặt vặt thế này hay bị đùn sang lắm.",
+      "jpname": "モノローグ",
+      "jptext": "――先輩トレーナーに頼まれ、出張を引き受けることになった。\n担当ウマ娘がいないと、こういう雑事はよく回ってくる。",
+      "choice_data_list": [
+        "Tôi cũng phải mau chóng tìm cho mình một Mã Nương phụ trách mới được......",
+        "Tôi cũng phải mau chóng tìm cho mình một Mã Nương phụ trách mới được......"
+      ],
+      "jpchoice_data_list": [
+        "俺も早く、担当ウマ娘を見つけないと……",
+        "私も早く、担当ウマ娘を見つけないと……"
+      ]
+    },
+    {
+      "name": "Hiệu trưởng Akikawa",
+      "text": "Cảm tạ! Nghe nói cuối tuần này cậu sẽ đi công tác giúp chứ gì. Nhiệm vụ của cậu là hỗ trợ lễ hội \"Soma Nomaoi\"!",
+      "jpname": "秋川理事長",
+      "jptext": "感謝ッ！　週末の出張に行ってくれるそうだな。\n君の仕事は、祭事『相馬野馬追』の手伝いである！",
+      "choice_data_list": [
+        "Hỗ trợ lễ hội sao ạ?"
+      ],
+      "jpchoice_data_list": [
+        "祭事の手伝い、ですか？"
+      ]
+    },
+    {
+      "name": "Hiệu trưởng Akikawa",
+      "text": "Chính xác! Chắc cậu cũng biết URA luôn hỗ trợ các nét văn hóa truyền thống gắn liền với Mã Nương. Đây cũng nằm trong hoạt động đó.",
+      "jpname": "秋川理事長",
+      "jptext": "肯定ッ！　URAが、ウマ娘に関わる伝統文化を\n支援しているのは知っているであろう。その一環だ。"
+    },
+    {
+      "name": "Hiệu trưởng Akikawa",
+      "text": "Học viện Tracen của chúng ta cũng chẳng ngần ngại góp sức. Đặc biệt là lễ hội \"Soma Nomaoi\", nơi có rất nhiều cựu học sinh của học viện đang góp mặt hoạt động!",
+      "jpname": "秋川理事長",
+      "jptext": "我がトレセン学園も、協力はやぶさかではない。\n特に『相馬野馬追』は、学園の卒業生も多数活躍しているからな！"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "Lần này cũng có một học sinh của học viện tham gia đấy ạ. Vì một cựu học sinh đột xuất không thể dự được nên ban tổ chức đã hỏi xem bên mình có cử người thay thế được không.",
+      "jpname": "駿川たづな",
+      "jptext": "今回は学園の生徒もひとり参加しているんですよ。卒業生のひとりが\n急遽参加できなくなり、代役を立てられないかと相談されまして。"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "Có một học sinh đã tự ứng cử bày tỏ nguyện vọng rất muốn tham gia. Em ấy đã đến trước để chuẩn bị, nên cậu hãy tới địa điểm hội ngộ cùng em ấy nhé.",
+      "jpname": "駿川たづな",
+      "jptext": "ぜひ参加したいと、生徒から立候補があったのです。\n彼女は準備のため前乗りしていますので、現地で合流してください。",
+      "choice_data_list": [
+        "Mã Nương ấy là người thế nào vậy ạ?"
+      ],
+      "jpchoice_data_list": [
+        "そのウマ娘は、どんな子です？"
+      ]
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "Tên em ấy là No Reason-san. Về nét đặc trưng thì...... để xem, nếu tóm gọn trong một từ thì――",
+      "jpname": "駿川たづな",
+      "jptext": "お名前は、ノーリーズンさんです。\n特徴は……そうですね、ひとことで言うと――"
+    },
+    {
+      "name": "Cả hai",
+      "text": "Là võ tướng.",
+      "jpname": "2人",
+      "jptext": "武将だ。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Oa ha ha ha ha! Chư vị, sắp sửa xuất trận rồi đấy. Phải đề cao cảnh giác, chớ có lơ là!",
+      "jpname": "ノーリーズン",
+      "jptext": "わーっはっはっは！\n各々方、間もなく出陣じゃ。かまえて油断召されるな！"
+    },
+    {
+      "name": "",
+      "text": "――Kia rồi.",
+      "jpname": "モノローグ",
+      "jptext": "――いた。"
+    },
+    {
+      "name": "",
+      "text": "Chỉ có duy nhất một Mã Nương ăn nói hệt như võ tướng. Giọng điệu của những người tham gia khác đều bình thường. Mã Nương mang nét đặc trưng \"võ tướng\" kia chắc chắn là cô ấy rồi.",
+      "jpname": "モノローグ",
+      "jptext": "ひとりだけ、武将のような喋り方のウマ娘がいる。\n他の参加者の口調は普通だ。特徴武将のウマ娘は、彼女に違いない。",
+      "choice_data_list": [
+        "Cô là No Reason à?",
+        "Cô là No Reason à?"
+      ],
+      "jpchoice_data_list": [
+        "君がノーリーズン？",
+        "貴方がノーリーズン？"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Chính xác! Vậy ra ngươi là người hỗ trợ từ Học viện Tracen cử tới ư. Đều là trợ thủ cả, chúng ta hãy hợp tác ăn ý nhé!",
+      "jpname": "ノーリーズン",
+      "jptext": "いかにも！　てことは、そなたがトレセン学園からの協力者じゃな。\n助っ人同士、よろしくやろうではないか～！",
+      "choice_data_list": [
+        "Tôi cũng vậy, mong được cô giúp đỡ."
+      ],
+      "jpchoice_data_list": [
+        "こちらこそ、よろしくお願いするよ"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Nha ha ha! Xét về lễ hội này thì ta là tiền bối đi trước một ngày đấy. Cứ yên tâm mà dựa dẫm vào ta!",
+      "jpname": "ノーリーズン",
+      "jptext": "にゃっはっは！　祭事に関しては、ワシのほうが一日先輩じゃ。\n安心して頼るがよい！",
+      "choice_data_list": [
+        "Tôi cần phải giúp những việc gì đây nhỉ?",
+        "Tôi cần phải giúp những việc gì đây nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "俺は何を手伝えばいいんだろう",
+        "私は何を手伝えばいいのかな"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Ta nghe nói ngươi phụ trách quay phim cho \"Trận tranh đoạt Thần Kỳ\" đấy. Trận tranh đoạt Thần Kỳ là...... ồ, tới giờ rồi à. Để trên đường tới lễ trường ta giải thích luôn cho!",
+      "jpname": "ノーリーズン",
+      "jptext": "『神旗争奪戦』の撮影係と聞いておるぞ。\n神旗争奪戦とは……と、時間か。説明は、祭場への道中でしよう！"
+    },
+    {
+      "name": "",
+      "text": "Tại bãi lễ trường rộng lớn, các võ sĩ vận chiến bào đang tề tựu. Dáng vẻ chỉnh đốn trang bị của họ hệt như một màn trước giờ xuất binh. Trước khung cảnh khó mà tin là thuộc về thời hiện đại ấy, tôi không khỏi choáng ngợp.",
+      "jpname": "モノローグ",
+      "jptext": "広い祭場に、戦装束の武者たちが集まっている。支度を整える様は、\n出陣前の一幕そのものだ。現代とは思えぬその光景に、圧倒される。",
+      "choice_data_list": [
+        "Tuyệt thật...... cứ như chiến trận thực thụ vậy!"
+      ],
+      "jpchoice_data_list": [
+        "すごい……まるで合戦だ！"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Ừm ừm, chuẩn xác luôn! Ta cũng sẽ tham gia \"Trận tranh đoạt Thần Kỳ\" đấy! Háo hức quá đi mất!",
+      "jpname": "ノーリーズン",
+      "jptext": "うむうむ、まったくじゃ！\nワシも『神旗争奪戦』に参加するぞ！　ワクワクじゃのう～！"
+    },
+    {
+      "name": "Mã Nương cầm cờ vàng",
+      "text": "No Reason, hóa ra cậu ở đây à. Đằng kia các Mã Nương cùng vùng chúng ta đang tập hợp lại đấy, cậu cũng qua đi!",
+      "jpname": "黄色の旗のウマ娘",
+      "jptext": "ノーリーズン、ここにいたのね。\n向こうでうちの郷のウマ娘が集まってるから、あなたもおいで！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Rõ! À đúng rồi, để ta giới thiệu nhé. Đây là người hỗ trợ từ Học viện Tracen cử tới. Trainer, vị này là một trong số các cựu học sinh của học viện đấy!",
+      "jpname": "ノーリーズン",
+      "jptext": "応！　そうだ、紹介するぞ。こちらはトレセン学園からの助っ人だ。\nトレーナー、彼女は学園の卒業生のひとりじゃ！",
+      "choice_data_list": [
+        "Hôm nay tôi phụ trách quay phim. Mong được chỉ giáo nhé.",
+        "Hôm nay tôi phụ trách quay phim. Mong được chỉ giáo nhé."
+      ],
+      "jpchoice_data_list": [
+        "今日は撮影係なんだ。よろしく",
+        "今日は撮影係なの。よろしくね"
+      ]
+    },
+    {
+      "name": "Mã Nương cầm cờ vàng",
+      "text": "Cảm ơn vì đã tới giúp đỡ ạ! Cậu phụ trách quay \"Trận tranh đoạt Thần Kỳ\" đúng không? Nếu vậy thì đừng chỉ lia theo mỗi lá cờ, hãy quay bao quát toàn cảnh thì sẽ hay hơn đấy! Ư hự♪",
+      "jpname": "黄色の旗のウマ娘",
+      "jptext": "お手伝いありがとうございます！　『神旗争奪戦』の撮影ですか？\nでしたら、旗だけを追わず、全体を写すといいですよ！　うふっ♪",
+      "choice_data_list": [
+        "Quay bao quát toàn cảnh...... ra vậy, tôi sẽ làm thế."
+      ],
+      "jpchoice_data_list": [
+        "全体を写す……なるほど、そうするよ"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Có khi ngươi bị dáng vẻ oai phong của ta hớp hồn rồi bất giác lia máy theo ta mãi không chừng! Nhớ phải kiềm chế đấy nhé? Nhaaa ha ha ha!",
+      "jpname": "ノーリーズン",
+      "jptext": "ワシに見惚れて、ついカメラで追いたくなるかもしれんがのう！\n我慢するのじゃぞ？　にゃーっはっはっは！"
+    },
+    {
+      "name": "",
+      "text": "Giữa bầu trời quang đãng, tiếng tù và ốc biển vang vọng khắp nơi. \"Trận tranh đoạt Thần Kỳ\" đã chính thức bắt đầu.",
+      "jpname": "モノローグ",
+      "jptext": "晴天の空に、陣貝の音が響き渡る。\n『神旗争奪戦』が始まった。"
+    },
+    {
+      "name": "",
+      "text": "Nghe nói trong \"Trận tranh đoạt Thần Kỳ\", người ta nhồi 2 lá cờ vào quả pháo hoa rồi bắn lên trời. Sau đó, các võ sĩ sẽ tranh nhau đoạt lấy những lá cờ rơi xuống.",
+      "jpname": "モノローグ",
+      "jptext": "『神旗争奪戦』は、花火玉に旗を2本込めて打ち上げる。\nそして落ちてくる旗を、武者たちが奪い合うのだそうだ。"
+    },
+    {
+      "name": "",
+      "text": "Các võ sĩ đều trang bị một cây gậy tượng trưng cho binh khí để dùng nó gạt lấy cờ. Ngoài ra, họ cũng dùng cây gậy ấy để kiềm chế đối phương. Đúng nghĩa là một trận chiến.",
+      "jpname": "モノローグ",
+      "jptext": "武者は武器に見立てた棒を装備しており、それで旗を取る。\nまた、その棒で相手を牽制することもある。まさに、戦だ。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Ha ha ha ha! Vinh dự đoạt lá cờ đầu tiên xin nhường cho ta nhé!",
+      "jpname": "ノーリーズン",
+      "jptext": "はーはっはっは！　一番旗の栄誉はワシがいただきじゃ～！"
+    },
+    {
+      "name": "",
+      "text": "Người lao vọt ra đầu tiên chính là No Reason. Chỉ trong chớp mắt cô đã bỏ lại cả đám đông phía sau, chạy một mạch thẳng hướng điểm rơi của lá cờ.",
+      "jpname": "モノローグ",
+      "jptext": "真っ先に飛び出したのはノーリーズン。\nあっという間に集団を置き去りにし、旗の落下地点へ一直線に走る。"
+    },
+    {
+      "name": "",
+      "text": "Đoạt được rồi――ngay khoảnh khắc tôi vừa nghĩ thế thì.",
+      "jpname": "モノローグ",
+      "jptext": "取った――そう思った次の瞬間。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Á ối giời ơiiii!",
+      "jpname": "ノーリーズン",
+      "jptext": "ぬぐああああっ！",
+      "choice_data_list": [
+        "Bị ngã rồi sao!?"
+      ],
+      "jpchoice_data_list": [
+        "転んだ！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "No Reason vấp chúi nhủi rồi ngã sõng soài một cú hoành tráng. Nhân sơ hở đó, lá cờ đã bị một Mã Nương đuổi tới từ phía sau ung dung tóm gọn.",
+      "jpname": "モノローグ",
+      "jptext": "ノーリーズンはつんのめって、盛大に転んだ。\nその隙に、旗は後ろから来ていたウマ娘が悠々と掴んだのだった。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Ui da da...... ối ồiiiiii! Lá cờ đầu tiên của taaaaaa!",
+      "jpname": "ノーリーズン",
+      "jptext": "あたた……、ぬあ～～～っ！　ワシの一番旗がぁ～～～っ！"
+    },
+    {
+      "name": "Khán giả địa phương A",
+      "text": "Há há há, lao vào hăng máu quá đà rồi đấy! Cô bé ơi, không dùng tới cái đầu thì chẳng đoạt nổi cờ đâu!",
+      "jpname": "地元の観客A",
+      "jptext": "はははは、勢いよく突っ込みすぎたなぁ！\n嬢ちゃん、頭も使わんと、旗は取れんぞ！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nàyyyy, ta nghe thấy hết đấy nhé! Dám coi thường mưu lược của ta à! Hãy chống mắt lên mà xem đâyyyy!",
+      "jpname": "ノーリーズン",
+      "jptext": "おおーいっ、聞こえてるぞ！\nワシの知略を舐めおって！　見ておれよ～っ！"
+    },
+    {
+      "name": "",
+      "text": "Khí thế hùng hổ tuyên bố thế là vậy, nhưng No Reason lại――",
+      "jpname": "モノローグ",
+      "jptext": "と、鼻息荒く勇んだノーリーズンだったが――"
+    },
+    {
+      "name": "No Reason",
+      "text": "Ồ, gió thổi mạnh hơn lúc nãy rồi nhỉ. Nếu vậy...... điểm rơi chắc chắn là phía rìa tây nam kiaaa!",
+      "jpname": "ノーリーズン",
+      "jptext": "おっ、さっきより風が強いな。\nならば……落下地点は、南西の端じゃあ！"
+    },
+    {
+      "name": "Mã Nương vùng khác",
+      "text": "Ở chỗ đó thì bọn tôi gần hơn! Được lắm! Ư ồ ồ ồ ồ ồ ồ!",
+      "jpname": "別の郷のウマ娘",
+      "jptext": "そこなら、あたしのほうが近い！　いけるっ！\nうおおおおおおおおっ！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Hả...... Cái gì cơơơơơ!?",
+      "jpname": "ノーリーズン",
+      "jptext": "なっ……なんじゃとぉおおおおお！？"
+    },
+    {
+      "name": "Mã Nương vùng khác",
+      "text": "Không cho cậu qua đâu! Để tôi cầm chân cô ấy! Mau tranh thủ lúc này đoạt lấy cờ đi!",
+      "jpname": "別の郷のウマ娘",
+      "jptext": "行かせないよ！\n彼女は足止めしとく！　今のうちに旗を！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Được thôi, ta sẽ tiếp chiêu...... khoan, chờ chút chờ chút! Sao mà đông thế này hả giơiiiiii!",
+      "jpname": "ノーリーズン",
+      "jptext": "よかろう、相手になって……ちょ、待て待て待て！\n何人おるんじゃあ！　このぉ～～～！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Hộc, hộc............ khốn thật, sao mà không đoạt nổi lấy dù chỉ 1 lá thế nàyyyy!!",
+      "jpname": "ノーリーズン",
+      "jptext": "はぁ、はぁ…………ぐうぅ、なぜ1本も取れぬのだ～～！！",
+      "choice_data_list": [
+        "(Cô ấy............ sơ hở quá mức rồi!!)"
+      ],
+      "jpchoice_data_list": [
+        "（彼女…………すごく迂闊だ！！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cứ hễ hô to điểm rơi của lá cờ lên là cô lại bị các Mã Nương khác vây kín chặn đường. Nhờ thế mà lá cờ còn lại mà cô không đuổi theo thậm chí còn bị lấy mất dễ dàng......",
+      "jpname": "モノローグ",
+      "jptext": "旗の落下地点を声に出しては、他のウマ娘に囲まれ、阻まれている。\nそのため、彼女が追わなかったほうの旗は楽に取れてさえいた……。"
+    },
+    {
+      "name": "",
+      "text": "Kết cục là No Reason vẫn chưa giành nổi dù chỉ 1 lá cờ...... và quả pháo hoa cuối cùng đã được bắn lên.",
+      "jpname": "モノローグ",
+      "jptext": "結局、ノーリーズンは1本も旗を獲得できないまま……\n最後の花火が打ち上げられた。"
+    },
+    {
+      "name": "Mã Nương vùng khác",
+      "text": "Hừ hừ hừ, tiếc quá nhé! Không cho qua đâu. Thế là hết phim rồi!",
+      "jpname": "別の郷のウマ娘",
+      "jptext": "ふふふっ、残念でした！　行かせないわ。これでおしまいよ！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Hừmmm, đời nào ta chịu kết thúc ở đây!",
+      "jpname": "ノーリーズン",
+      "jptext": "ぬぅ～～っ、ここで終わってたまるか！"
+    },
+    {
+      "name": "",
+      "text": "No Reason hạ thấp trọng tâm rồi dậm chân thật mạnh, bứt tốc xuyên qua đám đông trong chớp mắt.",
+      "jpname": "モノローグ",
+      "jptext": "ノーリーズンは身を低くして踏み込むと、一気に駆け抜けた。",
+      "choice_data_list": [
+        "(Chà! Sải chân tốt thật đấy!)",
+        "(Chà! Sải chân tốt thật đấy!)"
+      ],
+      "jpchoice_data_list": [
+        "（おおっ！いい脚だ！）",
+        "（わっ！いい脚！）"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Không đoạt được lá này thì ta còn mặt mũi nào làm người đóng thế nữa!",
+      "jpname": "ノーリーズン",
+      "jptext": "これを取らねば、代役として面目が立たぬ！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Hây yaaaa! Lá cờ cuối cùng, về tay ta rồiiiiii!!",
+      "jpname": "ノーリーズン",
+      "jptext": "とりゃあああっ！　最後の旗、取ったりぃぃぃ！！"
+    },
+    {
+      "name": "Mã Nương cầm cờ vàng",
+      "text": "Chào nhé, vất vả rồi! Ôi chà, vùng chúng ta hôm nay lập công lớn rồi nhỉ? Nhìn kìa, mấy em này đoạt được tận 3 lá Thần Kỳ luôn đấy.",
+      "jpname": "黄色の旗のウマ娘",
+      "jptext": "よっ、お疲れー！　いや～、うちの郷、大活躍できたんじゃない？\nほら見て、この子たちなんて3本も御神旗取れたんだよ。"
+    },
+    {
+      "name": "Mã Nương cùng vùng",
+      "text": "E he he♪ Mới tham gia lần đầu mà không ngờ lại đoạt được tới tận 3 lá cờ. Em vuiiiiiiiiii sướng quá đi mất!",
+      "jpname": "同じ郷のウマ娘",
+      "jptext": "えへへっ♪　初参加なのに、まさか3本も旗を取れるなんて。\nす～～～っごくうれしいですっ！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Ồ, khá lắm đấy chứ! Đằng sau màn tả xung hữu đột oanh liệt của ta, ngươi cũng nỗ lực lắm nhỉ. Đáng khen!",
+      "jpname": "ノーリーズン",
+      "jptext": "おお、やるではないか！\nワシの大立ち回りの陰で、そなたも頑張っていたのじゃのう。天晴！"
+    },
+    {
+      "name": "Khán giả địa phương A",
+      "text": "Công nhận, màn thể hiện của cô bé đúng là đáng xem thật! Hết ngã chỏng vó chỗ này tới bị vây kín chỗ kia. Cười no bụng luôn đấy!",
+      "jpname": "地元の観客A",
+      "jptext": "確かに、嬢ちゃんの動きは見ものだった！\nあっちこっちですっ転んだり、囲まれたり。笑わせてもらったぞ！"
+    },
+    {
+      "name": "No Reason",
+      "text": "K-Khoan đã, ta đâu có định làm trò cười cho thiên hạ chứ!? Đoạn cuối lúc nãy trông ta ngầu lòi ra phết còn gì!",
+      "jpname": "ノーリーズン",
+      "jptext": "ちょ、笑わせたつもりはないんじゃが！？\n最後のワシ、結構カッコよかったであろう！"
+    },
+    {
+      "name": "Khán giả địa phương A",
+      "text": "Cũng phải...... nhưng ấn tượng về mấy pha vấp ngã của cô bé vẫn đậm nét hơn nhiều. Oa há há há há!",
+      "jpname": "地元の観客A",
+      "jptext": "まぁな……だが、やらかしてる印象のが強くてな。わははははっ！",
+      "choice_data_list": [
+        "(Hòa nhập nhanh thật đấy nhỉ)"
+      ],
+      "jpchoice_data_list": [
+        "（すっかり馴染んでるなぁ）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tuy tính tình hơi bốc đồng, nhưng có lẽ chính vì thế nên cô ấy rất dễ gần. No Reason cứ thế trò chuyện rôm rả ngay cả với những người lần đầu gặp mặt.",
+      "jpname": "モノローグ",
+      "jptext": "お調子者だけれど、それゆえかとても親しみやすい。\nそんなノーリーズンは、初対面の人々とも話が弾んでいた。"
+    }
+  ]
+}

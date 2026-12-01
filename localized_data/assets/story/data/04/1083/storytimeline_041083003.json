@@ -1,0 +1,406 @@
+{
+  "title": "Thấu hiểu",
+  "jptitle": "Understand",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm đó vốn cũng đã lên lịch \"Tuyển chọn Trainer\" cho Symboli Kris S, thế nhưng—",
+      "jpname": "モノローグ",
+      "jptext": "その日も、シンボリクリスエスの『トレーナー選定』を\n予定していたのだが――",
+      "choice_data_list": [
+        "Ơ, rút lui... sao ạ?"
+      ],
+      "jpchoice_data_list": [
+        "え、辞退……ですか？"
+      ]
+    },
+    {
+      "name": "Trainer có kinh nghiệm A",
+      "text": "\"Ừ, nghe bảo đột nhiên có việc bận gì đó. Nên hôm nay cậu có qua xem cũng chẳng có gì đâu.\"",
+      "jpname": "中堅トレーナーA",
+      "jptext": "『うん、なんか急に仕事が入ったとかで。\nだから、今日は見学に行ってもなんもないよ』"
+    },
+    {
+      "name": "Trainer có kinh nghiệm A",
+      "text": "\"......Mà cũng có khi là mất tự tin không theo nổi con bé rồi... Dù sao thì tôi báo cậu rồi nhé!\"",
+      "jpname": "中堅トレーナーA",
+      "jptext": "『……まあ、あの子とやってく自信がなくなったのかもだけど……\nとにかく、伝えたからね！』"
+    },
+    {
+      "name": "",
+      "text": "Nghe nói phía Symboli Kris S đã được thông báo trước rồi nhưng... vì lo cho tình hình của cô ấy, tôi quyết định đi gặp thử.",
+      "jpname": "モノローグ",
+      "jptext": "シンボリクリスエスにはすでに伝えてあるとのことだが……\n様子が気になり、会いに行くことにした。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Tôi dự định... sẽ tự tập luyện. —Không có, vấn đề gì.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――自主トレーニングを……する――つもりだった。\n――問題は、ない。",
+      "choice_data_list": [
+        "Nếu được, cô cho tôi phụ giúp một tay nhé?"
+      ],
+      "jpchoice_data_list": [
+        "よかったら、手伝わせてくれないかな？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi lo rằng cứ thế này thì Symboli Kris S sẽ bị cô lập mất. Không biết liệu tôi có thể giúp ích được chút nào cho cô ấy không—",
+      "jpname": "モノローグ",
+      "jptext": "このままでは、シンボリクリスエスが孤立してしまうのではという\n心配があった。なんとか、少しでも力になれないだろうか――"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—......Yes.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――、……Yes."
+    },
+    {
+      "name": "",
+      "text": "Thế là tôi được phụ trách xem buổi tập của Symboli Kris S chỉ trong một ngày—",
+      "jpname": "モノローグ",
+      "jptext": "というわけで、シンボリクリスエスのトレーニングを\n1日限定で見ることになったのだが――"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—......",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――……。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Tiếp theo, bài tập leg lunge. —Cậu không phản đối chứ?",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――次、レッグランジ。――異存は、ないか。",
+      "choice_data_list": [
+        "Ư-Ừ, không sao! Nhưng mà—"
+      ],
+      "jpchoice_data_list": [
+        "だ、大丈夫！でも――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Symboli Kris S lên giáo án cực kỳ tỉ mỉ để gánh nặng lên cơ thể không bao giờ vượt quá một ngưỡng nhất định.",
+      "jpname": "モノローグ",
+      "jptext": "シンボリクリスエスは、体にかかる負荷が\nある一定のラインを越えないように、綿密にメニューを組んでいる。"
+    },
+    {
+      "name": "",
+      "text": "Chính vì có giới hạn này— nên cô ấy mới không thể tập theo đúng giáo án mà các Trainer khác đã lập ra.",
+      "jpname": "モノローグ",
+      "jptext": "このラインがあるから――彼女は、トレーナーが組んでくれた\nメニューを、その通りにこなせなかったのだ。"
+    },
+    {
+      "name": "",
+      "text": "Không phải vì muốn lười biếng, cũng chẳng phải năng lực đã chạm giới hạn. Hẳn phải có lý do khiến cô ấy tuyệt đối không muốn ép bản thân quá sức.",
+      "jpname": "モノローグ",
+      "jptext": "サボりたいわけでも、能力的に限界が来ているわけでもない。\n絶対に無理をしたくない理由があるのだろう。",
+      "choice_data_list": [
+        "—Tại sao cô lại quản lý nghiêm ngặt đến mức này thế?"
+      ],
+      "jpchoice_data_list": [
+        "――ここまで厳密に管理するのは、なぜ？"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "...... ......—",
+      "jpname": "シンボリクリスエス",
+      "jptext": "……。……、――"
+    },
+    {
+      "name": "",
+      "text": "Tôi đã học được rằng khoảng lặng dài chính là lúc cô ấy tìm kiếm từ ngữ. Vì thế— tôi kiên nhẫn chờ đợi.",
+      "jpname": "モノローグ",
+      "jptext": "長い沈黙は、彼女が言葉を探すための時間だと学んだ。\nだから――じっと待つ。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Là chuyện cũ... hồi tôi còn, ở Mỹ.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――――アメリカに、いた……昔のこと。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "(—Thể chất tôi vốn yếu. Và lại càng... vụng về trong việc ăn nói.)",
+      "jpname": "シンボリクリスエス",
+      "jptext": "（――私は、体が弱く。\nそして、もっと……話すことが下手だった）"
+    },
+    {
+      "name": "Huấn luyện viên ở quê nhà",
+      "text": "Ôi chà, em ổn chứ? Mệt rồi à?",
+      "jpname": "祖国のコーチ",
+      "jptext": "あら、大丈夫？　疲れちゃった？"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "(—Muốn chạy nữa — chỉ cần nghỉ một chút là vẫn chạy được. Dù nghĩ vậy, tôi vẫn không thể thốt thành lời.)",
+      "jpname": "シンボリクリスエス",
+      "jptext": "（もっと走りたい――休めば、まだ走れる。\nそう思っていても、口に出せない）"
+    },
+    {
+      "name": "Huấn luyện viên ở quê nhà",
+      "text": "Kris S vốn hơi dễ mệt mà nhỉ. Không sao đâu, hôm nay dừng ở đây thôi nhé.",
+      "jpname": "祖国のコーチ",
+      "jptext": "クリスエスさんは、ちょっと疲れやすいものね。\n大丈夫よ、今日はもうおしまいにしましょう。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "(—Bởi thế, khả năng chạy của tôi chẳng hề tiến bộ. Không do ai khác, chính vì bản thân tôi chẳng thể nói lên điều gì.)",
+      "jpname": "シンボリクリスエス",
+      "jptext": "（だから、走りは上達しなかった。\n他でもない自分が、何も言えないせいで）"
+    },
+    {
+      "name": "Sư phụ của Kris S",
+      "text": "—Xin lỗi. Tôi là người đến từ gia tộc Symboli ở Nhật Bản... Không biết tôi có thể xem qua cô bé kia một chút được không?",
+      "jpname": "クリスエスの師匠",
+      "jptext": "――失礼。日本のシンボリ家から来た者ですが……\nその子、僕が見ても構いませんか？"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Sư phụ nói rằng... để nâng tầm đẳng cấp của các giải đua Nhật Bản— ông đến để tìm kiếm những Mã Nương triển vọng.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――師匠は……日本のレースの、レベルを上げるため――\n有望なウマ娘を……スカウトに来た、と言った。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Tôi thì— có lẽ, chẳng phải là người triển vọng gì. Nhưng Sư phụ đã dạy cho tôi. —Rất nhiều, điều.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "私は――恐らく、有望では……なかった。\nでも、師匠は教えてくれた。――たくさんの、ことを。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Dù thể chất yếu ớt— vẫn có thể tập luyện. —Chỉ cần có kết quả, chắc chắn— sẽ có người đánh giá đúng nó.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "弱い体でも――トレーニングは、できる。\n――結果があれば、それを評価する者は――必ず現れる、と。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "(—Tôi được quản lý triệt để để cơ thể không phải chịu áp lực quá tải. Từ giờ nghỉ ngơi, thời điểm ăn uống, cho tới cả thời gian và cách vui chơi.)",
+      "jpname": "シンボリクリスエス",
+      "jptext": "（体に負荷がかからないよう、徹底的に管理された。\n休憩の時間、食事のタイミング、遊びの時間と内容まで）"
+    },
+    {
+      "name": "Sư phụ của Kris S",
+      "text": "Ừm, em đang cố gắng rất tốt đấy. Cứ duy trì thế này thì... tuy chậm rãi từng chút một, nhưng thể chất của em cũng sẽ dần cải thiện thôi.",
+      "jpname": "クリスエスの師匠",
+      "jptext": "うん、よく頑張っているね。\nこれを続ければ……少しずつだけど、体質も改善されていくだろう。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "(—Có lần tôi đã thử hỏi... tại sao lại cho phép tôi cố gắng, tại sao dù tôi không nói nổi là muốn chạy mà vẫn cho tôi chạy.)",
+      "jpname": "シンボリクリスエス",
+      "jptext": "（どうして、頑張らせてくれるのかと……走りたいと言えなくても、\n走らせてくれるのかと、聞いてみたことがあった）"
+    },
+    {
+      "name": "Sư phụ của Kris S",
+      "text": "......Bởi vì em vẫn theo kịp những bài tập khắc nghiệt một cách đàng hoàng. So với những \"lý do\" mà kẻ không làm gì thốt ra, kết quả do em tạo nên chắc chắn hơn nhiều.",
+      "jpname": "クリスエスの師匠",
+      "jptext": "……だって、君は厳しいトレーニングにちゃんとついてきている。\n何もしない者が語る『理由』より、君の出す結果はずっと確かだ。"
+    },
+    {
+      "name": "Sư phụ của Kris S",
+      "text": "Nếu không giỏi ăn nói thì cứ vậy cũng được. Em hãy lên tiếng bằng kết quả đi.",
+      "jpname": "クリスエスの師匠",
+      "jptext": "話すことが不得意なら、それでいい。\n君は、結果で語りなさい。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Sư phụ đã bảo cứ như vậy là được. Nhờ thế— tôi mới thấy bản thân thế này cũng ổn.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――それでいい、と言ってくれた。\nだから――これでいい、と思えた。",
+      "choice_data_list": [
+        "Sư phụ ấy đã đón nhận con người thật của cô nhỉ",
+        "Sư phụ ấy đã đón nhận con người thật của cô nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "ありのまま、肯定してくれたんだな",
+        "ありのまま、肯定してくれたんだね"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "...... Bởi vậy, lúc Sư phụ— chuẩn bị về nước. Tôi— cuối cùng cũng cất thành tiếng... xin ông ấy đừng đi.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "……。だから、師匠が――帰国する時。\n私は――行かないでほしい、と……やっと、声に出した。"
+    },
+    {
+      "name": "Sư phụ của Kris S",
+      "text": "Xin lỗi em nhé. Dù lòng chẳng nỡ xa rời— nhưng nếu cứ ở lại đây, tôi sẽ không thể hoàn thành sứ mệnh của mình.",
+      "jpname": "クリスエスの師匠",
+      "jptext": "ごめんね。離れがたいけれど――\nここに留まっていては、僕の使命は果たせない。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "(—Tôi đã hỏi thế nào là sứ mệnh. Rốt cuộc sứ mệnh mà Sư phụ đặt lên hàng đầu đến mức ấy là gì.)",
+      "jpname": "シンボリクリスエス",
+      "jptext": "（使命とは、と問うた。\n師匠がそこまでして優先する使命とは、いったい何なのかと）"
+    },
+    {
+      "name": "Sư phụ của Kris S",
+      "text": "Sứ mệnh của tôi ấy à, Kris S. Đó là tạo nên một cuộc cách mạng trong giới đua Nhật Bản.",
+      "jpname": "クリスエスの師匠",
+      "jptext": "僕の使命はね、クリスエス。\n日本のレース界に、革命を起こすことだ。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "(—Đó là đôi mắt lấp lánh, đầy ngay thẳng.)",
+      "jpname": "シンボリクリスエス",
+      "jptext": "（きらきらした、まっすぐな目だった）"
+    },
+    {
+      "name": "Sư phụ của Kris S",
+      "text": "Hiện tại, Mã Nương Nhật Bản vẫn chưa thể vươn tầm thế giới. Nhưng tôi nhất định sẽ thay đổi điều đó. Trước hết là từ những định kiến cố hữu.",
+      "jpname": "クリスエスの師匠",
+      "jptext": "今はまだ、日本のウマ娘は世界に通用しない。\nだけど、必ず変えてみせる。まずは凝り固まった常識からだ。"
+    },
+    {
+      "name": "Sư phụ của Kris S",
+      "text": "Vì mục tiêu ấy... tôi đang mời những Mã Nương đẳng cấp thế giới từ khắp nơi trên toàn cầu về Nhật Bản. Lần này chính là chuyến đi khảo sát trước.",
+      "jpname": "クリスエスの師匠",
+      "jptext": "そのために……世界レベルのウマ娘を、\n世界中から日本へ招いている。今回はその下見だったのさ。"
+    },
+    {
+      "name": "Sư phụ của Kris S",
+      "text": "Phải rồi— Dù khác với dự định ban đầu, nhưng tôi cũng sẽ báo cáo về trường hợp của em.",
+      "jpname": "クリスエスの師匠",
+      "jptext": "そうだな――\n最初の予定とは違うけれど、君のことも報告しておこう。"
+    },
+    {
+      "name": "Sư phụ của Kris S",
+      "text": "—Tôi tin rằng sẽ có ngày một Mã Nương như em tạo nên cuộc cách mạng cho giới đua Nhật Bản.",
+      "jpname": "クリスエスの師匠",
+      "jptext": "――君のようなウマ娘が、日本のレース界に革命を起こす。\nそんな日が来ると、信じているよ。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Còn tôi.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――私は。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Tôi đã tự nhủ— sẽ trở thành kết quả của Sư phụ.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "師匠の、結果になろう――と、思った。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Vì thế— tôi tiếp tục rèn luyện. —Khi tôi liên tục tạo ra kết quả... thì Rudolf đã tìm đến.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "そのために――鍛錬を、続けた。\n――結果を、出し続けていると……ルドルフが、やってきた。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Rudolf nói đã nghe Sư phụ kể về tôi— và vẫn luôn dõi theo tôi suốt thời gian qua. —Và mời tôi sang đây... mong tôi chạy để thay đổi Nhật Bản.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "私のことを、師匠から聞いて――ずっと、見ていたのだと。\n――日本を変えるため、走って欲しいと……招いてくれた。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Bao gồm cả ân tình ấy— tôi sẽ tạo ra tất cả những \"kết quả\". Tôi rèn lấy một cơ thể mạnh mẽ, thật mạnh mẽ, tuyệt đối không gục ngã—",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――その恩も、含め――全ての、『結果』を出す。\n決して壊れない、強い、強い体を作って――"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Trở thành Mã Nương— tạo nên cuộc cách mạng cho đất nước Nhật Bản. —Đó chính là sứ mệnh.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "日本という国に――革命を起こす、ウマ娘になる。\n――それが、使命だ。",
+      "choice_data_list": [
+        "......Cô đang gánh vác một trọng trách thật lớn lao nhỉ",
+        "......Cô đang gánh vác một trọng trách thật lớn lao nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "……すごいものを背負っているんだな",
+        "……すごいものを背負っているんだね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "\"Thay đổi giới đua Nhật Bản\"— một sứ mệnh nghe như chuyện viển vông không tưởng, vậy mà cô ấy lại khẳng định nhất định sẽ hoàn thành.",
+      "jpname": "モノローグ",
+      "jptext": "『日本のレース界を、変える』――途方もない、\n絵空事のような使命を、必ず果たすと彼女は言っているのだ。"
+    },
+    {
+      "name": "",
+      "text": "Chính vì thế, trong giai đoạn quan trọng trước khi ra mắt dùng để xây dựng nền tảng thể chất, cô ấy mới dốc sức giữ gìn để không gây quá tải làm hỏng cơ thể.",
+      "jpname": "モノローグ",
+      "jptext": "だからこそ、デビュー前という体を作るうえで大切な時期に\n負荷をかけて体を壊すことのないよう、尽力していたのだろう。",
+      "choice_data_list": [
+        "Cảm ơn vì đã kể cho tôi nghe"
+      ],
+      "jpchoice_data_list": [
+        "教えてくれて、ありがとう"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Chính tôi... mới phải cảm ơn cậu.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――こちらこそ……感謝する。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Trong khi cậu vẫn ở đây— dõi theo và lắng nghe tôi. Vậy mà tôi vẫn chưa— cho thấy kết quả nào. ...Nên là.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――お前は、ここで――見て、聞いて、くれているのに。\n私は、まだ――結果を、見せていない。……だから。"
+    },
+    {
+      "name": "",
+      "text": "Có thật vậy không? Dáng vẻ trọng nghĩa khí ấy của Symboli Kris S, sự chân thành đến mức khờ dại nhằm báo đáp ân tình ấy.",
+      "jpname": "モノローグ",
+      "jptext": "そうだろうか。シンボリクリスエスのその義理堅い姿は、\n恩を返そうとする、愚直なまでの真摯さは。"
+    },
+    {
+      "name": "",
+      "text": "Và nhờ giữ vững những điều đó, cô ấy mới đứng được ở nơi này. Sự thật ấy—",
+      "jpname": "モノローグ",
+      "jptext": "そしてそれらを貫いたことで、ここに立っている。\nその事実は――",
+      "choice_data_list": [
+        "—Tôi nghĩ đó đã là một kết quả đáng tự hào rồi"
+      ],
+      "jpchoice_data_list": [
+        "――立派な、結果だと思うよ"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "......!",
+      "jpname": "シンボリクリスエス",
+      "jptext": "……！"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Vậy, sao. .........Là kết quả— sao.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――そう、か。\n…………結果――か。"
+    },
+    {
+      "name": "",
+      "text": "Từ khuôn mặt nghiêm nghị không biểu cảm ấy, quả thật rất khó đoán được tâm tư thực sự. Thế nhưng—",
+      "jpname": "モノローグ",
+      "jptext": "凜々しい無表情から、確かに、真意は窺いづらい。\nしかし――"
+    },
+    {
+      "name": "",
+      "text": "Nếu đối diện bằng sự chân thành, chắc chắn cô ấy sẽ đáp lại bằng sự chân thành. Đằng sau tấm màn đen tuyền kia, một tia sáng thuần khiết đã dần hiện rõ.",
+      "jpname": "モノローグ",
+      "jptext": "真摯に向き合えば、必ず真摯に返してくれる。\n漆黒のヴェールの向こうに、純粋なきらめきが見えてきていた。",
+      "choice_data_list": [
+        "(Chính vì thế... tôi càng muốn đối diện với cô ấy nhiều hơn)"
+      ],
+      "jpchoice_data_list": [
+        "（だからこそ……もっと、向き合いたい）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nếu chưa xứng tầm, thì hãy nỗ lực để trở nên xứng tầm. Tôi khao khát mãnh liệt rằng tôi có thể trở thành một Trainer đủ sức nâng đỡ cho cô ấy.",
+      "jpname": "モノローグ",
+      "jptext": "分不相応なら、相応になりたい。\n彼女を支えられるようなトレーナーになりたいと、強く思った。"
+    }
+  ]
+}

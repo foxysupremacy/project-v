@@ -1,0 +1,368 @@
+{
+  "title": "Bầy sói phục tùng",
+  "jptitle": "服従の群狼",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Từ đó về sau, suốt một thời gian, quá trình tập luyện cứ thế diễn ra theo đúng cách mà chính Sirius Symboli đã vạch ra.",
+      "jpname": "モノローグ",
+      "jptext": "それからしばらく、\nトレーニングはシリウスシンボリ自身が決めた方法で進んでいった。"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "......Phù. Hôm nay tới đây thôi. Vất vả rồi, cậu cũng về được rồi đấy.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "……ふぅ。今日はこれで仕舞いだ。\nご苦労さん。アンタも帰っていいぜ。",
+      "choice_data_list": [
+        "À, Sirius này......"
+      ],
+      "jpchoice_data_list": [
+        "あの、シリウス……"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "...Gì thế?",
+      "jpname": "シリウスシンボリ",
+      "jptext": "――なんだ？",
+      "choice_data_list": [
+        "K-Không, không có gì......"
+      ],
+      "jpchoice_data_list": [
+        "い、いや、なんでも……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thực đơn tập luyện do cô ấy đề xuất lúc nào cũng hoàn hảo. Chẳng có ý kiến nào vượt trội hơn để góp ý, nên tôi cũng ngập ngừng không dám mở lời.",
+      "jpname": "モノローグ",
+      "jptext": "彼女の提案するトレーニングメニューは、いつも完璧だ。\nそれを上回る意見がないのに、声をかけるのもためらわれる。"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "......Hừ.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "……フン。"
+    },
+    {
+      "name": "",
+      "text": "Tôi chỉ biết lặng lẽ nhìn theo bóng lưng Sirius Symboli khuất dần. Rốt cuộc từ ngày ký hợp đồng tới nay, hai chúng tôi vẫn chưa từng có một cuộc nói chuyện ra hồn......",
+      "jpname": "モノローグ",
+      "jptext": "シリウスシンボリの背中を、ただ黙って見送る。\n結局、契約してから今日まで、まともに話し合えていない……。",
+      "choice_data_list": [
+        "(Cứ để thế này có ổn không......?)",
+        "(Cứ để thế này có ổn không......?)"
+      ],
+      "jpchoice_data_list": [
+        "（このままでいいのか……？）",
+        "（このままでいいのかな……？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Việc tập luyện của Sirius Symboli vẫn đang tiến triển thuận lợi, cũng chẳng có kẽ hở nào để xen vào. Nếu vậy, có lẽ tôi không nên làm chuyện thừa thãi thì hơn...",
+      "jpname": "モノローグ",
+      "jptext": "シリウスシンボリのトレーニングは順調に進んでいるし、口を挟む\n余地もない。なら、余計なことをすべきではないのかも――"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Xiềng xích thì ta đã phá rồi. Giờ nhe nanh cắn trả, hay cụp đuôi bỏ chạy... phần còn lại tự ngươi \"chọn\" đi.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "鎖は壊した。牙を剥くか、尻尾巻いて逃げるか――\nあとは自分で“選べ”。"
+    },
+    {
+      "name": "",
+      "text": "Khoảnh khắc bất chợt nhớ lại câu nói của cô ấy ngày hôm đó. Trong đầu còn chưa kịp sắp xếp thành suy nghĩ rõ ràng, nhưng...... đôi chân tôi đã tự động bước đi rồi.",
+      "jpname": "モノローグ",
+      "jptext": "――ふと、あの日の彼女の言葉を思い出した瞬間。\n考えは何もまとまっていないのに……脚が動き出していた。",
+      "choice_data_list": [
+        "(Chắc chắn, điểm đến sẽ là......)"
+      ],
+      "jpchoice_data_list": [
+        "（きっと、行き先は――）"
+      ]
+    },
+    {
+      "name": "Mã Nương hổ báo",
+      "text": "Hả? Ai đấy hả. Cái huy hiệu kia...... chẳng lẽ là Trainer à?",
+      "jpname": "オラオラ系のウマ娘",
+      "jptext": "ん？　誰だアンタ。\nそのバッジ……もしかしてトレーナーか？"
+    },
+    {
+      "name": "Mã Nương trông ngổ ngáo",
+      "text": "Hử? Này, cậu kia...... chẳng lẽ là của tiền bối Sirius...",
+      "jpname": "ヤンチャそうなウマ娘",
+      "jptext": "ん？　オイ、アンタ……シリウス先輩の――"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Chà chà...... đúng là khách quý hiếm gặp đấy nhỉ. Có chuyện gì thế. Đừng bảo là muốn đùa với lửa đấy nhé?",
+      "jpname": "シリウスシンボリ",
+      "jptext": "これはこれは……意外な客だな。\n何の用だ。まさか火遊びをご所望か？",
+      "choice_data_list": [
+        "Chuyện đó, tôi muốn nói chuyện một chút......"
+      ],
+      "jpchoice_data_list": [
+        "その、少し、話をしたくて……"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Nói chuyện cơ đấy.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "話、ねぇ。"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "...Nực cười.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "――笑わせる。",
+      "choice_data_list": [
+        "Ơ......"
+      ],
+      "jpchoice_data_list": [
+        "え……"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Một con thú cưng bị trói bằng vòng cổ mà cũng tưởng mình dễ dàng cắn lại chủ nhân được sao?",
+      "jpname": "シリウスシンボリ",
+      "jptext": "首輪で繋がれたペットが、\n飼い主に楽に噛みつけると思うか？",
+      "choice_data_list": [
+        "(Thú cưng!? Chủ nhân!?)"
+      ],
+      "jpchoice_data_list": [
+        "（ペット！？飼い主！？）"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "......Thôi cũng được. Nếu đã biết nảy sinh cái tôi riêng rồi thì...... đây cũng là dịp để \"dạy dỗ lại cho ra nhẽ\".",
+      "jpname": "シリウスシンボリ",
+      "jptext": "……まあいい。自我が芽生えたのなら……\n“わからせる”機会だ。"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Này, ban nãy bảo muốn nói chuyện với ta đúng không? Vậy thì...... phải tự giành lấy tư cách ngồi vào bàn trước đã chứ.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "アンタ、私と話がしたいんだったか？\nなら……テーブルにつく権利を得ないとな。"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Phải rồi, đấu một ván đi. Kẻ thua phải nghe lời người thắng. Luật chơi đơn giản quá còn gì?",
+      "jpname": "シリウスシンボリ",
+      "jptext": "――そう、勝負だ。負けたほうは相手の言うことを聞く。\n単純なルールだろう？"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Bida 9 bi (Nine-ball)...... một trò chơi đánh trúng các bi theo thứ tự từ 1 đến 9, ai đưa được bi số 9 vào lỗ sẽ là người thắng.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "――ナインボール……1から9の順番で当てていき、\n9をポケットした者が勝者となるゲームだ。"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Theo luật chuẩn thì đánh sai thứ tự sẽ bị tính lỗi, nhưng lần này ta chấp cậu... cho phép phạm lỗi tối đa 3 lần. Cậu muốn đánh theo thứ tự nào cũng được, quá dễ ăn phải không?",
+      "jpname": "シリウスシンボリ",
+      "jptext": "本来は順番をトチるとファールだが……今回はハンデとして、\n3回までファールを許す。好きな順で打っていいんだ、楽勝だろ？",
+      "choice_data_list": [
+        "(Đúng là điều kiện rất hời thật, nhưng......)"
+      ],
+      "jpchoice_data_list": [
+        "（確かに、いい条件だけど……）"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Nào, ta nhường cậu đánh trước đấy. ......Tất nhiên là chẳng dám từ chối đâu nhỉ?",
+      "jpname": "シリウスシンボリ",
+      "jptext": "さあ、アンタから始めさせてやるよ。\n……当然、断らねえよな？"
+    },
+    {
+      "name": "",
+      "text": "Bị Sirius Symboli cuốn theo, tôi đành chấp nhận lời thách đấu...... Tôi đâu có ý định ép cô ấy nghe lời... chỉ là muốn cùng nhau trao đổi đàng hoàng thôi mà.",
+      "jpname": "モノローグ",
+      "jptext": "シリウスシンボリに流される形で、勝負を受けてしまった……。\n言うことを聞かせる……ではなく、ただ話し合いをしたかったのに。"
+    },
+    {
+      "name": "",
+      "text": "Dù vậy, đây cũng là một cơ hội. Chỉ cần thắng được ván này, tôi sẽ có cớ để mở lời bàn bạc. Đã được chấp luật rồi, hẳn vẫn còn cơ may thắng.",
+      "jpname": "モノローグ",
+      "jptext": "それでも、これはチャンスだ。勝利すれば、話し合うきっかけを\n作ることができる。ハンデももらっているし、可能性はあるはずだ。",
+      "choice_data_list": [
+        "(Được rồi, cố lên nào......!)"
+      ],
+      "jpchoice_data_list": [
+        "（よし、頑張るぞ……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(......Cạch, lộc cộc......)",
+      "jpname": "モノローグ",
+      "jptext": "（――カンッ、コロコロ……）"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng... mọi chuyện chẳng suôn sẻ chút nào. Cứ mỗi lần đánh trượt, lòng bàn tay tôi lại rịn mồ hôi, khiến cây cơ càng lúc càng mất ổn định.",
+      "jpname": "モノローグ",
+      "jptext": "しかし――なかなか上手くいかない。失敗するごとに手に汗が滲み、\nますますキューが安定しなくなってしまう。"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "......Lại hụt nữa rồi đấy.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "……またハズレ、だな。",
+      "choice_data_list": [
+        "L-Lần tới nhất định......!"
+      ],
+      "jpchoice_data_list": [
+        "つ、次こそ……！"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "......Ta cũng không ghét kiểu liu riu lửa nhỏ đâu, nhưng để nguội ngắt đi thì mất cả ngon. ...Chống mắt lên mà xem.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "……弱火で炙るのも嫌いじゃねえが、冷めちまったら元も子もねえ。\n――見てろ。"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "............",
+      "jpname": "シリウスシンボリ",
+      "jptext": "…………――"
+    },
+    {
+      "name": "",
+      "text": "Khoảnh khắc đó... Ngay khi tôi vừa cảm nhận được luồng đấu khí bùng nổ hệt như trên đường đua tỏa ra từ cô ấy thì...",
+      "jpname": "モノローグ",
+      "jptext": "――その瞬間。\nレースの際と同じ、爆発的な闘気が放たれたかと思うと――"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Hừ......!!",
+      "jpname": "シリウスシンボリ",
+      "jptext": "フ――……ッ！！"
+    },
+    {
+      "name": "",
+      "text": "Các viên bi văng ra bốn phía, lần lượt bị hút gọn vào từng lỗ, và chẳng mấy chốc bi số 9 cuối cùng cũng rơi xuống...!",
+      "jpname": "モノローグ",
+      "jptext": "球が四方へ散らばり、次々にポケットへ吸い込まれ、\nやがて最後の9が落ちた――！",
+      "choice_data_list": [
+        "(Hả, chỉ trong chớp mắt thế này sao......!?)"
+      ],
+      "jpchoice_data_list": [
+        "（え、こんな一瞬で……！？）"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Trò phản kháng cỏn con của cậu cũng kết thúc tại đây rồi. Chủ tớ đã quá rõ ràng...",
+      "jpname": "シリウスシンボリ",
+      "jptext": "アンタの小さな反抗も、これで終わり。\n主従は明白だ――"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Từ nay về sau, cậu vẫn sẽ phải phục tùng ta. ......Nhớ cho thật kỹ vào đấy, rõ chưa?",
+      "jpname": "シリウスシンボリ",
+      "jptext": "これからもアンタが、私に従う。\n……ちゃぁんと、覚えたな？",
+      "choice_data_list": [
+        "V-Vâng......"
+      ],
+      "jpchoice_data_list": [
+        "は、はい……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vậy là mối quan hệ giữa tôi và cô ấy đã đóng đinh luôn rồi. Giá như ngay từ đầu tôi không bị cuốn vào trận đấu đó, mà giữ vững lập trường nói thẳng rằng tôi muốn cùng bàn bạc thì......",
+      "jpname": "モノローグ",
+      "jptext": "これで彼女との関係性が固まってしまった。最初から勝負に\n流されず、ちゃんと話し合いがしたいと自己主張できていれば……。",
+      "choice_data_list": [
+        "(Tôi đúng là thảm hại thật......)"
+      ],
+      "jpchoice_data_list": [
+        "（自分が情けない……）"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Khục khục, đừng có trưng cái bộ mặt ỉu xìu đó ra chứ? Nào, sửa soạn đi. Thỉnh thoảng cũng phải dắt đi dạo một chuyến cho khuây khỏa chứ nhỉ......",
+      "jpname": "シリウスシンボリ",
+      "jptext": "ククッ、シケたツラするなよ？\nほら、支度しろ。たまには散歩もしてやらねぇとな……。"
+    },
+    {
+      "name": "",
+      "text": "Không rõ là do nhất thời hứng lên, hay muốn tận hưởng bộ dạng ủ rũ của tôi...... tôi cứ thế sóng bước cùng Sirius Symboli quay trở về học viện. Đúng lúc ấy...",
+      "jpname": "モノローグ",
+      "jptext": "単なる気まぐれか、落ち込む自分の反応を楽しむためか……\nシリウスシンボリと連れ立って学園まで帰った。すると――"
+    },
+    {
+      "name": "???",
+      "text": "...Đây chỉ là một ý kiến khách quan thôi, nhưng.",
+      "jpname": "？？？",
+      "jptext": "――これは、客観的な意見だが。"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "! Kia là......",
+      "jpname": "シリウスシンボリ",
+      "jptext": "！\nアレは……。"
+    },
+    {
+      "name": "",
+      "text": "Nghe thấy có tiếng người nói chuyện, tôi ngoảnh sang nhìn thì thấy dáng vẻ Symboli Rudolf đang trao đổi với một học viên khác. Nhắc mới nhớ, hình như cô ấy đúng là...",
+      "jpname": "モノローグ",
+      "jptext": "なにやら声が聞こえてきたので、そちらを向くと、1人の生徒と\n話すシンボリルドルフの姿があった。そういえば彼女は確か――",
+      "choice_data_list": [
+        "(Bạn thuở nhỏ của Sirius...... phải không nhỉ?)"
+      ],
+      "jpchoice_data_list": [
+        "（シリウスの幼馴染……だっけ？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cả hai đều thuộc dòng họ Symboli, lại thêm phụ huynh đều là người có chức vị trong URA, nên tôi nghe nói từ nhỏ họ đã thường xuyên chạm mặt nhau.",
+      "jpname": "モノローグ",
+      "jptext": "どちらも同じシンボリ家、そして両親がURA関係者のため、\n幼い頃からたびたび顔を合わせていたと聞いている。"
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Theo những gì tôi quan sát được, chế độ tập luyện hiện tại của em có phần hơi quá tải.",
+      "jpname": "シンボリルドルフ",
+      "jptext": "現在君が行っているトレーニングは見たところ、\nやや負荷が高いように見える。"
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Nếu cứ tiếp tục như vậy, e rằng khó mà bình yên vô sự được. Điều đó, chính đôi chân của em hẳn là hiểu rõ nhất chứ?",
+      "jpname": "シンボリルドルフ",
+      "jptext": "このままでは、安穏無事とはいかないだろう。\nそれは君の脚が最もよくわかっているはずではないかな？"
+    },
+    {
+      "name": "Hậu bối của Sirius",
+      "text": "Chuyện đó em hiểu mà...... nhưng, nhưng mà... em đã quyết định rồi ạ! Bây giờ khi đã bước vào giai đoạn nở rộ, em muốn làm tất cả những gì mình có thể......!!",
+      "jpname": "シリウスの後輩",
+      "jptext": "それは、わかってます……けど、でも――決めたんですっ！\n本格化を迎えた今、できることは全部やりたいって……！！"
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "......Ừm. Ý chí ấy đúng là đáng trân trọng thật, nhưng với tư cách là Hội trưởng Hội học sinh, tôi vẫn...",
+      "jpname": "シンボリルドルフ",
+      "jptext": "……ふむ。その意志は尊重すべきものだが、\n生徒会長としては、やはり――"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "......Này.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "……オイ。"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "......Con bé đó là hậu bối của tôi. Đừng có tự tiện nhồi nhét mấy thứ vớ vẩn vào đầu nó.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "……ソイツは私の後輩だ。\n勝手にくだらねえこと、吹き込んでんじゃねえよ。"
+    }
+  ]
+}

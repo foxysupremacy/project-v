@@ -1,0 +1,404 @@
+{
+  "title": "Nanh sói khát khao",
+  "jptitle": "渇望の狼牙",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Mùi hương của màn đêm, ánh đèn neon rực sáng, tiếng ồn ào hỗn tạp. Trong đêm tối ẩn chứa biết bao kích thích và hiểm nguy...... Vậy mà tôi đã hoàn toàn quên mất điều đó.",
+      "jpname": "モノローグ",
+      "jptext": "――夜の匂い、光るネオン。雑多な喧騒。闇夜には多くの刺激や\n危険が潜んでいる……そのことを、すっかり忘れていた。"
+    },
+    {
+      "name": "Thanh niên khả nghi",
+      "text": "Thôi nào thôi nào, đừng nói vậy chứ! Nán lại nghe tôi nói chút đi mààà! Một kèo \"béo bở\" độc quyền chỉ có ở đây thôi...... chắc chắn cậu cũng thấy hứng thú đúng không?",
+      "jpname": "怪しい青年",
+      "jptext": "まあまあ、そう言わずに！　聞いていってくださいよ～～！\nここだけのオ・イ・シ・イ話……興味あるでしょう？",
+      "choice_data_list": [
+        "Không, chuyện đó, ờ thì......"
+      ],
+      "jpchoice_data_list": [
+        "いや、その、えっと……"
+      ]
+    },
+    {
+      "name": "Thanh niên khả nghi",
+      "text": "Không sao đâu, chỉ mất một lát thôi mà! Nào nào, lối này!",
+      "jpname": "怪しい青年",
+      "jptext": "大丈夫、すぐ終わりますから！　さあさあ、こっち！",
+      "choice_data_list": [
+        "(Không xong rồi...... Tôi chẳng thể nào từ chối dứt khoát được......)"
+      ],
+      "jpchoice_data_list": [
+        "（ダメだ……断り切れない……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Lúc nào cũng thế, tôi thật sự chán ghét cái tính nhu nhược của bản thân...... Những lúc thế này, đành buông xuôi chờ mọi chuyện qua đi. Ngoài cách đó ra thì...",
+      "jpname": "モノローグ",
+      "jptext": "いつもそうだ、気弱な自分の性格が嫌になる……。\nこういう時は、諦めてやり過ごす。それしか――"
+    },
+    {
+      "name": "???",
+      "text": "............Một con cáo và một con cún con à.",
+      "jpname": "？？？",
+      "jptext": "――……。\nキツネが一匹、子犬が一匹、か。"
+    },
+    {
+      "name": "",
+      "text": "(RẦM......!)",
+      "jpname": "モノローグ",
+      "jptext": "（ドカァッ……！）"
+    },
+    {
+      "name": "Thanh niên khả nghi",
+      "text": "Hự......!? T-Tiếng quái gì thế......!?",
+      "jpname": "怪しい青年",
+      "jptext": "ひいっ……！？　な、なんの音だ……！？"
+    },
+    {
+      "name": "???",
+      "text": "Ăn thịt một con thú nhỏ đang run rẩy thì hả hê lắm hả? ......Đúng là thứ dã thú thảm hại.",
+      "jpname": "？？？",
+      "jptext": "怯えた小動物をかっ食らって満足かよ？\n……情けねえ獣だな。"
+    },
+    {
+      "name": "",
+      "text": "Từ lúc nào không hay, ngay bên cạnh tôi đã có một Mã Nương đứng đó. Xem ra cô ấy đã đá vào tường để dằn mặt gã thanh niên kia......",
+      "jpname": "モノローグ",
+      "jptext": "いつの間にか、すぐ隣に1人のウマ娘が立っていた。\nどうやら、彼女が壁を蹴って青年を威嚇したらしい……。"
+    },
+    {
+      "name": "???",
+      "text": "Cả ngươi nữa đấy.",
+      "jpname": "？？？",
+      "jptext": "アンタもだ。",
+      "choice_data_list": [
+        "!"
+      ],
+      "jpchoice_data_list": [
+        "！"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "Ngay cả cún con cũng có răng nanh đấy chứ. Đừng có để nó làm cảnh chứ hả.",
+      "jpname": "？？？",
+      "jptext": "子犬にだって牙くらいあるだろ。\n飾りで終わらせてんじゃねえよ。"
+    },
+    {
+      "name": "???",
+      "text": "Xiềng xích thì ta đã phá rồi. Giờ nhe nanh cắn trả, hay cụp đuôi bỏ chạy... phần còn lại tự ngươi \"chọn\" đi.",
+      "jpname": "？？？",
+      "jptext": "鎖は壊した。牙を剥くか、尻尾巻いて逃げるか――\nあとは自分で“選べ”。",
+      "choice_data_list": [
+        "(Cô ấy vừa cứu tôi...... sao?)",
+        "(Cô ấy vừa cứu tôi...... sao?)"
+      ],
+      "jpchoice_data_list": [
+        "（助けてくれた……のか？）",
+        "（助けてくれた……のかな？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Giật mình bừng tỉnh, dù đã cố gắng thoát khỏi chỗ đó, nhưng không hiểu sao tôi cứ ngẫm đi ngẫm lại lời cô ấy nói...... chữ \"chọn\" ấy.",
+      "jpname": "モノローグ",
+      "jptext": "ハッとして、なんとかその場から逃げ出しながらも――\n『選べ』という彼女の言葉を、頭の中でなぜか反芻していた……。"
+    },
+    {
+      "name": "",
+      "text": "Vài ngày sau đó. \"Trận Tuyển Chọn\" đã được tổ chức để các Mã Nương trước khi debut thể hiện thực lực bản thân, nhằm tìm kiếm cơ hội được các Trainer chiêu mộ.",
+      "jpname": "モノローグ",
+      "jptext": "その数日後。デビュー前のウマ娘たちが、トレーナーからスカウト\nされるべく己の実力を見せる『選抜レース』が催された。"
+    },
+    {
+      "name": "",
+      "text": "Tôi cũng hăm hở đến dự khán để tìm kiếm Mã Nương phụ trách, thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "自分も担当ウマ娘を探すべく、張り切って見学に向かったのだが――"
+    },
+    {
+      "name": "Giảng viên",
+      "text": "Này, bên này cơ! Đặt ở chỗ đó với góc đằng kia giúp tôi nhé! Ôi chà, may quá. Cảm ơn cậu đã phụ dựng sân bãi!",
+      "jpname": "教官",
+      "jptext": "ほら、こっちだ！　そこと、あそこの角に置いてくれ！\nいやー助かるよ。設営、手伝ってくれて！",
+      "choice_data_list": [
+        "V-Vâng......"
+      ],
+      "jpchoice_data_list": [
+        "は、はい……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "......Lại không từ chối được nữa rồi. Có được cơ hội quý giá thế này, tôi vốn muốn xem cuộc đua cho đàng hoàng...... nhưng trách ai được ngoài bản thân tôi chẳng dám nói thẳng.",
+      "jpname": "モノローグ",
+      "jptext": "……また断り切れなかった。せっかくのチャンス、ちゃんと\nレースを観たかったのだが……はっきり言えない自分が悪い。",
+      "choice_data_list": [
+        "(......Giá mà tôi được như cô ấy lúc đó nhỉ)"
+      ],
+      "jpchoice_data_list": [
+        "（……あの時の彼女みたいになれたらなぁ）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi nhớ lại vẻ mặt tràn đầy tự tin của cô ấy khi cứu tôi trong con hẻm tối. Đúng rồi, chính là đôi mắt hệt như thế...",
+      "jpname": "モノローグ",
+      "jptext": "裏路地で助けてくれた彼女の、自信に満ちた表情を思い出す。\nそう、ちょうどあんな感じの瞳で――",
+      "choice_data_list": [
+        "Khoan, chính là cô ấy......!?"
+      ],
+      "jpchoice_data_list": [
+        "って、本人……！？"
+      ]
+    },
+    {
+      "name": "Trainer tân binh",
+      "text": "Ồoo......! Cuối cùng cũng xuất hiện rồi......! Mã Nương nhà Symboli đó... Sirius Symboli!",
+      "jpname": "新人トレーナー",
+      "jptext": "おお～……！　ようやく登場しましたね……！\nあのシンボリ家のウマ娘――シリウスシンボリ！"
+    },
+    {
+      "name": "Trainer kỳ cựu",
+      "text": "Phải, trong các trận đua mô phỏng từ trước đến nay, cô ấy đã để lại rất nhiều thành tích ấn tượng. Thật đáng mong chờ xem hôm nay cô ấy sẽ mang đến màn chạy thế nào.",
+      "jpname": "ベテラントレーナー",
+      "jptext": "ああ、これまでの模擬レースでは多くの結果を残している。\n今日はどんな走りを見せてくれるか、楽しみだな。"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Các Mã Nương đã vào vị trí trong cổng xuất phát! Trận Tuyển Chọn hôm nay... bắt đầu!",
+      "jpname": "実況",
+      "jptext": "各ウマ娘がゲートに収まりました！\n本日の選抜レース――スタートです！"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Hà————!!",
+      "jpname": "シリウスシンボリ",
+      "jptext": "ハッ――――！！"
+    },
+    {
+      "name": "Trainer tân binh",
+      "text": "......! Do cơn mưa sáng sớm nên mặt sân hẳn phải hơi nặng chân, thế mà...",
+      "jpname": "新人トレーナー",
+      "jptext": "……！\n早朝の雨で、コースはやや重いはずですが――"
+    },
+    {
+      "name": "Trainer kỳ cựu",
+      "text": "Chẳng hề hấn gì luôn......! Đúng như lời đồn, sức mạnh kinh người thật!!",
+      "jpname": "ベテラントレーナー",
+      "jptext": "ものともしていないな……！\n評判通り、すごいパワーだ！！"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "......Hừm——!! Hảa——!!",
+      "jpname": "シリウスシンボリ",
+      "jptext": "……、フッ――！！　たァッ――！！"
+    },
+    {
+      "name": "",
+      "text": "Cô ấy đạp tung mặt đất bằng sức mạnh phi thường, tung hoành xé nát đường đua và nghiền ép toàn bộ các đối thủ.",
+      "jpname": "モノローグ",
+      "jptext": "桁外れのパワーで地面を蹴っては、\n縦横無尽にコースを抉り、ライバルたちを蹂躙していく。"
+    },
+    {
+      "name": "",
+      "text": "Mỗi lần thảm cỏ nặng trĩu tung bay lên, ý chí chiến đấu của cô ấy lại càng dâng trào mãnh liệt hơn...",
+      "jpname": "モノローグ",
+      "jptext": "重い芝が舞い上がるたび、その闘志はますます漲っていき――"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Aaaaaaaaaaaaaaaa——————!!!!",
+      "jpname": "シリウスシンボリ",
+      "jptext": "だアアアァァァァァァァァーーーーーーーーーッッッ！！！！"
+    },
+    {
+      "name": "",
+      "text": "Cất lên tiếng gầm như một con sói đói, cô ấy đã giành chiến thắng.",
+      "jpname": "モノローグ",
+      "jptext": "餓狼のような咆哮を発して、勝利した。"
+    },
+    {
+      "name": "",
+      "text": "Sự hung hãn cuốn hút mọi ánh nhìn, như muốn tuyên bố \"Ta ở ngay đây!\"...... Một dáng chạy như thế này... tôi mới thấy lần đầu tiên trong đời.",
+      "jpname": "モノローグ",
+      "jptext": "観る者を惹き込む、『私はここだ！』と言わんばかりの獰猛さ……\nこんな走りは――初めて見た。",
+      "choice_data_list": [
+        "(Tuyệt quá...... Đúng là một Mã Nương phi thường......!)",
+        "(Tuyệt quá...... Đúng là một Mã Nương phi thường......!)"
+      ],
+      "jpchoice_data_list": [
+        "（すごい……なんてウマ娘だ……！）",
+        "（すごい……なんてウマ娘……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi không sao kìm nén nổi nhịp tim đang đập rộn ràng. Tôi muốn được ngắm dáng chạy của cô ấy nhiều hơn nữa...... Nghĩ vậy, tôi định chạy tới bắt chuyện... thế nhưng.",
+      "jpname": "モノローグ",
+      "jptext": "高鳴る胸が抑えられない。彼女の走りをもっと見たい……\nそう声をかけようと、思わず駆け寄ろうとした――のだが。"
+    },
+    {
+      "name": "Trainer kỳ cựu",
+      "text": "Màn chạy tuyệt vời lắm......!! Nếu là em thì hoàn toàn có thể nhắm tới việc chinh phục Tam Miện Classic!! Tôi xin thề sẽ truyền thụ toàn bộ kinh nghiệm mình có cho em!",
+      "jpname": "ベテラントレーナー",
+      "jptext": "素晴らしい走りだったよ……！！　君ならクラシック三冠制覇を\n狙えるだろう！！　俺の持っている経験、全部叩き込むと誓おう！"
+    },
+    {
+      "name": "Trainer tân binh",
+      "text": "Cả tôi nữa......!! Xin hãy nhất định cùng tôi đoạt lấy Tam Miện đi ạ!? Dù tôi vẫn là tân binh, nhưng từ môi trường tập luyện, thông tin cho đến chiến lược...... tôi nhất định sẽ chuẩn bị hoàn hảo nhất!",
+      "jpname": "新人トレーナー",
+      "jptext": "私も……！！　ぜひぜひ、私と一緒に三冠を掴みませんかっ！？\nまだ新人ですけど、環境、情報、戦略……完璧に整えてみせます！",
+      "choice_data_list": [
+        "(Ưư, tôi chẳng thể nào chen vào được......!)"
+      ],
+      "jpchoice_data_list": [
+        "（うぅ、入っていけない……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Bị sức nóng từ các Trainer khác áp đảo, tôi chẳng thốt nổi lời nào. Dù vậy, tôi vẫn lảng vảng xung quanh để chờ thời cơ......",
+      "jpname": "モノローグ",
+      "jptext": "他のトレーナーたちの熱量に押され、言葉が出ない。\nそれでもうろうろと、機会を窺っていたのだが……。"
+    },
+    {
+      "name": "Giảng viên",
+      "text": "Này cậu, làm gì thế hả! Lại đây phụ một tay coi!",
+      "jpname": "教官",
+      "jptext": "君、何やってるの！\nこっちも手伝って！",
+      "choice_data_list": [
+        "À...... v-vâng ạ......"
+      ],
+      "jpchoice_data_list": [
+        "あ……は、はい……"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "............",
+      "jpname": "シリウスシンボリ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Xin lỗi nhé, tôi đã chọn xong người phụ trách rồi. ......Này, cậu kia.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "悪いが、担当はもう決めた。\n――オイ、アンタ。"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Tên cún con đằng kia! Chính cậu đấy.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "そこの子犬！\nアンタだよ。",
+      "choice_data_list": [
+        "......Hả, tôi á!?",
+        "......Hả, tôi á!?"
+      ],
+      "jpchoice_data_list": [
+        "……へっ、俺！？",
+        "……へっ、私！？"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Từ hôm nay, cậu chính là Trainer của tôi. Không ý kiến gì chứ?",
+      "jpname": "シリウスシンボリ",
+      "jptext": "――今日からアンタが、私のトレーナーだ。\n異論ねぇな？",
+      "choice_data_list": [
+        "Hả......!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ……！？"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Không có ý kiến gì, đúng chứ?",
+      "jpname": "シリウスシンボリ",
+      "jptext": "異論は、ねぇな？",
+      "choice_data_list": [
+        "V-Vâng ạ......!"
+      ],
+      "jpchoice_data_list": [
+        "はっ、はい……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tại sao cô ấy lại chọn một kẻ thậm chí chẳng dám mở miệng bắt chuyện như tôi...... thật sự không hiểu nổi. Thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "なぜ彼女が、声すらかけられなかった自分を選んでくれたのか……\nわからない。それでも――",
+      "choice_data_list": [
+        "(Đây chính là cơ hội......!)"
+      ],
+      "jpchoice_data_list": [
+        "（これはチャンスだ……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi nhớ lại dáng chạy đường hoàng đầy khí phách của cô ấy. Được phụ trách một Mã Nương tầm cỡ như vậy, đúng là niềm vinh hạnh tột bậc của một Trainer.",
+      "jpname": "モノローグ",
+      "jptext": "彼女の堂々とした走りを思い出す。あれほどまでのウマ娘を\n担当できるなんて、トレーナー冥利に尽きるとしか言いようがない。",
+      "choice_data_list": [
+        "(Được rồi, từ ngày mai tôi sẽ cố gắng hết sức!)"
+      ],
+      "jpchoice_data_list": [
+        "（よし、明日から頑張るぞ！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng...... khí thế ấy chẳng mấy chốc đã vụt tắt. Hôm sau, tôi hăng hái soạn sẵn thực đơn tập luyện mang tới, vậy mà...",
+      "jpname": "モノローグ",
+      "jptext": "しかし――その意気は、すぐに消えた。\n翌日、張り切ってトレーニングメニューを作っていったのだが――"
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Trên đây là toàn bộ phương hướng sắp tới. Cho đến lúc debut, cứ theo đúng kế hoạch hiện tại mà tiến hành.",
+      "jpname": "シリウスシンボリ",
+      "jptext": "――以上が、今後の方針だ。\nデビューまでは今の計画に沿って進む。"
+    },
+    {
+      "name": "",
+      "text": "Thứ cô ấy đưa ra là một kế hoạch tập luyện hoàn hảo không một kẽ hở...... Hơn cả thế, giọng điệu ấy mang theo thứ áp lực khiến người khác không thể cãi lại nửa lời.",
+      "jpname": "モノローグ",
+      "jptext": "彼女が提案してきたのは、完璧で隙のないトレーニング計画……\n何よりその口調には、有無を言わさないという圧があった。",
+      "choice_data_list": [
+        "......À ừm, dù sao thì tôi cũng...",
+        "......À ừm, dù sao thì tôi cũng..."
+      ],
+      "jpchoice_data_list": [
+        "……あの、一応、俺も――",
+        "……あの、一応、私も――"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "Hả?",
+      "jpname": "シリウスシンボリ",
+      "jptext": "あ？",
+      "choice_data_list": [
+        "K-Không, không có gì đâu......"
+      ],
+      "jpchoice_data_list": [
+        "い、いや、なんでも……"
+      ]
+    },
+    {
+      "name": "Sirius Symboli",
+      "text": "......Hừ. Nếu không có ý kiến gì thì...... cứ im lặng mà đứng xem đi, \"Trainer-san\" nhé?",
+      "jpname": "シリウスシンボリ",
+      "jptext": "……フン。\n文句はないなら……黙って見てな、“トレーナーさん”？"
+    },
+    {
+      "name": "",
+      "text": "Sirius Symboli...... Một Mã Nương ngạo nghễ và tràn đầy tự tin. Đứng trước ánh nhìn sắc bén đầy uy thế của cô ấy, tôi chẳng thể nào thốt ra nổi dù chỉ một lời...",
+      "jpname": "モノローグ",
+      "jptext": "シリウスシンボリ……――尊大で、自信に満ち溢れたウマ娘。\n彼女の強気な視線に当てられると、少しも言葉は出てこなかった――"
+    }
+  ]
+}

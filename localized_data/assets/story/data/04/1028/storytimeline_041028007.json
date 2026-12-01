@@ -1,0 +1,364 @@
+{
+  "title": "Gia vị hoàn thiện",
+  "jptitle": "完成の調味料",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Thấm thoắt đã mấy ngày trôi qua kể từ khi tôi cùng Hishi Akebono tới trại hè. Chẳng mấy chốc mà đã đến ngày cuối cùng rồi.",
+      "jpname": "モノローグ",
+      "jptext": "ヒシアケボノと夏合宿へとやってきて、早数日。\nあっという間に最終日を迎えてしまった。"
+    },
+    {
+      "name": "",
+      "text": "Vì Hishi Akebono đã luôn mỉm cười vượt qua bao buổi tập khắc nghiệt, chính lúc này đây tôi phải chuẩn bị cho em ấy một \"bữa tiệc thịnh soạn chan chứa tấm lòng\" mới được!",
+      "jpname": "モノローグ",
+      "jptext": "厳しいトレーニングも笑顔でこなしてきたヒシアケボノに、\n今こそ『想いを込めたご馳走』を用意しよう！"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Anh vất vả rồi, Trainer-san! Trại hè vui quá anh nhỉ.",
+      "jpname": "ヒシアケボノ",
+      "jptext": "お疲れさま、トレーナーさん！\n夏合宿、楽しかったね～。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Này anh, tối nay mình ăn gì đây ạ! Đồ ăn ở khu tập huấn chuẩn bị cũng ngon lắm, nhưng nhân dịp này hay để em...",
+      "jpname": "ヒシアケボノ",
+      "jptext": "ね、今日のお夕飯はどうしよっか！\n合宿所で用意されるものもいいけど、せっかくならあたしが――",
+      "choice_data_list": [
+        "Anh vừa sực nhớ ra có việc bận!!"
+      ],
+      "jpchoice_data_list": [
+        "用事を思い出した！！"
+      ]
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Á!? Tự dưng sao thế anh?",
+      "jpname": "ヒシアケボノ",
+      "jptext": "わわっ！？　い、いきなりどうしたの？"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Việc bận là chuyện công việc ạ? Em có thể phụ giúp anh một tay không?",
+      "jpname": "ヒシアケボノ",
+      "jptext": "用事って、お仕事？　あたしお手伝いしようか？"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Suốt mấy ngày trại hè Trainer-san cũng đã cố gắng hết sức rồi mà, em nghĩ anh nên nghỉ ngơi một chút thì hơn đấy.",
+      "jpname": "ヒシアケボノ",
+      "jptext": "トレーナーさん、夏合宿の間もずーっとがんばってたし、\n少し休んだほうがいいんじゃないかな～。",
+      "choice_data_list": [
+        "Anh không sao, khỏe re à!"
+      ],
+      "jpchoice_data_list": [
+        "大丈夫、元気いっぱい！"
+      ]
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Ồ. Ahaha, vậy hả anh.",
+      "jpname": "ヒシアケボノ",
+      "jptext": "おお～。あははっ、そっかそっかー。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Tiếc thật đấy khi tối nay không được ăn cùng anh, nhưng để dịp khác vậy nhé! Thôi chào anh nha, anh nghỉ ngơi đi☆",
+      "jpname": "ヒシアケボノ",
+      "jptext": "お夕飯を一緒に食べられないのは残念だけど、\nまた今度ね！　それじゃあ、お疲れさま～☆"
+    },
+    {
+      "name": "",
+      "text": "...Xem ra đã qua mặt được em ấy rồi. Không còn nhiều thời gian nữa, phải khẩn trương chuẩn bị ngay thôi.",
+      "jpname": "モノローグ",
+      "jptext": "……気づかれずに済んだようだ。\nあまり時間はない、急いで準備をしなくては。"
+    },
+    {
+      "name": "",
+      "text": "Trước hết không thể thiếu nguyên liệu. Tôi bèn đi hỏi thăm các Mã Nương xem quanh đây có tiệm nào ổn không, thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "何はなくとも食材だ。ウマ娘たちに、どこか良い店はないかと\n聞いてみることにしたのだが――"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Chuẩn bị tiệc chiêu đãi Bono hả? Vậy thì cho tụi tớ góp một chân với! Bình thường toàn được cậu ấy nấu cơm cho ăn suốt, tụi tớ cũng muốn cảm ơn mà!",
+      "jpname": "ウマ娘A",
+      "jptext": "ボノにご馳走を？　だったら、私らも混ぜてよっ。\nいつもご飯作ってもらったりしてるし、お礼したい！"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Tớ biết một tiệm ngon lắm! Bán nhiều cá với hải sản tươi rói luôn!",
+      "jpname": "ウマ娘B",
+      "jptext": "あたし、いい店知ってる！　魚とか、いっぱい売ってた！"
+    },
+    {
+      "name": "Mã Nương C",
+      "text": "Cả tiệm rau củ nữa, để chỗ đó tớ chạy đi mua cho. Còn phần thịt thì giao cho cậu được không?",
+      "jpname": "ウマ娘C",
+      "jptext": "八百屋さんもあったし、そっちは私が行ってくるよ。\n肉系は、あんたに任せていい？"
+    },
+    {
+      "name": "Mã Nương D",
+      "text": "Ok! Chắc cũng còn nhiều bạn khác muốn cảm ơn Bono lắm, để tớ đi gọi thêm mọi người nhé.",
+      "jpname": "ウマ娘D",
+      "jptext": "オッケー！　他にもお礼したい子たちがいるだろうし、\nウチ、声かけてくるねっ。"
+    },
+    {
+      "name": "",
+      "text": "Cứ thế người tham gia càng lúc càng đông lên, mọi người cùng nhau chia việc ra chuẩn bị suốt 2 tiếng đồng hồ...",
+      "jpname": "モノローグ",
+      "jptext": "あれよあれよと人数が増えていき、\n各自、手分けして準備をすること2時間――"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Oa, oa, oaa!?",
+      "jpname": "ヒシアケボノ",
+      "jptext": "うわっ、うわっ、うわ～！？"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Đâu ra mà nhiều đồ ăn ngon thế này ạ!! Nào là xiên nướng, mì xào yakisoba, cả món ajillo nữa!? ...À, có cả lẩu Chanko luôn kìa!",
+      "jpname": "ヒシアケボノ",
+      "jptext": "どうしたの、このごちそう！！　串焼き、焼きそば、\nわっ、アヒージョまで！？　……あっ、ちゃんこ鍋もある！",
+      "choice_data_list": [
+        "Anh chuẩn bị riêng cho Akebono đấy",
+        "Là anh chuẩn bị cho em đó, Akebono"
+      ],
+      "jpchoice_data_list": [
+        "ヒシアケボノの為に用意したんだ",
+        "ヒシアケボノの為に用意したんだよ"
+      ]
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Hả... chuẩn bị cho em sao ạ?",
+      "jpname": "ヒシアケボノ",
+      "jptext": "え……あたしのため？"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Thật ra là tụi tớ xin góp ké với Trainer-san của Bono, anh ấy bảo muốn cảm ơn cậu vì mọi khi đấy.",
+      "jpname": "ウマ娘A",
+      "jptext": "実はね、日頃のお礼をするっていうボノのトレーナーさんに、\n私らが乗っからせてもらったの。"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Cảm ơn cậu vì những bữa ăn ngon lành suốt thời gian qua nhé! Tụi tớ vẫn luôn muốn bày tỏ lòng cảm ơn với cậu đấy.",
+      "jpname": "ウマ娘B",
+      "jptext": "いつもおいしいご飯、ありがとね！\nお礼したいって、ずっと思ってたんだ。"
+    },
+    {
+      "name": "Mã Nương C",
+      "text": "Hễ ăn đồ do Bono nấu là tụi tớ lại thấy tràn đầy năng lượng, tự nhủ ngày mai phải cố gắng hơn nữa.",
+      "jpname": "ウマ娘C",
+      "jptext": "ボノが作ってくれたご飯を食べると、\n元気になれて明日も頑張ろうって思えるの。"
+    },
+    {
+      "name": "Mã Nương D",
+      "text": "Toàn được cậu làm cho vui lòng mãi cũng kỳ, tụi tớ cũng muốn chính cậu phải thật vui vẻ cơ mà...",
+      "jpname": "ウマ娘D",
+      "jptext": "いっつもこっちばかり嬉しくさせられてるしさ、\nウチらも喜んでほしいっていうか……。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Mọi người ơi...",
+      "jpname": "ヒシアケボノ",
+      "jptext": "みんな……。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "...Ưm, vâng! Bây giờ em thấy hạnh phúc lắm luôn! Bụng cũng đói meo rồi đây này! Giờ em nói xin phép dùng bữa luôn được chưa ạ?",
+      "jpname": "ヒシアケボノ",
+      "jptext": "……っ、うん！　あたし今、すっごく嬉しい！\nお腹もペコペコ！　もう、いただきますしてもいい？"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Ahaha, tất nhiên rồi!",
+      "jpname": "ウマ娘A",
+      "jptext": "あははっ、もちろん！"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Vậy thì... một, hai, ba nào!",
+      "jpname": "ウマ娘B",
+      "jptext": "それじゃあ……せーっの！",
+      "choice_data_list": [
+        "Xin phép dùng bữa!"
+      ],
+      "jpchoice_data_list": [
+        "いただきます！"
+      ]
+    },
+    {
+      "name": "Tất cả mọi người",
+      "text": "Xin phép dùng bữaaa!!",
+      "jpname": "全員",
+      "jptext": "いただきまーす！！"
+    },
+    {
+      "name": "",
+      "text": "Bãi cát đêm thật náo nhiệt. Mùi thơm nức mũi khơi gợi vị giác hòa cùng tiếng cười nói rộn rã của các Mã Nương. Và rồi...",
+      "jpname": "モノローグ",
+      "jptext": "賑やかな夜の砂浜。食欲をそそる香りと、\n楽しそうなウマ娘たちの笑い声。そして――"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Bono! Món này cũng ngon mà món kia cũng siêu Bono luôn!",
+      "jpname": "ヒシアケボノ",
+      "jptext": "ボーノ！　あっちもそっちも、すっごくボーノ！"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Cảm ơn mọi người nhiều lắm! Cảm ơn Trainer-san nhé! Được ăn ngon thế này đúng là hạnh phúc quá đi mất!",
+      "jpname": "ヒシアケボノ",
+      "jptext": "みんな、ありがとう！　トレーナーさん、ありがとう！\nおいしいって、幸せだね！"
+    },
+    {
+      "name": "",
+      "text": "Hiện hữu nơi ấy chính là nụ cười rạng rỡ ngập tràn hạnh phúc của Hishi Akebono.",
+      "jpname": "モノローグ",
+      "jptext": "ヒシアケボノの幸せな笑顔が、そこにはあった。"
+    },
+    {
+      "name": "",
+      "text": "Sau khi dọn dẹp xong xuôi và mọi người đều đã trở về khu nghỉ trại hè...",
+      "jpname": "モノローグ",
+      "jptext": "後片づけも終わり、みんなが合宿所に戻ったあと――"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Hà☆ No căng bụng rồi! Hôm nay thật sự cảm ơn anh nhiều lắm!",
+      "jpname": "ヒシアケボノ",
+      "jptext": "はー☆　お腹いっぱい！\n今日は本当に、ありがとう！",
+      "choice_data_list": [
+        "Thế này đã đủ làm quà cảm ơn chưa em"
+      ],
+      "jpchoice_data_list": [
+        "お礼にはなったかな"
+      ]
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Tất nhiên là đủ quá đi chứ! Em vui thật sự, thật sự rất vui luôn đấy anh.",
+      "jpname": "ヒシアケボノ",
+      "jptext": "もっちろん！\nとってもとっても、嬉しかったよ～。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Với lại nhé, em hiểu ra rồi anh ạ. ...Về tấm lòng mà người ăn gửi gắm ấy!",
+      "jpname": "ヒシアケボノ",
+      "jptext": "それとね、あたしわかったんだ。\n……食べる側が込める想いのこと！"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Chẳng phải mọi người hay nói \"Xin phép dùng bữa\" trước khi ăn sao? Chắc chắn chính vào khoảnh khắc ấy, công đoạn nêm nếm cuối cùng mới hoàn tất đấy.",
+      "jpname": "ヒシアケボノ",
+      "jptext": "『いただきます』って、言うでしょ？\nきっとあの瞬間に、最後の味付けが終わるんだねっ。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Những cảm xúc như \"cảm ơn\" hay \"vui quá\" hòa quyện lại sẽ làm món ăn trở nên hoàn hảo!",
+      "jpname": "ヒシアケボノ",
+      "jptext": "『ありがとう』『嬉しい』、そんな気持ちが集まって、\n料理を完成させるの！"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Giống như thật nhiều nguyên liệu khác nhau, món ăn được tạo nên từ thật nhiều tấm lòng. Đó chắc chắn chính là \"Chanko đích thực\" đấy anh ạ!",
+      "jpname": "ヒシアケボノ",
+      "jptext": "たくさんの具材みたいに、たくさんの気持ちがあって作られる。\nそれが、きっと『真のちゃんこ』なんだよ～！"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Trước giờ em chỉ toàn mải mê nghĩ làm sao để mọi người ăn thấy ngon miệng thôi...",
+      "jpname": "ヒシアケボノ",
+      "jptext": "あたしはずっと、おいしく食べてもらうことばっかり\n考えてて……。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Chẳng phải là em xem nhẹ lòng biết ơn của người thưởng thức, chỉ là em chưa từng thực sự để tâm đến điều đó.",
+      "jpname": "ヒシアケボノ",
+      "jptext": "食べてくれる人の感謝の気持ちとか、無視してたわけじゃ\nないけど、意識してこなかったなーって。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Thế nên từ giờ em muốn đón nhận thật trọn vẹn lời \"Xin phép dùng bữa\" ấy, để rồi mọi người ai nấy đều có thể thấy thỏa mãn từ tận đáy lòng.",
+      "jpname": "ヒシアケボノ",
+      "jptext": "だから『いただきます』を、しっかり受け取って、\nみ～んなが、心から満足したって思えるようにしたいっ。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Có như vậy thì cuối cùng mới có thể thật sự đi đến lời \"Cảm ơn vì bữa ăn\" được chứ nhỉ.",
+      "jpname": "ヒシアケボノ",
+      "jptext": "それでようやく『ごちそうさま』に\n辿り着くのかな～って。",
+      "choice_data_list": [
+        "Đúng rồi đấy",
+        "Ừ, đúng là vậy thật"
+      ],
+      "jpchoice_data_list": [
+        "そうだな",
+        "そうだね"
+      ]
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Ehehe. ...Anh này, Trainer-san.",
+      "jpname": "ヒシアケボノ",
+      "jptext": "えへへ。\n……あのね、トレーナーさん。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Trước đây em vẫn luôn muốn trở thành một Mã Nương giống như nồi lẩu Chanko, để có thể mang lại nụ cười cho tất cả mọi người...",
+      "jpname": "ヒシアケボノ",
+      "jptext": "あたし、みんなを笑顔にしてあげられるような、\nちゃんこ鍋みたいなウマ娘になりたいって思ってたけど――"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Nhưng không chỉ có thế, em còn muốn trở thành một Mã Nương giống như \"lẩu Chanko đích thực\", người cũng được mọi người mong muốn mang lại nụ cười cho mình nữa.",
+      "jpname": "ヒシアケボノ",
+      "jptext": "それだけじゃなくて、笑顔にしたいって思ってもらえるような、\nそんな『真のちゃんこ鍋』みたいなウマ娘にもなりたいな。",
+      "choice_data_list": [
+        "Em vốn đã được mọi người yêu quý như thế rồi mà"
+      ],
+      "jpchoice_data_list": [
+        "もう思われてるよ"
+      ]
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Thật sao ạ? ...Ra vậy. Hóa ra trong mắt Trainer-san, em là như thế sao.",
+      "jpname": "ヒシアケボノ",
+      "jptext": "本当？　……そっか。\nトレーナーさんは、そう思ってくれてるんだ。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Hihihi. Trainer-san chính là nước dùng của em đấy!",
+      "jpname": "ヒシアケボノ",
+      "jptext": "ふふふっ。\nトレーナーさんは、あたしにとってのダシだね！",
+      "choice_data_list": [
+        "...Hửm? Nước dùng á??"
+      ],
+      "jpchoice_data_list": [
+        "……うん？ダシ？？"
+      ]
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Vâng! Nếu em là nồi lẩu Chanko, thì Trainer-san chính là phần nước dùng!",
+      "jpname": "ヒシアケボノ",
+      "jptext": "そう！　あたしがちゃんこ鍋なら、トレーナーさんはダシ！"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Là thứ quan trọng nhất, tuyệt đối không thể nào thiếu được!",
+      "jpname": "ヒシアケボノ",
+      "jptext": "絶対に、なくてはならない大切なもの！"
+    },
+    {
+      "name": "",
+      "text": "Dù cách ví von có phần kỳ lạ đậm chất Hishi Akebono, thế nhưng qua nụ cười và từng lời em nói, tôi cảm nhận được một niềm tin tưởng vô cùng sâu sắc.",
+      "jpname": "モノローグ",
+      "jptext": "ヒシアケボノらしい変わった表現の仕方だったが、\nその笑顔と言葉からは、深い信頼が感じられた。"
+    }
+  ]
+}

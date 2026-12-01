@@ -1,0 +1,442 @@
+{
+  "title": "Trung thần, ban thưởng cho ngươi!",
+  "jptitle": "忠臣、褒美を遣わす！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nghỉ ngơi giữa đợt trại hè. Tôi mở laptop ra và đang vắt óc suy tính chiến thuật cho trận đua sắp tới của No Reason.",
+      "jpname": "モノローグ",
+      "jptext": "夏合宿中の、休息日。ノートパソコンを開いて、\nノーリーズンの次走について頭を悩ませていた。",
+      "choice_data_list": [
+        "Đây là một chiến thuật khá mạo hiểm. Nhưng nếu vào guồng thì――",
+        "Đây là một chiến thuật khá mạo hiểm. Nhưng nếu vào guồng thì――"
+      ],
+      "jpchoice_data_list": [
+        "リスクのある作戦だ。でも、ハマれば――",
+        "リスクのある作戦かも。でも、ハマれば――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nó sẽ dẫn thẳng tới chiến thắng. ......Tuy nhiên, cô ấy vốn là mẫu Mã Nương chạy chắc chắn vẫn có thể tạo ra cơ hội thắng. Liệu chấp nhận rủi ro có phải là đáp án đúng không? Đúng lúc tôi đang bế tắc thì......",
+      "jpname": "モノローグ",
+      "jptext": "勝利に繋がる。……ただ、堅実に走っても勝ち目を作れる子だ。\nリスクを取るのが正解なのか？　わからなくなっていると……。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Trainer! Ta chán quá đi mất! Ta muốn đi tham quan du ngoạn! Mau dẫn đường đi!",
+      "jpname": "ノーリーズン",
+      "jptext": "トレーナー！　暇じゃ！\nワシは観光がしたい！　案内せえ！",
+      "choice_data_list": [
+        "......Cô có thể tự đi một mình được không?"
+      ],
+      "jpchoice_data_list": [
+        "……ひとりで行ってもらうことって、可能？"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Chuyện đó thì miễn bàn đi nhé. Làm gì có chuyện tướng quân lại phi ngựa đơn độc một mình chứ.",
+      "jpname": "ノーリーズン",
+      "jptext": "そいつは無理な相談じゃのう～。\n将軍が単騎で駆けるなど、もってのほかじゃし。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nào, quân sư. Mau mau nhấc cái thân lười lên xem nào. Xuất trận thôi nào!",
+      "jpname": "ノーリーズン",
+      "jptext": "ほれ、軍師殿。さっさと重い腰を上げんか。\nいざ、出陣じゃー！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Haaaa...... Đúng là cực phẩm nhân gian. Chỉ cần có bánh nerikiri ngon lành cùng trà hảo hạng thì cõi đời này coi như thiên hạ thái bình rồi.",
+      "jpname": "ノーリーズン",
+      "jptext": "はぁ～……至福じゃ～。美味い練り切りと\n茶さえあれば、この世は天下泰平よ。"
+    },
+    {
+      "name": "No Reason",
+      "text": "......Hửm? Cơ mà, quân sư à. Chiếc bánh nerikiri của ngươi trông cũng ngon lành quá nhỉ? Ta cũng muốn ăn miếng đó nữa cơ.",
+      "jpname": "ノーリーズン",
+      "jptext": "……むむ？　されど、軍師殿。\nお主の練り切りも美味そうじゃのう？　それも食べたいのう～。",
+      "choice_data_list": [
+        "......Để tôi mua thêm một phần cho cô nhé?",
+        "......Để tôi mua thêm một phần cho cô nhé?"
+      ],
+      "jpchoice_data_list": [
+        "……君の分も買おうか？",
+        "……貴方の分も買おうか？"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Ấy chà! Nói thế này chẳng hóa ra ta đang vòi vĩnh ư! ......Mà thôi, đúng là ta đang vòi thật đấy! Nhaaa ha ha!",
+      "jpname": "ノーリーズン",
+      "jptext": "やや！　これでは催促したようではないか！\n……まあ、催促したんじゃがな！　にゃーっはっは！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Chà chà!! Đợi mãi mới tới màn này!!",
+      "jpname": "ノーリーズン",
+      "jptext": "いよっ！！　待ってました！！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Ôi chà, quả nhiên kịch Kabuki vẫn hay tuyệt đỉnh thật. Nhất là lớp hóa trang kumadori. Khí phách của bậc cường giả cứ thế hiện rõ mồn một trên gương mặt.",
+      "jpname": "ノーリーズン",
+      "jptext": "いや～、やっぱり歌舞伎はいいのぅ。\n特に、隈取がよい。強者の気概が面に浮き上がっとる。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Hôm nào ta cũng thử vẽ mặt thế xem sao nhỉ? Ngay trước lúc vào trận đua. Trước dung mạo bừng bừng sát khí ấy, kiểu gì đối thủ cũng khiếp vía cho xem!",
+      "jpname": "ノーリーズン",
+      "jptext": "今度、ワシもやろうかの？　レース前に。\n血気みなぎる面容に、敵も萎縮するはずぞ！",
+      "choice_data_list": [
+        "......Nếu đúng luật cho phép thì chắc cũng ổn thôi nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "……ルール的に大丈夫なら、ありなのかな？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chúng tôi cũng ghé thăm cả bảo tàng lịch sử. No Reason không nói nhiều, nhưng có vẻ cô ấy rất thích thú khi đi dạo ngắm các di tích thành cổ.",
+      "jpname": "モノローグ",
+      "jptext": "歴史博物館にも足を運ぶ。ノーリーズンは多くを語らず、\nけれど楽しげに城跡などを見て回っていた。"
+    },
+    {
+      "name": "No Reason",
+      "text": "......Quả nhiên có rất nhiều điều đáng để học hỏi. Không chỉ dừng lại ở trí mưu hay sách lược. Điều cốt yếu chính là――",
+      "jpname": "ノーリーズン",
+      "jptext": "……やはり、参考にできることは多いの。\n智謀、策謀に止まらん。肝要なのは――"
+    },
+    {
+      "name": "No Reason",
+      "text": "Này, quân sư. Ngươi có biết những \"kẻ sống ở tương lai\" như chúng ta nên học điều gì từ lịch sử thời chiến loạn không?",
+      "jpname": "ノーリーズン",
+      "jptext": "のう、軍師殿。我々、“先を生きる者”が\n戦乱の歴史から何を学ぶべきか、わかるか？",
+      "choice_data_list": [
+        "Là gì nhỉ...... chẳng hạn như đừng lặp lại chiến tranh nữa?"
+      ],
+      "jpchoice_data_list": [
+        "なんだろう……争いを繰り返さない、とか？"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Ha ha, sáo rỗng quá đấy! Thứ đó thì đâu cần tới sử Chiến Quốc mới học được chứ.",
+      "jpname": "ノーリーズン",
+      "jptext": "ははっ、月並みだのう！\nそんなもの、戦国史でなくとも学べるじゃろ。"
+    },
+    {
+      "name": "No Reason",
+      "text": "――Theo ta nghĩ, đó chính là tâm thế.",
+      "jpname": "ノーリーズン",
+      "jptext": "――ワシが思うに、心構えよ。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Giữa biển lửa loạn lạc nơi lòng tham cuồn cuộn xoay vần, phải giữ tâm thế nào để sống sót. Để kéo thiên hạ về tay mình, phải mang tư tưởng gì khi bước ra chiến trường――",
+      "jpname": "ノーリーズン",
+      "jptext": "私欲渦巻く戦乱の火中を、如何な心持ちで生き抜くか。\n天下を手繰り寄せるため、如何な考え方で戦に臨むべきか――"
+    },
+    {
+      "name": "No Reason",
+      "text": "Những võ tướng lừng danh đều thấu triệt điều đó. Nhờ vậy, danh tiếng của họ mới lưu truyền thiên thu. Kiên định với bản ngã, tích lũy chiến thắng, để rồi trở thành chủ nhân một cõi.",
+      "jpname": "ノーリーズン",
+      "jptext": "高名な武将はそれを知っておる。故に、名が残った。\n我を貫き勝利を重ね、一国一城の主となってな。",
+      "choice_data_list": [
+        "R-Ra vậy......"
+      ],
+      "jpchoice_data_list": [
+        "な、なるほど……"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Nếu có điều gì phiền muộn, hãy thử lật giở lời răn của các võ tướng xem sao. Ví dụ như...... để xem nào. Câu mà Ngài Nobunaga từng để lại――",
+      "jpname": "ノーリーズン",
+      "jptext": "何か悩むことがあれば、武将の言葉を紐解くがよい。\n例えば……そうじゃな。信長公が残したるは――"
+    },
+    {
+      "name": "No Reason",
+      "text": "\"Trong mắt kẻ nhát gan, địch nhân lúc nào cũng như thiên binh vạn mã.\"",
+      "jpname": "ノーリーズン",
+      "jptext": "『臆病者の目には、敵は常に大軍に見える』"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nghĩa là đừng để nỗi bất an làm mờ mắt mà đánh mất thời cơ tốt đấy. Đôi khi, có những thứ chỉ khi dám dấn thân vào hiểm nguy mới có thể nắm bắt được.",
+      "jpname": "ノーリーズン",
+      "jptext": "不安に眼を曇らせ好機を逃すな、という意味じゃ。\n危険を冒してこそ掴めるものも、時にはあろうよ。",
+      "choice_data_list": [
+        "Ra vậy...... chấp nhận hiểm nguy trong tâm thế đã lường trước......"
+      ],
+      "jpchoice_data_list": [
+        "なるほど……危険を、承知で……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nghe cô ấy nói vậy, tôi lại liên tưởng tới \"chiến thuật cho trận tới\" mà tôi đang băn khoăn nãy giờ. ......Liệu tôi có nên thử chấp nhận rủi ro ấy một phen không nhỉ.",
+      "jpname": "モノローグ",
+      "jptext": "言われて、悩んでいた『次走の作戦』に思いをはせる。\n……取ってみてもいいのだろうか、リスクを。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Khà khà. Đâu cần phải máy móc tin sái cổ từng chữ một làm gì! Chỉ cần biết thế thôi. Biết rồi――lấy đó làm manh mối mở đường.",
+      "jpname": "ノーリーズン",
+      "jptext": "かかっ。何もバカ正直に、鵜呑みにせんでもよい！\nただ、知るのじゃ。知って――糸口とせい。",
+      "choice_data_list": [
+        "Tôi hiểu rồi! Để tôi thử suy tính lại xem sao!"
+      ],
+      "jpchoice_data_list": [
+        "わかった！ちょっと、考えてみる！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vừa trả lời xong, tôi chợt nhận ra. ......Chẳng biết từ lúc nào, cô ấy đã lặng lẽ lắng nghe và sẻ chia với nỗi băn khoăn trong lòng tôi......?",
+      "jpname": "モノローグ",
+      "jptext": "と、そう答えたところで、気づいた。……いつの間にか、\n自分の抱えている悩みに、彼女が寄り添ってくれている……？",
+      "choice_data_list": [
+        "(Chẳng lẽ cô ấy biết rõ nỗi băn khoăn của tôi rồi mới làm thế sao?)",
+        "(Chẳng lẽ cô ấy biết rõ nỗi băn khoăn của tôi rồi mới làm thế sao?)"
+      ],
+      "jpchoice_data_list": [
+        "（もしかして、俺の悩みを知ったうえで？）",
+        "（もしかして、私の悩みを知ったうえで？）"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Lời của Ngài Motochika cũng rất đáng làm kim chỉ nam đấy nhé? \"Hãy tinh thông một sở trường duy nhất. Kẻ tham lam ôm đồm trăm nghề ắt chẳng nghề nào tinh\"...... Quả là chân lý nhỉ.",
+      "jpname": "ノーリーズン",
+      "jptext": "元親公の言葉も、指針としてはよいぞ？　『一芸に熟達せよ。\n多芸を欲張るものは巧みならず』……真理よな。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Lịch trình tiếp theo――vẫn còn kha khá thời gian tới lúc lễ hội mùa hè khai mạc đúng không? Nào. Trong lúc chờ đợi, ta sẽ kể thêm cho ngươi nghe châm ngôn của các võ tướng nhé!",
+      "jpname": "ノーリーズン",
+      "jptext": "次の予定――夏祭りが始まるまで、まだ時間はあろう？\nどれ。それまで、武将たちの格言を紹介してやろうぞ！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nha ha ha ha! Phần thắng thuộc về ta rồi nhé! Nào, mau dâng kẹo táo lên đây!",
+      "jpname": "ノーリーズン",
+      "jptext": "にゃーはっはっは！　ワシの勝利じゃ！\nほれ、りんご飴を献上せい！",
+      "choice_data_list": [
+        "Khự...... cô bắn súng giải trí giỏi thật đấy.",
+        "Khự...... cô bắn súng giải trí giỏi thật đấy."
+      ],
+      "jpchoice_data_list": [
+        "くっ……君は、射的が上手いんだな",
+        "くっ……貴方は、射的が上手いんだね"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Đương nhiên rồi! Từ thuở tấm bé ta đã chơi mô hình súng hỏa mai suốt rồi mà. Không chỉ giỏi mà là đại cao thủ ấy chứ!",
+      "jpname": "ノーリーズン",
+      "jptext": "当然よ！　幼少のみぎりより、火縄銃の模造品で\n遊んでおったからのう。得意も得意、大得意じゃ！",
+      "choice_data_list": [
+        "Ra vậy, thảo nào cô bắn siêu thế......",
+        "Ra vậy, thảo nào cô bắn siêu thế......"
+      ],
+      "jpchoice_data_list": [
+        "なるほど、そうだったのか……",
+        "なるほど、そうだったんだ……"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Khục khục...... Đã bại trong cuộc chiến thông tin thì kết cục tháo chạy là điều tất yếu. Nói cách khác, thắng bại đã ngã ngũ ngay từ trước khi khai chiến rồi.",
+      "jpname": "ノーリーズン",
+      "jptext": "くく……情報戦に敗れれば、敗走は必定。\n結果は戦の前に出ておったということじゃ。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nào. Lễ hội cũng đã tận hưởng thỏa thích rồi, cũng đến lúc quay về thôi nhỉ.",
+      "jpname": "ノーリーズン",
+      "jptext": "さて。祭りも堪能したし、\nそろそろ戻るとするかのう。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Trainer, ngươi vất vả rồi! Chuyến du ngoạn hôm nay thú vị lắm đấy! Ta xin thưởng cho ngươi một lời khen!",
+      "jpname": "ノーリーズン",
+      "jptext": "トレーナー、大儀であった！\nなかなか愉快な漫遊じゃったぞ！　褒めて遣わす！",
+      "choice_data_list": [
+        "Được cô nói thế tôi cũng vui lắm, nhưng mà......"
+      ],
+      "jpchoice_data_list": [
+        "そう言ってくれるのは、嬉しいけど……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Người phải nói lời cảm ơn lẽ ra phải là tôi mới đúng. Bởi vì, lý do thực sự khiến cô ấy kéo tôi ra ngoài hôm nay chính là――",
+      "jpname": "モノローグ",
+      "jptext": "感謝を伝えるのは、こっちのほうだ。だって、\n彼女が自分を連れ出した、本当の理由は――",
+      "choice_data_list": [
+        "Cảm ơn cô vì ngày hôm nay nhé. Cảm ơn cả lời khuyên của cô nữa."
+      ],
+      "jpchoice_data_list": [
+        "今日はありがとう。アドバイスをくれて"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "......Gì thế, ngươi nhận ra rồi à. Hừ, chẳng sao chẳng sao. Không cần mấy lời cảm tạ khách sáo ấy đâu.",
+      "jpname": "ノーリーズン",
+      "jptext": "……なんじゃ、気づいておったか。\nふっ、構わん構わん。感謝の言葉なぞいらんわ。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Bởi lẽ, ngươi là quân sư của ta. Làm tướng quân mà không biết ban thưởng cho trung thần thì còn ra thể thống gì.",
+      "jpname": "ノーリーズン",
+      "jptext": "なぜならば、お主はワシの軍師。\n忠臣に褒美を出さず、何が将軍か。",
+      "choice_data_list": [
+        "Ra vậy...... thì ra cô tốt bụng thật đấy!",
+        "Ra vậy...... thì ra cô tốt bụng thật đấy!"
+      ],
+      "jpchoice_data_list": [
+        "そっか……優しいんだな！",
+        "そっか……優しいんだね！"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Nhaaa ha ha! Cuối cùng ngươi cũng nhận ra rồi hả? Đúng vậy, ta chính là――......",
+      "jpname": "ノーリーズン",
+      "jptext": "にゃーっはっは！　ようやっと気づいたのか？\nそうじゃ、ワシは――……。"
+    },
+    {
+      "name": "No Reason",
+      "text": "............Không.",
+      "jpname": "ノーリーズン",
+      "jptext": "…………いや。",
+      "choice_data_list": [
+        "......No Reason?"
+      ],
+      "jpchoice_data_list": [
+        "……ノーリーズン？"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Ta không đóng vai kẻ ngông hào hoa nữa đâu. Đã nói chuyện nghiêm túc thì càng phải dẹp bỏ.",
+      "jpname": "ノーリーズン",
+      "jptext": "傾奇者を演じるのはやめじゃ。\n真剣であれば、なおのこと。"
+    },
+    {
+      "name": "No Reason",
+      "text": "――Đi theo ta. Chỗ này hơi ồn ào quá rồi.",
+      "jpname": "ノーリーズン",
+      "jptext": "――ついて参れ。\nここはちと、賑やかじゃてな。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nào, hãy mở lòng nói thẳng thắn với nhau nhé. Về lời khuyên lần này ấy――",
+      "jpname": "ノーリーズン",
+      "jptext": "さて、腹を割って話すかのう。\n此度の、助言じゃが――"
+    },
+    {
+      "name": "No Reason",
+      "text": "Không phải vì ngươi đâu. Mà là vì chính bản thân ta.",
+      "jpname": "ノーリーズン",
+      "jptext": "お主のためではない。ワシのためじゃ。",
+      "choice_data_list": [
+        "Vì chính bản thân cô......?",
+        "Vì chính bản thân cô......?"
+      ],
+      "jpchoice_data_list": [
+        "君自身のため……？",
+        "貴方自身のため……？"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Ta chẳng thèm đoái hoài gì tới ngươi dù chỉ một mảy may đâu.",
+      "jpname": "ノーリーズン",
+      "jptext": "ワシはお主のことなど、これっぽっちも慮ってはおらん。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Ta chỉ đơn giản là vì bản thân ta, nên mới đưa ra lời khuyên có lợi cho ngươi mà thôi.",
+      "jpname": "ノーリーズン",
+      "jptext": "ワシはただ、ワシのために。\nお主の益となる助言を与えたまでよ。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Ngươi còn nhớ không? Trước đây chúng ta từng tham gia cùng nhau một lần rồi đấy? Đấy, cái vụ Cola――",
+      "jpname": "ノーリーズン",
+      "jptext": "覚えておるか？　以前、一緒に出たじゃろう？\nほら、コーラの――"
+    },
+    {
+      "name": "No Reason",
+      "text": "Lúc đó trông ngươi đúng chuẩn một quân sư...... chẳng khác nào Ngài Kuroda Yoshitaka tái thế vậy.",
+      "jpname": "ノーリーズン",
+      "jptext": "あの時のお主は、まさに軍師……\n黒田孝高もかくやじゃった。"
+    },
+    {
+      "name": "No Reason",
+      "text": "......Khà khà. Hơi quá lời một chút rồi nhỉ? Thế nhưng, ta đã chắc chắn một điều――",
+      "jpname": "ノーリーズン",
+      "jptext": "……かかっ。ちと、言い過ぎたかの？\nだが、確信したのよ――"
+    },
+    {
+      "name": "No Reason",
+      "text": "――Để ta đoạt thiên hạ, nhất định không thể thiếu ngươi.",
+      "jpname": "ノーリーズン",
+      "jptext": "――お主は、ワシの天下に欠かせん。",
+      "choice_data_list": [
+        "――――"
+      ],
+      "jpchoice_data_list": [
+        "――――"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Bởi vậy ta mới ra tay trợ giúp. Chỉ đơn giản thế thôi.",
+      "jpname": "ノーリーズン",
+      "jptext": "故に、助力した。\nそれだけのことよ。",
+      "choice_data_list": [
+        "......Từ nay về sau tôi cũng sẽ cố gắng hết sức! Với tư cách quân sư của cô!",
+        "......Từ nay về sau tôi cũng sẽ cố gắng hết sức! Với tư cách quân sư của cô!"
+      ],
+      "jpchoice_data_list": [
+        "……これからも頑張るよ！軍師として！",
+        "……これからも頑張るね！軍師として！"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "Hừ...... Ta rất trông đợi đấy. Đừng có phản bội ta đấy nhé?",
+      "jpname": "ノーリーズン",
+      "jptext": "ふっ……期待しておる。\n裏切るでないぞ？"
+    },
+    {
+      "name": "",
+      "text": "Tôi và No Reason bắt tay nhau thật chặt. Giữa tôi và cô ấy, một sợi dây gắn kết vững chắc dường như đang dần thành hình......",
+      "jpname": "モノローグ",
+      "jptext": "ノーリーズンと固い握手を交わし合う。\n彼女との間に、確かな絆を感じるのだった……。"
+    },
+    {
+      "name": "No Reason",
+      "text": "(Chà chà, quả nhiên là...... ――Sập bẫy ngoan ngoãn tới mức hoàn hảo luôn nhỉ)",
+      "jpname": "ノーリーズン",
+      "jptext": "（いやはや、なんとも……\n――見事なまでに、策にかかったものだのう）"
+    },
+    {
+      "name": "No Reason",
+      "text": "(Hừ hừm. Không nhận ra sao? Quân sư à. Việc ta chịu mở lòng nói thật cũng chỉ là để khiến ngươi tin tưởng ta hơn mà thôi......)",
+      "jpname": "ノーリーズン",
+      "jptext": "（ふっふ～ん。わからぬか？　軍師殿。\nワシが腹の内を明かしたのも、お主に信用されるため……）"
+    },
+    {
+      "name": "No Reason",
+      "text": "(Đó chính là kế sách \"nói thật lòng mình\" đấy! Tuyệt đối không phải vì ta bị thu phục đâu nhé? Nha ha ha!)",
+      "jpname": "ノーリーズン",
+      "jptext": "（これ即ち、本音を語るという計略よ！\n決して、懐柔されたわけではないからの？　にゃはは！）"
+    }
+  ]
+}

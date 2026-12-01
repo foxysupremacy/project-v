@@ -1,0 +1,416 @@
+{
+  "title": "Hát hết mình! Karaoke lễ hội mùa hè",
+  "jptitle": "熱唱！　夏祭りカラオケ",
+  "text_block_list": [
+    {
+      "name": "Hishi Amazon",
+      "text": "Được rồi, đấu tay đôi với biển cả thôi nào! Tôi đi đây, Tore-kou!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "いよぉぉし、この海とタイマンだぁぁぁ！\nいってくるよ、トレ公！"
+    },
+    {
+      "name": "",
+      "text": "Trại hè đã bắt đầu. Hishi Amazon lao xuống làn nước biển xanh ngắt và bơi thỏa thích. Và kết quả của việc bơi quá đà là......",
+      "jpname": "モノローグ",
+      "jptext": "夏合宿がはじまった。青い海の中を、ヒシアマゾンは泳ぎまくる。\nそして泳ぎまくった結果……。"
+    },
+    {
+      "name": "",
+      "text": "Đợi mãi chẳng thấy cậu ấy quay về. Đến tận khi mặt trời chiều đã ngả hẳn sang sắc đỏ......",
+      "jpname": "モノローグ",
+      "jptext": "いつまで経っても帰ってこなかった。\n夕陽もすっかり赤くなりかけた頃……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hộc, hà, hộc, hà...... Tôi về rồi đây, Tore-kou! Cuối cùng tôi cũng làm được rồi!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ぜぇ、はぁ、ぜぇ、はぁ……。ただいま、トレ公！\nついにやったよ、アタシは！",
+      "choice_data_list": [
+        "Tôi lo lắm đấy. Cậu đã đi làm gì thế?",
+        "Tôi lo lắng lắm đấy nhé. Cậu đã làm gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "心配したぞ。何してたんだ？",
+        "心配したよ。何してたの？"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Đang bơi thì tôi bị cuốn vào dòng nước kéo ra xa bờ. Rồi bị lôi tuột ra tít ngoài khơi luôn......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "泳いでたら、岸から離れる潮に巻き込まれちまってさ。\nで、沖まで連れてかれちまって……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Thực ra cứ thoát ra khỏi dòng chảy là dễ dàng quay vào bờ thôi, nhưng thế này chẳng phải lời thách đấu của biển cả gửi tới tôi sao?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "流れから外れりゃ、簡単に帰ってこられたけど、\nこれは海からアタシへの挑戦だろ？"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Thế nên tôi chơi trực diện luôn! Dùng sức thuần túy bơi ngược dòng quay về bờ đấy! Hừ, cái gọi là dòng chảy xa bờ cũng thường thôi!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "だから真っ向勝負！　流れに逆らって、力業で泳いで帰ってきた\nわけさ！　ハンッ、離岸流とやらも大したことないねっ！"
+    },
+    {
+      "name": "",
+      "text": "......Mong là trẻ nhỏ đừng ai bắt chước theo. Tôi không khỏi thầm cầu nguyện như vậy.",
+      "jpname": "モノローグ",
+      "jptext": "……よい子はマネしないように。\nそう願わずにはいられなかった。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Nào, hôm nay đổ mồ hôi đã đời rồi, về thôi Tore-kou.",
+      "jpname": "ヒシアマゾン",
+      "jptext": "さて、今日もいい汗かいたし\n帰るよ、トレ公。"
+    },
+    {
+      "name": "",
+      "text": "Đúng lúc hai chúng tôi chuẩn bị rời khỏi bãi biển――",
+      "jpname": "モノローグ",
+      "jptext": "2人で、浜を去りかけた時――"
+    },
+    {
+      "name": "Người dân địa phương",
+      "text": "Ừm, rắc rối quá đi mất...... Cũng chẳng còn nhiều thời gian nữa, phải làm sao bây giờ.",
+      "jpname": "地元のヒト",
+      "jptext": "うーん、困ったなぁ……。\nもう時間もないし、どうしたもんか。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hử, đằng kia có ai đó kìa. Hình như là người dân địa phương. Này, đằng ấy có chuyện gì thế?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ん、あそこに誰かいるね。地元のヒトみたいだけど。\nおい、そこのアンタ、どうしたんだい？"
+    },
+    {
+      "name": "Người dân địa phương",
+      "text": "À...... thực ra tối nay ở lễ hội mùa hè có tổ chức cuộc thi karaoke......",
+      "jpname": "地元のヒト",
+      "jptext": "あ……じつは今晩の夏祭りでカラオケ大会を\nやることになっているのですが……。"
+    },
+    {
+      "name": "Người dân địa phương",
+      "text": "Nhưng số người đăng ký tham gia ít quá nên tôi đang đau đầu đây. Quả nhiên hát karaoke ngoài trời hơi ngại ngùng thật sao......",
+      "jpname": "地元のヒト",
+      "jptext": "出場者があまりにも少なくて、困っているのです。\nやっぱり野外でカラオケとか恥ずかしいんですかね……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Ồ, thế thì căng thật đấy. Thấy người gặp khó khăn tôi không làm ngơ được đâu. Cũng muốn phụ tìm người tham gia lắm nhưng......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ふーん、そいつは弱ったねえ。困ったヒトは放っとけないよ。\nヒト集め、手伝ってやりたいところだけど……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Vốn dĩ toàn người hay ngại thì có rủ cũng chẳng ai chịu tham gia đâu. Tore-kou, cậu có sáng kiến nào hay không?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "そもそもシャイな奴ばっかじゃ、誘っても乗ってこないだろうし。\nトレ公、なんかいい手はないかい？",
+      "choice_data_list": [
+        "Hay là gọi các thành viên trại hè cùng tham gia?"
+      ],
+      "jpchoice_data_list": [
+        "合宿メンバーに声をかけるとか？"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "À, đúng rồi nhỉ! Khỏi cần đi mời ai xa xôi, cứ kéo cả hội bọn tôi cùng đổ bộ lên sân khấu là xong. Ý cậu là vậy đúng không!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "あ、そっか！　呼び込むまでもなく、アタシたちが全員で\n乗り込めばいい。そういうことか！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Đúng là Tore-kou, đầu óc nhạy bén ghê đấy. Cuộc thi karaoke tranh tài giữa các Mã Nương! Nghe là thấy máu lửa hẳn lên rồi!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "さすがトレ公、知恵が働くじゃないかっ。\nウマ娘対抗カラオケ大会！　こいつは燃えてきたよっ！"
+    },
+    {
+      "name": "Thí sinh số 6",
+      "text": "Xin cảm ơn mọi người đã nhiệt tình cổ vũ ạ!",
+      "jpname": "エントリーNo.6",
+      "jptext": "どうもご声援、ありがとうございましたー！"
+    },
+    {
+      "name": "",
+      "text": "Với những màn trình diễn đầy nội lực của các Mã Nương vừa biết hát vừa biết nhảy, cuộc thi karaoke trở nên vô cùng sôi động.",
+      "jpname": "モノローグ",
+      "jptext": "歌って踊れるウマ娘たちの熱唱で\nカラオケ大会は大いに盛り上がった。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Cũng khá lắm đấy chứ. Thôi, các cậu cứ việc làm nóng sân khấu trước đi. Ngôi vô địch thì chị Hishiama này xin nhận nhé.",
+      "jpname": "ヒシアマゾン",
+      "jptext": "なかなかやるねぇ。ま、せいぜいステージをあっためておくが\nいいさ。優勝は、このヒシアマ姐さんがいただくんだからね。",
+      "choice_data_list": [
+        "Trông cậu tự tin ghê nhỉ",
+        "Cậu có vẻ tự tin lắm nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "自信ありそうだな",
+        "自信ありそうだね"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Đương nhiên là phải tự tin rồi. Tôi sở hữu giọng hát đầy nội lực đã cùng cậu dày công rèn giũa mà!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "あるに決まってるだろ。アタシには、アンタと磨き抜いた、\nこのド迫力の歌声がある！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Sân khấu ngoài trời, chẳng hề có trần nhà cản lại. Trong điều kiện này thì ai thắng nổi tôi chứ? Trừ phi tung ra tuyệt chiêu gì ghê gớm lắm......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "舞台は野外、天井はぶち抜き。この状況で誰がアタシに\n勝てるのさ？　よっぽどの飛び道具でも持ってこない限り……。"
+    },
+    {
+      "name": "Thí sinh số 7",
+      "text": "Số 7! Em sẽ hát song ca ạ! Bạn diễn là Kenta-kun học sinh cấp hai ở địa phương. Màn kết hợp giữa Mã Nương và cậu nhóc địa phương đây ạ!",
+      "jpname": "エントリーNo.7",
+      "jptext": "7番！　デュエットしまーす！　お相手は地元の中学校に通う\nケンタくん。ウマ娘と地元っ子のコラボでーす！"
+    },
+    {
+      "name": "Khán giả",
+      "text": "(Ồoooo!)",
+      "jpname": "観客たち",
+      "jptext": "（おおおおっ！）"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Cái...... gì? Song ca á!? Quả này ngoài dự tính rồi......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "な……に？　デュエットだと！？\nこれは予想外のが……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Đã thế lại còn khuấy động bầu không khí kinh khủng nữa chứ! Nguy rồi......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "しかも、やけに盛り上がってる！\nこいつは……。"
+    },
+    {
+      "name": "Thí sinh số 7",
+      "text": "Tèn ten. Xin cảm ơn mọi người ạ♪ Để xem điểm số là......",
+      "jpname": "エントリーNo.7",
+      "jptext": "じゃん。ありがとうございましたー♪\nえーと点数は……。"
+    },
+    {
+      "name": "Thí sinh số 7",
+      "text": "Hoan hô! 98 điểm!",
+      "jpname": "エントリーNo.7",
+      "jptext": "やったー！　98点！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "98 điểm cơ á!? Ch-Ch-Chết dở rồi. Song ca với cậu nhóc địa phương thì tôi hát kiểu bình thường sao thắng nổi đây......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "98点～！？　こここ、こいつはヤバいぞ。地元の子と\nデュエットとか、アタシが普通に歌っても勝てるわけがねえ……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Làm sao giờ? Đây không còn là chuyện hát hay hay dở nữa rồi. Phải vạch ra chiến thuật mới được......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "どうすんだ？　もう上手い下手の問題じゃねえぞ。\nなんか作戦を立てねえと……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Cơ mà khoản vắt óc nghĩ cách đánh lại là thứ tôi yếu nhất mới đau chứ...... Tore-kou, cậu có kế sách gì không?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "って、頭で戦い方考えるとか1番苦手なんだよなぁ……。\nトレ公、なんか策はねえのか？",
+      "choice_data_list": [
+        "Cứ theo kiểu \"Lấy mắt đền mắt\" đi!"
+      ],
+      "jpchoice_data_list": [
+        "『目には目を』でいこう！"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hử, là sao? Lấy mắt đền mắt? Lấy răng đền răng, lấy song ca chọi lại song ca ấy hả......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "あん、なんだそりゃ？　目には目を？　歯には歯を、\nデュエットにはデュエットを、とでもいう気……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "À, ra là thế sao!? Nếu tôi cũng hát song ca thì điều kiện sẽ ngang bằng...... Vậy chỉ cần tìm một cộng sự thật xịn là xong!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "あ、そういうことか！？　アタシもデュエットすれば、\n条件は五分……。なら、いいパートナーを見つければ！",
+      "choice_data_list": [
+        "Hay thử tìm ai đó cùng KTX xem sao?",
+        "Thử đi tìm ai đó cùng KTX nhé?"
+      ],
+      "jpchoice_data_list": [
+        "同じ寮の誰か、探してみるか？",
+        "同じ寮の誰か、探してみる？"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Ừ nhỉ. Ghép cặp với một Mã Nương nào đó quen diễn live chắc là phương án an toàn nhất. Thế nhưng......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "そうだな。ライブ慣れしてるウマ娘の誰かと\n組むのが1番無難だろうさ。だけど……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Lần này tôi sẽ đi nước cờ khác. Đánh cược bằng trực giác! Người tôi chọn để song ca cùng là―― đi thôi nào, Tore-kou!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ここは別の手でいく。直感勝負で！\nアタシが選ぶデュエット相手は――行くよ、トレ公！",
+      "choice_data_list": [
+        "Hả, tôi sao!?",
+        "Ơ, tôi sao!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ、俺！？",
+        "えっ、私！？"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Đúng thế. Có thể cậu hát kém hơn một bậc so với các Mã Nương quen đứng sân khấu. Nhưng mà......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "そうさ。アンタは歌い慣れてるウマ娘より\n歌じゃ一枚劣るかもしれない。でも……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Nếu là song ca cùng tôi thì lại là chuyện khác! Giữa hai chúng ta tồn tại một thứ đặc biệt vượt qua mọi lẽ thường mà.",
+      "jpname": "ヒシアマゾン",
+      "jptext": "アタシとデュエットするなら話は別さ！　アタシたちの間には\n常識を超えた、特別なもんがあるからね。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Này, cậu còn nhớ trận quyết đấu nấu ăn lần trước không. Lúc ấy, hai chúng ta đã dốc toàn lực bằng hai món ăn hoàn toàn khác biệt.",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ほら、覚えてるかい、前にやった料理対決を。\nあの時、アタシたちは全然別の料理で全力を出し合った。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Tôi muốn cái cảm giác như thế đấy. Tuy đôi bên chẳng hề nương tay mà cứ dồn dập tung chiêu, nhưng vẫn có sự hòa quyện làm một. Chính cảm giác đó đấy.",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ああいう感じが欲しいんだよ。互いに容赦なく畳みかけてんのに\n一体感がある。あの感じがね。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Thứ tôi muốn làm chính là một trận đấu tay đôi mang danh song ca! Vừa so tài nảy lửa trong lời ca vừa khuấy đảo bầu không khí......!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "アタシがやりたいのは、デュエットという名のタイマンさ！\n歌の中でガチバトルしながら盛り上げる……！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Người làm được điều đó cùng tôi chỉ có cậu thôi phải không? Thử không nào? Hai chúng ta cùng hát bài tủ của tôi nhé!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "それをアタシとできるのは、アンタだけだろ？\nやってみないかい？　アタシの持ち歌を2人でさ！",
+      "choice_data_list": [
+        "――Được rồi, làm thôi!"
+      ],
+      "jpchoice_data_list": [
+        "――よし、やろう！"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Haha, tôi biết ngay cậu sẽ nói thế mà! Cậu đã máu lửa thế thì như hổ mọc thêm cánh rồi!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ははっ、そう言ってくれると思った！\nアンタがその気になってくれたなら百人力さ！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Lên nào cộng sự!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "行くよ相棒！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Nào nào mọi người ơi, nhân vật chính lên sân khấu rồi đây! Màn kết hợp thân thiết cũng hay đấy, nhưng mọi người cũng muốn nghe một màn trình diễn rực lửa đậm chất mùa hè phải không?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "はいはいみんな、ここで真打登場だよ！　なかよしコラボも\nいいけど、夏らしいバチバチのセッションも聴きたいだろ？"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hãy thưởng thức màn so găng của chị Hishiama này với Tore-kou đi nào! Nổi nhạc lên cho thật hoành tráng nhé!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "このヒシアマ姐さんとトレ公の殴り合い、聴いていきな！\n音楽、派手に鳴らしとくれよっ！！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Nào, nâng ly chúc mừng chiến thắng thôi! Haha, không ngờ cậu cũng biết hát phết đấy chứ, Tore-kou!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "それじゃ優勝を祝して乾杯だよっ！　ははっ、アンタ、\n意外に歌もいけるじゃないか、トレ公！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Cả hai chẳng hề nương tay mà cứ thế tranh giành nhau vị trí nhân vật chính của mùa hè! Chắc sức nóng hết mình đó chính là bí quyết chiến thắng nhỉ.",
+      "jpname": "ヒシアマゾン",
+      "jptext": "容赦なくガンガンやり合って、夏の主役を奪い合った！\nあの本気のアツさが勝因かね。",
+      "choice_data_list": [
+        "Hay là cũng có cách hát khớp nhịp với nhau nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "合わせる手もあったのかな？"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hừ, này này, cậu đang nói gì thế hả. Đùa nhảm thêm câu nữa là tôi khóa cổ đấy nhé?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "フッ、おいおい、なに言ってんだよ。\nあんまふざけたこと言うとヘッドロックするよ？"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Rốt cuộc thì chúng ta chẳng bao giờ biết cách khớp theo đối phương cả. Từ trước đến giờ vẫn luôn thế. Không khớp được nên cứ mặc sức làm theo ý mình, thế mà lại thành ra ăn ý lạ thường.",
+      "jpname": "ヒシアマゾン",
+      "jptext": "アタシたちは結局、相手に合わせるなんてできなかった。ずっとね。\nできなかったから好き勝手やってたら、いい感じになってきた。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Đó chẳng phải con đường mà chúng ta cuối cùng đã tìm ra sao. Con đường chỉ thuộc về riêng hai chúng ta mà chẳng ai khác làm được......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "それがやっと見つけた道じゃねぇか。\n誰にもできない、アタシたちだけの道……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Nên đừng do dự nữa, Tore-kou. Cứ xông thẳng tới đi. Hai chúng ta sẽ tiếp tục đấu tay đôi với nhau mãi nhé!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "だから迷うな、トレ公。ガンガン来いよ。\nアタシたちはずっとタイマンしてくんだよ、2人で！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Va chạm với nhau, đấu hết mình với nhau, rồi cứ thế thắng lớn và cười vang trong khi chẳng hiểu mô tê gì. Tham gia không? Làm một kèo cho mối quan hệ như thế nhé.",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ぶつかり合って、殴り合って、よくわかんねーまま勝って笑うんだ。\nノッてくれないかい？　そんな関係に、ひと口さ。",
+      "choice_data_list": [
+        "Tham gia chứ, bao nhiêu kèo cũng chơi!"
+      ],
+      "jpchoice_data_list": [
+        "ノるよ、何口でも"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Tore-kou, cậu......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "トレ公、オマエ……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Khoan, đồ ngốc! Bao nhiêu kèo cũng chơi là sao chứ. Nhiệt tình quá đà rồi đấy, thật tình. Nhưng mà......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ってバっ！　何口でもって何だよっ。\nノリすぎだろ、ったく。でも……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hehe, hứa rồi đấy nhé! Chức vô địch này mới chỉ là màn khởi động thôi!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "へへっ、約束だからな！\nこの優勝はまだ序の口さ！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Tôi sẽ không thua cậu đâu. Thế nên cậu cũng đừng có thua tôi đấy! Đấu tay đôi mãi mãi nhé! Nào, tôi đang lao vút đi đây, giỏi thì vượt qua tôi xem nào!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "アタシはアンタに負けねえ。だからアンタもアタシに負けんな！\nずっとタイマンだ！　さぁ、突っ走るアタシを抜いてみな！"
+    },
+    {
+      "name": "",
+      "text": "Dấu chân của hai chúng tôi chẳng hề song song, mà cứ đan xen vào nhau như đang ganh đua không ngừng...... Có lẽ đây cũng là một kiểu đồng hành chung bước.",
+      "jpname": "モノローグ",
+      "jptext": "2人の足跡は、並ぶことなく、競うように入り乱れて\n続いていく……。これもまた二人三脚なのだろう。"
+    }
+  ]
+}

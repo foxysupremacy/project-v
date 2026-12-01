@@ -1,0 +1,422 @@
+{
+  "title": "Đồng điệu",
+  "jptitle": "Synchronization",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Tối nay tôi sẽ cùng Symboli Kris S tham dự một buổi tiệc. Buổi tiệc được tổ chức trùng dịp trại hè huấn luyện ấy là—",
+      "jpname": "モノローグ",
+      "jptext": "今夜はシンボリクリスエスと共に、あるパーティーに参加する。\n夏合宿に合わせて開催された、そのパーティーとは――"
+    },
+    {
+      "name": "Nhân viên lễ tân",
+      "text": "Chào mừng quý khách đến với \"Hội Giao lưu Chấn hưng Giới Đua\". Là đoàn của ngài Symboli Kris S phải không ạ? Xin mời lên tàu.",
+      "jpname": "受付スタッフ",
+      "jptext": "『レース振興交流会』へ、ようこそ。\nシンボリクリスエス様御一行様ですね。どうぞ、ご乗船ください。",
+      "choice_data_list": [
+        "Tôi rất mong chờ buổi trao đổi ý kiến về tập luyện này đấy",
+        "Tôi rất mong chờ buổi trao đổi ý kiến về tập luyện này đấy"
+      ],
+      "jpchoice_data_list": [
+        "トレーニングの意見交換、楽しみだな",
+        "トレーニングの意見交換、楽しみだね"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Ừ. Phải học hỏi— thật nhiều. —Càng nhiều càng tốt.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――ああ。\n学びを――得なければ。――少しでも、多く。"
+    },
+    {
+      "name": "",
+      "text": "—Tại hội trường, quy tụ đông đủ những gương mặt lẫy lừng đang hoạt động trong giới đua của Mã Nương.",
+      "jpname": "モノローグ",
+      "jptext": "――会場には、ウマ娘のレース界において活躍する\nそうそうたる顔ぶれが勢揃いしていた。"
+    },
+    {
+      "name": "",
+      "text": "Nào là những Trainer danh tiếng từng nhiều lần được vinh danh... những gương mặt tôi từng thấy trong ảnh tác giả của cuốn sách lý thuyết đua kinh điển gần như bắt buộc phải đọc... vân vân.",
+      "jpname": "モノローグ",
+      "jptext": "何度も表彰されている名トレーナー……必修テキストとも\n言えるレース理論本の著者近影で見たことがある顔……等々。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Excuse me, —cho hai ly bên phải.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "Excuse me,\n――右のグラスを、2つ。"
+    },
+    {
+      "name": "Nhân viên phục vụ",
+      "text": "Vâng, xin tuân lệnh. ......Mời quý khách.",
+      "jpname": "ウェイター",
+      "jptext": "かしこまりました。\n……どうぞ。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Trainer. ......Cầm lấy đi.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――トレーナー。……これを。",
+      "choice_data_list": [
+        "Cảm ơn cô"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cô ấy chủ động dẫn dắt và chăm sóc chu đáo cho tôi. Chắc hẳn là vì đã quen với những buổi tiệc thế này rồi nhưng—",
+      "jpname": "モノローグ",
+      "jptext": "彼女は、率先してエスコートしてくれる。\nこうした場に慣れているからだろうが――"
+    },
+    {
+      "name": "Người chủ trì tiệc",
+      "text": "Vậy thì— Cạn ly! Xin mời tất cả quý vị cùng trò chuyện giao lưu vui vẻ.",
+      "jpname": "パーティー主催者",
+      "jptext": "それでは――乾杯！\n皆様、どうぞご歓談をお楽しみください。"
+    },
+    {
+      "name": "Người trong giới đua",
+      "text": "—Xin lỗi, em là Symboli Kris S đúng không? Tôi nghe danh đã lâu. Trận đua hôm trước của em cũng tuyệt vời lắm đấy!",
+      "jpname": "レース関係者",
+      "jptext": "――もし、シンボリクリスエスさんよね？\n噂はかねがね。先日のレースも素晴らしかったわ！"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Thank you. —Thật vinh dự.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "Thank you.\n――光栄だ。"
+    },
+    {
+      "name": "Người trong giới đua",
+      "text": "......Hi hi, lạnh lùng thật đấy nhỉ.",
+      "jpname": "レース関係者",
+      "jptext": "……ふふ、クールなのね。"
+    },
+    {
+      "name": "Nhà nghiên cứu đua",
+      "text": "Tôi đang nghiên cứu về việc xây dựng thể chất cho Mã Nương đây. Tôi rất muốn được nghe chia sẻ từ một vận động viên chạy đua hàng đầu như em!",
+      "jpname": "レース研究者",
+      "jptext": "僕はウマ娘の体づくりの研究をしていてね。\n君のような一流の走者の話を、ぜひ聞きたいのだが！"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Sure. ......Không vấn đề gì.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "Sure.\n……構わない。"
+    },
+    {
+      "name": "",
+      "text": "Symboli Kris S liên tiếp được các khách mời đến bắt chuyện. Tôi quyết định đứng lặng lẽ quan sát góc nghiêng khuôn mặt cô ấy khi tiếp chuyện một lúc.",
+      "jpname": "モノローグ",
+      "jptext": "シンボリクリスエスは、次々と参加者たちに声をかけられる。\n応対する彼女の横顔を、しばらく見守ることにした。"
+    },
+    {
+      "name": "",
+      "text": "—Cuối cùng thì lượt người đến bắt chuyện cũng dần lắng xuống. Nói chuyện liên tục nãy giờ, chắc hẳn cô ấy cũng khát nước rồi.",
+      "jpname": "モノローグ",
+      "jptext": "――参加者からの声かけも、ようやく落ち着いてきた。\n話しどおしで、彼女も喉が渇いてきた頃だろう。",
+      "choice_data_list": [
+        "Nghỉ ngơi một chút nhé?"
+      ],
+      "jpchoice_data_list": [
+        "少し休憩しようか"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "............",
+      "jpname": "シンボリクリスエス",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Đã... giờ này rồi sao. —Vậy, đưa tay đây.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "もう……こんな時間か。\n――では、手を。"
+    },
+    {
+      "name": "",
+      "text": "Được Symboli Kris S nắm tay dẫn đi, tôi theo cô ấy vào khu vực quán cà phê. Có lẽ nhờ phần lớn khách mời đều đang ở ngoài boong tàu nên ở đây hầu như chẳng có ai.",
+      "jpname": "モノローグ",
+      "jptext": "シンボリクリスエスに手を引かれ、カフェスペースに連れられる。\n参加者のほとんどが甲板にいるおかげか、ほとんど人がいない。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Ở đây thì... ngồi được rồi.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――ここなら……座れる。",
+      "choice_data_list": [
+        "Cảm ơn cô"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—......",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――……。"
+    },
+    {
+      "name": "",
+      "text": "Bầu trời mùa hè ngắm từ trên tàu rộng lớn bao la và rực rỡ vô cùng. Vẻ rực rỡ ấy, cứ như thể—",
+      "jpname": "モノローグ",
+      "jptext": "船上から眺める夏の空は、どこまでも雄大で、輝いている。\nその輝きは、まるで――"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "? ......—Cậu cười— chuyện gì thế?",
+      "jpname": "シンボリクリスエス",
+      "jptext": "？　……――何を――笑っている？",
+      "choice_data_list": [
+        "Tôi thấy cô có vẻ rất vui trong buổi tiệc nên thấy mừng thôi"
+      ],
+      "jpchoice_data_list": [
+        "パーティー、楽しそうでよかったなって"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Trông tôi, vui sao...?",
+      "jpname": "シンボリクリスエス",
+      "jptext": "―――――楽し、そう……？",
+      "choice_data_list": [
+        "Đôi mắt cô sáng lấp lánh như những vì sao này vậy"
+      ],
+      "jpchoice_data_list": [
+        "目、この星みたいに輝いてたよ"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—............",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――…………。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Buổi tiệc hôm nay... là dịp rất quan trọng. Là việc cần thiết— cho nghĩa vụ tôi phải hoàn thành.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――今日の、パーティーは……重要な場だ。\n果たすべき義務のため――必要なこと。",
+      "choice_data_list": [
+        "Nhưng không chỉ có vậy đâu đúng không?",
+        "Nhưng không chỉ có vậy đâu đúng không?"
+      ],
+      "jpchoice_data_list": [
+        "でも、それだけじゃないよな？",
+        "でも、それだけじゃないよね？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Ở bên cô ấy, tôi đã hiểu ra. Không chỉ vì nghĩa vụ hay trách nhiệm... mà theo cách riêng của bản thân, cô ấy cũng cảm nhận được ý nghĩa và tận hưởng nó. Ngay cả lần đó cũng vậy—",
+      "jpname": "モノローグ",
+      "jptext": "彼女といて、わかったのだ。義務や責任のためだけではなく……\n彼女なりに意義を持ち、楽しんでいると。あの時も――"
+    },
+    {
+      "name": "",
+      "text": "\"Tìm được nghĩa vụ cho bé này rồi, mừng quá nhỉ\"",
+      "jpname": "モノローグ",
+      "jptext": "『この子の義務、見つかってよかったな』"
+    },
+    {
+      "name": "",
+      "text": "\"Tìm được nghĩa vụ cho bé này rồi, mừng quá nhỉ\"",
+      "jpname": "モノローグ",
+      "jptext": "『この子の義務、見つかってよかったね』"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "......Mừng thật, —...tôi cũng nghĩ vậy... ......Tôi cũng thế.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "……よかった、――……と、思う……。\n…………私も。"
+    },
+    {
+      "name": "",
+      "text": "Khi tìm ra công dụng— tức \"nghĩa vụ\" cho món hàng tồn kho ấy, cô ấy trông thật vui. Cảm xúc của cô ấy bộc lộ qua những thay đổi rất khẽ trong thái độ.",
+      "jpname": "モノローグ",
+      "jptext": "売れ残り品の用途――『義務』を見つけてやれて、嬉しそうに\nしていた。彼女の感情は、僅かな態度の変化に表れているのだ。"
+    },
+    {
+      "name": "",
+      "text": "Đặc biệt là hôm nay, tinh thần cô ấy lúc nào cũng phấn chấn hẳn lên. Chủ động hòa mình vào buổi tiệc, chăm chú lắng nghe lời của các khách mời—",
+      "jpname": "モノローグ",
+      "jptext": "特に、今日の彼女はずっとテンションが高かった。\n積極的に場へと赴き、参加者の話に熱心に耳を傾けて――",
+      "choice_data_list": [
+        "Nên tôi nghĩ hôm nay hẳn cô đang thấy rất vui"
+      ],
+      "jpchoice_data_list": [
+        "だから、今日は楽しんでるんだろうなって"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "............ ..................",
+      "jpname": "シンボリクリスエス",
+      "jptext": "…………。\n……………………。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Lời của các chuyên gia, ...giúp tôi học hỏi được rất nhiều. Những kiến thức tân tiến nhất cũng— rất hữu ích.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――専門家の話は、……学びが多い。\n最新鋭の知識も――有用だ。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Làm sao để... vận dụng những điều ấy— vào sau này. —Cứ nghĩ như thế thì.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "それらを……今後に、どう――活かすか。\n――そう、考えると。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Tiếp theo, nên hỏi— điều gì đây—",
+      "jpname": "シンボリクリスエス",
+      "jptext": "次は、何を――聞こうかと――",
+      "choice_data_list": [
+        "Ừ. Thấy háo hức thật nhỉ",
+        "Ừ. Thấy háo hức thật nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "ああ。ワクワクするよな",
+        "うん。ワクワクするよね"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—......Háo hức.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――――……ワクワク。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": ".................. —Vậy, sao...",
+      "jpname": "シンボリクリスエス",
+      "jptext": "……………………。\n――――そう、か……。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Thì ra tôi............ đang phấn chấn sao—",
+      "jpname": "シンボリクリスエス",
+      "jptext": "私は…………高揚、していたのか――"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Cậu............ giỏi thật đấy.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "お前は…………すごい、な。",
+      "choice_data_list": [
+        "Hả?"
+      ],
+      "jpchoice_data_list": [
+        "え？"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Cậu— hiểu được... cảm xúc của tôi.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "私の――感情を、理解……している。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Cảm xúc mà tôi, —không hề nói thành lời. ......Cảm xúc mà ngay cả tôi— cũng chưa nhận ra.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "口に、――していない、感情を。\n……私さえ――わからなかった――感情を。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Sự— phấn chấn này...",
+      "jpname": "シンボリクリスエス",
+      "jptext": "この――高揚を……。"
+    },
+    {
+      "name": "",
+      "text": "Symboli Kris S vốn đang dốc sức tìm kiếm câu chữ, bỗng nhiên ngước nhìn thẳng vào tôi.",
+      "jpname": "モノローグ",
+      "jptext": "懸命に言葉を探していたシンボリクリスエスが、\n不意にこちらを見つめる。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Với tôi, điều đó—",
+      "jpname": "シンボリクリスエス",
+      "jptext": "私は、それが――――"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "............Không. —Nếu là cậu, chắc hẳn cậu cũng hiểu chứ... ngay cả tâm tư này...",
+      "jpname": "シンボリクリスエス",
+      "jptext": "…………いや。\n――お前なら、わかるんだろう……この、想いすら……。"
+    },
+    {
+      "name": "",
+      "text": "Khóe mắt cô ấy khẽ dịu xuống. Đôi mắt nhìn xuyên thẳng vào tôi ấy— ánh sáng lấp lánh bên trong quả thực rất giống bầu trời sao.",
+      "jpname": "モノローグ",
+      "jptext": "ふ、と彼女の目尻が下がる。まっすぐにこちらを射抜く瞳――\nその輝きは、やはり星空に似ていた。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "But... —...Tại sao chứ. ............Tại sao cậu lại hiểu...",
+      "jpname": "シンボリクリスエス",
+      "jptext": "But...\n――……何故だ。…………何故、わかる……。"
+    },
+    {
+      "name": "",
+      "text": "Symboli Kris S hơi nghiêng đầu đầy vẻ thắc mắc. Trước biểu cảm có chút trẻ con ấy, tôi bất giác—",
+      "jpname": "モノローグ",
+      "jptext": "不思議そうに、少しだけ首を傾げるシンボリクリスエス。\nどこか子どもっぽいその表情に、つい――",
+      "choice_data_list": [
+        "Thật ra, tôi có phép thuật đọc được suy nghĩ đấy"
+      ],
+      "jpchoice_data_list": [
+        "実は、魔法で心が読めるんだ"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—......Hừm. ......Chuyện đó— lợi hại thật đấy.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――――……ふ。\n……それは――すごいな。"
+    },
+    {
+      "name": "",
+      "text": "Cô ấy khẽ giãn khóe môi nở một nụ cười nhẹ. ......Có vẻ như cô ấy đã hiểu câu vừa rồi chỉ là lời nói đùa.",
+      "jpname": "モノローグ",
+      "jptext": "彼女は、わずかに口元を綻ばせる。\n……どうやら、今のが冗談なのだと伝わったようだ。",
+      "choice_data_list": [
+        "Chỉ cần luôn dõi theo cô, tôi sẽ hiểu rõ hết thôi",
+        "Chỉ cần luôn dõi theo cô, tôi sẽ hiểu rõ hết thôi"
+      ],
+      "jpchoice_data_list": [
+        "君を見ていれば、ちゃんとわかるよ",
+        "貴方を見ていれば、ちゃんとわかるよ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chẳng cần nói thành lời vẫn có thể thấu hiểu. Cô ấy đang nghĩ gì, đang mong ước điều gì, và điều gì khiến lòng cô ấy rung động—",
+      "jpname": "モノローグ",
+      "jptext": "言葉にせずとも伝わる。\n彼女が何を想い、何を望み、何に心を躍らせるのか――"
+    },
+    {
+      "name": "",
+      "text": "Bởi lẽ chính tôi— đã thề sẽ trở thành người thấu hiểu cô ấy gần gũi nhất mà.",
+      "jpname": "モノローグ",
+      "jptext": "自分こそが――最も身近な、\n彼女の理解者であろうと誓ったのだから。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "—Vậy, sao.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――――そう、か。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Vậy sao. Điều đó— tốt thật đấy—",
+      "jpname": "シンボリクリスエス",
+      "jptext": "そうか。それは――いいな――"
+    }
+  ]
+}

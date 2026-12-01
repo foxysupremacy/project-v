@@ -1,0 +1,378 @@
+{
+  "title": "Đóa hồng xanh buổi bình minh",
+  "jptitle": "黎明の青薔薇",
+  "text_block_list": [
+    {
+      "name": "Rose Kingdom",
+      "text": "——Tôi đã chuẩn bị xong xuôi cả rồi. Bất cứ lúc nào cũng có thể ra sân.",
+      "jpname": "ローズキングダム",
+      "jptext": "――用意は済んだ。\nいつでも出走可能だ。",
+      "choice_data_list": [
+        "Vậy chúng ta cùng đi thôi nhé, Rose-sama"
+      ],
+      "jpchoice_data_list": [
+        "では参りましょうか、ローズ様"
+      ]
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Ừ. ...Nhưng mà \"thỉnh cầu\" của cậu chỉ là \"tham dự trận đua tập hôm nay\"... thực sự chỉ có thế thôi sao?",
+      "jpname": "ローズキングダム",
+      "jptext": "ああ。……しかし君の『お願い』とは、\n『今日の模擬レースへの出走』……本当にこれだけなのか？"
+    },
+    {
+      "name": "",
+      "text": "Tôi gật đầu dứt khoát đáp \"Vâng\".",
+      "jpname": "モノローグ",
+      "jptext": "ええ、と迷いなく頷いてみせる。",
+      "choice_data_list": [
+        "Tại đây, tôi sẽ cho cô thấy rõ ý chí của mình"
+      ],
+      "jpchoice_data_list": [
+        "ここで私の意志を、あなたに伝えてみせます"
+      ]
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "...Tôi hiểu rồi. Vậy thì tôi chỉ việc dốc toàn lực mà chạy thôi.",
+      "jpname": "ローズキングダム",
+      "jptext": "……わかった。\nならば私は、ただ全力で駆けるのみだ。"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Dẫu sao với dàn đối thủ hôm nay, xem ra——tuyệt đối không thể để lộ sơ hở dù chỉ một chút.",
+      "jpname": "ローズキングダム",
+      "jptext": "なにせ今日の面々では、とても――\n隙など許されそうにもない。"
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "Ồ, náo nhiệt ghê ta! Phóng viên cũng có mặt lác đác rồi kìa. Mà đúng thật, trận đua tập này thì khó lòng bỏ qua nổi.",
+      "jpname": "記者A",
+      "jptext": "うおっ、賑わっているなぁ！　記者陣もちらほらいるぞ。\nまあ確かに、この模擬レースはちょっと見逃せないよなぁ。"
+    },
+    {
+      "name": "Phóng viên B",
+      "text": "Đúng thế đấy ạ! Bởi vì——",
+      "jpname": "記者B",
+      "jptext": "ですよね！　なにせ――"
+    },
+    {
+      "name": "Phóng viên B",
+      "text": "Những gương mặt triển vọng của thế hệ mới đều quy tụ đủ cả! Ai chẳng tò mò xem cô nào mới thực sự đủ thực lực gánh vác tương lai chứ.",
+      "jpname": "記者B",
+      "jptext": "次世代の注目株たちが勢揃い！\n未来を担えるだけの力を持ってるのはどの子か、気になりますもん。"
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "Ồ, ra rồi kìa... Rose Kingdom của gia tộc Hoa Hồng! Liệu cô ấy có đủ tầm vóc để hoàn thành tâm nguyện bấy lâu hay không... Nào, sắp bắt đầu rồi đấy.",
+      "jpname": "記者A",
+      "jptext": "おっ、きたきた……薔薇一族のローズキングダム！\n果たして悲願を果たすに足る器か……さあ、そろそろ始まるぞ。"
+    },
+    {
+      "name": "",
+      "text": "Thế rồi, Rose Kingdom cùng các đối thủ trang nghiêm tiến về phía cổng xuất phát——và trận đua tập định mệnh chính thức bắt đầu.",
+      "jpname": "モノローグ",
+      "jptext": "そして、ローズキングダムたちは粛々とゲートへ向かい――\n運命の模擬レースが、始まった。"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "(...Nhịp độ không hề chùng xuống. Có thể kỳ vọng thế trận diễn ra đúng như dự tính. ——Được, cứ thế này bám sát Pisa thôi)",
+      "jpname": "ローズキングダム",
+      "jptext": "（……ペースに緩みはない。想定通りの展開が見込める。\n――よし、このままピサをマークする）"
+    },
+    {
+      "name": "Rulership",
+      "text": "Xem ra chiến thuật chuẩn bị cũng giống nhau nhỉ, Rose. Hừ... nhưng đúng như tính toán của ta! Trận đua này nằm gọn trong lòng bàn tay ta rồi!",
+      "jpname": "ルーラーシップ",
+      "jptext": "用意した戦術は同じようだな、ローズ。\nフッ……だが読み通りだ！　このレース、我が掌中にあり！"
+    },
+    {
+      "name": "Phóng viên B",
+      "text": "Rose Kingdom và Rulership đang bám sát nút Victoire Pisa. Xem chừng đây sẽ là màn đọ nước rút cuối giữa 3 người họ rồi!",
+      "jpname": "記者B",
+      "jptext": "ローズキングダムとルーラーシップ、ヴィクトワールピサに\nぴったりついていってる。この3人の末脚勝負になりそうですね！"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "(Tôi đã cắt đuôi được cả Ruler lẫn Pisa rồi. Được đấy——thắng chắc rồi!)",
+      "jpname": "ローズキングダム",
+      "jptext": "（ルーラーもピサも振り切った。いける――勝てる！）"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Das ist meine Chance! Yaaaaaa!",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "Das ist meine Chance!　やぁああああああっ！"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "(Cái...!? Tiền bối Flash vẫn còn giữ lại chừng này sức bứt tốc sao!? ...Kh... ——Tôi có bám kịp được không...!?)",
+      "jpname": "ローズキングダム",
+      "jptext": "（な……！？　フラッシュ先輩、まだこれだけの脚を！？\n……くっ……――ついて、いけるか……！？）"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "(Chỉ còn một chút nữa thôi! Chiến thắng đang ở ngay kia rồi——)",
+      "jpname": "ローズキングダム",
+      "jptext": "（あと少しなのだ！　勝利はすぐ、そこ――）"
+    },
+    {
+      "name": "???",
+      "text": "——Chỉ còn một chút nữa thôi mà. ——Chỉ thêm một chút nữa thôi mà. ——Không chạm tới được. ——Vẫn không với tới được.",
+      "jpname": "？？？",
+      "jptext": "――あと少しなのに。――もう少しなのに。\n――届かない。――届かない。"
+    },
+    {
+      "name": "???",
+      "text": "Những dây gai lại... quấn chặt lấy rồi——",
+      "jpname": "？？？",
+      "jptext": "茨が、また……絡みつく――"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "(Đồ ngốc! Đang nghĩ vẩn vơ cái gì thế hả! Không phải lúc——chết tiệt, tạp niệm lại...!)",
+      "jpname": "ローズキングダム",
+      "jptext": "（愚か者！　何を考えている！\n違う、今は――くそ、雑念が――……！）",
+      "choice_data_list": [
+        "Rose-samaaaaa!!!!"
+      ],
+      "jpchoice_data_list": [
+        "ローズ様っ！！！！"
+      ]
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Kh...——!!",
+      "jpname": "ローズキングダム",
+      "jptext": "っ、……――！！",
+      "choice_data_list": [
+        "Chiến thắng! ——Tôi tin vào chiến thắng của cô, Rose-sama!!"
+      ],
+      "jpchoice_data_list": [
+        "勝利を！――信じています、ローズ様！！"
+      ]
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "...Trai... ner...——",
+      "jpname": "ローズキングダム",
+      "jptext": "……トレー、ナー……――"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "(Đúng rồi. ...Phải, chính là như vậy)",
+      "jpname": "ローズキングダム",
+      "jptext": "（そうだ。……そう、だった）"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "(Gia tộc Hoa Hồng chúng tôi mang trong mình giấc mộng lập quốc. Và luôn có——luôn có những người đồng chí âm thầm nâng đỡ giấc mộng ấy suốt bao đời)",
+      "jpname": "ローズキングダム",
+      "jptext": "（私たち薔薇一族には、建国を成すという夢があって。\nそれをずっと――ずっと、同志として支えてくれる者たちがいて）"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "(Chính mối đồng minh bền chặt mà dịu dàng ấy mới là điều mà tôi)",
+      "jpname": "ローズキングダム",
+      "jptext": "（その強固で、優しい同盟をこそ、私は）"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "(Hơn bất cứ điều gì trên đời, tôi luôn thấy trân quý... và yêu thương vô cùng——)",
+      "jpname": "ローズキングダム",
+      "jptext": "（なにより尊く……愛おしく、思ったのだ――）",
+      "choice_data_list": [
+        "Cố lên!! Rose-samaaaa!!"
+      ],
+      "jpchoice_data_list": [
+        "頑張ってください！！ローズ様ーーーっ！！"
+      ]
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "...Hừ. ...Hừ, haha——",
+      "jpname": "ローズキングダム",
+      "jptext": "……ふ。……ふ、ははっ――"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "(Ra thế. Đây chính là tâm tư của cậu. Là ý chí của cậu. Phải rồi, còn gì phải hoài nghi nữa chứ)",
+      "jpname": "ローズキングダム",
+      "jptext": "（そうか。これが君の想い。君の意志。\nそうだ、何を疑うことがあろう）"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "(Bởi lẽ ngay lúc này! Trong đôi chân tôi đây——!)",
+      "jpname": "ローズキングダム",
+      "jptext": "（なぜならば、今！　私の脚には――！）"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "(Đón nhận tấm lòng của cậu, sức mạnh đang trào dâng mãnh liệt đến nhường này cơ mà——!)",
+      "jpname": "ローズキングダム",
+      "jptext": "（君の想いを受け、これほどまでに！\n力が、満ち満ちているのだから――！）"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "———Haaaaaaaaa!!!!",
+      "jpname": "ローズキングダム",
+      "jptext": "―――ハァアアアアアアアアアーッ！！！！"
+    },
+    {
+      "name": "",
+      "text": "Cứ như thế, một cách đầy ngoạn mục... Rose Kingdom đã giành chiến thắng trong trận đua tập.",
+      "jpname": "モノローグ",
+      "jptext": "かくして、見事……ローズキングダムは、模擬レースに勝利した。"
+    },
+    {
+      "name": "",
+      "text": "Được bao quanh bởi tiếng hò reo vang dội, cánh phóng viên cũng suýt chút nữa ùa tới vây kín——nhưng trước khi điều đó kịp xảy ra, cô ấy đã tiến thẳng một mạch.",
+      "jpname": "モノローグ",
+      "jptext": "歓声に包まれ、取材陣にもすぐさま囲まれかけたが――\nその前に彼女は、真っ直ぐに。"
+    },
+    {
+      "name": "",
+      "text": "Chỉ tiến thẳng một mạch quay trở về bên cạnh tôi.",
+      "jpname": "モノローグ",
+      "jptext": "ただ真っ直ぐに、自分のもとへと帰ってきてくれたのだった。"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Cảm ơn cậu. ...Giữa lúc ngặt nghèo, tiếng gọi và tấm lòng của cậu đã chạm tới tôi. Nó đã tiếp thêm sức mạnh cho tôi.",
+      "jpname": "ローズキングダム",
+      "jptext": "ありがとう。\n……苦境に際し、君の声が、想いが届いた。力になった。"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Cảm ơn cậu, Trainer. Từ nay về sau, cậu vẫn sẽ ở bên cạnh tôi chứ? Sẽ cùng tôi——gánh vác đại chí này chứ?",
+      "jpname": "ローズキングダム",
+      "jptext": "ありがとう、トレーナー。これからも、私の傍にいてくれるか。\n共に――大志を、負うてくれるか。",
+      "choice_data_list": [
+        "Tất nhiên rồi ạ, Rose-sama"
+      ],
+      "jpchoice_data_list": [
+        "もちろんです、ローズ様"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Và rồi, chuyện của mấy ngày sau đó——",
+      "jpname": "モノローグ",
+      "jptext": "そして、後日のこと――"
+    },
+    {
+      "name": "Giọng máy bán hàng tự động",
+      "text": "\"Hãy bỏ tiền vào và nhấn số món hàng bạn muốn nhé!\"",
+      "jpname": "自動販売機の音声",
+      "jptext": "『お金を入れて、ほしい商品の番号を押してね！』"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Tôi muốn mua món số 10, nhưng xem ra trên bảng chỉ có số tới 9 thôi. Để mua được món số 10 thì phải làm thế nào? Mong được chỉ giáo.",
+      "jpname": "ローズキングダム",
+      "jptext": "10番の商品を所望するが、パネルの番号が9までしかないようだ。\n10番を購入するには、どうしたらよいか。ご教示願いたい。"
+    },
+    {
+      "name": "Giọng máy bán hàng tự động",
+      "text": "\"Hãy bỏ tiền vào và nhấn số món hàng bạn muốn nhé!\"",
+      "jpname": "自動販売機の音声",
+      "jptext": "『お金を入れて、ほしい商品の番号を押してね！』"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Tiền hàng thì tôi đã bỏ vào từ nãy rồi. Xin hãy giải đáp câu hỏi——À không, chẳng lẽ tôi quên chưa bỏ tiền boa sao? Thật là quá thất lễ rồi.",
+      "jpname": "ローズキングダム",
+      "jptext": "代金は先刻投入した。どうか質問に――\nああいや、チップを入れ忘れていたか。これは大変な失礼を。",
+      "choice_data_list": [
+        "R-Rose-sama? À, tôi quay lại rồi đây ạ, nhưng..."
+      ],
+      "jpchoice_data_list": [
+        "ろ、ローズ様？あの、戻りましたが……"
+      ]
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "...Ra vậy, bên trong đó không phải có nhân viên phục vụ ngồi trực à. Xin lỗi, tôi vẫn còn mù mờ với lẽ thường đời dân dã quá.",
+      "jpname": "ローズキングダム",
+      "jptext": "……そうか、あの中にコンシェルジュがいるわけではないのか。\nすまない、市井の常識にはまだまだ疎くてな。",
+      "choice_data_list": [
+        "Không sao đâu ạ... Nếu là đồ uống thì để tôi mua giúp cô nhé?"
+      ],
+      "jpchoice_data_list": [
+        "いえ……飲み物ならば買ってきましょうか？"
+      ]
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Không cần. ...Tôi vốn định mua để mời cậu đấy chứ. Trông cậu có vẻ căng thẳng lắm rồi kia kìa.",
+      "jpname": "ローズキングダム",
+      "jptext": "いや。……君に差し入れようと考えていたのだ。\n随分と、緊張しているようだから。",
+      "choice_data_list": [
+        "C-Chuyện đó..."
+      ],
+      "jpchoice_data_list": [
+        "そ、それは……"
+      ]
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Không việc gì phải lo lắng cả. Tối nay chỉ là buổi họp mặt nhỏ nội bộ gia tộc thôi. ...Và cũng chính vì thế, tôi mới mời cậu đến.",
+      "jpname": "ローズキングダム",
+      "jptext": "案ずることはない。今宵は親族のみの小さな集いだ。\n……そして、だからこそ、君を招待した。"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Hãy ưỡn ngực tự tin lên đi. Bộ lễ phục mới đó cũng rất hợp với cậu đấy. Đứng bên cạnh tôi——không còn ai xứng đáng hơn thế nữa đâu.",
+      "jpname": "ローズキングダム",
+      "jptext": "胸を張ってくれ。その新しい礼服も、君によく似合っている。\n私の傍には――これ以上なく、相応しい。"
+    },
+    {
+      "name": "",
+      "text": "Ghi khắc lời nói quý giá đến mức khiến tôi thấy mình chẳng dám nhận ấy vào trong tim——tôi lập tức chỉnh đốn lại tư thế thật ngay ngắn cùng Rose Kingdom.",
+      "jpname": "モノローグ",
+      "jptext": "その、もったいないほど大切な言葉を胸に――\nローズキングダムと共に、まずは懸命に姿勢を正す。"
+    },
+    {
+      "name": "Mẹ của Rose",
+      "text": "Nào, Rose. ——Mẹ nghe nói hôm nay con sẽ lập lời thề. Cùng với cậu ấy... Trainer phụ trách của con.",
+      "jpname": "ローズの母親",
+      "jptext": "さあ、ローズ。――今日は誓いを立ててくれると聞きました。\n彼……貴方の、担当トレーナーと共に。"
+    },
+    {
+      "name": "Mẹ của Rose",
+      "text": "Nào, Rose. ——Mẹ nghe nói hôm nay con sẽ lập lời thề. Cùng với cô ấy... Trainer phụ trách của con.",
+      "jpname": "ローズの母親",
+      "jptext": "さあ、ローズ。――今日は誓いを立ててくれると聞きました。\n彼女……貴方の、担当トレーナーと共に。"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Vâng ạ. ——Nào Trainer, lại bên cạnh tôi đi.",
+      "jpname": "ローズキングダム",
+      "jptext": "ええ。\n――さあトレーナー、私の傍へ。",
+      "choice_data_list": [
+        "Vâng, Rose-sama"
+      ],
+      "jpchoice_data_list": [
+        "はい、ローズ様"
+      ]
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Thưa mẫu thân. Thưa toàn thể mọi người. ——Con xin hứa. Cùng với cậu ấy, con sẽ——",
+      "jpname": "ローズキングダム",
+      "jptext": "母上。皆様。――お約束します。\n彼と共に、私は――"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Thưa mẫu thân. Thưa toàn thể mọi người. ——Con xin hứa. Cùng với cô ấy, con sẽ——",
+      "jpname": "ローズキングダム",
+      "jptext": "母上。皆様。――お約束します。\n彼女と共に、私は――"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Xây dựng nên Vương quốc Hoa Hồng vĩnh cửu.",
+      "jpname": "ローズキングダム",
+      "jptext": "永遠なる薔薇の王国を、築き上げてみせましょう。"
+    }
+  ]
+}

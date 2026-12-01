@@ -1,0 +1,386 @@
+{
+  "title": "Chiến thuật chạy? Turbo thích chạy sao thì chạy chứ!",
+  "jptitle": "きゃくしつ？ターボは好きに走るぞっ！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Tôi muốn dạy cho Twin Turbo cách chạy để có thể thắng. Muốn làm được vậy thì bằng mọi giá phải thuyết phục em ấy trở thành học trò phụ trách của tôi.",
+      "jpname": "モノローグ",
+      "jptext": "ツインターボに勝てる走りを教えたい。\nそのためには、どうにかしてトレーニーになってもらうしかない。",
+      "choice_data_list": [
+        "Em có muốn thử tập luyện cùng anh không?",
+        "Em có muốn thử tập luyện với anh không?"
+      ],
+      "jpchoice_data_list": [
+        "トレーニング、受けてみる気はないか？",
+        "トレーニング、受けてみる気はない？"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Tập luyện á!? Không chịu đâu! Turbo ghét bị chỉ trỏ này nọ lắm!",
+      "jpname": "ツインターボ",
+      "jptext": "トレーニング！？　やだぞっ！\nターボ、あーだこーだ言われるのきらいだもんっ！"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Chà, tiếc ghê. Với tài năng của Turbo, chỉ cần được chỉ bảo thêm một chút thôi là có khi thắng được cả Teio rồi ấy chứ.",
+      "jpname": "ナイスネイチャ",
+      "jptext": "あーあ、残念。ターボの才能だったら、\n少し教わればテイオーに勝てるかもしれないのになー。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Thắng Teio á!? Thật không đấy!? Thế thì, tập luôn!",
+      "jpname": "ツインターボ",
+      "jptext": "テイオーに！？　ほんとっ！？\nじゃあ、やるーっ！",
+      "choice_data_list": [
+        "(Nice Nature...!)"
+      ],
+      "jpchoice_data_list": [
+        "（ナイスネイチャ……！）"
+      ]
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Ehehe, làm tốt lắm đúng không anh?",
+      "jpname": "ナイスネイチャ",
+      "jptext": "えへへ、グッジョブ？"
+    },
+    {
+      "name": "",
+      "text": "Nhờ một câu nói khéo léo đúng lúc, cuối cùng chúng tôi cũng có thể bắt đầu với tư cách một cặp cộng sự.",
+      "jpname": "モノローグ",
+      "jptext": "気の利いた一言で、どうにかコンビとして\nスタートすることができた。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Thế, tập luyện là làm cái gì vậy?",
+      "jpname": "ツインターボ",
+      "jptext": "で、トレーニングってなにするの？",
+      "choice_data_list": [
+        "Trước hết hãy kiểm tra \"chiến thuật chạy\" của em đã"
+      ],
+      "jpchoice_data_list": [
+        "まずは“脚質”を確かめよう"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Chiến thuật chạy...?",
+      "jpname": "ツインターボ",
+      "jptext": "きゃくしつ……？"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Tức là \"Dẫn đầu\", \"Tiên phong\", \"Bám đuổi\" hay \"Bứt hậu\" ấy. Xem kiểu chạy nào hợp với Turbo nhất đó.",
+      "jpname": "ナイスネイチャ",
+      "jptext": "つまり“逃げ”“先行”“差し”“追込”。\nどの走り方がターボに1番向くのかってこと。"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Trước tiên mình thử \"Tiên phong\" hoặc \"Bám đuổi\"... tức là giữ vị trí ở nhóm giữa xem sao nhé. Lại đây nào, Turbo!",
+      "jpname": "ナイスネイチャ",
+      "jptext": "まずは“先行”や“差し”……中段待機を試してみよっか。\nおいで、ターボ！"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Turbo, cậu cứ chạy ngay phía trước hoặc ngay phía sau tớ một chút nhé! Trước mắt bên nào cũng được hết!",
+      "jpname": "ナイスネイチャ",
+      "jptext": "ターボ、アタシの少し前か、少し後ろに陣取って！\nとりあえず、どっちでもいいから！"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Ngay phía trước... hay ngay phía sau... Huhu...",
+      "jpname": "ツインターボ",
+      "jptext": "少し前か……少しうしろ……。\nううう……。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "(Nature đáng sợ quá... Ở gần thế này cứ như sắp đâm sầm vào nhau tới nơi... Hự, huhuhu...)",
+      "jpname": "ツインターボ",
+      "jptext": "（ネイチャ、こわい……。そばだとぶつかりそう……。\nう、うぅぅ……）"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Oaaaaaaa!!",
+      "jpname": "ツインターボ",
+      "jptext": "うわあああああああっ！"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Ơ, khoan đã!?",
+      "jpname": "ナイスネイチャ",
+      "jptext": "って、ちょっ！？"
+    },
+    {
+      "name": "",
+      "text": "Dù đã cố kìm em ấy lại, nhưng Twin Turbo hoàn toàn không thể tự hãm mình được.",
+      "jpname": "モノローグ",
+      "jptext": "セーブさせようとしたが、ツインターボはまったく\n自分を抑えることができなかった。"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "À lô, xin hỏi bạn Turbo à? Sao lại...?",
+      "jpname": "ナイスネイチャ",
+      "jptext": "あ～の～、もしもしターボさん？\nどうして……？"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Tại vì Turbo không thể dừng lại đột ngột được! Hứ!",
+      "jpname": "ツインターボ",
+      "jptext": "ターボは急に止まれないから！　えっへん！"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Này, đừng có cãi ngang như thế chứ!",
+      "jpname": "ナイスネイチャ",
+      "jptext": "いや、開き直んな！"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Trainer-san ơi...",
+      "jpname": "ナイスネイチャ",
+      "jptext": "トレーナーさん……。",
+      "choice_data_list": [
+        "Có vẻ em ấy bị khớp khi ở gần các Mã Nương khác rồi...",
+        "Hình như em ấy sợ đứng gần các Mã Nương khác rồi..."
+      ],
+      "jpchoice_data_list": [
+        "他のウマ娘にビビっちゃうみたいだな……",
+        "他のウマ娘にビビっちゃうみたいだね……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thái độ ra vẻ mạnh mẽ chỉ là mặt trái của sự nhút nhát. Trong trận đua mô phỏng trước đó cũng đã thấy dấu hiệu em ấy ngại các Mã Nương khác. Xem ra \"Tiên phong\" và \"Bám đuổi\" đều bất khả thi.",
+      "jpname": "モノローグ",
+      "jptext": "強がりは臆病の裏返し。前の模擬レース中にも、他のウマ娘を\n嫌がる兆候は見られた。どうやら“先行”や“差し”は難しそうだ。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Em đâu có sợ chứ... Chỉ là không thích thôi mà. Vậy Turbo sẽ chạy Bứt hậu.",
+      "jpname": "ツインターボ",
+      "jptext": "ビビってないもん……。ただ、いやなだけだもん。\nじゃあターボ、追い込みをやるぞ。",
+      "choice_data_list": [
+        "Lối chạy \"Bứt hậu\" thì có vẻ không ổn đâu...",
+        "\"Bứt hậu\" thì hơi khó đấy em..."
+      ],
+      "jpchoice_data_list": [
+        "“追込”はどうもな……",
+        "“追込”はどうもね……"
+      ]
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Theo anh Trainer-san đánh giá thì không có triển vọng sao?",
+      "jpname": "ナイスネイチャ",
+      "jptext": "トレーナーさん的に、見込みないってこと？",
+      "choice_data_list": [
+        "Ừ, vì tốc độ tuyệt đối của em ấy chưa đủ",
+        "Ừm, vì tốc độ tuyệt đối của em ấy còn thiếu"
+      ],
+      "jpchoice_data_list": [
+        "ああ、スピードの絶対値が足りないから",
+        "うん、スピードの絶対値が足りないから"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhìn trận đua mô phỏng trước là rõ ngay. Xét theo thời gian từng chặng, em ấy không hề có cú bứt tốc 3 furlong cuối vượt trội... tức là thiếu \"nước rút sắc bén\".",
+      "jpname": "モノローグ",
+      "jptext": "これも前の模擬レースを見ればわかること。ラップタイム的に\n飛び抜けて速い3ハロン……すなわち“キレる脚”はなかった。"
+    },
+    {
+      "name": "",
+      "text": "\"Tiên phong\", \"Bám đuổi\" lẫn \"Bứt hậu\" đều không được. Vậy thì lối thoát duy nhất chính là――",
+      "jpname": "モノローグ",
+      "jptext": "“先行”も“差し”も“追込”も無理。\nとなると活路は――"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Gyaaaaaaaa! Á gya gya gyaaaaaa!",
+      "jpname": "ツインターボ",
+      "jptext": "ぎゃあああああああ！\nうぎゃぎゃぎゃぎゃあああああ！"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Xì xì xì xì xì...",
+      "jpname": "ツインターボ",
+      "jptext": "ぷしゅしゅしゅしゅしゅ～……。"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Hết xăng!? Lại nữa hả!?",
+      "jpname": "ナイスネイチャ",
+      "jptext": "ガス欠！？　また！？"
+    },
+    {
+      "name": "",
+      "text": "Chỉ còn mỗi \"Dẫn đầu\", nhưng lần nào thử em ấy cũng lao đi mất kiểm soát. Em ấy không phải kiểu biết giữ sức khi dẫn đầu, mà ở thời điểm hiện tại thể lực lại thiếu hụt trầm trọng.",
+      "jpname": "モノローグ",
+      "jptext": "“逃げ”しかないが、何度やらせても暴走してしまう。溜めて\n逃げられるタイプでもなく、現時点では圧倒的にスタミナ不足。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Ư gừ gừ gừ... ưm gừ gừ gừ...",
+      "jpname": "ツインターボ",
+      "jptext": "うごごごご……むごごごご……。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Trainer ơi, cái bài này phải tập thêm mấy lần nữa hả!?",
+      "jpname": "ツインターボ",
+      "jptext": "トレーナー、これ、あと何回やるの～！？",
+      "choice_data_list": [
+        "Hôm nay chỉ tập mỗi bài này thôi!"
+      ],
+      "jpchoice_data_list": [
+        "今日はずっとこれ！"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Nhoàm nhoàm nhoàm...",
+      "jpname": "ツインターボ",
+      "jptext": "もぐもぐもぐ……。"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Khoan đã, sao lại bỏ tập rồi ngồi làm gì thế kia?",
+      "jpname": "ナイスネイチャ",
+      "jptext": "いや、トレーニングやめて、なにしてる？"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Trò thi ăn bánh cá taiyaki! Nature có chơi không?",
+      "jpname": "ツインターボ",
+      "jptext": "たい焼き食べっこゲーム！　ネイチャもやる？",
+      "choice_data_list": [
+        "Không, em phải tập squat chứ..."
+      ],
+      "jpchoice_data_list": [
+        "いや、スクワットを……"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Không chịu không chịu không chịu đâu!! Tại không ăn ngay thì bánh cá nguội mất là thua đấy!",
+      "jpname": "ツインターボ",
+      "jptext": "やだやだや～だ～っ！！\nだって食べないと、たい焼きが冷めて負けだぞ～。"
+    },
+    {
+      "name": "",
+      "text": "Muốn tăng cường thể lực chỉ có cách kiên trì tập các bài cơ bản, nhưng... Twin Turbo mau chán, vừa tập được chút đã bỏ ngang.",
+      "jpname": "モノローグ",
+      "jptext": "スタミナを強化するには地道な基礎トレをやり続けるしかないが\n……ツインターボは飽きて、すぐに投げ出してしまった。"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Ahaha, thôi đừng ủ rũ thế mà, Trainer-san. Anh cũng biết tính cậu ấy vốn thế rồi đúng không?",
+      "jpname": "ナイスネイチャ",
+      "jptext": "あはは、まあそう落ち込まないで、トレーナーさん。\nこういう子だってのは、わかってたでしょ？"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Kiểu giống như dụ trẻ con ăn loại rau nó ghét ấy. Phải băm nhỏ ra rồi tìm cách cho ăn từ từ...",
+      "jpname": "ナイスネイチャ",
+      "jptext": "ほら、子どもに嫌いな野菜を食べさせるようにさ。\n細かく刻んで、どうにか食べさせないと……。",
+      "choice_data_list": [
+        "Ơ... Turbo đâu rồi?"
+      ],
+      "jpchoice_data_list": [
+        "あれ……ターボは？"
+      ]
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Hả, Turbo thì... kia kìa, ở trên đường chạy ấy. Tuy ghét tập luyện bài bản nhưng cậu ấy không phải kiểu chịu ngồi yên một chỗ đâu.",
+      "jpname": "ナイスネイチャ",
+      "jptext": "え、ターボなら……ほら、コースの上。\nトレーニングは嫌いだけど、じっとしちゃいられないタイプだから。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Hộc hộc, khà khà... Hết nổi rồi... hết...",
+      "jpname": "ツインターボ",
+      "jptext": "はぁはぁ、ぜぇぜぇ……。もうダメだぁ……もう……。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Mệt quá đi mất, nghẹt thở luôn rồi... Hộc, hộc... khà... khà...",
+      "jpname": "ツインターボ",
+      "jptext": "苦しいよ～、息がつまるぅぅぅ～。\nはぁ、はぁ……ぜぇ……ぜぇ……。",
+      "choice_data_list": [
+        "...Hửm?"
+      ],
+      "jpchoice_data_list": [
+        "……あれ？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhìn Twin Turbo tự tập luyện, tôi cảm thấy... có chút khác biệt so với trước. Tuy miệng kêu mệt nhưng chẳng có dấu hiệu muốn dừng lại. Ngược lại...",
+      "jpname": "モノローグ",
+      "jptext": "自主練するツインターボを見て、少し……今までと差を感じた。\n苦しいと言いながらも止まる気配がない。むしろ……。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Hộc... khà... hừ...",
+      "jpname": "ツインターボ",
+      "jptext": "はひぃ……はふぅ……ぜはぁ……。"
+    },
+    {
+      "name": "",
+      "text": "Trông em ấy thậm chí còn như đang hào hứng thách thức giới hạn của bản thân. Mãi mãi, không điểm dừng...",
+      "jpname": "モノローグ",
+      "jptext": "限界に前向きに挑んでいるようにすら見えた。\nいつまでも、どこまでも……。"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "À, tuy không chịu nghe lời người khác, nhưng một khi đã nổi hứng lên thì cậu ấy là kiểu làm tới bến đến khi kiệt sức mới thôi đấy.",
+      "jpname": "ナイスネイチャ",
+      "jptext": "あー、他人の言う事は聞かないけど、気が向いたら\nとことん燃え尽きるまでやるタイプだからね。"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Đấy, anh thấy rồi còn gì. Lúc cậu ấy ngồi dựng video ấy. Giống hệt lúc đó luôn.",
+      "jpname": "ナイスネイチャ",
+      "jptext": "ほら、見たでしょ。動画編集してるところ。\nあの時と同じ。"
+    },
+    {
+      "name": "",
+      "text": "Nhìn dáng vẻ đó, tôi như thấy lóe lên một tia sáng nhỏ. Nếu bản thân em ấy không hề ghét việc chạy, vậy thì――",
+      "jpname": "モノローグ",
+      "jptext": "その姿に、わずかな光を見た気がした。\n走ること自体が嫌いなわけではないならば――"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Trainer, anh bảo có chuyện muốn nói là gì thế? Nếu là bắt tập luyện thì em không làm đâu!",
+      "jpname": "ツインターボ",
+      "jptext": "トレーナー、話ってなに？\nトレーニングならしないぞ！",
+      "choice_data_list": [
+        "Ba người chúng ta cùng đi du lịch nhé"
+      ],
+      "jpchoice_data_list": [
+        "旅行にいこう、3人で"
+      ]
+    },
+    {
+      "name": "Turbo & Nature",
+      "text": "Hảảảảả!?",
+      "jpname": "ターボ＆ネイチャ",
+      "jptext": "えええええっ！？"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Du lịch á! Đi, đi thôi! Turbo thích nhất là được đi chơi đấy!",
+      "jpname": "ツインターボ",
+      "jptext": "旅行っ！　いく、いくぞ！\nターボ、遊びにいくのだーい好き！"
+    },
+    {
+      "name": "",
+      "text": "Thử áp dụng \"trại huấn luyện\" ngụy trang thành chuyến du lịch xem sao. Để xem tôi có khéo léo cho em ấy ăn hết đĩa rau này được không.",
+      "jpname": "モノローグ",
+      "jptext": "旅行にカモフラージュした“合宿”で試してみよう。\n上手に野菜を食べさせられるかどうか。"
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "title": "Thêm gia vị khoảnh khắc vào Tonic",
+  "jptitle": "トニックに刹那のスパイスを",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nghỉ nọ, khi vừa tỉnh dậy trong phòng riêng――tôi chợt nhận ra có một lá thư nằm trong hòm thư.",
+      "jpname": "モノローグ",
+      "jptext": "休日、自室で目を覚ますと――\nポストに手紙が入っていることに気がついた。",
+      "choice_data_list": [
+        "(Đây là……?)"
+      ],
+      "jpchoice_data_list": [
+        "（これは……？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi bóc phong bì và đọc lá thư. Ở đó, những dòng chữ bay bổng viết như sau.",
+      "jpname": "モノローグ",
+      "jptext": "封を開け、手紙を読む。\nするとそこには、流麗な文字でこう書かれていた。"
+    },
+    {
+      "name": "Lá thư bí ẩn",
+      "text": "\"Nữ thần có ba vị, kịch bản theo Tự-Phá-Cấp, hòa âm là hợp âm ba nốt.\"",
+      "jpname": "謎の手紙",
+      "jptext": "『女神は三柱、筋書きは序破急、調和は三和音』"
+    },
+    {
+      "name": "Lá thư bí ẩn",
+      "text": "\"Thuận theo lẽ ấy, ta đã chuẩn bị ba dấu chỉ. Hãy ngắm nhìn khoảnh khắc nơi tận cùng hành trình.\"",
+      "jpname": "謎の手紙",
+      "jptext": "『これらの理に倣い、三つの標を用意した。\n道のりの果てに刹那を視よ』"
+    },
+    {
+      "name": "Lá thư bí ẩn",
+      "text": "\"Dấu chỉ thứ nhất là chiếc hộp thép nhanh tựa thần đưa tin. Ta đợi trước cánh cổng đá sỏi dưới chân cây cầu nơi nó lao vụt qua.\"",
+      "jpname": "謎の手紙",
+      "jptext": "『第一の標は、伝令の神の如く素早き鋼鉄の箱。\nその走り去る橋の下、砂礫の門の前にて待つ』",
+      "choice_data_list": [
+        "……???"
+      ],
+      "jpchoice_data_list": [
+        "……？？？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhìn văn phong độc đáo này thì tôi đoán chắc là từ Tanino Gimlet gửi tới rồi, cơ mà……",
+      "jpname": "モノローグ",
+      "jptext": "独特の文体からして、タニノギムレットからだとは思うのだが……。"
+    },
+    {
+      "name": "",
+      "text": "Đang mải suy nghĩ thì tôi chợt sực nhớ. Đúng rồi, trước đây cô ấy từng nói sẽ \"đặt sẵn những cột mốc chỉ đường\". Nếu hiểu đúng theo nghĩa đen thì――",
+      "jpname": "モノローグ",
+      "jptext": "考えているうち、気がついた。そういえば以前、彼女はこう言った。\n『道しるべを作っておく』と。言葉どおりに受け取るなら――",
+      "choice_data_list": [
+        "(Ý là tôi cứ đi tới 3 địa điểm đó…… đúng không?)"
+      ],
+      "jpchoice_data_list": [
+        "（3つの場所に行けばいい……ってこと？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "……Nghĩ mãi cũng chẳng thông suốt được. Tạm thời tôi quyết định ra ngoài xem sao.",
+      "jpname": "モノローグ",
+      "jptext": "……考えていてもよくわからない。\nとりあえず外に出てみることにした。"
+    },
+    {
+      "name": "",
+      "text": "\"Chiếc hộp thép nhanh\" là tàu điện. \"Dưới chân cây cầu nơi nó lao vụt qua\" và \"cánh cổng đá sỏi\" là cầu vượt đường sắt. Khi tôi đoán vậy rồi tìm đến nơi thì――",
+      "jpname": "モノローグ",
+      "jptext": "『素早き鋼鉄の箱』は電車。\n『走り去る橋の下』『砂礫の門』は高架橋。そう予想をつけると――"
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "――Xem ra sứ giả đưa tin đã đến đúng nơi rồi.",
+      "jpname": "タニノギムレット",
+      "jptext": "――伝令は、正しく届いたようだな。",
+      "choice_data_list": [
+        "Gimlet!!"
+      ],
+      "jpchoice_data_list": [
+        "ギムレット！！"
+      ]
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Đừng vội vàng. Hấp tấp chỉ chuốc lấy sai lầm thôi. Thay vào đó…… hãy nhìn lên trên đi.",
+      "jpname": "タニノギムレット",
+      "jptext": "慌てるな。早計は失態を生む。\nそれよりも……上を見ろ。",
+      "choice_data_list": [
+        "Hả……?"
+      ],
+      "jpchoice_data_list": [
+        "え……？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(ẦM ẦM ẦM ẦM――!!!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ゴオオオオオ――ッ！！！！）",
+      "choice_data_list": [
+        "――!!"
+      ],
+      "jpchoice_data_list": [
+        "――！！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Kèm theo tiếng gầm vang dội, đoàn tàu điện lao vút qua ngay trên đỉnh đầu. Âm thanh chói tai dữ dội cùng rung chấn mạnh mẽ lập tức bao trùm lấy tôi――!",
+      "jpname": "モノローグ",
+      "jptext": "轟音を伴い、頭上を電車が駆け抜けていく。\n耳をつんざくような激しい響きと、強い振動に包まれた――！"
+    },
+    {
+      "name": "",
+      "text": "Chuyện chỉ diễn ra trong nháy mắt, nhưng dư âm và chấn động vẫn còn lưu lại trong cơ thể tôi một lúc lâu. Ngẩn người ra giây lát rồi hướng mắt nhìn lại――thì.",
+      "jpname": "モノローグ",
+      "jptext": "瞬く間の出来事だったが、音と衝撃がしばらく体に残っていた。\nしばらくぼんやりした後、視線をもとに戻す――と。",
+      "choice_data_list": [
+        "(Ơ, không thấy đâu rồi……!?)"
+      ],
+      "jpchoice_data_list": [
+        "（あれ、いない……！？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tanino Gimlet đã biến mất từ lúc nào không hay……! Thay vào đó, trên mặt đất có một lá thư rơi lại.",
+      "jpname": "モノローグ",
+      "jptext": "いつの間にか、タニノギムレットがいなくなっている……！\n代わりに、地面に1通の手紙が落ちていた。"
+    },
+    {
+      "name": "Lá thư",
+      "text": "\"Dấu chỉ thứ hai là nơi sinh tử tuần hoàn. Ta đợi tại vùng đất do Thần Hoa cai quản, trên bình nguyên gió Tây thổi nhẹ.\"",
+      "jpname": "手紙",
+      "jptext": "『第二の標は、生と死を繰り返す場所。\n花の神の治める地、西風そよぐ平原にて待つ』"
+    },
+    {
+      "name": "",
+      "text": "Vẫn mù mờ khó hiểu như cũ, nhưng――nói tới \"vùng đất do Thần Hoa cai quản\", chẳng lẽ là cánh đồng hoa sao……?",
+      "jpname": "モノローグ",
+      "jptext": "やはりよくわからないが――\n『花の神の治める地』というと、花畑のことだろうか……？"
+    },
+    {
+      "name": "",
+      "text": "Nhắc mới nhớ, hướng đoàn tàu vừa nãy chạy tới hình như có một cánh đồng hoa. Thử đi về phía đó xem sao cũng được.",
+      "jpname": "モノローグ",
+      "jptext": "そういえば、さっきの電車の行く先に花畑があったはず。\nそこへ向かってみてもいいかもしれない。"
+    },
+    {
+      "name": "",
+      "text": "Và rồi, tại nơi tôi vừa đặt chân tới――",
+      "jpname": "モノローグ",
+      "jptext": "そして、たどり着いた先に――"
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Xuất sắc đấy, ngươi đã đón nhận lời mời của gió Tây rồi à.",
+      "jpname": "タニノギムレット",
+      "jptext": "見事、西風の誘いを受けたか。",
+      "choice_data_list": [
+        "Quả nhiên là ở đây thật mà!",
+        "Quả nhiên là ở đây thật mà!"
+      ],
+      "jpchoice_data_list": [
+        "やっぱりここだったんだな！",
+        "やっぱりここだったんだね！"
+      ]
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "……Hừ, vẫn còn quá sớm để mở tiệc hoan hỉ đấy.",
+      "jpname": "タニノギムレット",
+      "jptext": "……フ、歓喜の宴にはまだ早い。"
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Hãy nhìn về đằng xa kia. Theo làn gió Tây êm ả, một cánh hoa đang lìa cành bay đi.",
+      "jpname": "タニノギムレット",
+      "jptext": "彼方を視ろ。長閑な西風に誘われて、花のひとひらが散っていく。"
+    },
+    {
+      "name": "",
+      "text": "Nhìn theo hướng ánh mắt của Tanino Gimlet, một cơn gió ấm áp thổi qua, cuốn từng cánh hoa nhẹ nhàng bay lên bầu trời――!",
+      "jpname": "モノローグ",
+      "jptext": "タニノギムレットの視線の先を見ると、\n暖かい風が吹き、花びらがふわりと空に舞い上がった――！"
+    },
+    {
+      "name": "",
+      "text": "Khung cảnh trước mắt bỗng chốc được tô điểm rực rỡ. Đắm mình trong dư vị của bức tranh tuyệt mỹ ấy rồi quay nhìn lại――thì.",
+      "jpname": "モノローグ",
+      "jptext": "一瞬にして鮮やかに彩られた、目の前の景色。\n美しい風景の余韻にひたりながら、視線をもとに戻す――と。",
+      "choice_data_list": [
+        "(Lại biến mất nữa rồi……!!)"
+      ],
+      "jpchoice_data_list": [
+        "（また、いなくなってる……！！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Y hệt lần trước, Tanino Gimlet đã biến mất chỉ trong chớp mắt, dưới đất lại rơi một lá thư.",
+      "jpname": "モノローグ",
+      "jptext": "先ほどと同じく、一瞬にしてタニノギムレットはいなくなっており、\n地面には1通の手紙が落ちていた。"
+    },
+    {
+      "name": "Lá thư",
+      "text": "\"Dấu chỉ cuối cùng là ngọn tháp cấm đã sinh ra sự chia cắt. Ta đợi trên đỉnh cao nhìn xuống muôn loài kia.\"",
+      "jpname": "手紙",
+      "jptext": "『最後の標は、分断を生みし禁断の塔。\n全てを見下ろすその頂にて待つ』"
+    },
+    {
+      "name": "",
+      "text": "Nhắc tới tháp thì hẳn là ngọn tháp có thể ngắm nhìn toàn thành phố rồi. Tuy hơi xa một chút, nhưng đã đi tới nước này rồi――tôi đành theo tới cùng luôn vậy!",
+      "jpname": "モノローグ",
+      "jptext": "塔というと、街を見渡せるタワーがあったはずだ。\n少し遠いが、ここまできたら――とことん付き合うことにしよう！"
+    },
+    {
+      "name": "",
+      "text": "Trong lúc đổi chuyến tàu điện qua lại, mặt trời dần lặn xuống――",
+      "jpname": "モノローグ",
+      "jptext": "電車を乗り継いでいるうち、陽は沈んでいき――"
+    },
+    {
+      "name": "",
+      "text": "Đến khi tới được ngọn tháp thì trời đã tối sầm.",
+      "jpname": "モノローグ",
+      "jptext": "タワーに着いた頃には、夜になっていた。"
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Giỏi lắm, ngươi đã đặt chân lên tới đỉnh cao nhất của tháp Babel rồi.",
+      "jpname": "タニノギムレット",
+      "jptext": "よくぞ、バベルの最上へとたどり着いた。",
+      "choice_data_list": [
+        "Ừ, tôi tới rồi đây!",
+        "Ừ, tôi tới rồi đây!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、来たぞ！",
+        "うん、来たよ！"
+      ]
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "……Khụ khụ, đừng có sơ hở quá thế chứ. Coi chừng bị nuốt chửng vào cơn hỗn loạn đấy.",
+      "jpname": "タニノギムレット",
+      "jptext": "……ククッ、隙を見せすぎるなよ。\n混乱に飲み込まれるぞ。"
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Cơ mà――hãy nhìn đi. Đó là khung cảnh cuối cùng. Bầy sói sắp đuổi kịp vầng trăng rồi.",
+      "jpname": "タニノギムレット",
+      "jptext": "それよりも――視ろ。最後の景色だ。\n狼が月に追いつく。"
+    },
+    {
+      "name": "",
+      "text": "Tôi phóng tầm mắt nhìn xuống thành phố giống như Tanino Gimlet――ngay khoảnh khắc ấy.",
+      "jpname": "モノローグ",
+      "jptext": "タニノギムレットと同じように、街を見下ろした――その瞬間。"
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "……Khụ khụ, ha ha ha! A ha ha ha!!",
+      "jpname": "タニノギムレット",
+      "jptext": "……ククッ、ハハハッ！　アハハハッ！！",
+      "choice_data_list": [
+        "――!!"
+      ],
+      "jpchoice_data_list": [
+        "――！！"
+      ]
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Aaaaaaaa ha ha ha ha!!!!!!",
+      "jpname": "タニノギムレット",
+      "jptext": "アーーーーーーーーーッハッハッハッハ！！！！！！"
+    },
+    {
+      "name": "",
+      "text": "Đèn đường đồng loạt bật sáng, chỉ trong nháy mắt cả khung cảnh bên dưới đã bừng lên rực rỡ――!",
+      "jpname": "モノローグ",
+      "jptext": "一斉に街灯が点き、瞬く間に眼下の景色が輝いた――！"
+    },
+    {
+      "name": "",
+      "text": "Toàn bộ thành phố lấp lánh rạng ngời chói lọi. Trước khung cảnh tựa bầu trời đêm được điểm xuyết bởi muôn vàn chòm sao ấy, tôi lặng người chẳng thể rời mắt.",
+      "jpname": "モノローグ",
+      "jptext": "街全体がまばゆく、きらきらと輝いている。\n星座に彩られた夜空のような光景に、しばらく目が離せなかった。"
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Thấy chưa, tia chớp trong tích tắc ấy!! Thời khắc kết thúc rồi mở ra ấy!!! Thứ gia vị thượng hạng và tuyệt đỉnh nhất ấy!!!!",
+      "jpname": "タニノギムレット",
+      "jptext": "見たか、一瞬の閃光を！！　終わり、始まるその刻をッ！！！\n最上にして、最高のスパイスをッ！！！！"
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Đây chính là thứ ta hằng mong ước!! Là khung cảnh mà tôi tìm kiếm!!!!",
+      "jpname": "タニノギムレット",
+      "jptext": "これこそが俺の望んだもの！！　ワタシの求める景色だッ！！！！",
+      "choice_data_list": [
+        "Đẹp thật đấy……!",
+        "Đẹp thật đấy……!"
+      ],
+      "jpchoice_data_list": [
+        "綺麗だな……！",
+        "綺麗だね……！"
+      ]
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Khụ khụ, ngươi cũng bị mê hoặc rồi à. ……Thật là diễm phúc.",
+      "jpname": "タニノギムレット",
+      "jptext": "ククッ、オマエも魅せられたか。\n……僥倖だ。",
+      "choice_data_list": [
+        "Chẳng lẽ cô muốn cho tôi ngắm khung cảnh này sao?",
+        "Chẳng lẽ cô muốn cho tôi ngắm khung cảnh này sao?"
+      ],
+      "jpchoice_data_list": [
+        "もしかして、この景色を見せたかったのか？",
+        "もしかして、この景色を見せたかったの？"
+      ]
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Vừa là khẳng định, nhưng cũng là phủ định.",
+      "jpname": "タニノギムレット",
+      "jptext": "肯定だが、否定でもあるな。"
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Hãy nhớ lại đi. Toàn bộ hành trình. Ngươi đã trải nghiệm những gì, đã lĩnh hội được điều chi. Thứ khắc sâu mãnh liệt nhất vào linh hồn ngươi là gì?",
+      "jpname": "タニノギムレット",
+      "jptext": "思い出せ。全ての行程を。如何なる体験をし、何を享受したか。\nオマエの魂に最も鮮烈に刻まれたものは？"
+    },
+    {
+      "name": "",
+      "text": "Nghe cô nói vậy, tôi liền ngẫm nghĩ lại. Những thứ tôi đã nhìn thấy hôm nay. Đó là――",
+      "jpname": "モノローグ",
+      "jptext": "そう言われ、想いを巡らせた。\n今日見てきたもの。それは――"
+    },
+    {
+      "name": "",
+      "text": "Đoàn tàu lao vút qua chỉ trong khoảnh khắc.",
+      "jpname": "モノローグ",
+      "jptext": "一瞬にして走り抜けた電車。"
+    },
+    {
+      "name": "",
+      "text": "Những cánh hoa lìa cành tung bay chỉ trong khoảnh khắc.",
+      "jpname": "モノローグ",
+      "jptext": "一瞬にして散った花びら。"
+    },
+    {
+      "name": "",
+      "text": "Thành phố đồng loạt thắp sáng chỉ trong khoảnh khắc. Ra vậy――nghĩ kỹ thì tất cả đều có một điểm chung.",
+      "jpname": "モノローグ",
+      "jptext": "一瞬にして明かりを灯した街。\nそうか――考えてみれば、全てに共通点がある。",
+      "choice_data_list": [
+        "Tất cả đều là chuyện xảy ra trong một khoảnh khắc",
+        "Tất cả đều là chuyện xảy ra trong một khoảnh khắc"
+      ],
+      "jpchoice_data_list": [
+        "全部、一瞬の出来事だったな",
+        "全部、一瞬の出来事だったね"
+      ]
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "……Đó là đáp án tối ưu nhất.",
+      "jpname": "タニノギムレット",
+      "jptext": "……最適解だ。"
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Những thứ tàn phai, tỏa sáng, rồi sinh sôi ngay trong khoảnh khắc. Những thứ in hằn mãnh liệt, khiến người ta mãi hoài niệm.",
+      "jpname": "タニノギムレット",
+      "jptext": "刹那にて散り、輝き、そして生まれるもの。\n強烈に焼きつき、想いを馳せたくなるもの。"
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "――Chính thứ đó là điều ta khao khát. Ta hành động là để chạm tới cực đỉnh ấy. Bởi thế, ta mới chạy.",
+      "jpname": "タニノギムレット",
+      "jptext": "――それこそが、俺の望むものだ。\nその極致を得るために行動する。故に、走る。",
+      "choice_data_list": [
+        "(Ra là vậy……)"
+      ],
+      "jpchoice_data_list": [
+        "（なるほど……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi cảm thấy mình đã hiểu ra phần nào. Thứ mà cô ấy khao khát――có lẽ chính là khoảnh khắc. Khoảnh khắc vì mong manh nên mới khắc ghi sâu đậm, khiến ta muốn lưu giữ mãi trong tim.",
+      "jpname": "モノローグ",
+      "jptext": "少しだけわかった気がする。彼女の望むもの――それは恐らく瞬間。\n儚いからこそ強烈に刻まれ、心に残したいと思う瞬間。"
+    },
+    {
+      "name": "",
+      "text": "Việc cô ấy chấp niệm với cả \"tốc độ\" lẫn \"sức mạnh\", nếu nghĩ rằng tất cả là vì chấp niệm với khoảnh khắc rực rỡ mãnh liệt đó thì lại càng dễ hiểu hơn.",
+      "jpname": "モノローグ",
+      "jptext": "『速さ』と『強さ』の両者にこだわっているのも、\n鮮烈な一瞬にこだわっているから、と考えればより理解できる。"
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Khụ khụ…… xem ra những dấu chỉ đã phát huy tác dụng rồi nhỉ.",
+      "jpname": "タニノギムレット",
+      "jptext": "ククッ……標は、役立ったようだな。",
+      "choice_data_list": [
+        "Cảm ơn cô vì đã chỉ cho tôi"
+      ],
+      "jpchoice_data_list": [
+        "教えてくれて、ありがとう"
+      ]
+    },
+    {
+      "name": "Tanino Gimlet",
+      "text": "Kẻ tìm ra đáp án là chính bản thân ngươi. Hãy tự gửi lời cảm ơn tới chính mình đi.",
+      "jpname": "タニノギムレット",
+      "jptext": "答えを得たのはオマエ自身だ。\n感謝は己に告げるがいい。"
+    },
+    {
+      "name": "",
+      "text": "Sau đó một lúc, hai người chúng tôi cùng ngắm cảnh đêm. Gương mặt Tanino Gimlet trông mãn nguyện hơn bao giờ hết.",
+      "jpname": "モノローグ",
+      "jptext": "それからしばらく、2人で夜景を楽しんだ。\nタニノギムレットの表情は、いつも以上に満足そうだった。"
+    }
+  ]
+}

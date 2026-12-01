@@ -1,0 +1,362 @@
+{
+  "title": "Cuộc đối thoại xua tan màn sương",
+  "jptitle": "霧を晴らすダイアローグ",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Ngày diễn ra cuộc đua tuyển chọn đã tới, nhưng―― tôi vẫn không sao thôi bận tâm về những lời TM Opera O từng nói.",
+      "jpname": "モノローグ",
+      "jptext": "選抜レースの日が訪れたのだが――\nやはりテイエムオペラオーの言っていたことが気にかかる。"
+    },
+    {
+      "name": "",
+      "text": "Với hy vọng hiểu thêm dù chỉ một chút về suy nghĩ của cô ấy, tôi quyết định đến xem cuộc đua.",
+      "jpname": "モノローグ",
+      "jptext": "彼女が何を思っているのか、それを少しでも知れればと\nレースを見に行ってみることにした。"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Ồ... Cậu cũng đến đấy à?",
+      "jpname": "テイエムオペラオー",
+      "jptext": "おや……君も来ていたのかい？",
+      "choice_data_list": [
+        "Tôi muốn hiểu thêm về cô một chút",
+        "Tôi muốn tìm hiểu thêm về cô một chút"
+      ],
+      "jpchoice_data_list": [
+        "もう少し君のことを知りたいと思って",
+        "もう少し貴方のことを知りたいと思って"
+      ]
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Hì hì, nếu vậy thì tất nhiên ta nhiệt liệt hoan nghênh! Cậu cứ thong thả thưởng thức cuộc đua đi nhé!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "ふふっ、そういうことならもちろん大歓迎さ！\nじっくりレースを見ていってくれたまえ！"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "...Ái chà, mới trò chuyện một lát mà các đối thủ hôm nay đã tới rồi kìa.",
+      "jpname": "テイエムオペラオー",
+      "jptext": "……っと、話しているうちに\n今日のライバルたちが来たようだ。"
+    },
+    {
+      "name": "Haru Urara",
+      "text": "Chào nha, Ope-chan! Cuộc đua hôm nay chắc vui lắm luôn đó♪",
+      "jpname": "ハルウララ",
+      "jptext": "やっほー、オペちゃん！\n今日のレース、すっごくたのしみだね♪"
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "Ơ, ờm... tuy tôi không tự tin lắm, nhưng tôi cũng sẽ cố gắng hết sức!",
+      "jpname": "メイショウドトウ",
+      "jptext": "え、えっと……自信はないですが、\n私も精一杯がんばりますっ！"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Ha ha ha! Khí thế của cả hai tốt lắm đấy! Ta rất mong chờ một màn so tài nảy lửa!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "はっはっは！　2人ともいい意気込みだね！\n熱い勝負を期待しているよ！"
+    },
+    {
+      "name": "",
+      "text": "Cuộc đua tuyển chọn định đoạt vận mệnh của các Mã Nương giờ đây đã chính thức bắt đầu――!",
+      "jpname": "モノローグ",
+      "jptext": "ウマ娘の命運を決める選抜レースが今、始まった――！"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Vinh quang... sẽ nằm trong tay ta...!!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "栄光は……このボクの手にっ……！！"
+    },
+    {
+      "name": "",
+      "text": "Cuộc đua diễn ra giằng co từ đầu đến cuối, nhưng ngay trước vạch đích, TM Opera O đã xoay xở bứt lên được, và rồi――",
+      "jpname": "モノローグ",
+      "jptext": "レースは終始混戦状態だったが、ゴール直前で\nテイエムオペラオーがなんとか抜け出し、そして――"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Phù... phù... hà...",
+      "jpname": "テイエムオペラオー",
+      "jptext": "ふっ……ふっ……はぁ……っ。"
+    },
+    {
+      "name": "",
+      "text": "Dù khá sát nút, TM Opera O vẫn giành chiến thắng ở vị trí thứ nhất.",
+      "jpname": "モノローグ",
+      "jptext": "危うくはあったものの、\nテイエムオペラオーは1着で勝ち切った。"
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "Phù... chỉ còn một chút nữa thôi vậy mà tôi vẫn không đuổi kịp...",
+      "jpname": "メイショウドトウ",
+      "jptext": "ふぅ……あと少しだったのに、追いつけませんでした……。"
+    },
+    {
+      "name": "Haru Urara",
+      "text": "Hộc... hộc... Cả Ope-chan lẫn Doto-chan đều chạy nhanh quá trời luôn!",
+      "jpname": "ハルウララ",
+      "jptext": "ぜぇ……ぜぇ……。\nオペちゃんもドトウちゃんも速かったね～！"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "............",
+      "jpname": "テイエムオペラオー",
+      "jptext": "…………。"
+    },
+    {
+      "name": "",
+      "text": "TM Opera O vừa đánh bại các đối thủ trong cuộc đua. Thế nhưng gương mặt cô ấy lại đượm vẻ trầm tư.",
+      "jpname": "モノローグ",
+      "jptext": "ライバルとのレースを制したテイエムオペラオー。\nだがその表情は沈んでいる。",
+      "choice_data_list": [
+        "Cô về nhất rồi, đó là một màn chạy tốt mà?",
+        "Cô về nhất rồi, cô chạy tốt lắm mà?"
+      ],
+      "jpchoice_data_list": [
+        "1着だし、いい走りだったぞ？",
+        "1着だし、いい走りだったよ？"
+      ]
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Phải rồi, cũng có thể nhìn nhận theo cách đó. Nhưng mà...",
+      "jpname": "テイエムオペラオー",
+      "jptext": "そうだね、そういう見方もできるだろう。\nでも……。"
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "A...",
+      "jpname": "メイショウドトウ",
+      "jptext": "あ……。"
+    },
+    {
+      "name": "Haru Urara",
+      "text": "Ủa? Ope-chan bị sao thế nhỉ...?",
+      "jpname": "ハルウララ",
+      "jptext": "あれっ？\nオペちゃん、どうしちゃったのかなぁ……？"
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "...Chẳng lẽ là không hài lòng với cách chiến thắng sao ạ?",
+      "jpname": "メイショウドトウ",
+      "jptext": "……もしかして、勝ち方に納得していないんでしょうか。",
+      "choice_data_list": [
+        "Cách chiến thắng?"
+      ],
+      "jpchoice_data_list": [
+        "勝ち方？"
+      ]
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "Ờm... đây chỉ là suy nghĩ riêng của em thôi, có thể hoàn toàn sai, chắc chắn là sai bét luôn ấy ạ, nhưng mà...",
+      "jpname": "メイショウドトウ",
+      "jptext": "あの……これはあくまで私の考えで、\nぜんぜん違うかもしれないし、きっとぜんぜん違うんですけど……。"
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "Opera O-san luôn đặt mục tiêu cao đến mức em cũng phải noi theo học hỏi.",
+      "jpname": "メイショウドトウ",
+      "jptext": "オペラオーさんは、私も見習わないといけないくらい\n常に目標が高いんです。"
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "Hình như Opera O-san luôn tự nhủ \"phải thể hiện được khí chất của một 'Bá Vương'\"... Nên một chiến thắng sát nút như hôm nay chắc là...",
+      "jpname": "メイショウドトウ",
+      "jptext": "『“覇王”としての貫録を示さなくては』って\n心がけてるみたいで……。だから今日みたいな僅差での決着は……。"
+    },
+    {
+      "name": "",
+      "text": "\"Khí chất của một 'Bá Vương'\"―― và cả dáng vẻ chưa từng thấy trước đây kia nữa.",
+      "jpname": "モノローグ",
+      "jptext": "『“覇王”としての貫録』――\nそして、これまでに見せたこともないあの様子。"
+    },
+    {
+      "name": "",
+      "text": "Xem ra ngay cả trong việc chạy đua, cô ấy cũng thực sự muốn sống trọn với danh hiệu \"Bá Vương\".",
+      "jpname": "モノローグ",
+      "jptext": "どうやら彼女は、走ることにおいても\n本気で“覇王”を貫こうと考えているらしい。"
+    },
+    {
+      "name": "",
+      "text": "Lo lắng cho cô ấy, tôi bèn đuổi theo. ――Đến khi tìm thấy được cô ấy, bầu trời đã phủ kín mây xám xịt.",
+      "jpname": "モノローグ",
+      "jptext": "彼女のことが気になり追いかける。\n――ようやく見つけた時には、空はどんよりと曇っていた。"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Ồ, là cậu sao...",
+      "jpname": "テイエムオペラオー",
+      "jptext": "おや、君か……。"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Cậu thấy giữa bầu trời quang đãng và bầu trời âm u, bên nào đẹp hơn?",
+      "jpname": "テイエムオペラオー",
+      "jptext": "君は、晴れた空と曇った空、どちらの方がいいと思う？"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Ta thích bầu trời quang đãng. Bởi ánh nắng mặt trời có thể tiếp thêm dũng khí cho tất cả mọi người.",
+      "jpname": "テイエムオペラオー",
+      "jptext": "ボクは晴れた空が好きだ。\nなぜなら太陽の輝きは、みなに勇気を与えてくれるから。",
+      "choice_data_list": [
+        "C-Cô đang nói chuyện gì vậy...?",
+        "C-Cô đang nói về chuyện gì thế...?"
+      ],
+      "jpchoice_data_list": [
+        "な、何の話だ……？",
+        "な、何の話……？"
+      ]
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Chuyện về thứ mà ta đang hướng tới đấy. ...Phải rồi, để ta kể cho cậu nghe một chuyện hồi nhỏ nhé.",
+      "jpname": "テイエムオペラオー",
+      "jptext": "ボクが目指すものの話さ。\n……そうだな、少し昔話をしようか。"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Thuở nhỏ, ta từng có lần bị lạc trong rừng sâu.",
+      "jpname": "テイエムオペラオー",
+      "jptext": "子どもの頃、ボクは森の中で迷ってしまったことがあったんだ。"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Giữa khu rừng tối tăm, chẳng biết bản thân đang ở đâu... ta có cảm giác như mình bị bỏ lại một mình trơ trọi trên thế gian này vậy.",
+      "jpname": "テイエムオペラオー",
+      "jptext": "暗い森の中、自分がどこにいるかもわからず……\nまるでこの世に1人、取り残されたような感覚を覚えたよ。"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Thế nhưng... ôi, ta quả thực quá may mắn. Bởi chính tại nơi đó, ta đã có cơ duyên gặp gỡ.",
+      "jpname": "テイエムオペラオー",
+      "jptext": "けれど……嗚呼、ボクは幸運だった。\nなぜならそこで出会うことができたのだから。"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "――Gặp được một Mã Nương làm thay đổi cả vận mệnh của ta.",
+      "jpname": "テイエムオペラオー",
+      "jptext": "――運命を変える、1人のウマ娘にね。",
+      "choice_data_list": [
+        "Một Mã Nương làm thay đổi vận mệnh?"
+      ],
+      "jpchoice_data_list": [
+        "運命を変えるウマ娘？"
+      ]
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Đúng vậy... Trong khu rừng sâu mà ta lang thang lạc bước đến, người ấy ở ngay bên trong dòng suối.",
+      "jpname": "テイエムオペラオー",
+      "jptext": "そう……ボクが彷徨い、\nそしてたどり着いた森の奥、その泉の中にいた。"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Từ mặt nước trong vắt, người ấy mỉm cười nhìn ta và nhắn nhủ rằng \"Không sao đâu\".",
+      "jpname": "テイエムオペラオー",
+      "jptext": "彼女は澄み切った水面からボクに微笑み、\n『大丈夫だ』と言い聞かせてくれたんだ。"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Dáng vẻ ấy mạnh mẽ... và tuyệt mỹ hơn bất cứ thứ gì trên đời này... Lòng ta rung động mãnh liệt khôn nguôi...!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "その姿はこの世のどんなものより強く……美しく……。\nボクは激しく心を揺さぶられた……！"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Ta đã nghĩ, trên đời này lại có một tồn tại tỏa sáng rực rỡ đến nhường này sao...!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "この世には、こんなにも輝きに満ちた存在がいるのかと……！",
+      "choice_data_list": [
+        "Khoan đã. Ở trong dòng suối nghĩa là...",
+        "Chờ chút đã. Ở bên trong dòng suối tức là..."
+      ],
+      "jpchoice_data_list": [
+        "ちょっと待った。泉の中ってことは……",
+        "ちょっと待って。泉の中ってことは……"
+      ]
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Phải―― chính xác! Mã Nương ấy chính là hình bóng của ta phản chiếu dưới mặt suối!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "そう――その通り！\nそのウマ娘こそ、泉に映ったボク自身だったんだ！"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Đó là một cú chấn động hệt như bị sét đánh trúng vậy! Không ngờ bản thể mang tên ta lại rực rỡ và tràn đầy hy vọng đến thế!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "まるでカミナリに打たれたような衝撃だったよ！\nボクという存在がこうも輝かしく、希望に満ち溢れているとは！"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Nếu ta trở thành vị vua tuyệt đối... \"Bá Vương Cuối Thế Kỷ\", thì ánh hào quang ấy sẽ còn chói lọi đến nhường nào nữa chứ!?",
+      "jpname": "テイエムオペラオー",
+      "jptext": "もしボクが絶対的な王者……“世紀末覇王”となれば、\nその輝きはどれほどのものとなるだろう！？"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Chẳng phải ta thậm chí có thể trở thành một tồn tại soi sáng thế gian tựa như mặt trời luôn sao!?",
+      "jpname": "テイエムオペラオー",
+      "jptext": "太陽のように世界を照らす存在にすら\nなれてしまうのではないだろうか！？"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Vậy thì ta sẽ vươn tới đỉnh cao ấy! Trở thành một Mã Nương tựa vầng dương mang hạnh phúc đến cho muôn người!!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "ならばボクは目指そう！\nみなを幸福にする、太陽のようなウマ娘にっ！！"
+    },
+    {
+      "name": "",
+      "text": "Tôi không hiểu rõ lắm ý nghĩa lời cô ấy nói. Thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "言葉の意味はよくわからない。\nでも――"
+    },
+    {
+      "name": "",
+      "text": "Tấm lòng nghiêm túc muốn trở thành \"Bá Vương\" của TM Opera O lại truyền đến tôi vô cùng mãnh liệt.",
+      "jpname": "モノローグ",
+      "jptext": "テイエムオペラオーが本気で“覇王”を目指している\nその想いは強く伝わってくる。"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "――Ồ?",
+      "jpname": "テイエムオペラオー",
+      "jptext": "――おや？"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Ôi, nhìn kia kìa! Trời đang quang dần rồi!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "おおっ、見たまえ！　空が晴れてきた！"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Đúng rồi, chính là ánh sáng ấy... Thứ mà ta hướng đến chính là ánh hào quang tuyệt đối kia...!!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "そう、あの輝き……。\nボクが目指すのはあの絶対的な輝きだ……！！"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Hì hì, ta cũng không thể cứ đứng yên thế này mãi được. Vì chiến thắng tiếp theo, ta phải dốc sức vào bài tập của \"Bá Vương\" thôi!!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "ふふっ、ボクもこうしてはいられないな。\n次の勝利のため、“覇王”のトレーニングに励まなければ！！"
+    },
+    {
+      "name": "TM Opera O",
+      "text": "Hỡi mặt trời, cảm ơn đã soi lối chỉ đường cho ta! Ha ha ha ha! Ha ha ha ha ha ha ha!!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "太陽よ、ボクに標を示してくれてありがとう！\nはっはっはっは！　はーっはっはっはっはっはっは！！"
+    },
+    {
+      "name": "",
+      "text": "Đôi mắt của TM Opera O khi ngước nhìn bầu trời rực sáng lấp lánh ánh hy vọng.",
+      "jpname": "モノローグ",
+      "jptext": "空を見上げるテイエムオペラオーの瞳は、\nきらきらとした希望の光に満ちていた。"
+    }
+  ]
+}

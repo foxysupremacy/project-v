@@ -1,0 +1,372 @@
+{
+  "title": "Để trở thành Cullinan ngời sáng",
+  "jptitle": "輝き宿すカリナンであるために",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm nay tôi được Royce and Royce rủ đi xem đua. Chuyện hợp đồng Trainer với cô ấy đến giờ vẫn còn lửng lơ chưa ngã ngũ.",
+      "jpname": "モノローグ",
+      "jptext": "ロイスアンドロイスに誘われて、今日はレース観戦に来ていた。\n彼女とのトレーナー契約については、今も曖昧なままだ。",
+      "choice_data_list": [
+        "Hôm nay sao cô lại rủ tôi tới đây thế?",
+        "Hôm nay sao cô lại mời tôi đi xem đua vậy?"
+      ],
+      "jpchoice_data_list": [
+        "今日はどうして誘ってくれたんだ？",
+        "今日はどうして誘ってくれたの？"
+      ]
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Chuyện đó để s-a-u đi. Nào, giải \"Satsuki Sho\" sắp bắt đầu rồi đấy!",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "それはあ・と・で。\nさあ、『皐月賞』が始まるわ！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Ứng viên số 1 được kỳ vọng nhất chính là Mã Nương này — Tokai Teio! Cho đến nay cô đã toàn thắng cả 4 trận!",
+      "jpname": "実況",
+      "jptext": "1番人気はこのウマ娘――トウカイテイオー！\nここまで4戦全勝です！"
+    },
+    {
+      "name": "",
+      "text": "Chặng mở màn của chuỗi Tam Miện Classic tranh ngôi mạnh nhất thế hệ — \"Satsuki Sho\". Mọi sự chú ý đều đổ dồn vào Tokai Teio, người đã giành chiến thắng đầy thuyết phục ở trận khởi động.",
+      "jpname": "モノローグ",
+      "jptext": "世代最強を争うクラシック三冠レースの一戦目、『皐月賞』。\n前哨戦で強い勝ち方をしたトウカイテイオーに注目が集まっていた。"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Ở cuộc đua đông thí sinh thế này, xuất phát ở ô ngoài cùng là bất lợi áp đảo. Rốt cuộc chiến thuật của Teio-san sẽ là...",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "多人数の大外枠は圧倒的に不利。\n果たして、テイオーさんの作戦は――"
+    },
+    {
+      "name": "Tokai Teio",
+      "text": "Hì hì, thà chạy bên ngoài còn dễ thoát hơn là bị kẹt giữa đám đông chứ! Người ta cứ bảo chạy ngoài bất lợi hay thiệt quãng đường gì đó, nhưng mà...",
+      "jpname": "トウカイテイオー",
+      "jptext": "へへっ、揉まれるくらいなら、外のが走りやすいもんね！\n外は不利とか、距離のロスがとか言われるけど――"
+    },
+    {
+      "name": "Tokai Teio",
+      "text": "Với Teio này thì chẳng nhằm nhò gì hết!!",
+      "jpname": "トウカイテイオー",
+      "jptext": "ボクには、関係ないッ！！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Tokai Teio, Tokai Teio đang dẫn đầu! Mạnh quá!! Tokai Teio cán đích ở vị trí thứ nhất!",
+      "jpname": "実況",
+      "jptext": "トウカイテイオー、トウカイテイオーが先頭だ！\n強い！！　トウカイテイオー、1着でゴールイン！"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Tài năng áp đảo, lật ngược cả bất lợi... Những Mã Nương như Teio-san mới thực sự được gọi là thiên tài đấy nhỉ.",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "不利さえ覆す、圧倒的な才能……。\nテイオーさんのようなウマ娘を、真の天才と言うのよね。",
+      "choice_data_list": [
+        "Có khi nào, Mã Nương mà cô từng thấy ngày xưa chính là...",
+        "Chẳng lẽ, Mã Nương mà cô từng nhìn thấy hồi nhỏ là..."
+      ],
+      "jpchoice_data_list": [
+        "もしかして、昔、君が見たウマ娘って……",
+        "もしかして、昔、貴方が見たウマ娘って……"
+      ]
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Phải, chính là Tokai Teio-san đấy.",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "ええ、トウカイテイオーさんよ。"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Toàn thắng 5 trận bất bại, chẳng phải ngang ngửa Symboli Rudolf luôn sao!? Biết đâu Teio lại là kẻ mạnh nhất mọi thời đại ấy chứ!",
+      "jpname": "観客A",
+      "jptext": "5戦無敗って、シンボリルドルフ並みじゃない！？\nテイオー、歴代最強かも！"
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Xuất phát tận ô ngoài cùng mà vẫn thắng áp đảo chẳng chút chật vật... Đúng chuẩn đẳng cấp mạnh nhất, hóng xem cô ấy còn thắng liên tiếp đến đâu nữa đây!",
+      "jpname": "観客B",
+      "jptext": "大外枠だったのに、危なげなく圧勝だぜ……。\nまさに最強格、どこまで勝ち続けるか楽しみだな！"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Hihi, y hệt như hồi ấy nhỉ... Những người chứng kiến màn chạy của Teio-san đều hết lời ca ngợi sức mạnh đó, rồi đem cô ấy ra so sánh với những Mã Nương từng được mệnh danh là mạnh nhất.",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "ふふ、あの時と同じね……。テイオーさんの走りを見た人々は、\nその強さを絶賛し、最強と称されたウマ娘と比較した。"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Hễ chủ đề \"Mã Nương mạnh nhất\" được nhắc tới... thì chẳng bao lâu sau lại xoay sang chuyện ai mới là kẻ mạnh nhất. Cái gọi là \"cuộc tranh luận kẻ mạnh nhất\" đấy mà.",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "『最強のウマ娘』が話題に上ると……やがて、\n誰が最強かという話になっていく。いわゆる“最強論争”ね。"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Ví dụ như Mã Nương mạnh nhất sở hữu năm danh hiệu G1 bao gồm cả Tam Miện Classic. Hay ví dụ như Mã Nương mạnh nhất với kỷ lục toàn thắng 11 trận chưa từng bị phá vỡ.",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "例えば、クラシック三冠を含むGⅠ五冠の最強ウマ娘。\n例えば、いまだ破られぬ全勝記録、11戦11勝の最強ウマ娘。"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Symboli Rudolf-san, rồi cả Maruzensky-san nữa, đều từng được người ta nhắc đến như những Mã Nương mạnh nhất. Đúng vậy...",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "シンボリルドルフさんに、それからマルゼンスキーさんも、\n最強のウマ娘として語られることがある。そう――"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "\"Kẻ mạnh nhất\" không chỉ có một. \"Nước rút cuối mạnh nhất\", \"chuyên gia đường dài mạnh nhất\"... Tiêu chuẩn của danh xưng mạnh nhất rất đa dạng.",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "“最強”は、ひとつじゃない。\n『末脚最強』、『最強ステイヤー』……最強の基準は、様々ある。"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Nếu vậy... hẳn cũng phải có một danh hiệu \"mạnh nhất\" xứng tầm với tôi chứ nhỉ?",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "それなら……私に相応しい“最強”だって、あるはずでしょう？",
+      "choice_data_list": [
+        "...! Ra đó chính là \"kẻ mạnh nhất\" mà cô hướng tới sao",
+        "...! Thì ra đó là ngôi vị \"mạnh nhất\" mà cô nhắm tới à"
+      ],
+      "jpchoice_data_list": [
+        "！……それが、君の目指す“最強”か",
+        "！……それが、貴方の目指す“最強”"
+      ]
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Đúng thế. Với lại, chỉ mạnh thôi thì chưa đủ để trở thành tồn tại được lưu truyền hậu thế đâu. \"Mạnh nhất\" chính là phải hội tụ cả thành tích lẫn \"câu chuyện kịch tính\" làm lay động lòng người.",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "ええ。そして、ただ強いだけでは、語り継がれる存在にはなれない。\n“最強”とは――戦績と心を掴む『ドラマ』を備えてこそよ。"
+    },
+    {
+      "name": "Tokai Teio",
+      "text": "Trước tiên là một chiếc vương miện! Mục tiêu tiếp theo dĩ nhiên là cả ba chiếc rồi!",
+      "jpname": "トウカイテイオー",
+      "jptext": "――まずは一冠！　狙うは、もちろん三冠さ！"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Cả thành tích ấy, lẫn kịch tính ấy. Teio-san đều có thể tự mình tạo nên bằng đôi chân của bản thân.",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "その戦績も、ドラマも。\nテイオーさんは、自らの脚で作り出せる。"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Tôi không có được thứ tài năng xuất chúng đến vậy. Nhưng mà... riêng khoản kịch tính thì tôi có thể tạo ra bằng cái đầu này!",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "私には、それほどの才能はない。\nでもね……ドラマなら、私の頭脳で作り出せるわ！"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Bằng cách tự biên tự diễn hình ảnh của chính mình!",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "セルフプロデュースで！"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Nếu thành tích có thua kém, thì chỉ cần bù đắp bằng kịch tính để thu hút người xem là được! Chỉ cần khiến fan ghi nhớ lấy tôi, chuyện gì tôi cũng làm tuốt!",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "戦績で劣るなら、その分、ドラマで引きつければいい！\nファンに私を覚えてもらうためなら、何だってやってやる！"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Đã chạy trên đường đua... đã sống trên đời này! Chẳng phải ai cũng muốn trở thành một Mã Nương được đời sau mãi nhắc tên hay sao!",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "走るからには……生きるからには！\n後世まで語り継がれるようなウマ娘に、なりたいじゃない！",
+      "choice_data_list": [
+        "(À... ra là thế...)"
+      ],
+      "jpchoice_data_list": [
+        "（ああ……そうか……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Mỗi khi nhìn cô ấy, lòng tôi lại dâng lên một nỗi xao động khó tả, khiến tôi chẳng thể nào làm ngơ được —",
+      "jpname": "モノローグ",
+      "jptext": "彼女を見ていると、どうしようもなく胸がざわついて、\n見過ごすことができなかったのは――"
+    },
+    {
+      "name": "Trainer kỳ cựu",
+      "text": "Nghe nói hồi ở trường đào tạo Trainer, cậu có thành tích xuất sắc lắm phải không! Trainer <username>. Mục tiêu của cậu là gì thế?",
+      "jpname": "中堅トレーナー",
+      "jptext": "トレーナー養成学校では、成績優秀だったそうじゃないか！\n<username>トレーナー。君の目標は？",
+      "choice_data_list": [
+        "À thì... trước mắt tôi muốn giúp học trò thắng 1 trận đã ạ"
+      ],
+      "jpchoice_data_list": [
+        "ええと……まずは、1勝させたいですね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi hiểu rõ sức mình tới đâu. Giờ này đâu dễ gì bị mấy lời tâng bốc làm mờ mắt. Nhưng tận sâu trong lòng, tôi cũng chẳng muốn kết thúc mờ nhạt như bao kẻ bình thường khác.",
+      "jpname": "モノローグ",
+      "jptext": "身の程は知っている。今さら、お世辞に踊らされはしない。\nだけど心の底では、その他大勢で終わりたくないとも思っていた。"
+    },
+    {
+      "name": "",
+      "text": "Vì giữ thể diện, tôi đã kìm nén không nói ra tham vọng ấy. Phần lớn mọi người hẳn cũng vậy. Thế nhưng, cô ấy thì...",
+      "jpname": "モノローグ",
+      "jptext": "体裁を考えて、その欲を口にすることは控えた。\n多くの人がそうだろう。だが、彼女は……。"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Đây là ước mơ của tôi. Là tấm lòng thật của tôi. ...Thế nào?",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "これが、私の夢。私の本心。\n……どうかしら？"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Cậu sẽ bắt cặp với một Mã Nương bẩm sinh đã có tài năng... hay là bắt cặp với một Mã Nương tuy thiếu thiên phú nhưng vẫn không ngừng vùng vẫy, quyết tâm hướng tới ngôi vị mạnh nhất?",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "生まれつき才能あるウマ娘と組むのか……それとも、\n才はなくともあがき続けて、最強を目指すウマ娘と組むのか。"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Cậu sẽ chọn bên nào đây?",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "貴方は、どちらを選ぶの？"
+    },
+    {
+      "name": "",
+      "text": "Khát khao được công nhận, chẳng hề che giấu sự tham vọng mà dốc hết mọi thủ đoạn. Sự chấp niệm mãnh liệt mà cô ấy dành cho việc tự xây dựng hình ảnh ấy —",
+      "jpname": "モノローグ",
+      "jptext": "認められたいと、貪欲さを隠すことなくあらゆる手を尽くす。\nその、セルフプロデュースにかける執念――"
+    },
+    {
+      "name": "",
+      "text": "Dáng vẻ bất chấp tất cả ấy... đã đánh thẳng vào lồng ngực tôi. Trái tim tôi như tìm thấy sự đồng điệu.",
+      "jpname": "モノローグ",
+      "jptext": "なりふり構わぬその姿に……胸を衝かれた。\n心が、同調する。",
+      "choice_data_list": [
+        "Tôi muốn cùng cô... tìm ra con đường dẫn tới ngôi vị mạnh nhất!",
+        "Tôi muốn đồng hành cùng cô... trên con đường vươn tới ngôi vị mạnh nhất!"
+      ],
+      "jpchoice_data_list": [
+        "俺は、君と……最強へ至る道を探したい！",
+        "私は、貴方と……最強へ至る道を探したい！"
+      ]
+    },
+    {
+      "name": "Royce and Royce",
+      "text": ".........Phù...",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "…………………………。ふぅー……。",
+      "choice_data_list": [
+        "(Thở dài cơ á!?)"
+      ],
+      "jpchoice_data_list": [
+        "（ため息！？）"
+      ]
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Trainer-san. Cậu còn nhớ chuyện lúc nãy không? Để trở thành \"kẻ mạnh nhất\", cần phải có cả thành tích lẫn \"kịch tính\".",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "トレーナーさん。さっきの話、覚えていて？\n“最強”となるには、戦績と『ドラマ』が必要なの。"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Một màn kịch tính mà bất cứ ai chứng kiến cũng phải nức lòng kể lại.",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "誰もがつい話したくなるような、ドラマが。"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "...Cậu hiểu ý tôi rồi chứ?",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "……わかるわよね？"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Xin lỗi nhé, tiếng reo hò ồn quá nên tôi chẳng nghe rõ gì cả... Trainer-san, phiền cậu nói lại lần nữa được không♪",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "ごめんなさい、歓声がすごくて、聞こえなくて……。\nトレーナーさん、もう一回、お願いします♪",
+      "choice_data_list": [
+        "(Ý bảo phải làm lại cho thật kịch tính chứ gì...!)"
+      ],
+      "jpchoice_data_list": [
+        "（ドラマチックにやり直せと……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhưng đã xác định cùng cô ấy hướng tới danh hiệu \"mạnh nhất\", việc tự tạo hình ảnh là điều bắt buộc. Coi như đây cũng là buổi tổng duyệt hướng tới Twinkle Series vậy...",
+      "jpname": "モノローグ",
+      "jptext": "だが、彼女と“最強”を目指す以上、セルフプロデュースは必須。\nいわばこれも、トゥインクル・シリーズに向けた予行演習か……。",
+      "choice_data_list": [
+        "Tôi hứa nhất định sẽ dẫn dắt cô trở thành \"kẻ mạnh nhất\"!",
+        "Tôi cam đoan sẽ đưa cô chạm tới ngôi vị \"kẻ mạnh nhất\"!"
+      ],
+      "jpchoice_data_list": [
+        "君を必ず“最強”に導くと、約束する！",
+        "貴方を必ず“最強”に導くと、約束する！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Với trí tuệ cùng khả năng tự lăng xê bản thân của cô ấy, lấy mạng xã hội làm bàn đạp, hẳn cô ấy có thể tự tay khai mở con đường trở thành huyền thoại được lưu truyền hậu thế.",
+      "jpname": "モノローグ",
+      "jptext": "彼女の頭脳とセルフプロデュース力があれば、SNSを足がかりに、\n語り継がれる存在となる道を、自ら切り拓いていけるだろう。"
+    },
+    {
+      "name": "",
+      "text": "Nếu Royce and Royce thực sự trở thành một tồn tại \"mạnh nhất\" — chắc chắn cô ấy sẽ tiếp thêm hy vọng cho biết bao Mã Nương có hoàn cảnh giống như mình.",
+      "jpname": "モノローグ",
+      "jptext": "ロイスアンドロイスが“最強”たる存在になれたなら――\n彼女と同じようなウマ娘たちに、希望を与えられるに違いない。"
+    },
+    {
+      "name": "",
+      "text": "Rằng dẫu không được trời phú cho tài năng áp đảo, ta vẫn có thể hiên ngang giương cao ước mơ và giành lấy ngôi vị \"kẻ mạnh nhất\".",
+      "jpname": "モノローグ",
+      "jptext": "圧倒的な才能に恵まれてはいなくとも、望むままに夢を掲げ、\n“最強”の座を掴み取ることはできるのだと。",
+      "choice_data_list": [
+        "Hãy để tôi giúp sức cho ước mơ trở thành \"kẻ mạnh nhất\" của cô!",
+        "Hãy cho tôi được đồng hành và nâng đỡ ước mơ \"mạnh nhất\" của cô!"
+      ],
+      "jpchoice_data_list": [
+        "君の“最強”の夢を、支えさせてくれ！",
+        "貴方の“最強”の夢を、支えさせて！"
+      ]
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Trainer-san...!",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "トレーナーさん……！"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Vâng... Nếu cậu không chê một người như tôi. Vậy xin nhờ cậu giúp đỡ thật nhiều nhé...!",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "はい……私でよろしければ。\nどうぞよろしくお願いします……！"
+    },
+    {
+      "name": "Khán giả",
+      "text": "\"Cái vừa rồi... là chiêu mộ đúng không!? Ký kết hợp đồng phụ trách đấy à!\" \"Chúc mừng nhé! Oaa, tự dưng được chứng kiến cảnh đỉnh quá đi mất!\"",
+      "jpname": "観客たち",
+      "jptext": "『今のって……スカウトだよな！？　担当契約の！』\n『おめでとう！　わあっ、すごい場に居合わせちゃった！』"
+    },
+    {
+      "name": "",
+      "text": "Từ đám đông khán giả xung quanh, tiếng hò reo và những tràng pháo tay vang lên rộn rã. Chắc chắn đây đã trở thành màn khởi đầu khiến họ muốn kể mãi không thôi —",
+      "jpname": "モノローグ",
+      "jptext": "周囲の観客から、歓声と拍手が沸き起こる。\nきっと、彼らが語りたくなる門出となったに違いない――"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Tôi ghi nhận nhiệt huyết của cậu đấy, nhưng mà... bình thường quá. Kho từ vựng lẫn cách diễn đạt còn nghèo nàn lắm. Thôi được, khoản đó cứ rèn dần sau vậy.",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "熱意は買うけれど……普通ね。台詞のバリエーションも乏しい。\nまあ、そのあたりは追々かしら。"
+    },
+    {
+      "name": "Royce and Royce",
+      "text": "Chung một con thuyền rồi — cậu cũng phải nỗ lực hết sức lên đấy nhé, Trainer-san.",
+      "jpname": "ロイスアンドロイス",
+      "jptext": "一蓮托生――貴方にも頑張ってもらわないとね、トレーナーさん。"
+    }
+  ]
+}
