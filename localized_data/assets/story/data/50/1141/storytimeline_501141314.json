@@ -1,0 +1,542 @@
+{
+  "title": "Sau Japan Cup - Tiến bước cùng định mệnh",
+  "jptitle": "ジャパンCの後に・運命と共に往こう",
+  "text_block_list": [
+    {
+      "name": "Epiphaneia",
+      "text": "Haaaaaaaaaaaaa!!!!",
+      "jpname": "エピファネイア",
+      "jptext": "はあああああああああああああ！！！！"
+    },
+    {
+      "name": "",
+      "text": "(Ồ ồ ồ ồ……!?)",
+      "jpname": "モノローグ",
+      "jptext": "（おおおおおお……っ！？）"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Khoan đã!? Epiphaneia đang chạy bứt tốc điên cuồng ngay từ đầu kìa……!?",
+      "jpname": "観客A",
+      "jptext": "あれ！？　エピファネイア、\nぶっ飛ばしてる……！？"
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Đúng thật, chẳng có dấu hiệu gì là ghìm sức lại cả…… L-Liệu có trụ nổi không đấy……? Hay lại sắp mất kiểm soát nữa……!?",
+      "jpname": "観客B",
+      "jptext": "確かに、全然抑えてる感じがない……\nも、持つのか……？　また大暴走……！？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Tiền bối Epi……!!",
+      "jpname": "デアリングタクト",
+      "jptext": "エピ先輩……！！"
+    },
+    {
+      "name": "Khán giả C",
+      "text": "……Cơ mà nếu chạy kiểu đó mà vẫn thắng nổi thì bá đạo quá đi chứ? Ừ, bá đạo thật sự luôn! Hồi hộp quá trời……!",
+      "jpname": "観客C",
+      "jptext": "……でもさ、これで勝てたらヤバない？\nうん、ヤバすぎるって！　ワクワクする……！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Tiến lên! Tiến lên!! Tiến lên nào!!!! Bản thân mình ơi, hãy bùng nổ đi!!",
+      "jpname": "エピファネイア",
+      "jptext": "行け！　行け！！　行け！！！！\nアタシよ、爆発しろ！！"
+    },
+    {
+      "name": "Tiếng nói của định mệnh",
+      "text": "(Đúng rồi tiến lên, đừng do dự nữa!! Không sao đâu! Ta đã biết rõ rồi! Hãy chế ngự――nguồn sức mạnh này đi!)",
+      "jpname": "運命の声",
+      "jptext": "（そうだ進め、迷わず行こう！！　大丈夫だ！\nアタシはもう知ってる！\nこの力を――乗りこなせ！）"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Đúng thế đấy, \"Tiếng nói\" à!! ――Hãy cùng nhau tiến bước nào!!!!",
+      "jpname": "エピファネイア",
+      "jptext": "そうだな、“声”よ！！\n――ともに行こう！！！！"
+    },
+    {
+      "name": "Epi & Tiếng nói",
+      "text": "Ooooooooooooooooooooooooooooooooooooo!!!!",
+      "jpname": "エピ＆声",
+      "jptext": "おおおおおおおおおおおおおおおおおおおお\nおおおおおおおおおおおおおおおおお！！！！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Epiphaneiaaaaaaa!! Sức mạnh kinh hoàng làm sao! Ngôi vị mạnh nhất năm nay đã được định đoạt! Epiphaneia, một chiến thắng đầy choáng ngợp!!!!",
+      "jpname": "実況",
+      "jptext": "エピファネイアだあああああああああ！！\nなんという強さ！　今年の最強が決まった！\nエピファネイア、圧巻の勝利！！！！"
+    },
+    {
+      "name": "",
+      "text": "(Oaaaaaaa……!!)",
+      "jpname": "モノローグ",
+      "jptext": "（わああああああ……！！）"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Thấy chưa hả!!",
+      "jpname": "エピファネイア",
+      "jptext": "見たか！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Tôi rất mạnh! Tôi được định mệnh yêu thương!!",
+      "jpname": "エピファネイア",
+      "jptext": "アタシは強い！\nアタシは運命に愛されてる！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Hãy đi theo Epiphaneia này――cùng tiến bước nào!!!!",
+      "jpname": "エピファネイア",
+      "jptext": "エピファネイアに――ついてこい！！！！",
+      "choice_data_list": [
+        "(Em mạnh quá mức rồi đấy……!!)",
+        "(Em thật sự quá mạnh rồi đấy……!!)"
+      ],
+      "jpchoice_data_list": [
+        "（強すぎるよ、君は……！！）",
+        "（強すぎるよ、貴方は……！！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Gửi trọn niềm vui, niềm tự hào và cả sự kính phục. Tôi dành cho em ấy tràng pháo tay vang dội hết sức mình.",
+      "jpname": "モノローグ",
+      "jptext": "喜びと、誇りと、敬意を込めて。\nめいっぱいの拍手を彼女へと送る。"
+    },
+    {
+      "name": "",
+      "text": "Sức mạnh phi thường của Epiphaneia từng khiến tôi choáng ngợp ngay lần đầu gặp gỡ――hôm nay, đã tỏa sáng rực rỡ hơn bao giờ hết.",
+      "jpname": "モノローグ",
+      "jptext": "初めて出会った時に圧倒された、\nエピファネイアの凄まじい強さは――\n今日、最高の輝きを見せた。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "……Thật là một sức mạnh đáng gờm.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……なんという、力。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Thứ sức mạnh nhường ấy lại nằm ở cô ấy…… ……Còn nơi tôi đây, đã chẳng còn nữa rồi sao?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "あれほどの力が、彼女にあり……\n……この私には、もうないと？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "――Thật nực cười hết sức!! Dù có phải rút lui khỏi đường đua đi nữa……cũng tuyệt đối không phải hôm nay.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "――笑止千万！！\n身を引くとしても……今日ではない。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Kiều diễm, và mạnh mẽ!! Ngày tôi giành chiến thắng \"đúng chất\" của riêng mình――mới chính là màn hạ màn.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "愛らしく、強く！！\n私“らしく”勝った日こそが――最後よ。"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Ồ, trước dàn đối thủ tầm cỡ thế này mà vẫn dùng sức mạnh áp đảo hoàn toàn luôn sao……!?",
+      "jpname": "観客A",
+      "jptext": "おお、このメンバー相手に、\n力でねじ伏せた……！？"
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Phải, chính là màn chạy này đây! Dáng chạy mà tôi hằng mong được thấy ở Epiphaneia!! Quá đỉnh luôn……!!",
+      "jpname": "観客B",
+      "jptext": "そう、これだよこれ！\nエピファネイアで見たかった走り！！\nすげえぇぇ……！！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Tuyệt vời quá, tiền bối Epi……! Nồng nhiệt đến thế này――",
+      "jpname": "デアリングタクト",
+      "jptext": "すごい、エピ先輩……！\n熱い――"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……Liệu em có thể chạy được như vậy không nhỉ. Một ngày nào đó, ngay tại nơi này――",
+      "jpname": "デアリングタクト",
+      "jptext": "……私も、あんなふうに走れるかしら。\nいつかは、この場所で――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Chắc chắn là được!!",
+      "jpname": "エピファネイア",
+      "jptext": "大丈夫だ！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Em cũng làm được mà! Hãy tin vào bản thân mình đi! Bởi vì trong em luôn hiện hữu tất cả những gì đã nuôi dưỡng nên em!",
+      "jpname": "エピファネイア",
+      "jptext": "キミもできる！　自分を信じろ！\nだってキミには、キミを育んだ全てが在る！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Và hơn nữa――vẫn còn có chị ở đây! Chị sẽ đẩy lưng tiếp sức cho em, dù ở bất cứ đâu!",
+      "jpname": "エピファネイア",
+      "jptext": "そして――このアタシもいる！\nどこまでも、背中を押そう！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "…………!! Vừa nãy……――",
+      "jpname": "デアリングタクト",
+      "jptext": "…………！！\n今……――"
+    },
+    {
+      "name": "",
+      "text": "Sau khi hoàn tất mọi thủ tục sau trận đua……tôi nhận được liên lạc từ Daring Tact.",
+      "jpname": "モノローグ",
+      "jptext": "レース後の対応が全て終わり……\nデアリングタクトから、連絡をもらった。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Em cũng, nghe thấy rồi ạ. ――\"Tiếng nói của định mệnh\" ấy.",
+      "jpname": "デアリングタクト",
+      "jptext": "私にも、聞こえたんです。\n――『運命の声』が。",
+      "choice_data_list": [
+        "……!!"
+      ],
+      "jpchoice_data_list": [
+        "……！！"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Thật sao!?",
+      "jpname": "エピファネイア",
+      "jptext": "本当か！？"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Vâng ạ. Đó chính là……tiếng nói của chị.",
+      "jpname": "デアリングタクト",
+      "jptext": "はい。それは……\nあなたの声でした。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "――!!",
+      "jpname": "エピファネイア",
+      "jptext": "――！！"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Hình ảnh chị giành chiến thắng đã khiến lồng ngực em trào dâng cảm xúc……rồi một giọng nói đầy mạnh mẽ đã vang vọng trong tim em ạ.",
+      "jpname": "デアリングタクト",
+      "jptext": "あなたの勝利した姿に、胸が熱くなって……\n力強い声が、心に響いたんです。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Giọng nói đầy quả quyết của chị như tiếp thêm sức mạnh đẩy lưng em vậy…….",
+      "jpname": "デアリングタクト",
+      "jptext": "私の背中を押してくれる、\nあなたの確信めいた声が……。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Tiền bối Epi ơi, em……sẽ cố gắng hết mình. Bởi vì niềm tự hào của quê hương em đều gửi gắm cả ở nơi này.",
+      "jpname": "デアリングタクト",
+      "jptext": "エピ先輩、私……頑張れます。\n故郷の誇りは、ここにあるから。"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Giữa bầu không khí cuồng nhiệt giống như hôm nay――nhất định, em sẽ giành lấy chiến thắng cho mà xem!!",
+      "jpname": "デアリングタクト",
+      "jptext": "今日のような熱狂の中で――\n必ず、勝利してみせます！！"
+    },
+    {
+      "name": "",
+      "text": "Tôi dõi theo bóng lưng Daring Tact rời đi với ánh mắt ngập tràn sức mạnh kiên định――",
+      "jpname": "モノローグ",
+      "jptext": "瞳に力強さを宿したデアリングタクトの、\n去っていく背中を見守る――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Trainer!!",
+      "jpname": "エピファネイア",
+      "jptext": "トレーナー！！",
+      "choice_data_list": [
+        "Làm tốt lắm, Epi!",
+        "Chúc mừng em, Epi!"
+      ],
+      "jpchoice_data_list": [
+        "やったな、エピ！",
+        "やったね、エピ！"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Vâng, vâng……!!",
+      "jpname": "エピファネイア",
+      "jptext": "うん、うん……！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Em hiểu ra rồi! Tiếng nói ấy không phải thứ để đánh thức――",
+      "jpname": "エピファネイア",
+      "jptext": "アタシ、わかったよ！\n声は目覚めさせるものじゃない――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Mà chính em phải trở thành nó!!",
+      "jpname": "エピファネイア",
+      "jptext": "アタシが、成るんだ！！",
+      "choice_data_list": [
+        "Hả……"
+      ],
+      "jpchoice_data_list": [
+        "え……"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Em sẽ hóa thân thành \"chính tiếng nói đó\" luôn! Trở thành tiếng nói trong lòng mọi người, đẩy lưng tiếp sức cho họ!",
+      "jpname": "エピファネイア",
+      "jptext": "アタシが、“声そのもの”になるんだよ！\nみんなの声となって、背中を押す！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Em sẽ dẫn lối mọi người hướng về phía hạnh phúc! Và――trao cho họ sức mạnh tiến bước về phía ước mơ!",
+      "jpname": "エピファネイア",
+      "jptext": "幸せな方へと、アタシが導く！\nそして――夢へと進む、力を与える！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Đó chính là……\"định mệnh\" của em.",
+      "jpname": "エピファネイア",
+      "jptext": "それがアタシの……\n“運命”だったんだ。"
+    },
+    {
+      "name": "",
+      "text": "Ước mơ của Epiphaneia đã tiến hóa lên một tầm cao mới. Ước mơ trao tặng định mệnh mà em ấy hằng tin tưởng……quả thực là điều hoàn toàn có thể thành hiện thực.",
+      "jpname": "モノローグ",
+      "jptext": "エピファネイアの夢は、進化した。\n彼女の信じた、運命を授けるという夢は……\n確かに、叶えられるものだったのだ。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "――Này, em cũng nghe thấy rồi đúng không!? Ef!",
+      "jpname": "エピファネイア",
+      "jptext": "――なあ、キミにも聞こえたのか！？\nエフ！"
+    },
+    {
+      "name": "Efforia",
+      "text": "…………――",
+      "jpname": "エフフォーリア",
+      "jptext": "…………――"
+    },
+    {
+      "name": "Efforia",
+      "text": "Em xin lỗi. Em hoàn toàn chẳng hiểu chị đang nói tới chuyện gì…….",
+      "jpname": "エフフォーリア",
+      "jptext": "申し訳ございません。\n私には、なんのことだかわからず……。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Thế à!! Vậy thì em có cảm nhận được định mệnh không!?",
+      "jpname": "エピファネイア",
+      "jptext": "そうか！！\nだったら運命は感じたのか！？"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Em có muốn được chạy giống như chị không!?",
+      "jpname": "エピファネイア",
+      "jptext": "アタシみたいに走りたいって、\n思ってくれたか！？"
+    },
+    {
+      "name": "Efforia",
+      "text": "……Đương nhiên rồi ạ.",
+      "jpname": "エフフォーリア",
+      "jptext": "……もちろんです。"
+    },
+    {
+      "name": "Efforia",
+      "text": "Em cảm thấy mình bắt buộc phải chạy được như chị. Em đã nghĩ như vậy đấy ạ.",
+      "jpname": "エフフォーリア",
+      "jptext": "貴方のように、走らなければならない。\nそう感じました。"
+    },
+    {
+      "name": "Efforia",
+      "text": "Nếu giành được chiến thắng như ngày hôm nay, em sẽ để lại được thành tích hoàn toàn xứng tầm với gia tộc.",
+      "jpname": "エフフォーリア",
+      "jptext": "今日のような勝利を挙げられれば、\n家に十分相応しい実績を残せます。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Phải rồi! Thế sau khi để lại thành tích rồi, em định làm gì tiếp theo?",
+      "jpname": "エピファネイア",
+      "jptext": "だろうな！\nで、実績を残した後はどうするんだ？"
+    },
+    {
+      "name": "Efforia",
+      "text": "Dạ? ………….",
+      "jpname": "エフフォーリア",
+      "jptext": "え？\n…………。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Đương nhiên là tiếp tục chạy nữa chứ! Giống như chị đây này!!",
+      "jpname": "エピファネイア",
+      "jptext": "もちろん、走り続けるだろ！\nアタシみたいに！！"
+    },
+    {
+      "name": "Efforia",
+      "text": "……Em không biết nữa ạ. Vì từ trước tới nay, em chỉ nghĩ đến việc đạt thành tích xứng tầm với gia tộc mà thôi.",
+      "jpname": "エフフォーリア",
+      "jptext": "……わかりません。家に相応しい\n実績を残すことしか、考えていないので。"
+    },
+    {
+      "name": "Efforia",
+      "text": "Chỉ có điều đó mới là việc em cần làm――là định mệnh mà em phải tuân theo ạ.",
+      "jpname": "エフフォーリア",
+      "jptext": "それだけが、私のすべきこと――\n従うべき運命です。",
+      "choice_data_list": [
+        "(Chẳng lẽ, cô bé này……)"
+      ],
+      "jpchoice_data_list": [
+        "（もしかして、この子は……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Em ấy đặt nặng sứ mệnh――không, là định mệnh của bản thân lên trên hết.",
+      "jpname": "モノローグ",
+      "jptext": "彼女は自分の使命――いや、\n運命をとても大切に考えている。"
+    },
+    {
+      "name": "",
+      "text": "Có lẽ chính vì thế mà tâm trí em ấy……lúc này đã bị lấp đầy chỉ bởi tiếng nói thúc ép phải hoàn thành định mệnh mà thôi.",
+      "jpname": "モノローグ",
+      "jptext": "それゆえに、彼女の心の中は……\n運命を果たそうとする声だけで、\nいっぱいになっているのかもしれない。",
+      "choice_data_list": [
+        "(Nhưng mà như thế thì, chẳng khác nào……)"
+      ],
+      "jpchoice_data_list": [
+        "（でもそれは、まるで……）"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Khoan đã nào. Nói như thế thì chẳng khác nào――",
+      "jpname": "エピファネイア",
+      "jptext": "待ってくれ。\nそれじゃあまるで――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Định mệnh đang kìm kẹp chính em vậy sao.",
+      "jpname": "エピファネイア",
+      "jptext": "運命が、\nキミを抑えつけてるみたいじゃないか。",
+      "choice_data_list": [
+        "Epi……"
+      ],
+      "jpchoice_data_list": [
+        "エピ……"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Không phải đâu, định mệnh……chẳng phải thứ chỉ để tuân theo một cách bị động đâu. ――Nó là lời chúc phúc giúp bản thân mình tỏa sáng rực rỡ hơn nữa cơ mà!",
+      "jpname": "エピファネイア",
+      "jptext": "違う、運命は……従うだけのものじゃない。\n――自分をより輝かせてくれる、祝福だ！"
+    },
+    {
+      "name": "Efforia",
+      "text": "……Em không hiểu rõ ý chị đang nói lắm ạ.",
+      "jpname": "エフフォーリア",
+      "jptext": "……仰ることが、よく。",
+      "choice_data_list": [
+        "……Epi, phần còn lại cứ truyền đạt qua cuộc đua nhé?",
+        "……Epi này, phần tiếp theo chúng ta truyền đạt qua cuộc đua nhé?"
+      ],
+      "jpchoice_data_list": [
+        "……エピ、続きはレースで伝えないか？",
+        "……エピ、続きはレースで伝えない？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trái tim của Efforia đang bị khép kín bởi tinh thần sứ mệnh quá đỗi nặng nề của em ấy. Nếu muốn truyền đạt tâm ý, trước tiên phải lay động được trái tim ấy đã.",
+      "jpname": "モノローグ",
+      "jptext": "エフフォーリアの心は、彼女の強い使命感で\n閉ざされている。気持ちを伝えたいのなら、\nまずはその心を動かさなければならない。",
+      "choice_data_list": [
+        "Hãy cho em ấy chứng kiến chiến thắng tại \"Arima Kinen\" nhé"
+      ],
+      "jpchoice_data_list": [
+        "『有馬記念』での勝利を見てもらおう"
+      ]
+    },
+    {
+      "name": "",
+      "text": "\"Arima Kinen\" là trận Grand Prix lớn nhất vào dịp cuối năm. Cuộc đua này được biết đến rộng rãi ngay cả ngoài giới hâm mộ đua, nên cũng quy tụ nguyện vọng của biết bao con người.",
+      "jpname": "モノローグ",
+      "jptext": "『有馬記念』は暮れの一大グランプリレース。\nレースファン以外にも広く知られており、\nその分多くの人たちの願いが集まる。"
+    },
+    {
+      "name": "",
+      "text": "Nếu có thể cho em ấy thấy dáng vẻ Epiphaneia đáp lại muôn vàn kỳ vọng, niềm vui và ước mơ để giành chiến thắng, biết đâu sẽ lay động được trái tim của em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "たくさんの期待や喜び、そして夢に応えて、\nエピファネイアが勝利する姿を見せられれば、\n彼女の心を、動かせるかもしれない。",
+      "choice_data_list": [
+        "Ef, em có đến xem trận đua được không?",
+        "Ef này, em sẽ đến xem trận đua chứ?"
+      ],
+      "jpchoice_data_list": [
+        "エフ、観戦に来てくれるか？",
+        "エフ、観戦に来てくれる？"
+      ]
+    },
+    {
+      "name": "Efforia",
+      "text": "Dạ tất nhiên, không thành vấn đề gì ạ. Thế nhưng……liệu em có đáp lại được kỳ vọng của mọi người hay không.",
+      "jpname": "エフフォーリア",
+      "jptext": "もちろん、問題ありません。\nですが……ご期待に添えるかどうか。"
+    },
+    {
+      "name": "Efforia",
+      "text": "Cái gọi là tiếng nói……mà Epi-san vừa nhắc tới, e rằng đối với em nó là thứ không cần thiết đâu ạ.",
+      "jpname": "エフフォーリア",
+      "jptext": "エピさんの仰る、声……は、\n恐らく、私には不要なものなのかと。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Biết đâu đúng là vậy thật. Thế nhưng……biết đâu lại không phải như thế thì sao!",
+      "jpname": "エピファネイア",
+      "jptext": "そうかもしれないな。\nでも……そうじゃないかもしれない！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Chị biết đây là sự ích kỷ của riêng chị! Và việc bảo rằng chị có thể trở thành sức mạnh cho em cũng thật ngạo mạn.",
+      "jpname": "エピファネイア",
+      "jptext": "アタシのワガママなのはわかってる！\nキミの力になれるというのが、傲慢なのも。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Dẫu vậy, tiếng nói của chị――sẽ đẩy lưng em tiến về phía ánh sáng rực rỡ hơn nữa!",
+      "jpname": "エピファネイア",
+      "jptext": "それでも、アタシの声は――\nより強い光のもとへ、キミの背中を押す！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Chị tin chắc như thế đấy! ……Em hãy đến chứng kiến tận mắt đi nhé!?",
+      "jpname": "エピファネイア",
+      "jptext": "そう確信してるよ！\n……見届けてくれないか！？"
+    },
+    {
+      "name": "Efforia",
+      "text": "…………――",
+      "jpname": "エフフォーリア",
+      "jptext": "…………――"
+    },
+    {
+      "name": "Efforia",
+      "text": "……Em hiểu rồi ạ.",
+      "jpname": "エフフォーリア",
+      "jptext": "……わかりました。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Cảm ơn em!! Hãy chờ chị ở \"Arima Kinen\" nhé!",
+      "jpname": "エピファネイア",
+      "jptext": "ありがとう！！\n『有馬記念』で、待っていてくれ！"
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Trên đường đi mua sắm sau buổi tập, Epiphaneia lại đột ngột lao vụt chạy đi hệt như mọi khi.",
+      "jpname": "モノローグ",
+      "jptext": "トレーニング終わりの買い出し中、\nいつも通り突然走り出したエピファネイア。",
+      "choice_data_list": [
+        "(Cuối cùng cũng đuổi kịp rồi……)"
+      ],
+      "jpchoice_data_list": [
+        "（やっと追いついた……）"
+      ]
+    },
+    {
+      "name": "Người khu mua sắm",
+      "text": "Nào nào, lễ hội bốc thăm trúng thưởng đầu xuân đang diễn ra đây! Giải đặc biệt chính là \"phiếu du lịch suối nước nóng\" đấy nhé!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "phiếu du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người khu mua sắm",
+      "text": "Giải nhất là \"hamburger cà rốt thượng hạng\", giải nhì là \"cà rốt chất đầy núi\", giải ba là \"một củ cà rốt\"!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người khu mua sắm",
+      "text": "Nào nào, trò chơi bốc thăm vui nhộn lắm đây! Bất kỳ ai cũng——",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでも――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ra thế, chính là anh sao! Người nãy giờ gọi tên tôi ấy!",
+      "jpname": "エピファネイア",
+      "jptext": "そうか、キミだったのか！\nアタシを呼んでいたのは！"
+    },
+    {
+      "name": "Người khu mua sắm",
+      "text": "Hả!? À, ừ thì bảo đúng cũng đúng, mà bảo không phải thì cũng chả——",
+      "jpname": "商店街の人",
+      "jptext": "え！？　ま、まあそうと言えばそうだし、\n違うと言えば違――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Được rồi, quay thôi nào!!",
+      "jpname": "エピファネイア",
+      "jptext": "よし、回すぞ！！"
+    },
+    {
+      "name": "",
+      "text": "Epiphaneia túm phắt lấy tay quay của lồng quay xổ số một cách đầy khí thế!",
+      "jpname": "モノローグ",
+      "jptext": "エピファネイアが勢いよく\n抽選器のレバーを掴んだ！",
+      "choice_data_list": [
+        "Khoan đã, phiếu bốc thăm đã chứ!!!!",
+        "Đợi chút, phải đưa phiếu bốc thăm đã chứ!!!!"
+      ],
+      "jpchoice_data_list": [
+        "待て、福引券！！！！",
+        "待って、福引券！！！！"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ối thất lễ quá! Trainer, anh có giữ phiếu không?",
+      "jpname": "エピファネイア",
+      "jptext": "おっと失礼！\nトレーナー、持ってるか？",
+      "choice_data_list": [
+        "Tôi có một tờ đây",
+        "Tôi đang giữ một phiếu đây"
+      ],
+      "jpchoice_data_list": [
+        "一枚あるぞ",
+        "一枚あるよ"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Cảm ơn anh!! Vậy em quay đây!!",
+      "jpname": "エピファネイア",
+      "jptext": "ありがとう！！\nじゃあ行くぞ！！",
+      "choice_data_list": [
+        "Nhẹ tay thôi đấy nhé……!!",
+        "Nhớ kiềm bớt sức lại đấy……!!"
+      ],
+      "jpchoice_data_list": [
+        "力は抑えめでな……！！",
+        "力は抑えめでね……！！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Epiphaneia xoay tay quay của lồng quay xổ số một cách nhẹ nhàng hết mức theo tiêu chuẩn của em ấy!",
+      "jpname": "モノローグ",
+      "jptext": "エピファネイアが本人なりに控えめに、\n抽選器のレバーを回した！"
+    },
+    {
+      "name": "",
+      "text": "(Xoẹt rầm rầm!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ギュルルン！！）",
+      "choice_data_list": [
+        "(Làm ơn! Trụ vững nhé, lồng quay ơi……!)",
+        "(Xin đấy! Ráng chịu đựng nhé, lồng quay……!)"
+      ],
+      "jpchoice_data_list": [
+        "（頼む！耐えてくれ、抽選器……！）",
+        "（お願い！耐えて、抽選器……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Và kết quả nhận được là——",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người khu mua sắm",
+      "text": "Trời ơi là trời! Xin chúc mừng quý khách!! Trúng giải đặc biệt \"phiếu du lịch suối nước nóng\" rồi đây nàyyyy!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Kết quả hiển nhiên thôi mà! Bởi vì em là người——",
+      "jpname": "エピファネイア",
+      "jptext": "当然の結果だな！\nだってアタシは――",
+      "choice_data_list": [
+        "Được định mệnh yêu thương hết mực mà",
+        "Luôn được định mệnh yêu thương mà nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "運命に愛されてるもんな",
+        "運命に愛されてるもんね"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Đúng thế! Nào, mình đi liền luôn nhé!",
+      "jpname": "エピファネイア",
+      "jptext": "ああ！\nじゃ、早速行こうか！",
+      "choice_data_list": [
+        "…………Hả?"
+      ],
+      "jpchoice_data_list": [
+        "…………え？"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Suối nước nóng đê! Đi nghỉ ngơi thôi nào!!",
+      "jpname": "エピファネイア",
+      "jptext": "温泉だー！\n休むぞー！！",
+      "choice_data_list": [
+        "K-Khoan đã! Hình như vẫn chưa đi được ngay đâu!",
+        "Đ-Đợi chút đã! Hình như giờ vẫn chưa dùng được đâu!"
+      ],
+      "jpchoice_data_list": [
+        "ま、待て！なんかまだダメな気がする！",
+        "ま、待って！なんかまだダメな気がする！"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ahaha, anh nói gì lạ thế! Tiếng nói của định mệnh cũng——",
+      "jpname": "エピファネイア",
+      "jptext": "アハハッ、なに言ってんだ！\n運命の声も――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "……Á!! Hướng này nàoooo!!!!",
+      "jpname": "エピファネイア",
+      "jptext": "……っ！！\nこっちだー！！！！"
+    },
+    {
+      "name": "Công nhân A",
+      "text": "Ơ kìa, ai thế!? Hiện tại ở đây đang thi công khoan giếng suối nước nóng mà——",
+      "jpname": "作業員A",
+      "jptext": "えっ、誰！？\nあの今、温泉の掘削作業中でして――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Cứ giao cho tôi, tôi nhìn thấu hết rồi! ——Đào ngay chỗ kia đi!",
+      "jpname": "エピファネイア",
+      "jptext": "任せろ、アタシにはわかる！\n――そこを掘るんだ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Mau lên ngay, ngay lập tức, tức khắc luôn điiii!!!!",
+      "jpname": "エピファネイア",
+      "jptext": "さあすぐ、今すぐ、すぐすぐに！！！！"
+    },
+    {
+      "name": "Công nhân A",
+      "text": "D-D-Dạ vâng, rõ thưa cô!! Anh em ơi! Đào chỗ đó ngay nào!",
+      "jpname": "作業員A",
+      "jptext": "ははは、はい！！\nみんなー！　掘るぞー！"
+    },
+    {
+      "name": "",
+      "text": "Các bác công nhân đưa mũi khoan vào đúng vị trí mà Epiphaneia chỉ định. Thế rồi——",
+      "jpname": "モノローグ",
+      "jptext": "エピファネイアが指定したところに、\n作業員の方がドリルを当てた。すると――"
+    },
+    {
+      "name": "",
+      "text": "(Phụtttt!!!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ブシュー！！！！）"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Suối nước nóng kìaaaa!!",
+      "jpname": "エピファネイア",
+      "jptext": "温泉だーー！！",
+      "choice_data_list": [
+        "Ra suối nước nóng thật luôn à……!?"
+      ],
+      "jpchoice_data_list": [
+        "温泉だぁ……！？"
+      ]
+    },
+    {
+      "name": "Công nhân B",
+      "text": "——Ôi chà, thật sự may nhờ có cô đấy! Công đoạn khoan thăm dò nãy giờ cứ chật vật mãi không thông…… Bao giờ công trình hoàn tất, nhất định mời cô ghé qua tắm thử nhé!",
+      "jpname": "作業員B",
+      "jptext": "――いやぁ、助かりました！\n掘削作業がなかなか難航していたもので……。\n工事が完了したら、ぜひ入りにきてください！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Vâng, nhất định tôi sẽ ghé ạ! Chà, háo hức mong chờ quá đi mất!",
+      "jpname": "エピファネイア",
+      "jptext": "ああ、そうするよ！\nいやぁ、楽しみだなー！"
+    },
+    {
+      "name": "",
+      "text": "Để tận hưởng cả suối nước nóng mới khơi thông ấy nữa, chuyến du lịch suối nước nóng lần này đành tạm hoãn lại sau. ……Không hiểu sao tôi lại khẽ thở phào nhẹ nhõm một hơi.",
+      "jpname": "モノローグ",
+      "jptext": "新たに増えた温泉を楽しむため、\n温泉旅行そのものは延期となった。\n……なんとなく胸をなでおろしたのだった。"
+    },
+    {
+      "name": "Người khu mua sắm",
+      "text": "Xin chúc mừng, giải nhất đây rồi! Phần thưởng là \"hamburger cà rốt thượng hạng\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ồooo!!!!",
+      "jpname": "エピファネイア",
+      "jptext": "おお！！！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Hiểu rồi! Hóa ra định mệnh muốn khao em một bữa hamburger thịnh soạn đấy mà!",
+      "jpname": "エピファネイア",
+      "jptext": "なるほど！　運命はアタシに、\nハンバーグをご馳走したかったんだな！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Nếu vậy thì——phải tận hưởng cho thật đã đời thôi!",
+      "jpname": "エピファネイア",
+      "jptext": "だったら――\n思いっきり楽しもう！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Xem nào, chia làm bốn phần bằng nhau thì…… phải rồi, cắt ngay đường này! Em cắt đâyyy!",
+      "jpname": "エピファネイア",
+      "jptext": "えーと、四等分だから……\nそうだな、ここだ！　切るぞー！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Oa, tuyệt quá! Chị cắt khéo thật đấy ạ……!",
+      "jpname": "シーザリオ",
+      "jptext": "わあ、すごい！\n切るの、お上手ですね……！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Chuẩn không cần chỉnh nhỉ! Hehe♪",
+      "jpname": "エピファネイア",
+      "jptext": "だろっ！\nへへ♪"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Cesario, chị Kris S, Trainer nữa! Mọi người cùng ăn thôi nào!",
+      "jpname": "エピファネイア",
+      "jptext": "シーザリオ、クリスエス、\nトレーナー！　みんなで食べよう！",
+      "choice_data_list": [
+        "Cảm ơn em nhé!"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう！"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "But——có sao không vậy? Đó là hamburg steak…… của em mà.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "But――いいのか？\nお前の、hamburg steak……だ。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Tất nhiên là không sao rồi! Bởi vì——",
+      "jpname": "エピファネイア",
+      "jptext": "もちろん、いいさ！\nだって――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Được cùng thưởng thức với tất cả những người em yêu quý, mới chính là phước lành tuyệt vời nhất mà!",
+      "jpname": "エピファネイア",
+      "jptext": "大好きなみんなと食べるのが、\n一番の祝福だからなっ！"
+    },
+    {
+      "name": "Người khu mua sắm",
+      "text": "Giải nhì đây rồi!! Phần thưởng là \"cà rốt chất đầy núi\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ồooo!!!!",
+      "jpname": "エピファネイア",
+      "jptext": "おお！！！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Nhiều ngập trời luôn nè! Kiểu này có ăn mãi ăn hoài cũng chẳng hết nổi mất!",
+      "jpname": "エピファネイア",
+      "jptext": "たっぷりあるな！\n食べても食べても食べきれなさそうだ！",
+      "choice_data_list": [
+        "Vậy thì…… em tính làm sao?"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ……どうする？"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Còn phải hỏi nữa sao!! Niềm vui là phải chia sẻ cho tất cả mọi người!",
+      "jpname": "エピファネイア",
+      "jptext": "決まってる！！\n喜びは、みんなでシェアだ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Cậu đằng kia ơi! ——Đôi má phúng phính trông như củ cà rốt đáng yêu quá đi mất!",
+      "jpname": "エピファネイア",
+      "jptext": "そこのキミ！\n――にんじんみたいなほっぺでかわいいな！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Tặng cậu củ cà rốt đầy ắp dinh dưỡng cực kỳ hợp với cậu luôn nè! Ăn đi nhé!!",
+      "jpname": "エピファネイア",
+      "jptext": "そんなキミにピッタリな、栄養満点にんじん！\n食べてくれ！！"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "T-Tớ chẳng hiểu đầu cua tai nheo gì hết nhưng mà…… xin cảm ơn nhé……?",
+      "jpname": "ウマ娘A",
+      "jptext": "よ、よくわかんないけど……\nいただきます……？"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "A! Cả cậu đằng kia nữa! Đúng rồi, cậu đeo ruy băng cà rốt ấy!!",
+      "jpname": "エピファネイア",
+      "jptext": "あ！　そこのキミも！\nそう、にんじんリボンのキミだ！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Còn nhiều lắm nên cứ lấy bao nhiêu tùy thích nhé! Chắc chắn cậu sẽ mê tít cho xem! Tiếng nói của định mệnh cũng bảo thế đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "たっぷりあるから、好きなだけもらってくれ！\n絶対気に入る！　運命の声もそう言ってるぞ！"
+    },
+    {
+      "name": "",
+      "text": "Những củ cà rốt cứ thế được trao tận tay cho bất kỳ ai khiến Epiphaneia cảm nhận được \"chất cà rốt\"…… một khung cảnh vừa quen thuộc lại vừa có chút khác lạ hiện ra ngay trước mắt.",
+      "jpname": "モノローグ",
+      "jptext": "エピファネイアが『にんじん』を感じた子に、\nにんじんが渡されていく……いつもと\n同じようで、ちょっと違う光景が見られた。"
+    },
+    {
+      "name": "Người khu mua sắm",
+      "text": "Giải ba đây! Phần thưởng là \"một củ cà rốt\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ra vậy, có một củ thôi à!",
+      "jpname": "エピファネイア",
+      "jptext": "そうか、1本か！",
+      "choice_data_list": [
+        "Hơi tiếc một chút nhỉ",
+        "Hơi đáng tiếc một chút ha"
+      ],
+      "jpchoice_data_list": [
+        "ちょっと残念だな",
+        "ちょっと残念だね"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Không đâu, đây là kết quả được định mệnh dẫn lối đấy! Chắc chắn phải có ý nghĩa sâu xa gì đó!!",
+      "jpname": "エピファネイア",
+      "jptext": "いや、運命に導き出された結果だ！\n絶対に意味があるはず！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Tại sao lại là một củ nhỉ? Một…… một…… …………số một.",
+      "jpname": "エピファネイア",
+      "jptext": "なぜ1本なのか？　いち……いち……。\n…………いち。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ồ, ra là thế! Em ngộ ra rồi!",
+      "jpname": "エピファネイア",
+      "jptext": "おお、そうか！\nわかったぞ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ý bảo là hãy thưởng thức \"một\" củ số \"một\" tại địa điểm tâm đắc số \"một\" chứ gì!",
+      "jpname": "エピファネイア",
+      "jptext": "“イチ”オシの1本を、\n“イチ”オシの場所で味わえってことだ！",
+      "choice_data_list": [
+        "(Nghe cứ như chơi chữ vớ vẩn ấy…… mà thôi kệ đi)"
+      ],
+      "jpchoice_data_list": [
+        "（そんなダジャレみたいな……まあいいか）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Epiphaneia vừa gặm cà rốt vừa tỏ vẻ mãn nguyện hết sức. Một lần nữa tôi lại thấm thía khả năng diễn giải mọi thứ theo chiều hướng tích cực của em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "にんじんをかじりながら、ご満悦な\nエピファネイア。彼女の、全てポジティブに\n解釈する力を、改めて思い知ったのだった。"
+    },
+    {
+      "name": "Người khu mua sắm",
+      "text": "Tiếc quá, trượt mất rồi! Giải khuyến khích là \"hộp khăn giấy\" nhé.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Trượt mất rồi……",
+      "jpname": "エピファネイア",
+      "jptext": "はずれ……。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "……Không đời nào, làm gì có chuyện đó được! Chắc chắn chuyện này cũng phải có nguyên do gì đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "……いいや、そんなはずはない！\n絶対にこれも理由があるはずだ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ví dụ như là…… đúng rồi!",
+      "jpname": "エピファネイア",
+      "jptext": "たとえば……そうだ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Vì lát nữa em sắp bị cảm lạnh, nên mới trúng hộp khăn giấy để phòng hờ đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "このあと風邪を引くから、\nそのためにティッシュが当たった！",
+      "choice_data_list": [
+        "Cảm lạnh…… bị thật luôn hả em?",
+        "Ủa…… rồi lát nữa bị cảm lạnh thật sao?"
+      ],
+      "jpchoice_data_list": [
+        "風邪……引いちゃうのか？",
+        "風邪……引いちゃうの？"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "!! ……Ủa?",
+      "jpname": "エピファネイア",
+      "jptext": "！！\n……あれ？"
+    },
+    {
+      "name": "",
+      "text": "Epiphaneia đâm ra ngơ ngác khó hiểu vì mãi chẳng lý giải nổi phước lành từ hộp khăn giấy……",
+      "jpname": "モノローグ",
+      "jptext": "ティッシュの祝福をうまく理解できず、\n不思議がるエピファネイアだった……。"
+    }
+  ]
+}

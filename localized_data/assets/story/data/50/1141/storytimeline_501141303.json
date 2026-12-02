@@ -1,0 +1,422 @@
+{
+  "title": "Sau Trận ra mắt - Định mệnh khởi đầu",
+  "jptitle": "デビュー戦の後に・始まる運命",
+  "text_block_list": [
+    {
+      "name": "Khán giả A",
+      "text": "Ồ……! Epiphaneia chạy mượt quá đi mất! Kiểu này năm sau dễ thành ứng cử viên sáng giá nhất cho trận Classic lắm đây!?",
+      "jpname": "観客A",
+      "jptext": "おお……！\nエピファネイア、めっちゃいい感じじゃん！\nこりゃ来年のクラシックレース大本命か！？",
+      "color_text_info_list": [
+        "trận Classic"
+      ],
+      "jpcolor_text_info_list": [
+        "クラシックレース"
+      ]
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Này này, cậu vội quá rồi đấy! Cơ mà…… công nhận em ấy có tố chất thật.",
+      "jpname": "観客B",
+      "jptext": "おいおい、気が早すぎんだろ！\nま、でも……やっぱ素質ありそうだなぁ。",
+      "choice_data_list": [
+        "(Thật sự đúng là như vậy……!)"
+      ],
+      "jpchoice_data_list": [
+        "（本当に……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Epiphaneia đã có một màn ra mắt vô cùng rực rỡ. Độ sắc bén tung ra từ nguồn sức mạnh khủng khiếp ấy, ngay cả bản thân tôi là Trainer mà cũng phải một lần nữa kinh ngạc.",
+      "jpname": "モノローグ",
+      "jptext": "エピファネイアは見事なデビューを飾った。\nその凄まじいパワーから放たれるキレ味は、\nトレーナーながら改めて驚くほどだった。",
+      "choice_data_list": [
+        "(Quan trọng nhất là em ấy không hề bị chạy mất kiểm soát……!)"
+      ],
+      "jpchoice_data_list": [
+        "（何より、暴走もしなかった……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Điều tôi lo ngại nhất là hễ được tiếng nói của định mệnh thúc đẩy thì em ấy lại lao đi bất chấp tất cả…… nhưng nhờ em ấy hoàn thành chặng đua bình an vô sự, tôi cũng trút được gánh nặng trong lòng.",
+      "jpname": "モノローグ",
+      "jptext": "運命の声に背中を押されると、構わず\n走っていってしまうところが懸念だったが……\n無事に走り切ってくれて、胸をなでおろした。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Trainer ơi! Em chạy thế nào anh?",
+      "jpname": "エピファネイア",
+      "jptext": "トレーナー！\nアタシ、どうだった？",
+      "choice_data_list": [
+        "Tuyệt vời lắm đấy!",
+        "Em làm tốt lắm luôn!"
+      ],
+      "jpchoice_data_list": [
+        "すごくよかったぞ！",
+        "すごくよかったよ！"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Đúng không anh! Em cảm nhận rõ rệt sự phấn khích cuồng nhiệt của mọi người luôn đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "だよな！\nみんなが盛り上がってるのも伝わったぞ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Quả nhiên, chạy đua vui thật đấy nhỉ♪",
+      "jpname": "エピファネイア",
+      "jptext": "やっぱり、レースって楽しいな♪",
+      "choice_data_list": [
+        "(Thong dong thật đấy……)"
+      ],
+      "jpchoice_data_list": [
+        "（余裕だなぁ……）"
+      ]
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "Epi-san ơi! Màn trình diễn vừa rồi thật sự xuất sắc quá……!",
+      "jpname": "記者A",
+      "jptext": "エピさーん！\n素晴らしい走りでした……！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Vâng! Cảm ơn anh nhiều nhé!!",
+      "jpname": "エピファネイア",
+      "jptext": "ああ！\nありがとう！！"
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "Với tư cách một phóng viên, tôi cũng từng chứng kiến biết bao nhiêu trận ra mắt rồi, thế nhưng…… tôi cảm nhận được ở em tố chất đỉnh cao hiếm có đấy!",
+      "jpname": "記者A",
+      "jptext": "私も記者として、たくさんの\nデビュー戦を見届けてきましたが……\nピカイチの素質を感じましたよ！"
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "Thế này thì kỳ vọng dành cho năm sau cũng dâng cao lắm đây……! Không biết kế hoạch cho trận tiếp theo của em đã được ấn định chưa nhỉ?",
+      "jpname": "記者A",
+      "jptext": "こうなってくると、\n来年への期待も膨らんじゃいますが……！\n次走の予定はもう決まっていますか？"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Tất nhiên là chốt xong rồi ạ!!",
+      "jpname": "エピファネイア",
+      "jptext": "もちろん決まってる！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Đúng không, Trainer!",
+      "jpname": "エピファネイア",
+      "jptext": "な、トレーナー！",
+      "choice_data_list": [
+        "(Ủa, chúng ta đã bàn chuyện đó lúc nào đâu nhỉ……!?)",
+        "(Khoan đã, tôi với em đâu có bàn qua chuyện đó rồi đâu……!?)"
+      ],
+      "jpchoice_data_list": [
+        "（え、まだそんな話してないよな……！？）",
+        "（え、まだそんな話してないよね……！？）"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Sao thế anh? Anh nói ra luôn đi!",
+      "jpname": "エピファネイア",
+      "jptext": "どうした？\n言ってくれ！"
+    },
+    {
+      "name": "",
+      "text": "Bị em ấy nhìn chằm chằm đầy ngay thẳng, tôi cuống cuồng vắt óc suy tính thật nhanh. Với thực lực của em ấy, hoàn toàn có thể thách thức đỉnh cao ngay từ bây giờ. Vậy lựa chọn tối ưu nhất chính là giải G1 Cấp Junior——",
+      "jpname": "モノローグ",
+      "jptext": "真っすぐ見つめられ、慌てて頭を回転させる。\n彼女の実力なら、今すぐ最高峰に挑めるはず。\nつまりベストは、ジュニア級GⅠレースの――",
+      "choice_data_list": [
+        "\"Hopeful Stakes\"……!?"
+      ],
+      "jpchoice_data_list": [
+        "『ホープフルステークス』……！？"
+      ],
+      "color_text_info_list": [
+        "Cấp Junior"
+      ],
+      "jpcolor_text_info_list": [
+        "ジュニア級"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Đúng rồi đấy!! Em sẽ tiến thẳng tới \"Hopeful Stakes\"!",
+      "jpname": "エピファネイア",
+      "jptext": "そうだ！！\nアタシは『ホープフルS』に向かう！",
+      "choice_data_list": [
+        "(Đoán trúng phóc rồi……!)"
+      ],
+      "jpchoice_data_list": [
+        "（合ってた……！）"
+      ],
+      "color_text_info_list": [
+        "Hopeful Stakes"
+      ],
+      "jpcolor_text_info_list": [
+        "ホープフルS"
+      ]
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "Ồ! Đi thẳng theo tuyến đường chính thống luôn sao! Chắc chắn phía trước sẽ…… đáng mong chờ lắm đây! Từ giờ tôi cũng sẽ tiếp tục dõi theo Epi-san nhé!",
+      "jpname": "記者A",
+      "jptext": "おお～！　王道を行くわけですね！\nその先にはきっと……楽しみだなぁ！\nこれからもエピさんに注目してます！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Vâng, anh nhớ chú ý theo dõi thật nhiều nhé! Thôi, mình quay về thôi anh!",
+      "jpname": "エピファネイア",
+      "jptext": "ああ、たくさん注目してくれ！\nよし、戻るか！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Trường, trườơơng, siêu trườơơơng!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "長ッ、長長長ちょーーうッッ！！",
+      "choice_data_list": [
+        "……Ủa!? Sao em lại ở đây!?",
+        "……Ơ kìa!? Sao em lại xuất hiện ở đây thế!?"
+      ],
+      "jpchoice_data_list": [
+        "……あれ！？なんで君が！？",
+        "……あれ！？なんで貴方が！？"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ồ, chị Golshi! Hóa ra chị cũng tới để chúc mừng trận ra mắt của em sao!",
+      "jpname": "エピファネイア",
+      "jptext": "おお、ゴルシ！　キミも、\nアタシのデビューを祝いに来てくれたんだな！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Cảm ơn chị đã cất công tới đây nhé!!",
+      "jpname": "エピファネイア",
+      "jptext": "わざわざありがとう！！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hả? Nhầm to rồi nhá! Ngay sau trận này, Golshi-chan còn có lịch ra sân thi đấu đấy! Ở trận chính luôn cơ mà!",
+      "jpname": "ゴールドシップ",
+      "jptext": "は？　ちげーよ！　このあと、\nゴルシちゃんの出走予定があんだろうが！\nメインでよー！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Là giải đua băng chuyền sashimi đấy nhé!! Trẫm đây chính là người sẽ lên ngôi Vua \"Cúc\" phủ đầu của năm nay!",
+      "jpname": "ゴールドシップ",
+      "jptext": "刺身ベルトコンベアレースだよ！！\n朕こそが、今年の『菊』のっけ王となる！",
+      "choice_data_list": [
+        "Cái giải đua quái gì thế hả!?",
+        "Đó là cái giải đua gì vậy trời!?"
+      ],
+      "jpchoice_data_list": [
+        "なんだそのレース！？",
+        "何そのレース！？"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ơ hay? Không có à? Andante?",
+      "jpname": "ゴールドシップ",
+      "jptext": "およ？\nねーの？　アンダンテ？"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Thế thì kệ xừ luôn đi Epi! Quyết chiến chạy mất kiểm soát với ngươi luôn!",
+      "jpname": "ゴールドシップ",
+      "jptext": "じゃあいいわもうエピ！\nオメーと暴走対決だ！",
+      "choice_data_list": [
+        "!?"
+      ],
+      "jpchoice_data_list": [
+        "！？"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Nghe vui quá đi mất! Được thôi, nhào vô đi chị!",
+      "jpname": "エピファネイア",
+      "jptext": "楽しそうだな！\nいいぞ、かかってこい！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cái gì cơ!? Golshi-chan không phải cá để mà câu đâu nhé!",
+      "jpname": "ゴールドシップ",
+      "jptext": "なんだって！？\nゴルシちゃんは魚じゃねーぞ！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Không cần cắn câu cũng thành quần ống loe luôn đây!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "かからずともパンタロン！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Nếu thế thì em đuổi theo ngay đây!!!!",
+      "jpname": "エピファネイア",
+      "jptext": "だったら追いかける！！！！"
+    },
+    {
+      "name": "",
+      "text": "Gold Ship để rơi lại một mảnh gì đó bay là là xuống đất. Trên đó——chỉ viết vỏn vẹn mỗi một chữ \"Trường\".",
+      "jpname": "モノローグ",
+      "jptext": "ひらりと、ゴールドシップが何かを\n落としていった。そこには――\n『長』とだけ、書かれていた。",
+      "choice_data_list": [
+        "……Chết cha, phải đuổi theo ngay thôi!!"
+      ],
+      "jpchoice_data_list": [
+        "……ハッ、追いかけないと！！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Khi tôi đuổi theo Epiphaneia thì——Cesario và mọi người đã tóm được em ấy lại giúp tôi rồi. Có vẻ như Gold Ship cũng đã bỏ đi từ lúc nào……",
+      "jpname": "モノローグ",
+      "jptext": "エピファネイアを追っていくと――\nシーザリオたちが捕まえてくれていた。\nゴールドシップはすでに去った後らしい……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hú hồn thật đấy ạ. Chị Epi vẫn còn mặc nguyên trang phục thi đấu luôn mà……",
+      "jpname": "シーザリオ",
+      "jptext": "ビックリしました。エピさん、\nレースの服装のままだったので……。",
+      "choice_data_list": [
+        "Thật sự cảm ơn hai em rất nhiều……"
+      ],
+      "jpchoice_data_list": [
+        "本当にありがとう……"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Mấy chuyện đó tính sau đi! Thế nào rồi, Trận ra mắt của chị ổn chứ!",
+      "jpname": "エピファネイア",
+      "jptext": "そんなことよりさ！\nどうだった、アタシのメイクデビューは！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Tất nhiên là tuyệt vời lắm rồi ạ. Chị ra mắt suôn sẻ như vậy, em thấy mừng vô cùng luôn.",
+      "jpname": "シーザリオ",
+      "jptext": "もちろん、すごかったですよ。\n無事にデビューできて、本当によかったです。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "——Màn trình diễn tốt đấy.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――いい走りだった。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "But——cuộc chiến thực sự mới chỉ bắt đầu từ đây thôi.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "But――本番は、ここからだ。"
+    },
+    {
+      "name": "",
+      "text": "Tôi siết chặt tinh thần trước lời nhắc nhở ấy. Quả thực, trận ra mắt chỉ mới là vạch xuất phát. Từ đây trở đi, những người chạm tay được tới đỉnh cao…… chỉ đếm trên đầu ngón tay mà thôi.",
+      "jpname": "モノローグ",
+      "jptext": "その言葉に気を引き締める。確かに、\nデビューは始まりにすぎない。ここから、\n頂点に立てるのは……ほんのひと握りだ。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Thế nhưng……",
+      "jpname": "シンボリクリスエス",
+      "jptext": "だが……。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Nếu là em——nhất định sẽ ổn thôi.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "お前ならば――絶対に、大丈夫だ。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "!",
+      "jpname": "エピファネイア",
+      "jptext": "！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Vâng, đúng vậy nhỉ! Tất nhiên là chính em cũng tin vào điều đó mà!",
+      "jpname": "エピファネイア",
+      "jptext": "ああ、そうだよな！\nもちろん、アタシも信じてる！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Bởi vì tiếng nói của định mệnh cũng bảo thế mà! Rằng nếu là em——nhất định mọi chuyện sẽ ổn thỏa!",
+      "jpname": "エピファネイア",
+      "jptext": "運命の声も、そう言ってるからな！\nアタシなら――絶対に大丈夫だって！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Khò…… khò……",
+      "jpname": "エピファネイア",
+      "jptext": "すぅ……すぅ……。",
+      "choice_data_list": [
+        "(Lúc ngủ tiếng thở của em ấy êm ái nhẹ nhàng thật đấy……)"
+      ],
+      "jpchoice_data_list": [
+        "（寝息はすごく静かなんだなぁ……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cẩn thận không làm em ấy tỉnh giấc, tôi khẽ đắp chiếc chăn mỏng lên người em rồi một mình trầm tư suy nghĩ.",
+      "jpname": "モノローグ",
+      "jptext": "彼女が起きないように、そっと\nブランケットをかけつつ、ひとり考える。"
+    },
+    {
+      "name": "",
+      "text": "Đúng như Symboli Kris S nói, chặng đường phía trước mới là thử thách thực sự. Epiphaneia của ngày hôm nay, nói thẳng ra là mới chỉ chiến đấu bằng tố chất thiên bẩm mà thôi……",
+      "jpname": "モノローグ",
+      "jptext": "シンボリクリスエスの言うように、\nここからが本番だ。今日のエピファネイアは、\n正直、素質だけで戦ったようなもの……。",
+      "choice_data_list": [
+        "(Phải từng bước xây dựng nền tảng vững chắc mới được)"
+      ],
+      "jpchoice_data_list": [
+        "（確かな地盤を作っていこう）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng…… vẫn còn một mối lo ngại. Chính là \"Tiếng nói của định mệnh\" kia.",
+      "jpname": "モノローグ",
+      "jptext": "だが……懸念がある。\n例の『運命の声』だ。"
+    },
+    {
+      "name": "",
+      "text": "Hôm nay tuy bình yên vô sự thật đấy, nhưng hễ tiếng nói ấy thúc đẩy sau lưng là em ấy lại lao vút đi ngay lập tức……",
+      "jpname": "モノローグ",
+      "jptext": "今日こそ大丈夫だったが、声が背中を押せば、\n彼女はすぐにすっ飛んでいってしまう……。",
+      "choice_data_list": [
+        "(Phải ứng phó thế nào cho ổn đây nhỉ……)"
+      ],
+      "jpchoice_data_list": [
+        "（どう対応すればいいかな……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi chợt nhớ lại trận so tài cuối cùng với Symboli Kris S ngay sau khi ký hợp đồng Trainer. Khi đó, tôi đã xuất sắc khiến tiếng nói của định mệnh hòa làm một với tiếng nói của mình——",
+      "jpname": "モノローグ",
+      "jptext": "思い出すのは、トレーナー契約直後に行った、\nシンボリクリスエスとの最後の対決。見事、\n運命の声と自分の声を一致させられた――",
+      "choice_data_list": [
+        "(Dù từ đó đến giờ vẫn chưa tái hiện lại được lần nào……)"
+      ],
+      "jpchoice_data_list": [
+        "（あれから再現できてないけど……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nếu có thể chủ động tạo ra khoảnh khắc ấy bất cứ lúc nào muốn, tôi sẽ có thể dẫn dắt Epiphaneia một cách vững vàng. Trước tiên, phải tìm ra cách làm được điều đó đã.",
+      "jpname": "モノローグ",
+      "jptext": "それを狙った時に出せるようになれば、\nエピファネイアにしっかり指導できる。\nまずは、そのやり方を見つけよう。"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "title": "Topping, định mệnh",
+  "jptitle": "トッピング、運命",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Sau buổi đi chơi, đang dạo bước trên phố cùng Epiphaneia thì——",
+      "jpname": "モノローグ",
+      "jptext": "お出かけのあと、\nエピファネイアと街を歩いていると――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Này anh! Tiệm ramen đằng kia xếp hàng dài ngoằng khiếp thật đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "なぁ！　あそこのラーメン屋すごい行列だな！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Chắc chắn phải ngon lắm đây! Hai đứa mình cũng xếp hàng đi anh! Tiếng nói của định mệnh cũng bảo tụi mình làm thế đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "よっぽど美味しいんだ！　アタシたちも\n並ぼう！　運命の声もそうしろって言ってる！"
+    },
+    {
+      "name": "",
+      "text": "Quán này vốn thường xuyên xuất hiện trên truyền hình lẫn mạng xã hội, hương vị thì miễn chê không cần bàn cãi, thế nhưng——",
+      "jpname": "モノローグ",
+      "jptext": "ここはテレビやSNSでよく取り上げられる、\n味には間違いないラーメン屋なのだが――"
+    },
+    {
+      "name": "Vị khách ít nói",
+      "text": "Nước xong, thìa xong, tạp dề giấy xong. Ngồi vào bàn.",
+      "jpname": "寡黙そうな客",
+      "jptext": "水よし、レンゲよし、紙エプロンよし。着席。"
+    },
+    {
+      "name": "Vị khách quấn băng đầu",
+      "text": "Rau, mỡ, sốt đậm, thêm cực đại tỏi.",
+      "jpname": "ハチマキを巻いた客",
+      "jptext": "ヤサイ、アブラ、カラメのニンニクマシマシ。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "......Sao mà không khí ở đây căng thẳng hệt như trong đường hầm chuẩn bị trước giờ xuất phát vậy nhỉ.",
+      "jpname": "エピファネイア",
+      "jptext": "……なんか、レース前の地下バ道みたいに\nピリピリした雰囲気だな。"
+    },
+    {
+      "name": "",
+      "text": "Đúng vậy, quán này không chỉ nổi tiếng vì vị ngon, mà còn lừng danh bởi quy tắc ngầm vô cùng khắt khe là tuyệt đối không được làm xáo trộn kỷ luật trong tiệm.",
+      "jpname": "モノローグ",
+      "jptext": "そう、この店は味で有名なだけではなく、\n店の規律を乱してはならないという\n暗黙のルールの厳しさでも有名なのだ。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Có cả thực đơn topping nữa kìa! Sữa tươi với bột cà ri, tiêu yuzu rồi cả chả cá naruto nguyên cây...... chà, nghe thú vị ra phết đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "トッピングメニューもあるんだな！\n牛乳にカレー粉、ゆず胡椒に\nまるごとナルト……へぇ、面白そうだ！"
+    },
+    {
+      "name": "Quản lý tiệm ramen",
+      "text": "......Vị khách gọi cỡ mì Triple Crown, có cho tỏi không?",
+      "jpname": "ラーメン屋の店長",
+      "jptext": "……麺量トリプルクラウンのお客さん、\nニンニク入れますか？",
+      "choice_data_list": [
+        "(Đến lượt rồi......! Phải gọi món sao cho không sai sót mới được......)"
+      ],
+      "jpchoice_data_list": [
+        "（来た……！ミスのないように注文を……）"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Rau cực đại, mỡ, tỏi cực đại! Với lại cho hết toàn bộ các loại topping vào nhé!",
+      "jpname": "エピファネイア",
+      "jptext": "ヤサイマシマシ、アブラ、ニンニクマシマシ！\nあとトッピングは全部入れて！"
+    },
+    {
+      "name": "Chủ tiệm ramen",
+      "text": "............!?",
+      "jpname": "ラーメン屋の店主",
+      "jptext": "…………！？"
+    },
+    {
+      "name": "Vị khách ít nói",
+      "text": "Cỡ Triple Crown...... Cô ta không biết nó nhiều cỡ nào hay sao......",
+      "jpname": "寡黙そうな客",
+      "jptext": "トリプルクラウン……\nどれだけの量か知らないのか……。"
+    },
+    {
+      "name": "Vị khách quấn băng đầu",
+      "text": "Trộn tất cả mấy món topping bị đồn là tà đạo ấy vào luôn sao...... Bộ không có chút tôn trọng quán nào à......?",
+      "jpname": "ハチマキを巻いた客",
+      "jptext": "邪道と噂のトッピング全ミックス……\nリスペクトがないんじゃないか……？",
+      "choice_data_list": [
+        "N-Này khoan đã, gọi thế có ổn thật không đấy!?",
+        "Khoan đã nào, chọn kiểu đó có ổn thật không vậy!?"
+      ],
+      "jpchoice_data_list": [
+        "ちょ、ちょっとそれで本当にいいのか！？",
+        "ちょ、ちょっとそれで本当にいいの！？"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Em tự thấy muốn ăn kiểu đó mà! Tiếng nói của định mệnh cũng bảo thế là chuẩn bài rồi!",
+      "jpname": "エピファネイア",
+      "jptext": "アタシがそれを食べたいって思ったんだ！\n運命の声もそれでいいと言っている！"
+    },
+    {
+      "name": "Chủ tiệm ramen",
+      "text": "Đây, để quý khách đợi lâu rồi.",
+      "jpname": "ラーメン屋の店主",
+      "jptext": "はい、おまちどおさん。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Uaaa!! Anh nhìn kìa, đầy ụ như một ngọn núi luôn! Được rồi, chiến thôi nào!",
+      "jpname": "エピファネイア",
+      "jptext": "うはぁ～～！　見てくれ、すっごい山盛りだ！\nよーし、食べるぞー！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Nhoàm nhoàm...... Ngon tuyệt cú mèooooo! Sợi mì thì dai mềm dẻo quánh, thịt thì hầm mềm tan trong miệng, chả cá naruto nguyên cây với bột cà ri đúng là hợp rơ hết sẩy!",
+      "jpname": "エピファネイア",
+      "jptext": "もぐもぐ……うまぁーーーーいっ！\n麺はもっちもちで、お肉はホロホロ、\nまるごとナルトとカレー粉の相性がいい！"
+    },
+    {
+      "name": "Vị khách ít nói",
+      "text": "Nghiêm cấm nói chuyện riêng là luật ngầm ở đây mà...... Đúng là không biết sợ chết là gì......!",
+      "jpname": "寡黙そうな客",
+      "jptext": "私語厳禁が暗黙のルールだろ……。\nなんて命知らず……！",
+      "choice_data_list": [
+        "N-Này, ăn từ từ im lặng chút đi chứ......"
+      ],
+      "jpchoice_data_list": [
+        "も、もうちょっと静かに食べないと……"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Không đâu! Đây là lời cảm ơn em muốn gửi tới ông chủ quán đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "いや！　これは店主さんへの感謝なんだ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Đã thấy ngon thì phải nói thành lời là ngon chứ! Tiếng nói của định mệnh cũng bảo phải truyền tải sự xúc động này đi mà!",
+      "jpname": "エピファネイア",
+      "jptext": "美味しいんだから、美味しいって伝えないと！\n運命の声だって感動を伝えようって言ってる！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ngon xuất sắc luôn đấy ạ, ông chủ ơi!",
+      "jpname": "エピファネイア",
+      "jptext": "すっごい美味しいよ、店主さん！"
+    },
+    {
+      "name": "Chủ tiệm ramen",
+      "text": "............",
+      "jpname": "ラーメン屋の店主",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Phùuuu! No căng bụng luôn rồi! Cảm ơn vì bữa ăn ngon ạ!",
+      "jpname": "エピファネイア",
+      "jptext": "ぷはー！　食べた食べた！\nご馳走様でした！"
+    },
+    {
+      "name": "Chủ tiệm ramen",
+      "text": "......Này, cô khách ơi. Tại sao cô lại gọi đúng thực đơn đó vậy?",
+      "jpname": "ラーメン屋の店主",
+      "jptext": "……なあ、お客さん。\nどうしてあの注文をしてくれたんだい？"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "À, bác hỏi bát rau cực đại, mỡ, tỏi cực đại cộng thêm toàn bộ topping cỡ Triple Crown ấy hả?",
+      "jpname": "エピファネイア",
+      "jptext": "ヤサイマシマシ、アブラ、ニンニクマシマシ。\nトッピング全部入れトリプルクラウンのこと？"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Tại cháu nhìn tờ thực đơn dán trên tường rồi bỗng lóe lên linh cảm ngay lập tức đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "壁に貼ってあるメニューを見て\nピンと来たんだ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Bác viết chữ to đùng đề cử món ấy đến mức đó cơ mà! Nghĩa là bác rất muốn thực khách ăn thử nó đúng không ạ!",
+      "jpname": "エピファネイア",
+      "jptext": "あんだけデカデカとオススメしてる！\nそれって店主さんが食べてほしいからだって！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Thế rồi, tiếng nói của định mệnh cũng tiếp thêm động lực cho cháu gọi thử luôn! Quả nhiên ngon tuyệt đỉnh thật sự luôn bác ạ!!",
+      "jpname": "エピファネイア",
+      "jptext": "そしたら、運命の声も背中を押してくれてさ！\nやっぱりすごく美味しかった！！"
+    },
+    {
+      "name": "Chủ tiệm ramen",
+      "text": "......Ra thế. Không ngờ lại có người chịu đọc câu gọi món đó cho tôi nghe......",
+      "jpname": "ラーメン屋の店主",
+      "jptext": "……そうか。まさか、\nあのコールをしてくれるなんてな……。"
+    },
+    {
+      "name": "Chủ tiệm ramen",
+      "text": "Thật ra thì, hồi nhỏ mẹ tôi hay lấy đồ thừa trong tủ lạnh chế biến thành món này cho tôi ăn đấy.",
+      "jpname": "ラーメン屋の店主",
+      "jptext": "実はな、子どもの頃にオカンが\n冷蔵庫の余り物で作ってくれたものでな。"
+    },
+    {
+      "name": "Chủ tiệm ramen",
+      "text": "Thế nhưng người ta cứ bảo kết hợp thế là tà đạo, rồi dần dà biến thành luật ngầm cấm kỵ trong quán lúc nào không hay.",
+      "jpname": "ラーメン屋の店主",
+      "jptext": "けど、食い合わせ的に邪道だなんて\n暗黙のルールにされちまって。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Không đâu, chắc chắn sẽ thành xu hướng đấy bác! Vì tiếng nói của định mệnh đã khẳng định món này ngon lắm rồi mà!",
+      "jpname": "エピファネイア",
+      "jptext": "いや、絶対流行るさ！　運命の声が、これは\n美味しいって後押ししてくれたんだから！"
+    },
+    {
+      "name": "Chủ tiệm ramen",
+      "text": "Tiếng nói của định mệnh, à. Tôi hiểu rồi. Vậy tôi sẽ thử tin theo lời cô nói xem sao.",
+      "jpname": "ラーメン屋の店主",
+      "jptext": "運命の声、か。\nわかった。君のそれを信じてみるよ。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Vâng ạ! Cảm ơn bác vì bữa ăn ngon, lần sau cháu lại ghé tiếp nhé!",
+      "jpname": "エピファネイア",
+      "jptext": "ああ！\nご馳走様だ、また来るよ！"
+    },
+    {
+      "name": "Vị khách ít nói",
+      "text": "Hả...... ơ—— Hóa ra đống topping đó mới là món tủ thực sự của ông chủ à......?",
+      "jpname": "寡黙そうな客",
+      "jptext": "え……あ――\nあのトッピングが本当のオススメ……？"
+    },
+    {
+      "name": "Vị khách quấn băng đầu",
+      "text": "Lần tới ghé quán, hay là mình cũng gọi thử theo công thức đó xem sao......",
+      "jpname": "ハチマキを巻いた客",
+      "jptext": "次来るときは、あの注文で試してみるか……。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Haha, lâu lắm rồi mới ăn một bữa ngập tràn đến thế đấy! Đúng là một trải nghiệm tuyệt vời anh nhỉ!",
+      "jpname": "エピファネイア",
+      "jptext": "はは、久しぶりにあんだけ食ったよ！\nいい経験だったな！"
+    },
+    {
+      "name": "",
+      "text": "Chẳng rõ là ngẫu nhiên hay tất yếu nữa. Thế nhưng, chắc chắn là em ấy đã tìm ra được thứ mà ông chủ tiệm hằng mong muốn.",
+      "jpname": "モノローグ",
+      "jptext": "偶然なのか、必然なのかはわからない。\nでも、確かに彼女は店長が\n望むものを見つけてみせた。",
+      "choice_data_list": [
+        "Ở bên cạnh em chẳng bao giờ thiếu chuyện thú vị cả nhỉ",
+        "Em có đoán được lúc này tôi đang nghĩ gì không?",
+        "Em có đoán được hiện giờ tôi đang nghĩ gì trong đầu không?"
+      ],
+      "jpchoice_data_list": [
+        "一緒に居ると面白いことが尽きないね",
+        "俺が今考えていることを当てられたりする？",
+        "私が今考えていることを当てられたりする？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chẳng rõ là ngẫu nhiên hay tất yếu nữa. Thế nhưng, chắc chắn là em ấy đã tìm ra được thứ mà ông chủ tiệm hằng mong muốn.",
+      "jpname": "モノローグ",
+      "jptext": "偶然なのか、必然なのかはわからない。\nでも、確かに彼女は店長が\n望むものを見つけてみせた。",
+      "choice_data_list": [
+        "Ở bên cạnh em chẳng bao giờ thiếu chuyện thú vị cả nhỉ",
+        "Em có đoán được lúc này tôi đang nghĩ gì không?",
+        "Em có đoán được hiện giờ tôi đang nghĩ gì trong đầu không?"
+      ],
+      "jpchoice_data_list": [
+        "一緒に居ると面白いことが尽きないね",
+        "俺が今考えていることを当てられたりする？",
+        "私が今考えていることを当てられたりする？"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ahaha! Hôm nay ngay cả bản thân em cũng thấy vui hết nấc luôn đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "あはは！\nアタシだって、今日は楽しかったぞ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Cái vẻ mặt húp mì ramen ngon lành của Trainer...... bình thường hiếm khi được thấy lắm đấy nhé!",
+      "jpname": "エピファネイア",
+      "jptext": "美味そうにラーメンを啜るトレーナーの顔……\nなかなか見られないからな！",
+      "choice_data_list": [
+        "Bị em nói thẳng ra thế tự dưng thấy hơi ngại rồi đấy......"
+      ],
+      "jpchoice_data_list": [
+        "改めて言われると、照れるような……"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Sao mà phải ngại chứ! Lần sau lại cho em ngắm nữa nha anh!!",
+      "jpname": "エピファネイア",
+      "jptext": "なんで照れるんだ！\nまた見せてくれ、なっ！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Không đoán nổi đâu!",
+      "jpname": "エピファネイア",
+      "jptext": "わからない！",
+      "choice_data_list": [
+        "T-Trả lời thẳng thừng dứt khoát thế luôn à......"
+      ],
+      "jpchoice_data_list": [
+        "そ、そんなはっきりと……"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ahaha! Nhưng đó là sự thật mà! Em đâu phải nhà ngoại cảm đâu chứ!",
+      "jpname": "エピファネイア",
+      "jptext": "あははっ！　でも本当のことさ！\nエスパーじゃないんだ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Thế nên anh hãy tự kể cho em nghe đi, mọi chuyện về anh ấy! Bởi vì em muốn tìm hiểu về anh nhiều thật nhiều hơn nữa mà!",
+      "jpname": "エピファネイア",
+      "jptext": "だから教えてくれ、キミのこと！\nもっともっと知っていきたいから！"
+    }
+  ]
+}

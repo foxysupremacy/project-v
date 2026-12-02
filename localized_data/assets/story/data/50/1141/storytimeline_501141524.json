@@ -1,0 +1,548 @@
+{
+  "title": "Cầm lái định mệnh!",
+  "jptitle": "運命を乗りこなせ！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, tôi được Epiphaneia gọi ra công viên.",
+      "jpname": "モノローグ",
+      "jptext": "ある日、エピファネイアに呼ばれて\n公園にやってきた。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Em quyết định sẽ thử thách bản thân rồi——với chiếc xe đạp mà bấy lâu nay em vẫn chưa lái được!",
+      "choice_data_list": [
+        "Nghĩ lại thì đúng là em sợ món này thật nhỉ"
+      ],
+      "jpname": "エピファネイア",
+      "jptext": "アタシ、挑戦しようと思うんだ――\nずっと乗れなかった自転車に！",
+      "jpchoice_data_list": [
+        "そういえば苦手だったっけ"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Vâng, thú thật là trước giờ em toàn né tránh thôi. Em cứ nghĩ Mã Nương mà đi xe đạp thì còn chậm hơn, muốn đi đâu thì tự chạy bộ cho xong!",
+      "jpname": "エピファネイア",
+      "jptext": "ああ、正直避けてた。ウマ娘が乗ると\n逆に遅いし、出かけるなら自分で走る、って！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Cả lớp cũng bảo \"Không biết đi xe đạp cũng chẳng sao đâu\" mà. Nhưng mà——",
+      "jpname": "エピファネイア",
+      "jptext": "クラスのみんなも『自転車に乗れなくたって、\n困らない』、って言ってたしさ。\nけど――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Thà làm được vẫn hơn là cứ mãi không làm được chứ! Như vậy sẽ mở rộng thêm nhiều lựa chọn hơn nữa mà!",
+      "jpname": "エピファネイア",
+      "jptext": "できないままより、できた方がいい！\n選択肢が広がるだろ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Với sự trưởng thành của em hiện tại, em thấy mình làm được đấy. Anh nhìn kỹ nhé, Trainer!",
+      "choice_data_list": [
+        "Được rồi!"
+      ],
+      "jpname": "エピファネイア",
+      "jptext": "成長した今なら、いける気がするんだ。\n見ててくれ、トレーナー！",
+      "jpchoice_data_list": [
+        "わかった！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Epiphaneia hăm hở đạp chiếc xe lao đi. Em ấy tăng tốc vô cùng suôn sẻ, thế rồi......!",
+      "jpname": "モノローグ",
+      "jptext": "エピファネイアは意気揚々と\n自転車をこぎ出す。\n順調に加速していき……！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Uwaaaaaaaa!?",
+      "jpname": "エピファネイア",
+      "jptext": "うわぁぁぁぁ～～～！？"
+    },
+    {
+      "name": "",
+      "text": "(RẦM——!!)",
+      "choice_data_list": [
+        "E-Epiiiii!"
+      ],
+      "jpname": "モノローグ",
+      "jptext": "（ドッシーーーン！）",
+      "jpchoice_data_list": [
+        "え、エピーーーっ！"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Haha, ngã một cú hoành tráng quá đi mất! Cơ mà cứ tập tiếp thế này là em thấy mình sắp lái được rồi đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "ははっ、派手にコケちゃったな！\nけど、続けてけば乗れる気がする！"
+    },
+    {
+      "name": "",
+      "text": "Dù bị ngã, Epiphaneia vẫn giữ nguyên tinh thần lạc quan. Không biết có cách nào giúp em ấy lái được xe không đây——",
+      "choice_data_list": [
+        "Em có đoán ra lý do vì sao em không lái được không?",
+        "Được rồi, từ giờ tôi sẽ tập trung kèm cặp cho em!",
+        "Em có muốn thử lắng nghe lời khuyên của mọi người không?"
+      ],
+      "jpname": "モノローグ",
+      "jptext": "コケてもエピファネイアは前向きなままだ。\nなんとかして、乗れる方法はないだろうか――",
+      "jpchoice_data_list": [
+        "乗れない原因は思い当たる？",
+        "よし、ここからは集中指導だ！",
+        "色んな人のアドバイスを聞かない？"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Nguyên nhân không lái được á...... À! Nếu vậy thì em đoán ra rồi đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "乗れない原因……あ！\nそれなら心当たりがあるぞ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Em không lái được là tại vì em bị ngã! Nói cách khác, chỉ cần không bị ngã là được!",
+      "jpname": "エピファネイア",
+      "jptext": "アタシは転ぶから、乗れないんだ！\nつまり、転ばなければいい！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Chỉ cần rèn luyện khả năng giữ thăng bằng thật triệt để là xong!",
+      "jpname": "エピファネイア",
+      "jptext": "バランス感覚を徹底的に鍛えればいいんだ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Vừa cầm thứ này, vừa băng qua đoạn đường gồ ghề! Tất nhiên là không được để sánh giọt nước nào!",
+      "jpname": "エピファネイア",
+      "jptext": "こいつを持ちながら、悪路を進む！\nもちろん水を零さずに！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Hây! Hự! Hớp!",
+      "jpname": "エピファネイア",
+      "jptext": "せい！　とりゃっ！　よっ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ối...... chà! Phùuu, suýt thì tiêu!",
+      "choice_data_list": [
+        "Giỏi thật, không đổ giọt nào luôn......!"
+      ],
+      "jpname": "エピファネイア",
+      "jptext": "うおっ……と！\nふ～～、危ない危ない！",
+      "jpchoice_data_list": [
+        "すごい、零れていない……！"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Tiếp theo là cầm cốc nước đứng trụ trước sóng biển! Nào, nhào vô đi!!",
+      "jpname": "エピファネイア",
+      "jptext": "次はコップを持ちながら、波に耐える！\nさあ、来い！！"
+    },
+    {
+      "name": "",
+      "text": "(ÀO——!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ザッパーーーーーン！！）"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Phù à à à! Em trụ vững rồi nèeee!",
+      "choice_data_list": [
+        "Nước trong cốc còn đầy thêm ra kia kìa......!"
+      ],
+      "jpname": "エピファネイア",
+      "jptext": "ぷはぁぁぁぁ！　耐えた～～～！",
+      "jpchoice_data_list": [
+        "逆に水が増えてる……！"
+      ]
+    },
+    {
+      "name": "Chú chó đi dạo",
+      "text": "Gâu gâu! Gâu gâu!",
+      "jpname": "散歩中の犬",
+      "jptext": "わんわん！　わんわん！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ồ, nhóc sung sức ghê nhỉ! Đúng lúc lắm! Đua một trận nào!",
+      "jpname": "エピファネイア",
+      "jptext": "お、元気いっぱいだな！\nそうだ、ちょうどいい！　アタシと競走だ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Hây hây hâyyyyy!!",
+      "jpname": "エピファネイア",
+      "jptext": "そりゃそりゃそりゃーーー！！"
+    },
+    {
+      "name": "",
+      "text": "Epiphaneia đã trải qua trọn một ngày mà không làm đổ giọt nước nào. Lần này có khi em ấy sẽ lái được xe đạp thật cũng nên......!",
+      "jpname": "モノローグ",
+      "jptext": "エピファネイアは水を零さずに、\n一日を過ごすことができた。\n今度こそ、自転車に乗れるかもしれない……！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Gựwaaaaa!?",
+      "choice_data_list": [
+        "Em có sao không!?"
+      ],
+      "jpname": "エピファネイア",
+      "jptext": "ぐわぁぁぁぁ！？",
+      "jpchoice_data_list": [
+        "大丈夫！？"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Vâng...... Em hiểu ra rồi. Tập đến mức này rồi mà vẫn không lái được thì nghĩa là——",
+      "jpname": "エピファネイア",
+      "jptext": "ああ……アタシ、わかったんだ。\nこれだけやっても乗れないってことは――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Không biết đi xe đạp chính là bản chất của em đấy! Không cần phải cố bẻ cong làm gì!",
+      "jpname": "エピファネイア",
+      "jptext": "自転車に乗れないのが、アタシなんだ！\n無理に捻じ曲げる必要はない！"
+    },
+    {
+      "name": "",
+      "text": "Sáng hôm sau, dáng vẻ của Epiphaneia trong buổi tập trông khác hẳn thường ngày——",
+      "jpname": "モノローグ",
+      "jptext": "明くる日、トレーニング中の\nエピファネイアはいつもと様子が違った――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Hà...... hà......! Đồng hồ bấm giờ sao rồi anh, Trainer!",
+      "choice_data_list": [
+        "Em đang nhanh dần lên từng chút một đấy......!"
+      ],
+      "jpname": "エピファネイア",
+      "jptext": "はぁ……はぁ……！\n時計はどうだ、トレーナー！",
+      "jpchoice_data_list": [
+        "徐々に速くなってる……！"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Haha, vậy à! Đúng là đôi chân hợp với em hơn xe đạp thật!!",
+      "jpname": "エピファネイア",
+      "jptext": "ははっ、そうか！\nアタシは自転車より脚だな！！"
+    },
+    {
+      "name": "",
+      "text": "Nhờ rèn luyện khả năng giữ thăng bằng mà bước chạy của em ấy cũng được cải thiện rõ rệt!",
+      "jpname": "モノローグ",
+      "jptext": "バランス感覚を鍛えた結果、\n走りにいい影響が出たのだった！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Hêhê, may mà em kịp nhận ra! Thử thách lần này đúng là đáng giá thật!",
+      "jpname": "エピファネイア",
+      "jptext": "へへっ、気付けてよかった！\n挑戦してよかった！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Từ nay về sau, em cũng sẽ chỉ dùng chính đôi chân và tấm thân này để xông pha thôi!",
+      "jpname": "エピファネイア",
+      "jptext": "アタシはこれからも、\n自分の身ひとつでぶつかってくよ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ồ! Nghe anh nghiêm túc vậy là em thấy đáng mong đợi lắm đấy! Trông cậy vào anh nhé!",
+      "jpname": "エピファネイア",
+      "jptext": "おお！　キミの本気は期待できるな！\nよろしく頼む！"
+    },
+    {
+      "name": "",
+      "text": "Lý do Epiphaneia không lái xe khéo được là vì em ấy cứ lao đi theo quán tính. Tôi cần dạy em ấy cách bóp phanh và bẻ lái.",
+      "jpname": "モノローグ",
+      "jptext": "エピファネイアが上手く乗れないのは、\n勢い任せで自転車を走らせるのが原因だ。\nブレーキングやハンドリングを教えよう。"
+    },
+    {
+      "name": "",
+      "text": "Trước tiên phải giúp em ấy học cách đứng yên một chỗ đã. Vì vậy, tôi quyết định cho em ấy thử câu cá.",
+      "jpname": "モノローグ",
+      "jptext": "まずは静止することを覚えてもらいたい。\nそのために、釣りをやってもらうことにした。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ồ, cắn câu rồi! Hự ư ư ư ư! Con này to khủng khiếp luôn, Trainer!!",
+      "choice_data_list": [
+        "Đừng cố kéo bừa, bình tĩnh dừng lại đã!"
+      ],
+      "jpname": "エピファネイア",
+      "jptext": "お、かかった！　ふぐぐぐぐぐっ！\nデカいぞ、トレーナー！！",
+      "jpchoice_data_list": [
+        "無理に引っ張らず、一旦止まって！"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Gự......! Nhịn, nhịn, phải nhịn——",
+      "jpname": "エピファネイア",
+      "jptext": "ぐっ……！　耐える、耐える、耐える――"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Doryaaaaa!!!!",
+      "choice_data_list": [
+        "Em có nhịn nổi giây nào đâu hả!?"
+      ],
+      "jpname": "エピファネイア",
+      "jptext": "どりゃぁぁぁぁ！！！！",
+      "jpchoice_data_list": [
+        "耐えられてないよ！？"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ồ! Cá bự chà bá luôn này! Thế này là đạt rồi đúng không anh!?",
+      "choice_data_list": [
+        "À...... ừ, đúng rồi",
+        "À...... ừ, đúng thế đấy"
+      ],
+      "jpname": "エピファネイア",
+      "jptext": "おお！　めちゃくちゃデカいぞ！\nこれでいいんだよな！？",
+      "jpchoice_data_list": [
+        "あ……うん、そうだな",
+        "あ……うん、そうだね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Kết quả là em ấy lại câu được hẳn một con cá khổng lồ nên tôi chẳng biết nói gì hơn...... Có lẽ nên thử cách tiếp theo thì hơn.",
+      "jpname": "モノローグ",
+      "jptext": "結果的に大物が釣れてしまったので、\n何も言えない……。\n次の方法を試した方がよさそうだ。"
+    },
+    {
+      "name": "",
+      "text": "Phải giúp em ấy nắm được cốt lõi của việc \"bình tĩnh điều khiển\" mới được. Để làm vậy, tôi đã chuẩn bị sẵn một trò chơi điện tử.",
+      "jpname": "モノローグ",
+      "jptext": "もっと根本的に、『落ち着いて操作する』\nということを身につけてもらおう。\nそのためにゲームを用意してみた。"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Tạo nhân vật xong xuôi! Giờ thì lên đường phiêu lưu thôi!",
+      "jpname": "エピファネイア",
+      "jptext": "キャラメイク完了！\nこれで、冒険に出発だ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Chỉ cần hạ gục quái vật rồi về đích là xong đúng không!? Quá đơn giản!",
+      "jpname": "エピファネイア",
+      "jptext": "モンスターを倒してゴールすれば\nいいんだろ！？　簡単だな！"
+    },
+    {
+      "name": "Quái vật",
+      "text": "Uboaaaaa!!",
+      "jpname": "魔物",
+      "jptext": "ウボァァァァ！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ra rồi kìa! Tấn công! Tấn công! Tấn công! Tấn công!",
+      "jpname": "エピファネイア",
+      "jptext": "来たな！\n攻撃！　攻撃！　攻撃！　攻撃！"
+    },
+    {
+      "name": "Quái vật",
+      "text": "Fugaaaa!! Gaaaa!!!!",
+      "choice_data_list": [
+        "Không xi-nhê đâu! Tạm thời rút lui đã!"
+      ],
+      "jpname": "魔物",
+      "jptext": "フガァァァァ！！　ガァァ！！！！",
+      "jpchoice_data_list": [
+        "効いてない！一旦逃げよう！"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Không đời nào chịu quay lưng! Vừa tấn công vừa tiến thẳng về phía trước thôi!",
+      "jpname": "エピファネイア",
+      "jptext": "背中は見せない！\n攻撃しながら、前進あるのみ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Deryaaaaaa!!",
+      "jpname": "エピファネイア",
+      "jptext": "でりゃあああああ！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Uoooo! Nhấn liên tục nút chạy nhanh nhanh nhanhhh!!",
+      "jpname": "エピファネイア",
+      "jptext": "うおぉぉぉぉ！\nダッシュボタン連打連打連打～～！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Xong xuôiiii! Phá đảo rồi nèee!! Với sức mạnh của em thì chuyện gì chẳng húc đổ được!",
+      "choice_data_list": [
+        "Kiểu đó thì e là khó đi xe đạp lắm......!"
+      ],
+      "jpname": "エピファネイア",
+      "jptext": "っしゃーーーー！　クリアだぁぁ！！\nアタシのパワーなら、なんだって押し通せる！",
+      "jpchoice_data_list": [
+        "それだと、自転車は厳しいかも……！"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Không đâu, xe đạp em cũng sẽ dùng khí thế để lái cho mà xem! Chơi thêm nữa để rèn luyện thôi, Trainer!",
+      "jpname": "エピファネイア",
+      "jptext": "いいや、自転車も勢いで乗ってみせる！\nもっと遊んで鍛えよう、トレーナー！"
+    },
+    {
+      "name": "",
+      "text": "Có khi chỉ bằng khí thế thôi em ấy cũng lái được thật ấy chứ. Epiphaneia tràn đầy năng lượng đến mức khiến tôi phải nghĩ vậy luôn!",
+      "jpname": "モノローグ",
+      "jptext": "本当に勢いだけで乗れるかもしれない。\nそう感じさせるほど、エネルギーに\n溢れるエピファネイアだった！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ơ, hố bẫy à!? Uwaaa, Game Over mất rồi!!",
+      "jpname": "エピファネイア",
+      "jptext": "あ、落とし穴！？\nうわ～～、ゲームオーバーだ！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Được rồi, ván tiếp theo! ——Ơ kìa, lại sập hố bẫy nữa àaaaa!?",
+      "jpname": "エピファネイア",
+      "jptext": "よし、次だ！\n――って、また落とし穴～～～！？"
+    },
+    {
+      "name": "",
+      "text": "Xem ra ngày Epiphaneia lái được xe đạp vẫn còn xa lắm. Nhưng hôm nay thấy em ấy vui vẻ thế này là tốt rồi!",
+      "jpname": "モノローグ",
+      "jptext": "エピファネイアが自転車に乗る日は遠そうだ。\nしかし、今日は楽しそうなのでよしとしよう！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ý hay đấy! Nếu có sức mạnh của mọi người, em thấy mình nhất định lái được!",
+      "jpname": "エピファネイア",
+      "jptext": "それいいね！\nみんなの力があれば、乗れる気がする！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Epi-san, Trainer-san ơi! Em đã gắn bánh phụ chắc nịch vào xe rồi đây!",
+      "jpname": "ラインクラフト",
+      "jptext": "エピさーん、トレーナーさーん！\nキチキチに補助輪を付けてきました！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hơn nữa! Để em đỡ từ phía sau, thế này chắc chắn chị sẽ chạy an toàn thôi♪",
+      "jpname": "シーザリオ",
+      "jptext": "さらに！　私が後ろから支えるので、\nこれなら安全に走れるはずです♪"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ồ, đáng tin cậy quá đi......!",
+      "jpname": "エピファネイア",
+      "jptext": "おお、頼りになるな……！"
+    },
+    {
+      "name": "Fusaichi Pandora",
+      "text": "Quan trọng là phanh với tay lái ấy! Cứ bóp phanh rì rì thế này, xong lượn tay lái nhẹ nhàng phát là dễ ợt ấy mà♪",
+      "jpname": "フサイチパンドラ",
+      "jptext": "大事なのはブレーキとハンドル！\nぐぐぐ～ってブレーキして、\nふわ～って曲がればヨユーなんで♪"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Rì rì! Nhẹ nhàng! Rồi, coi như chị hiểu sơ sơ rồi đấy!",
+      "jpname": "エピファネイア",
+      "jptext": "ググ！　ふわ！\nよし、なんかわかった！"
+    },
+    {
+      "name": "King Halo",
+      "text": "Cuối cùng là tâm thế! Hãy tin tưởng vào bản thân mình và tự nhủ rằng \"Tôi làm được\" đi nhé!",
+      "jpname": "キングヘイロー",
+      "jptext": "最後は心構え！\n私は乗れる、と自分を信じて下さい！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Khoản đó thì chị rành lắm! Được rồi, xuất phát thôi nàoooo!!",
+      "jpname": "エピファネイア",
+      "jptext": "それなら得意だ！\nよし、いくぞぉぉぉぉ！！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Uoooooooo——!!",
+      "jpname": "エピファネイア",
+      "jptext": "うおぉぉぉぉーーーー！！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Chị phóng nhanh quá rồi đấy! Phanh lại đi, phanh lại!",
+      "jpname": "シーザリオ",
+      "jptext": "ちょっとスピード出過ぎです！\nブレーキ、ブレーキ！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Uwaaaaa!?",
+      "jpname": "エピファネイア",
+      "jptext": "うわぁぁぁ～～～！？"
+    },
+    {
+      "name": "",
+      "text": "Vì phanh gấp đột ngột, Epiphaneia bị hất văng thẳng lên không trung......",
+      "jpname": "モノローグ",
+      "jptext": "急ブレーキをしたせいで、エピファネイアは\n宙に投げ出された……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "À thì, chỉ bóp nhè nhẹ thế này thôi nhé. Kiểu từ từ nắm tay vào ấy......",
+      "jpname": "ラインクラフト",
+      "jptext": "えっと、こう軽くなんですけど。\nゆっくり握る感じで……。"
+    },
+    {
+      "name": "King Halo",
+      "text": "Hãy kiềm chế bớt lực lại! Đừng dồn sức đột ngột, cứ bóp từ từ như đang vắt nước ấy......!",
+      "jpname": "キングヘイロー",
+      "jptext": "力を抑えて下さい！\n勢いはつけず、絞るように……！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Uooo...... ô ô ô ô?",
+      "choice_data_list": [
+        "Xem ra em ấy rối trí rồi đây......",
+        "Có vẻ em ấy bắt đầu rối lên rồi đấy......"
+      ],
+      "jpname": "エピファネイア",
+      "jptext": "うおぉぉぉ……おおおお？",
+      "jpchoice_data_list": [
+        "混乱してるみたいだな……",
+        "混乱してるみたいだね……"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Lần này người chị hơi bị gập quá rồi đó. Điều quan trọng là phải giữ thẳng tắp từ đầu xuống hông cơ——",
+      "jpname": "シーザリオ",
+      "jptext": "今度は体が曲がりすぎかもです。\n頭からお尻までピンとすることが大事で――"
+    },
+    {
+      "name": "Fusaichi Pandora",
+      "text": "Cần gì phải suy nghĩ đau đầu thế đâu nhỉ? Ngồi lên xe nè? Rồi đạp bàn đạp nè? Chẳng phải chỉ vậy là xe tự chạy rồi sao?",
+      "jpname": "フサイチパンドラ",
+      "jptext": "そんな頭使わなくてもよくない？\n座るっしょ～？　漕ぐっしょ～？\nそれだけで進まん？"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ô ô ô...... Thì ra đi xe đạp cần phải nắm vững nhiều kiến thức đến thế cơ à!",
+      "jpname": "エピファネイア",
+      "jptext": "おおお……自転車ってこんなに\nたくさんの知識が必要なのか！"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Vụ này chắc nên dừng lại thôi! Tiếng nói của định mệnh cũng bảo thế rồi......!",
+      "jpname": "エピファネイア",
+      "jptext": "これは止めた方がいい！\n運命の声も、そう言ってる……！"
+    }
+  ]
+}
