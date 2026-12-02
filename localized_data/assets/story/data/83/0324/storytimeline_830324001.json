@@ -1,0 +1,562 @@
+{
+  "title": "Dẫu cạn kiệt muôn kế",
+  "jptitle": "万策尽きてなお",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm đó, một sự kiện dành cho người hâm mộ Mã Nương đã được phát sóng trực tiếp. Tên của nó là――",
+      "jpname": "モノローグ",
+      "jptext": "その日、ウマ娘ファン向けに\nあるイベントの模様が配信された。\nその名も――"
+    },
+    {
+      "name": "Người dẫn chương trình",
+      "text": "Trò chơi mô phỏng xây dựng thành phố phiên bản người thật của Mã Nương!!",
+      "jpname": "司会者",
+      "jptext": "ウマ娘・リアル街づくりシミュレーション！！"
+    },
+    {
+      "name": "Người dẫn chương trình",
+      "text": "Cuối cùng cũng tới rồi! Đây chính là sự kiện tâm điểm trong ngày cuối cùng của \"Lễ hội Trò chơi\"!",
+      "jpname": "司会者",
+      "jptext": "ついに来ました！\nこちらは『ゲーム・フェスティバル』\n最終日の、目玉イベントになります！"
+    },
+    {
+      "name": "Người dẫn chương trình",
+      "text": "Các Mã Nương được chọn làm \"Thị trưởng\" lần này sẽ cùng tranh tài xem ai phát triển thành phố của mình thịnh vượng nhất!",
+      "jpname": "司会者",
+      "jptext": "今回“市長”に選ばれたウマ娘さんには、\n誰が一番、自分の街を発展させられたか\n競っていただきます！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nha ha ha ha! Một lễ hội thú vị đấy, tuyệt lắm, tuyệt lắm!",
+      "jpname": "ノーリーズン",
+      "jptext": "にゃーはっはっは！\n愉快な催し、結構、結構！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Đã được chọn làm Thị trưởng thì với tư cách chủ tướng một quân, ta nhất định sẽ giành lấy chiến thắng cho mà xem!!",
+      "jpname": "ノーリーズン",
+      "jptext": "市長に選ばれたからには、\n一軍の将として、勝利してみせようぞ！！"
+    },
+    {
+      "name": "Rulership",
+      "text": "Sự kết hợp giữa \"game mô phỏng xây thành phố\" và \"game chiếm lãnh thổ\" sao―― xem ra có khá nhiều đất để thi triển chiến thuật đây.",
+      "jpname": "ルーラーシップ",
+      "jptext": "『街づくりシムゲー』と『陣取りゲーム』の\n融合か――なかなか戦術の幅がありそうだ。"
+    },
+    {
+      "name": "Người dẫn chương trình",
+      "text": "Lần này, ngoài các Thị trưởng ra, chương trình còn có sự góp mặt của rất nhiều Mã Nương với vai trò \"Cư dân Ngôi sao\"! Sự hiện diện của họ sẽ xoay chuyển cục diện trận đấu đấy nhé!",
+      "jpname": "司会者",
+      "jptext": "今回、市長の他にも『スター住人』として、\n色んなウマ娘さんにご参加いただいています！\n彼女たちの存在が戦局を左右しますよ～！"
+    },
+    {
+      "name": "Người dẫn chương trình",
+      "text": "Mỗi người đều sở hữu một \"Công trình Đặc hữu\" riêng, và cách các Thị trưởng thiết lập quan hệ hợp tác với họ ra sao sẽ là chìa khóa của chiến lược đấy ạ!",
+      "jpname": "司会者",
+      "jptext": "皆さんそれぞれ『固有の建造物』を所持\nしており、そんな彼女たちとどう協力関係を\n結んでいくかが、戦略のカギとなるでしょう！"
+    },
+    {
+      "name": "No Reason",
+      "text": "(......Trong binh pháp, điều đầu tiên cần nắm giữ là yết hầu giao thông. Đó chính là nước cờ mở đường cho về sau. Vậy thì chỗ hướng ra đại lộ kia――)",
+      "jpname": "ノーリーズン",
+      "jptext": "（……兵法において、まず押さえるべきは\n交通の要衝。それこそが後への布石となろう。\n然らば、大通りに面したあそこを――）"
+    },
+    {
+      "name": "No Reason",
+      "text": "Có ai ở đó không! Ồ, Yaeno! Công trình đặc hữu là \"Võ đường\" quả nhiên rất hợp với ngươi đấy.",
+      "jpname": "ノーリーズン",
+      "jptext": "たのもー！　おお、ヤエノ！\n固有の建物が“道場”とは、お主らしいのぉ。"
+    },
+    {
+      "name": "Yaeno Muteki",
+      "text": "Phải, tôi cũng khá ưng ý công trình này. Đặc biệt là――",
+      "jpname": "ヤエノムテキ",
+      "jptext": "はい、私もなかなか気に入っています。\n特に――"
+    },
+    {
+      "name": "Các môn sinh NPC",
+      "text": "\"Sư phụ Yaeno!\" \"Mau dạy bọn con bài quyền đi ạ!\" \"Cho bọn con xem phái Yaegaki Tiến Lên đi!\" \"Là Kongō chứ nhỉ! Đúng không ạ, sư phụ!\"",
+      "jpname": "NPCの門下生たち",
+      "jptext": "『ヤエノししょー！』『早くかた教えて！』\n『ごーごーやえがきりゅー見せて！』\n『こんごうでしょ！　だよねー、ししょう！』"
+    },
+    {
+      "name": "Yaeno Muteki",
+      "text": "Ưưư......!!",
+      "jpname": "ヤエノムテキ",
+      "jptext": "～～～ッ……！！"
+    },
+    {
+      "name": "Yaeno Muteki",
+      "text": "......Tôi cũng đã có những đệ tử cần dẫn dắt rồi. Với tư cách sư phụ―― tôi nhất định phải bảo vệ võ đường này.",
+      "jpname": "ヤエノムテキ",
+      "jptext": "……導くべき弟子が、私にもできました。\n師範として――この道場を護らねば。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nha ha ha. Ngươi vẫn chẳng thay đổi gì cả, cứ hễ gặp trẻ nhỏ là lại mềm lòng nhỉ.",
+      "jpname": "ノーリーズン",
+      "jptext": "にゃはは。相変わらず、\n小さきものに弱いのー、お主は。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nhưng mà, hẳn ngươi cũng nhận ra rồi chứ? ......Trận chiến lần này, nếu chọn nhầm chủ tướng để nương tựa, có khi cả cái võ đường này cũng bị san phẳng mất đấy.",
+      "jpname": "ノーリーズン",
+      "jptext": "しかし、お主も気づいておろう？\n……此度の戦、選ぶ将を間違えれば、\nこの道場ごと潰されかねん。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Vị trí nơi này đắc địa lắm. Chính vì người qua kẻ lại, hàng hóa tấp nập nên mới dễ bị nhắm tới. Hẳn không ít kẻ sẽ tìm tới dụ dỗ để dựng lên công trình \"không phải võ đường\" tại đây.",
+      "jpname": "ノーリーズン",
+      "jptext": "ここは立地がよい。人、物が行き交うから\nこそ――狙われる。“道場ではない”建物を\n建てるべく、言い寄る者も少なくはないはず。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Thế nên―― hãy nhìn cho tường tận thật giả. Đứng dưới trướng ai thì ngươi mới thành toàn được tâm nguyện của mình.",
+      "jpname": "ノーリーズン",
+      "jptext": "故に――真贋を見極めるとよい。\n誰の下に在れば、お主は目的を成せるのか。"
+    },
+    {
+      "name": "Yaeno Muteki",
+      "text": "............Đây chỉ là giả dụ thôi nhé. Nếu là cô, cô sẽ xử lý võ đường này thế nào?",
+      "jpname": "ヤエノムテキ",
+      "jptext": "…………これは、例えばの話ですが。\n貴方だったら、この道場をどうしますか？"
+    },
+    {
+      "name": "No Reason",
+      "text": "Ta ấy à? Dĩ nhiên là ta sẽ giữ lại rồi. Sự hưng thịnh của võ đường dưới bàn tay Yaeno là điều nhìn thấy rõ mồn một kia mà.",
+      "jpname": "ノーリーズン",
+      "jptext": "ワシか？　ワシは当然、残すかのう。\nヤエノの手による道場の隆盛は、\n目に見えておるしな。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Võ đường này \"rất hữu dụng\". Xét tới lợi ích mà ta thu được, chẳng đời nào ta lại đi phá bỏ nó đâu.",
+      "jpname": "ノーリーズン",
+      "jptext": "この道場は“使える”。\nワシが得る益を考えれば、潰せはせんよ。"
+    },
+    {
+      "name": "Yaeno Muteki",
+      "text": "......Cảm ơn cô. Nghe cô nói vậy, tôi quyết định rồi.",
+      "jpname": "ヤエノムテキ",
+      "jptext": "……ありがとうございます。\nお話を聞いて、決めました。"
+    },
+    {
+      "name": "Yaeno Muteki",
+      "text": "No Reason-san. ――Cô có thể bắt tay hợp tác cùng tôi được không?",
+      "jpname": "ヤエノムテキ",
+      "jptext": "ノーリーズンさん。\n――私と、手を組んでもらえませんか？"
+    },
+    {
+      "name": "No Reason",
+      "text": "C-Cái quái gì thế này!? Thứ chất lỏng trông độc hại gớm ghiếc này là sao!",
+      "jpname": "ノーリーズン",
+      "jptext": "な、なんじゃあ！？\nこの毒々しい液体は！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nhưng mà...... nếu chỉ bằng một cốc này mà có được \"Viện Nghiên Cứu\" gánh vác tương lai của cả thành phố thì―― ta cam lòng!",
+      "jpname": "ノーリーズン",
+      "jptext": "じゃが……街の未来を担う『研究所』が、\nこれ一杯で手に入るなら――本望じゃあ！"
+    },
+    {
+      "name": "Agnes Tachyon",
+      "text": "Chà chà, uống sảng khoái quá đấy! Thế này thì tôi cũng chẳng thể nào từ chối hợp tác được rồi! Làm thêm ly nữa không nào?",
+      "jpname": "アグネスタキオン",
+      "jptext": "いやぁ、いい飲みっぷりだったよ！\nこれは私としても、協力しないわけには\nいかないねぇ！　おかわりどうだい？"
+    },
+    {
+      "name": "No Reason",
+      "text": "Lưu giữ những giá trị xưa cũ cho tương lai―― với tư cách một kẻ yêu lịch sử, ta cũng muốn góp sức vào chuyện đó. Là đồng chí với nhau, ngươi hợp tác cùng ta được chăng?",
+      "jpname": "ノーリーズン",
+      "jptext": "古きものを未来に残す――ワシも、歴史を\n愛する者として、その手伝いがしたいのじゃ。\n同志として、協力してくれぬか？"
+    },
+    {
+      "name": "Logotype",
+      "text": "......Hì hì. Cô khéo ăn nói thật đấy nhỉ. Cơ mà, có khi tôi lại muốn hợp tác rồi đấy.",
+      "jpname": "ロゴタイプ",
+      "jptext": "……ふふっ。口が上手いですね～。\nでも、協力したくなっちゃったかも。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nha ha ha ha! Thuận lợi, quá thuận lợi! Những đồng minh hùng mạnh đang dần quy tụ về dưới trướng của ta rồi!",
+      "jpname": "ノーリーズン",
+      "jptext": "にゃーっはっはっは！　順調、順調！\n強力な仲間が我が手中に収まりつつあるわ！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nhưng chiến trường không có chữ \"tuyệt đối\". Tạm thời đã chiếm được cù địa...... nơi giao lộ trọng yếu rồi, nhưng mà―― để xem tướng địch sẽ ra chiêu thế nào đây.",
+      "jpname": "ノーリーズン",
+      "jptext": "だが、戦に“絶対”はない。\nひとまず衢地……交通の要所は獲ったが――\nさて、敵将らはどう出るかのう。"
+    },
+    {
+      "name": "Rulership",
+      "text": "Mấu chốt của trò chơi này. Chính là―― \"nước đi đầu\". Làm sao để gom góp nguồn vốn ngay từ lúc khởi đầu.",
+      "jpname": "ルーラーシップ",
+      "jptext": "このゲームのコツ。それは――“初動”だ。\nそこで如何に資金を集められるか。"
+    },
+    {
+      "name": "Rulership",
+      "text": "Càng có nhiều vốn liếng thì càng có nhiều chiến lược để lựa chọn. Tức là, thứ cần nắm lấy đầu tiên chính là nhân vật có độ chú ý và độ nổi tiếng cao, thu hút được đông đảo đám đông――",
+      "jpname": "ルーラーシップ",
+      "jptext": "元手があればあるほど、選べる戦略が増える。\nつまり、まず取るべきは\n注目度と人気が高く、人を集められる――"
+    },
+    {
+      "name": "T.M. Opera O",
+      "text": "Há há há! Ta xin đa tạ, Ruler-san! Cậu cũng muốn chiêm ngưỡng ta xinh đẹp tỏa sáng trên sân khấu rực rỡ hơn nữa phải không! Ôi chao, ta thật là tội lỗi quá đi mất!",
+      "jpname": "テイエムオペラオー",
+      "jptext": "はーっはっは！　感謝するよ、ルーラーさん！\n君も、美しいボクが今以上に舞台で輝くのを\n見たいんだね！　ああ、なんて罪作りなボク！"
+    },
+    {
+      "name": "Rulership",
+      "text": "......Đúng vậy. Vả lại, đầu tư cho nghệ thuật cũng là một mắt xích quan trọng trong việc kiến thiết thành phố mà.",
+      "jpname": "ルーラーシップ",
+      "jptext": "……そうだな。それに、芸術に投資するのは、\n街づくりの重要な一環だからな。"
+    },
+    {
+      "name": "Rulership",
+      "text": "Chỉ cần cậu giữ vững hiệp ước này, tôi xin hứa sẽ tiếp tục hỗ trợ hết mình.",
+      "jpname": "ルーラーシップ",
+      "jptext": "このまま、協定を維持してくれれば、\n引き続きの支援を約束しよう。"
+    },
+    {
+      "name": "Rulership",
+      "text": "Nào, khâu chuẩn bị ở giai đoạn mở màn đã hoàn hảo. Từ giờ trở đi là―― giai đoạn tấn công.",
+      "jpname": "ルーラーシップ",
+      "jptext": "さて、オープニングでの準備は完璧。\nここからは――アタックフェイズだ。"
+    },
+    {
+      "name": "Người dẫn chương trình",
+      "text": "\"Hiện tại, thành phố của Thị trưởng No Reason đang dẫn đầu về tổng điểm dân số, diện tích, độ hạnh phúc! Đứng thứ 2 là Thị trưởng Rulership! Hạng 3 là――\"",
+      "jpname": "司会者",
+      "jptext": "『現在、ノーリーズン市長の街が、人口、\n面積、幸福度などの総合点で1位です！\n2位はルーラーシップ市長！　3位が――』"
+    },
+    {
+      "name": "No Reason",
+      "text": "Hừm...... Ta đã giành được vị trí số 1. Thế nhưng Ruler-dono lại bám ngay phía sau. Thế này thì chẳng thể nào lơ là――",
+      "jpname": "ノーリーズン",
+      "jptext": "ふむ……1位は得た。しかし、ルーラー殿が\n背後にある。これは、気を抜けそうには――"
+    },
+    {
+      "name": "Yaeno Muteki",
+      "text": "C-Có đại sự rồi, No Reason-san! Có kẻ phản bội! Có người trở cờ rời bỏ phe ta rồi!",
+      "jpname": "ヤエノムテキ",
+      "jptext": "い、一大事ですっ！　ノーリーズンさん！\n離反です！　離反者が出ました！"
+    },
+    {
+      "name": "No Reason",
+      "text": "......Cái gì cơ!?",
+      "jpname": "ノーリーズン",
+      "jptext": "……なんじゃとぉ！？"
+    },
+    {
+      "name": "Rulership",
+      "text": "Nào, mọi chuyện là thế đấy―― từ giờ mong được hợp tác tốt đẹp nhé, Tachyon.",
+      "jpname": "ルーラーシップ",
+      "jptext": "さて、ということで――\nこれからよろしくな、タキオン。"
+    },
+    {
+      "name": "Agnes Tachyon",
+      "text": "Ừ. Vậy là phòng thí nghiệm của ta sẽ càng thêm quy mô! Nghiên cứu của ta cũng sẽ có bước nhảy vọt vĩ đại! Từ nay về sau trông cậy vào cậu đấy, Ruler-kun!",
+      "jpname": "アグネスタキオン",
+      "jptext": "ああ。これで我がラボが、より大きく！\n我が研究も大いに躍進するというものだ！\n今後とも頼むよ、ルーラー君！"
+    },
+    {
+      "name": "Rulership",
+      "text": "Cứ giao cho tôi. Với tư cách biểu tượng \"tri thức\" của thành phố này, viện nghiên cứu chắc chắn sẽ càng thêm rạng rỡ!",
+      "jpname": "ルーラーシップ",
+      "jptext": "任せてくれ。\n我が街の“知性”の象徴として、\nこの研究所は一層輝きを増すことだろう！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nhaaa! Cái tên Tachyon-dono kia! Rõ ràng đã làm ta phát sáng lấp lánh tới mức ấy rồi, vậy mà rốt cuộc lại trở mặt phản bội!",
+      "jpname": "ノーリーズン",
+      "jptext": "にゃー！　タキオン殿めぇ！\nワシをあんだけピカピカ光らせたくせに、\n結局裏切りよった！"
+    },
+    {
+      "name": "No Reason",
+      "text": "......Cái \"Viện Nghiên Cứu\" mà cô ta nắm giữ vốn có giá trị nâng tầm uy thế cho thành phố. Bị cướp mất chỗ đó đúng là...... Chậc.",
+      "jpname": "ノーリーズン",
+      "jptext": "……あやつの持っていた『研究所』には、\n街の権威を高める価値があった。そこを\n取られたのは……チッ。"
+    },
+    {
+      "name": "Yaeno Muteki",
+      "text": "C-Cô định tính sao đây? Hay là ta thử đàm phán lại lần nữa để kéo Tachyon-san về――",
+      "jpname": "ヤエノムテキ",
+      "jptext": "い、いかがされますか？　再度、\nタキオンさんを引き入れるための交渉を――"
+    },
+    {
+      "name": "No Reason",
+      "text": "Không, chẳng cần.",
+      "jpname": "ノーリーズン",
+      "jptext": "いや、いらぬ。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Chính vì những lúc thế này mà ta mới chuẩn bị sẵn \"mưu kế\".",
+      "jpname": "ノーリーズン",
+      "jptext": "斯様な時のために“策”はあるのじゃ。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Tất nhiên là đã bày binh bố trận xong xuôi cả rồi. Cứ tha hồ mà xem――!",
+      "jpname": "ノーリーズン",
+      "jptext": "無論、講じてあるとも。\n存分にのう――！"
+    },
+    {
+      "name": "Rulership",
+      "text": "............\"Sắp tới sẽ mở rộng thành phố về hướng Đông\", chắc chắn cô ta đã nói thế đúng không?",
+      "jpname": "ルーラーシップ",
+      "jptext": "…………『今後、東に向けて街を広げる』\n確かに、そう言っていたんだな？"
+    },
+    {
+      "name": "Agnes Tachyon",
+      "text": "Phải rồi đấy. Tin hay không thì tùy cậu thôi nhé.",
+      "jpname": "アグネスタキオン",
+      "jptext": "ああそうさ。\n信じる信じないはお任せするけれどね。"
+    },
+    {
+      "name": "Rulership",
+      "text": "(......Nếu tin sái cổ vào nguồn tin này, đáng lẽ mình nên tiến chiếm phía Tây. Thế nhưng――)",
+      "jpname": "ルーラーシップ",
+      "jptext": "（……この情報を鵜呑みにするなら、\n西を取りに行くべきだろう。だが――）"
+    },
+    {
+      "name": "Rulership",
+      "text": "Cũng có khả năng đây là mưu kế của vị kia. Hừm......",
+      "jpname": "ルーラーシップ",
+      "jptext": "あの御仁の策、とも考えられる。\nふむ……。"
+    },
+    {
+      "name": "No Reason",
+      "text": "(Ở phía Tây chẳng còn cứ điểm trọng yếu nào nữa. Ta cứ ngỡ dụ được đối phương kéo sang đó tiêu tốn thời gian vô ích chứ......)",
+      "jpname": "ノーリーズン",
+      "jptext": "（西方にこれ以上の要所はなし。\n出向かせ、無駄な時間を\n使わせようと思ったが……）"
+    },
+    {
+      "name": "No Reason",
+      "text": "――Nhìn thấu rồi sao.",
+      "jpname": "ノーリーズン",
+      "jptext": "――見破ったか。"
+    },
+    {
+      "name": "No Reason",
+      "text": "......Nha ha ha ha! Tốt, tốt lắm. Coi như đã đo được thực lực rồi. Xứng đáng làm đối thủ của ta đấy!",
+      "jpname": "ノーリーズン",
+      "jptext": "……にゃ～っはっはっは！\nよいよい。力量は測れた。\n相手にとって不足なしよ！"
+    },
+    {
+      "name": "Người dẫn chương trình",
+      "text": "Không ngờ được, Agnes Tachyon đã phản bội! Nhờ vậy mà cục diện trận đấu đã xoay chuyển―― Hiện tại, người giữ vị trí số 1 là Thị trưởng Rulership!",
+      "jpname": "司会者",
+      "jptext": "なんと、アグネスタキオンが裏切りました！\nそれによって、戦況は変わり――\n現在、1位はルーラーシップ市長です！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Chà. Một khi đã rơi vào thế bám đuổi thì từ giờ trở đi ta sẽ tổng tiến công.",
+      "jpname": "ノーリーズン",
+      "jptext": "さて。追う立場になった以上、\nここからは攻め入る。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Vị võ tướng năm xưa từng cho những võ sĩ mặc giáp kiên cố đứng ở thượng nguồn để làm suy yếu dòng chảy―― nhờ vậy mà vượt qua được dòng thác xiết vốn bị cho là bất khả xâm phạm để tập kích địch.",
+      "jpname": "ノーリーズン",
+      "jptext": "かの武将は、頑丈な鎧武者を川上に立たせ、\n川の勢いを弱らせることで――進行できぬ\nとされた急流を渡って、襲撃した。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Noi gương đó―― hãy dựng một cây cầu tại đây! Ta sẽ kéo cư dân từ thành phố của Ruler-dono ở phía bên kia đổ sang!",
+      "jpname": "ノーリーズン",
+      "jptext": "倣って――ここに橋を作るのじゃ！\nこの先にあるルーラー殿の街から、\n住民を流入させる！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Đồng thời, xây luôn một công viên giải trí ở chỗ này! Để thu hút thật nhiều người đổ xô về mảnh đất này! Nào nào, mau tiến lên――!",
+      "jpname": "ノーリーズン",
+      "jptext": "同時に、ここに遊園地を造る！\nより多くの者が、この地に集うようにな！\nいざいざ、疾く参れ――！"
+    },
+    {
+      "name": "Rulership",
+      "text": "Hừ, đánh bài đó cơ à! Đành chịu thôi. ――Bỏ luôn khu phố đó đi.",
+      "jpname": "ルーラーシップ",
+      "jptext": "ふっ、そう来たか！　仕方がない。\n――あの街は切り捨てる。"
+    },
+    {
+      "name": "Rulership",
+      "text": "Cũng chính vì phòng trường hợp này mà tôi mới chia các cứ điểm trọng yếu làm 6 khu. Đúng là nhờ cả vào chiến lược phân tán rủi ro đấy.",
+      "jpname": "ルーラーシップ",
+      "jptext": "そのために主要拠点を6つに分けていた\nからな。リスクヘッジさまさまだ。"
+    },
+    {
+      "name": "Rulership",
+      "text": "Nào, nếu bên kia đã quyết tâm tới mức ấy―― thì bên này cũng xin phép tung hết sức luôn đấy.",
+      "jpname": "ルーラーシップ",
+      "jptext": "さて、そっちがその気なら――\nこちらも、本気でやらせてもらうぞ。"
+    },
+    {
+      "name": "Yaeno Muteki",
+      "text": "Cấp báo! Ngay gần khu phố mua sắm của chúng ta, phe địch vừa cho xây dựng một \"Siêu thị\" rồi!",
+      "jpname": "ヤエノムテキ",
+      "jptext": "伝令です！\n我らの商店街の近くに、\n敵方の“スーパー”が建造されました！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Định cướp trắng lượng khách của khu phố mua sắm luôn sao...... Được, ta sẽ trực diện nghênh chiến với ngươi!",
+      "jpname": "ノーリーズン",
+      "jptext": "商店街の客足を、直接に奪うつもりか……\nよい、真っ向から受けて立ってくれる！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Chính lúc này là thời khắc giương cung bắn mũi tên đã rèn sẵn! Toàn quân nghe lệnh, xông lên! Trận chiến này――",
+      "jpname": "ノーリーズン",
+      "jptext": "今こそ、拵えた矢を射る時じゃ！\n皆の者、であえであえ！　この戦――"
+    },
+    {
+      "name": "Ruler & No Reason",
+      "text": "Ta sẽ đoạt lấy!! Tôi mới là người thắng.",
+      "jpname": "ルーラー＆ノリズ",
+      "jptext": "ワシが取る！！\n俺が勝つ。"
+    },
+    {
+      "name": "",
+      "text": "Một ngày nghỉ nọ. Buổi phát sóng trực tiếp sự kiện mà tôi tình cờ mở lên xem cho khuây khỏa, chẳng biết từ lúc nào đã cuốn hút tôi say mê theo dõi――",
+      "jpname": "モノローグ",
+      "jptext": "ある休日。何の気なしに見ていたイベントの\n配信に、いつの間にか夢中になっていた――",
+      "choice_data_list": [
+        "R-Rốt cuộc bên nào sẽ thắng đây trời......!?",
+        "R-Rốt cuộc bên nào sẽ thắng thế này......!?"
+      ],
+      "jpchoice_data_list": [
+        "ど、どっちが勝つんだこれ……！？",
+        "ど、どっちが勝つのこれ……！？"
+      ]
+    },
+    {
+      "name": "No Reason",
+      "text": "......Thế sao. Đã dốc sức tới nhường này rồi mà vẫn...... Tuy còn 30 phút nữa, nhưng...... muôn kế đều đã cạn kiệt.",
+      "jpname": "ノーリーズン",
+      "jptext": "……そうか。ここまでやって、なお……\nあと30分あるが……万策は、尽きた。"
+    },
+    {
+      "name": "No Reason",
+      "text": "............ ............",
+      "jpname": "ノーリーズン",
+      "jptext": "…………\n…………。"
+    },
+    {
+      "name": "No Reason",
+      "text": "......Kh-Không chịu đâu...... Không chịu đâu!! Ta không muốn thua!! Cảnh bại trận tháo chạy thế này......!",
+      "jpname": "ノーリーズン",
+      "jptext": "……い、嫌じゃ……嫌じゃ！！\n負けとうない！！　敗走など……！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Tại vì ta đã cố gắng nhiều tới thế này rồi cơ mà!!?",
+      "jpname": "ノーリーズン",
+      "jptext": "だって、こんなに頑張ったんじゃぞっ！！？"
+    },
+    {
+      "name": "No Reason",
+      "text": "Chiêu binh mãi mã, vắt óc dụng mưu, đọ kế so tài nảy lửa suốt từ nãy tới giờ mà kết cục lại ra nông nỗi này sao...... T-Ta không chấp nhận đâu!",
+      "jpname": "ノーリーズン",
+      "jptext": "兵を募り、知略を巡らし、策で鍔迫り合いを\nした結果がこれなど……み、認めとうないっ！"
+    },
+    {
+      "name": "No Reason",
+      "text": "......X-Xin đấy. Ai đó ơi...... làm ơn làm phước đi mà! Ban cho ta chiến thắng đi! Nghĩ cách giúp ta với!!",
+      "jpname": "ノーリーズン",
+      "jptext": "……た、頼む。誰か……後生じゃ！\nワシに勝ちをくれ！　どうにかしてくれぇ！！"
+    },
+    {
+      "name": "No Reason",
+      "text": "Xin đấyyyyy!!!! Oaaaa!!",
+      "jpname": "ノーリーズン",
+      "jptext": "頼むぅーーーー！！！！\nわぁーーーーん！！",
+      "choice_data_list": [
+        "(C-Cảm xúc trào ra ngoài hết cả rồi kìa......!)",
+        "(C-Cảm xúc tuôn ra hết trơn rồi kìa......!)"
+      ],
+      "jpchoice_data_list": [
+        "（か、感情がダダ漏れしてるな……！）",
+        "（か、感情がダダ漏れしてるね……！）"
+      ]
+    },
+    {
+      "name": "Người dẫn chương trình",
+      "text": "Sau đây xin được công bố kết quả chung cuộc. Người giành chức vô địch là bạn \"Rulership\"―― và bạn \"No Reason\"! Cả hai đồng hạng nhất với số điểm bằng nhau!",
+      "jpname": "司会者",
+      "jptext": "それでは結果を発表します。\n優勝者は、『ルーラーシップ』さん――\nと、『ノーリーズン』さん！　同点優勝です！"
+    },
+    {
+      "name": "No Reason",
+      "text": "............Sao cơ. Thật vậy luôn áaa!!!?",
+      "jpname": "ノーリーズン",
+      "jptext": "…………なんと。まことかっっ！！！？"
+    },
+    {
+      "name": "Người dẫn chương trình",
+      "text": "Có vẻ như vào phút chót, vài đồng minh của bạn Rulership đã mềm lòng trước những giọt nước mắt của bạn No Reason...... rồi đồng loạt trở cờ phản bội ạ!",
+      "jpname": "司会者",
+      "jptext": "どうやら終盤、ルーラーシップさんの\n仲間の数名が、ノーリーズンさんの涙に\nほだされ……裏切りを図ったようです！"
+    },
+    {
+      "name": "Rulership",
+      "text": "......Thật hả? Đùa đấy à!? Thế mà thành hòa luôn sao? Chiến thuật ngoài bàn cờ cũng vừa phải thôi chứ......!",
+      "jpname": "ルーラーシップ",
+      "jptext": "……マジ？　嘘だろぉ！？　それで引き分け？\n盤外戦術にもほどがあるってぇ……！"
+    },
+    {
+      "name": "Rulership",
+      "text": "......――Khụ. Dù vậy, tôi xin công nhận. Phô bày bộ dạng thảm hại để mua lấy sự đồng cảm, khiến đồng đội của tôi quay lưng phản bội...... quả là một mưu kế chất chứa đầy chấp niệm đấy.",
+      "jpname": "ルーラーシップ",
+      "jptext": "……――ンンッ。とはいえ、認めますよ。\n情けない姿を見せて同情を買い、俺の仲間を\n裏切らせるとは……執念が籠もった策でした。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Không không không, chấp niệm gì đâu chứ, ta nào dám! Ta chỉ đơn thuần là――",
+      "jpname": "ノーリーズン",
+      "jptext": "いやいやいや、執念などとめっそうもない！\nワシはただ――"
+    },
+    {
+      "name": "No Reason",
+      "text": "Chỉ là muốn thắng được ngươi mà thôi.",
+      "jpname": "ノーリーズン",
+      "jptext": "お主に、勝ちたかっただけよ。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Vì điều đó, dẫu có bị cười nhạo bao nhiêu ta cũng chẳng màng. Bẽ mặt cũng cam. Kể cả phải liếm bùn đất ta cũng chịu.",
+      "jpname": "ノーリーズン",
+      "jptext": "そのためなら、いくら笑われようが構わぬ。\n無様も晒そう。泥だって啜ってやるわ。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nếu \"thứ ấy\" mà ta khao khát đến cháy bỏng đang ở ngay trước mắt thì sá gì.",
+      "jpname": "ノーリーズン",
+      "jptext": "喉から手が出るほど欲しい“それ”が、\n眼前にあるのなら、な。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Nhưng mà dù vậy...... lần này vẫn tính là thất bại rồi nhỉ. Kết quả lại là \"hòa\" cơ mà.",
+      "jpname": "ノーリーズン",
+      "jptext": "だが、そのうえで……今回は失敗じゃなー。\n結果が“引き分け”では。"
+    },
+    {
+      "name": "No Reason",
+      "text": "Cứ thế này thì lưỡi đao đã tuốt ra chẳng thể nào tra lại vào vỏ được...... Đúng rồi! Hôm nào ở học viện chúng ta lại tỷ thí một trận nữa đi! Lúc đó ta nhất định sẽ lấy thủ cấp chủ tướng của ngươi!",
+      "jpname": "ノーリーズン",
+      "jptext": "このままでは抜いた刀を納められぬ……\nそうじゃ！　今度、学園でも仕合おうぞ！\nその時こそ、お主の大将首をとってくれよう！"
+    },
+    {
+      "name": "Rulership",
+      "text": "......Về phía tôi cũng xin được tái đấu. Lần tới nhất định tôi sẽ làm chủ toàn bộ bàn cờ cho tới tận phút cuối.",
+      "jpname": "ルーラーシップ",
+      "jptext": "……こちらこそ、再戦お願いします。次こそ\n最後まで、盤面を支配しきってみせますよ。"
+    },
+    {
+      "name": "",
+      "text": "Thế là màn so tài kinh điển giữa hai người diễn ra trong khuôn khổ sự kiện trò chơi đã trở thành đề tài bàn tán sôi nổi trong cộng đồng người hâm mộ.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、ゲームイベントの一環として\n行われたふたりの名勝負は、\nファンの間で話題になるのだった。"
+    }
+  ]
+}

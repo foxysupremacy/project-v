@@ -1,0 +1,358 @@
+{
+  "title": "Uy Quang Chiếu Rọi Thân Này",
+  "jptitle": "威光、我が身を照らし給う",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm nay là ngày diễn ra sự kiện giao lưu người hâm mộ do Học Viện tổ chức. Tôi được giao phụ trách vận hành sự kiện, thế nhưng... ngay trước giờ khai mạc, một rắc rối bất ngờ đã xảy ra.",
+      "jpname": "モノローグ",
+      "jptext": "今日は学園主催のファン交流イベントの日。\nイベントの運営を任されていたのだが……\n開演を前に、思わぬトラブルが発生した。",
+      "choice_data_list": [
+        "Hả?! Thiếu nhân lực sao?!"
+      ],
+      "jpchoice_data_list": [
+        "ええっ！？人手が足りない！？"
+      ]
+    },
+    {
+      "name": "Hayakawa Tazuna",
+      "text": "Vâng ạ. Nhân viên được nhờ điều phối khu vực khán giả đột xuất không thể đến được... Hiện tôi cũng đang tìm người thay thế đây ạ...",
+      "jpname": "駿川たづな",
+      "jptext": "はい。会場整理を頼んでいたスタッフが\n来られなくなりまして……。\n今、代理を探しているのですが……。",
+      "choice_data_list": [
+        "Tôi hiểu rồi. Để tôi thử đi tìm thêm xem sao!",
+        "Vâng, tôi hiểu rồi. Tôi cũng sẽ thử đi tìm người xem ạ!"
+      ],
+      "jpchoice_data_list": [
+        "わかりました。俺も探してみます！",
+        "わかりました。私も探してみます！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi đã liên hệ hết công ty tổ chức sự kiện này đến công ty khác, nhưng việc điều người ngay trong ngày là bất khả thi. Trước lượng khách đông đảo sắp tới, quân số hiện tại tuyệt đối không đủ...",
+      "jpname": "モノローグ",
+      "jptext": "いくつもイベント会社をあたったが、\n当日の派遣は不可能。大勢の来場を前に、\n今の人手では絶対に足りない……。",
+      "choice_data_list": [
+        "(Trong trường hợp xấu nhất, có khi phải tính đến chuyện hủy bỏ...)"
+      ],
+      "jpchoice_data_list": [
+        "（最悪の場合、中止も考えないと……）"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "Ngươi. Đang làm cái gì thế?",
+      "jpname": "オルフェーヴル",
+      "jptext": "貴様。\n何をしている？",
+      "choice_data_list": [
+        "! Orfevre..."
+      ],
+      "jpchoice_data_list": [
+        "！オルフェーヴル……"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "Đừng có phơi cái bộ mặt u ám ấy ra trước mắt ta.",
+      "jpname": "オルフェーヴル",
+      "jptext": "余の前に、\n陰気な面を晒すな。"
+    },
+    {
+      "name": "",
+      "text": "Dẫu thấy lời nói có phần vô lý... nhưng thái độ vững vàng không chút lay chuyển ấy lại khiến tôi thấy đáng tin lạ thường, thế là tôi buột miệng kể hết sự tình.",
+      "jpname": "モノローグ",
+      "jptext": "理不尽な物言いだと思いつつも……\nその揺るぎない態度が頼もしく、\nつい実情を話してしまう。",
+      "choice_data_list": [
+        "...Chuyện là, thật ra..."
+      ],
+      "jpchoice_data_list": [
+        "……その、実は――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Suốt lúc tôi kể, Orfevre chỉ im lặng, đôi mắt sắc bén nhìn thẳng thấu qua như đang ghim chặt lấy tôi.",
+      "jpname": "モノローグ",
+      "jptext": "語る間、オルフェーヴルはただ黙し、\n鋭い瞳で射抜くようにこちらを見据えていた。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "...Thật thảm hại.",
+      "jpname": "オルフェーヴル",
+      "jptext": "……無様だな。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Nhưng mà... sự thảm hại đó có liên quan đến thể diện của ta đấy.",
+      "jpname": "オルフェーヴル",
+      "jptext": "だが――その無様、\n余の沽券に関わる。",
+      "choice_data_list": [
+        "...Hở?"
+      ],
+      "jpchoice_data_list": [
+        "……えっ？"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "Có ai ở đó không, đáp lời ngay.",
+      "jpname": "オルフェーヴル",
+      "jptext": "誰ぞ、応えよ。"
+    },
+    {
+      "name": "Bầy tôi của Orfe A",
+      "text": "...Tuân lệnh. Ngài Orfevre, thần đã có mặt trước ngài rồi ạ.",
+      "jpname": "オルフェの臣下A",
+      "jptext": "――はっ。オルフェーヴル様、\n御前に参上いたしました。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Tập hợp hết các bầy tôi lại. ...Báo với cả Chị nữa, bảo là triệu tập ngay lập tức.",
+      "jpname": "オルフェーヴル",
+      "jptext": "臣下を集わせよ。\n――姉上にも直ちに、と。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Ngoài ra nếu còn kẻ nào hữu dụng, đích thân ta sẽ triệu kiến.",
+      "jpname": "オルフェーヴル",
+      "jptext": "他にも役立つ者あらば、\n余自ら召し出す。"
+    },
+    {
+      "name": "",
+      "text": "...Ngay sau hiệu lệnh của Orfevre, mọi người xung quanh lập tức bắt tay vào hành động.",
+      "jpname": "モノローグ",
+      "jptext": "――オルフェーヴルの号令に、\n周囲は即座に動き出した。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Lối vào hội trường ở phía này ạ! Xin đừng dàn hàng tràn ra đường, hãy xếp hàng ngay ngắn mà tiến bước!",
+      "jpname": "フェノーメノ",
+      "jptext": "会場はこちらであります！\n路上に広がらず、列を整えて進んで下さい！"
+    },
+    {
+      "name": "Bầy tôi của Orfe B",
+      "text": "Chúng tôi đang giơ biển chỉ dẫn đây ạ! Xin mời đi theo hàng này nhé!",
+      "jpname": "オルフェの臣下B",
+      "jptext": "プラカードを掲げていまーす！\nこの列に沿ってどうぞー！"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Nhiệt liệt chào mừng quý vị đã ghé thăm ạ. Nếu tiện, xin mời nhận lấy tờ rơi chương trình nhé.",
+      "jpname": "ラッキーライラック",
+      "jptext": "ようこそお越し下さいました。\nもしよろしかったら、フライヤーをどうぞ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Khoan đã, chỗ này kiểm tra hành lý chút nhé. Có mang thứ gì nguy hiểm không thì giơ ra xem nào.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "おっと、ここで手荷物検査だ。\n危ねぇモンがないか、見せてみな。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Hình như có bé bị lạc trong hội trường đấy. Or, giao cho ai trông bây giờ?",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――会場で迷子らしい。\nオル、誰に預ける？"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Giao cho Golshi đi. Kẻ đó khéo dỗ trẻ con lắm.",
+      "jpname": "オルフェーヴル",
+      "jptext": "ゴルシに任せよ。\n幼子の扱いは巧みだ。"
+    },
+    {
+      "name": "",
+      "text": "Nhờ sự chỉ huy của Orfevre, dòng người tham dự lưu thông trôi chảy không chút ùn tắc.",
+      "jpname": "モノローグ",
+      "jptext": "彼女の指揮によって、\n来場者の流れは滞りなく進んでいった。",
+      "choice_data_list": [
+        "(Đỉnh thật đấy...!)"
+      ],
+      "jpchoice_data_list": [
+        "（すごい……！）"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "Sân bãi đã sẵn sàng.",
+      "jpname": "オルフェーヴル",
+      "jptext": "場は整った。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Phần còn lại, hãy biến nơi này thành sân khấu xứng tầm với sự điều phối của ta đi.",
+      "jpname": "オルフェーヴル",
+      "jptext": "後は、余の采配に\n相応しき舞台とせよ。",
+      "choice_data_list": [
+        "...! À, tất nhiên rồi!",
+        "...! Ừ, tất nhiên rồi!"
+      ],
+      "jpchoice_data_list": [
+        "……！ああ、もちろん！",
+        "……！うん、もちろん！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Để đáp lại lời Orfevre, tôi chạy đôn chạy đáo phối hợp với đội ngũ nhân viên và rà soát tiến độ chương trình. Kết quả là... sự kiện đã thành công rực rỡ ngoài mong đợi.",
+      "jpname": "モノローグ",
+      "jptext": "オルフェーヴルの言葉に応えるべく、\nスタッフとの連携や進行確認に奔走する。\nその結果――イベントは見事に盛り上がった。"
+    },
+    {
+      "name": "Thông báo",
+      "text": "Sự kiện hôm nay đến đây là kết thúc. Xin quý khách hãy cẩn thận trên đường về...",
+      "jpname": "アナウンス",
+      "jptext": "『本日のイベントは終了しました。\nお気をつけてお帰りください――』",
+      "choice_data_list": [
+        "Orfevre!"
+      ],
+      "jpchoice_data_list": [
+        "オルフェーヴル！"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "Ngươi đấy à.",
+      "jpname": "オルフェーヴル",
+      "jptext": "貴様か。",
+      "choice_data_list": [
+        "Hôm nay... thật sự cảm ơn cô rất nhiều...!"
+      ],
+      "jpchoice_data_list": [
+        "今日は……本当にありがとう……！"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "Không có gì. Đó là bổn phận của Vua.",
+      "jpname": "オルフェーヴル",
+      "jptext": "よい。\n王の務めだ。"
+    },
+    {
+      "name": "",
+      "text": "Dẫu vậy... lòng biết ơn đối với cô ấy vẫn dâng trào khôn xiết. Thế nhưng cùng lúc đó, một thắc mắc lại chợt nảy lên trong đầu tôi.",
+      "jpname": "モノローグ",
+      "jptext": "それでも……彼女への感謝の念に堪えない。\nだが同時に、ひとつの疑問が湧き上がる。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Nhưng mà... sự thảm hại đó có liên quan đến thể diện của ta đấy.",
+      "jpname": "オルフェーヴル",
+      "jptext": "だが――その無様、\n余の沽券に関わる。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Ngươi nhìn cái gì?",
+      "jpname": "オルフェーヴル",
+      "jptext": "何を見ている？",
+      "choice_data_list": [
+        "À... tôi hỏi cô một chuyện thôi được không?",
+        "À... cho tôi hỏi cô một chuyện được không?"
+      ],
+      "jpchoice_data_list": [
+        "その……ひとつだけ聞いていいか？",
+        "その……ひとつだけ聞いていい？"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "Chuẩn tấu.",
+      "jpname": "オルフェーヴル",
+      "jptext": "赦す。",
+      "choice_data_list": [
+        "Sao sự thảm hại của tôi lại ảnh hưởng đến thể diện của cô được...?",
+        "Tại sao sự thảm hại của tôi lại liên quan tới thể diện của cô chứ...?"
+      ],
+      "jpchoice_data_list": [
+        "どうして俺の無様が、君の沽券に……？",
+        "どうして私の無様が、貴方の沽券に……？"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "Câu hỏi ngu xuẩn.",
+      "jpname": "オルフェーヴル",
+      "jptext": "愚問である。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Bộ dạng bẽ mặt của bầy tôi sẽ làm lu mờ uy quang của bậc quân vương.",
+      "jpname": "オルフェーヴル",
+      "jptext": "臣下の醜態は、\n王の威光を曇らせる。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Chỉ đơn giản vậy thôi.",
+      "jpname": "オルフェーヴル",
+      "jptext": "それだけだ。"
+    },
+    {
+      "name": "",
+      "text": "Cô ấy coi tôi là \"bầy tôi\" một cách hiển nhiên luôn. Thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "当然のように『臣下』扱いされた。\nだが……。",
+      "choice_data_list": [
+        "(Là gì thế này... cảm giác phấn chấn dâng trào này...!)"
+      ],
+      "jpchoice_data_list": [
+        "（なんだろう……この高揚感は……！）"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "Vẻ mặt đó, nếu có điều muốn nói thì cứ tâu lên đi.",
+      "jpname": "オルフェーヴル",
+      "jptext": "その面持ち、\n語るものがあるなら申せ。",
+      "choice_data_list": [
+        "...Thần vô cùng cảm kích trước ân sủng này...!",
+        "Ờm, chuyện đó... tôi thành bầy tôi của cô từ bao giờ thế?",
+        "À, chuyện đó... tôi trở thành bầy tôi của cô từ lúc nào vậy?"
+      ],
+      "jpchoice_data_list": [
+        "――ありがたき、幸せです……！",
+        "えっと、その……いつ俺が臣下に？",
+        "えっと、その……いつ私が臣下に？"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "Vẻ mặt đó, nếu có điều muốn nói thì cứ tâu lên đi.",
+      "jpname": "オルフェーヴル",
+      "jptext": "その面持ち、\n語るものがあるなら申せ。",
+      "choice_data_list": [
+        "...Thần vô cùng cảm kích trước ân sủng này...!",
+        "Ờm, chuyện đó... tôi thành bầy tôi của cô từ bao giờ thế?",
+        "À, chuyện đó... tôi trở thành bầy tôi của cô từ lúc nào vậy?"
+      ],
+      "jpchoice_data_list": [
+        "――ありがたき、幸せです……！",
+        "えっと、その……いつ俺が臣下に？",
+        "えっと、その……いつ私が臣下に？"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "...Ừm.",
+      "jpname": "オルフェーヴル",
+      "jptext": "――うむ。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Sau này cũng hãy lấy tư cách là bầy tôi của ta mà cố gắng hết mình đi.",
+      "jpname": "オルフェーヴル",
+      "jptext": "今後とも、余の臣下として\n励むがよい。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Kẻ ngốc nghếch.",
+      "jpname": "オルフェーヴル",
+      "jptext": "痴れ者が。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Từ ngay khoảnh khắc ta đã quyết định như thế rồi.",
+      "jpname": "オルフェーヴル",
+      "jptext": "余がそうと決めた時からだ。"
+    }
+  ]
+}

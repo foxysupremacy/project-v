@@ -1,0 +1,402 @@
+{
+  "title": "Dẫu chỉ là bọt nước phù du, nhưng......",
+  "jptitle": "其は泡沫、されど――",
+  "text_block_list": [
+    {
+      "name": "Azuma",
+      "text": "Trainer-sama. Lần tới, ngài có muốn cùng tôi ghé thăm làng suối nước nóng không?",
+      "jpname": "吾妻",
+      "jptext": "トレーナー様。\n今度、湯の里に参りませんか。"
+    },
+    {
+      "name": "",
+      "text": "Trong lúc đang cùng Azuma-san sắp xếp lại số sách được nhượng lại, tôi bất ngờ nhận được lời mời từ cô ấy.",
+      "jpname": "モノローグ",
+      "jptext": "譲り受けた書物を吾妻さんと整理している時、\n思わぬ誘いを受けた。",
+      "choice_data_list": [
+        "Được cô mời thì tôi mừng lắm, nhưng...... sao tự nhiên cô lại rủ vậy ạ?"
+      ],
+      "jpchoice_data_list": [
+        "お誘いは嬉しいですが……どうして急に？"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "Trước đây chẳng phải ngài từng mời tôi đi xem tế lễ sao. Lần này tôi muốn được là người mời ngài.",
+      "jpname": "吾妻",
+      "jptext": "以前、祭祀に誘って下さいましたでしょう。\n此度は私が、と思いまして。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Con người cũng thường thích đi suối nước nóng để nghỉ ngơi hay giải khuây mà, đúng không? Nếu như ngài không phiền......",
+      "jpname": "吾妻",
+      "jptext": "人の子も、休養や娯楽のため、\n温泉を好むものでしょう。\nもし、よろしければ……。",
+      "choice_data_list": [
+        "Tôi rất vui ạ, nhất định tôi sẽ đi!"
+      ],
+      "jpchoice_data_list": [
+        "嬉しいです、ぜひ！"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "--Mùi cỏ cây và dòng suối, hương gỗ bách cùng lưu huỳnh. Hương thơm nơi đây vẫn chẳng hề đổi khác so với ngày xưa nhỉ.",
+      "jpname": "吾妻",
+      "jptext": "――草と川、ヒノキと硫黄。\nここの香りは、昔と変わりませんね。"
+    },
+    {
+      "name": "Chủ tiệm",
+      "text": "Cà rốt suối nước nóng đây! Có ai mua cà rốt suối nước nóng đặc sản không ạ?",
+      "jpname": "店主",
+      "jptext": "温泉にんじーん！\n名物の温泉にんじんはいかがですかー？"
+    },
+    {
+      "name": "Azuma",
+      "text": "Ồ. Vậy cho tôi một phần nhé.",
+      "jpname": "吾妻",
+      "jptext": "ほう。\nでは、ひとつ。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Trainer-sama, mời ngài dùng. Nghe bảo là đặc sản nơi đây đấy.",
+      "jpname": "吾妻",
+      "jptext": "トレーナー様、どうぞ。\n名物だそうです。",
+      "choice_data_list": [
+        "Được sao ạ? Nhưng còn phần của Azuma-san thì--"
+      ],
+      "jpchoice_data_list": [
+        "いいんですか？でも、吾妻さんの分は――"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "Ngài đừng ngại. Chỉ cần ngài thấy vui là đủ rồi.",
+      "jpname": "吾妻",
+      "jptext": "お構いなく。\n貴方様に喜んでいただければ、それで。",
+      "choice_data_list": [
+        "Vậy nếu cô đã nói thế...... vâng ạ!"
+      ],
+      "jpchoice_data_list": [
+        "そういうことなら……はい！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi bẻ đôi củ cà rốt suối nước nóng vừa nhận được rồi đưa một nửa cho Azuma-san.",
+      "jpname": "モノローグ",
+      "jptext": "もらった温泉にんじんを半分にして、\n吾妻さんに手渡す。",
+      "choice_data_list": [
+        "Cùng ăn chung thế này sẽ thấy ngon và vui hơn mà."
+      ],
+      "jpchoice_data_list": [
+        "一緒に食べられる方が嬉しいので"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "--......Ấm áp...... và quả thực ngọt lành biết bao.",
+      "jpname": "吾妻",
+      "jptext": "――……。\n温かで……まこと、甘うございますね。"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Kính chào quý khách. Chúng tôi đã chờ đón Azuma-sama và Trainer-san từ nãy giờ rồi đấy ạ.",
+      "jpname": "保科健子",
+      "jptext": "いらっしゃいませ。\nお待ちしておりましたよ、\n吾妻様、トレーナーさん。"
+    },
+    {
+      "name": "Yunohana Bloom",
+      "text": "Chúng em xin dốc hết lòng phục vụ, mong hai vị hãy thư giãn chữa lành cả tâm hồn lẫn thể xác nhé♪",
+      "jpname": "ユノハナブルーム",
+      "jptext": "全力でおもてなしいたしますので、\n心も体も癒やされていってくださいませ♪"
+    },
+    {
+      "name": "Azuma",
+      "text": "Ngâm chân trong làn nước thế này...... hơi ấm từ dưới lòng bàn chân cứ thế thấm dần vào người nhỉ.",
+      "jpname": "吾妻",
+      "jptext": "こうして足湯に浸かっていると……\n足の裏から熱が沁み込んでまいりますね。",
+      "choice_data_list": [
+        "Vâng, ấm áp lan tỏa dần dần...... dễ chịu thật đấy ạ."
+      ],
+      "jpchoice_data_list": [
+        "ええ、じんわり効いて……いい気持ちです"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau khi ngâm chân xong, chúng tôi lại vào tắm bồn lộ thiên do bà chủ gợi ý, làm cơ thể ấm sực tận trong tim.",
+      "jpname": "モノローグ",
+      "jptext": "足湯の後は、女将おすすめの露天風呂に\n浸かり、体の芯まで温まった。"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Nào nào, sau khi ngâm mình trong suối nước nóng xong, hai vị nhớ tẩm bổ thật đầy đủ nhé.",
+      "jpname": "保科健子",
+      "jptext": "さあさ、湯に浸かった後は、\nしっかり栄養をつけていって下さい。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Bữa tiệc kaiseki thật thịnh soạn biết bao. Nồi lẩu này xin để tôi múc chia giúp ngài.",
+      "jpname": "吾妻",
+      "jptext": "見事な懐石料理でございますね。\n鍋は、私が取り分けましょう。",
+      "choice_data_list": [
+        "Ấy chết!? Làm thế sao được ạ......!"
+      ],
+      "jpchoice_data_list": [
+        "えっ！？悪いですよ……！"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "Ngài đừng khách sáo. Hôm nay tôi là người tiếp đón ngài mà.",
+      "jpname": "吾妻",
+      "jptext": "そう仰らず。\n本日は、私がもてなす側でございますゆえ。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Trainer-sama cứ việc \"relax\" thật thoải mái đi nhé.",
+      "jpname": "吾妻",
+      "jptext": "トレーナー様はただただ、\n“りらっくす”して下さいませ。",
+      "choice_data_list": [
+        "(......Thấy Azuma-san có vẻ vui như vậy thì cứ để cô ấy làm cũng tốt.)"
+      ],
+      "jpchoice_data_list": [
+        "（……吾妻さんが楽しそうだからいいか）"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "Nào, nghe nói điểm dừng chân cuối cùng khi đi suối nước nóng chính là tiệm bán quà lưu niệm.",
+      "jpname": "吾妻",
+      "jptext": "さて、湯の里の締めくくりは、\n土産屋であると聞き及んでおります。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Trainer-sama, ngài có để ý thấy món nào ưng ý không?",
+      "jpname": "吾妻",
+      "jptext": "トレーナー様、\n気になるものはございますか？",
+      "choice_data_list": [
+        "Để xem nào......"
+      ],
+      "jpchoice_data_list": [
+        "そうですね……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Quả nhiên bánh bao suối nước nóng là thứ không thể thiếu rồi. Tôi đang nghĩ con lật đật Mã Nương này đặt trang trí trong phòng Trainer cũng hợp lắm thì--",
+      "jpname": "モノローグ",
+      "jptext": "やはり温泉まんじゅうは欠かせない。\nウマだるまもトレーナー室に飾ると\nよさそうだと見ていたら――"
+    },
+    {
+      "name": "Azuma",
+      "text": "Ông chủ ơi, xin hãy gói giúp tôi món đồ mà anh ấy vừa chọn.",
+      "jpname": "吾妻",
+      "jptext": "店主様。\n今、彼が選んだ品をお願いいたします。",
+      "choice_data_list": [
+        "Hả!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ！？"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "Ông chủ ơi, xin hãy gói giúp tôi món đồ mà cô ấy vừa chọn.",
+      "jpname": "吾妻",
+      "jptext": "店主様。\n今、彼女が選んだ品をお願いいたします。",
+      "choice_data_list": [
+        "Hả!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ！？"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "Xin ngài đừng từ chối mà hãy nhận lấy. Coi như làm kỷ niệm cho ngày hôm nay.",
+      "jpname": "吾妻",
+      "jptext": "どうか受け取って下さいませ。\n今日の日の、記念として。"
+    },
+    {
+      "name": "",
+      "text": "Thế rồi cứ vậy được Azuma-san chiêu đãi tận tình từ đầu tới cuối, tôi rời khỏi khu phố suối nước nóng.",
+      "jpname": "モノローグ",
+      "jptext": "そんなこんなで吾妻さんに\nひたすらにもてなされ、温泉街を後にした。"
+    },
+    {
+      "name": "",
+      "text": "Suốt cả chuyến đi, Azuma-san trông có vẻ rất vui, cảm giác như biểu cảm của cô ấy cũng phong phú hơn thường ngày nữa.",
+      "jpname": "モノローグ",
+      "jptext": "吾妻さんは終始、どこか楽しそうで、\nいつもより表情豊かだった気もする。",
+      "choice_data_list": [
+        "(Chỉ là......)"
+      ],
+      "jpchoice_data_list": [
+        "（ただ……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chẳng biết có nên gọi đó là một cảm giác gợn lên hay không...... nhưng vì lòng cứ canh cánh không yên, sau khi chia tay, tôi lại quay trở về tìm Azuma-san.",
+      "jpname": "モノローグ",
+      "jptext": "違和感とでもいうのだろうか……\nどうしても気になって、\n別れた後、再び吾妻さんを訪ねた。"
+    },
+    {
+      "name": "",
+      "text": "Trong gian phòng rộng, dường như Azuma-san đang tập hợp các vu nữ lại để dặn dò điều gì đó.",
+      "jpname": "モノローグ",
+      "jptext": "広間では、吾妻さんが巫女たちを集めて\n何かを話しているようだった。"
+    },
+    {
+      "name": "Azuma",
+      "text": "......Vậy mọi người đã rõ cả rồi nhé. Từ giờ trở đi, tôi xin bàn giao lại các công việc bên ngoài cho mọi người phụ trách.",
+      "jpname": "吾妻",
+      "jptext": "……では、心得ましたね。\nこれより表の務めを貴方がたに引き継ぎます。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Tôi sẽ lui về gian nhà tách biệt để bế quan một thời gian, chuẩn bị cho thời khắc sắp tới và chuyên tâm vào bổn phận của mình.",
+      "jpname": "吾妻",
+      "jptext": "私は、しばし離れに籠もり、\n来るべき時に備え、務めに専念いたします。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Bởi vậy-- việc giao thiệp với bên ngoài, tôi cũng xin tạm gác lại trong thời gian này.",
+      "jpname": "吾妻",
+      "jptext": "ゆえに――\n外との交わりも、しばし絶ちましょう。",
+      "choice_data_list": [
+        "Ơ, Azuma-san...... chuyện đó nghĩa là sao ạ?"
+      ],
+      "jpchoice_data_list": [
+        "え、吾妻さん……それって"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "--......Trainer-sama.",
+      "jpname": "吾妻",
+      "jptext": "――……。\nトレーナー様。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Mọi chuyện đều đúng như những lời tôi vừa nói đấy.",
+      "jpname": "吾妻",
+      "jptext": "全て、言葉の通りにございます。",
+      "choice_data_list": [
+        "Sao đột nhiên lại như vậy......"
+      ],
+      "jpchoice_data_list": [
+        "どうして急に……"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "Dạo gần đây...... xem ra tôi và ngài đã ở bên nhau quá nhiều thời gian rồi.",
+      "jpname": "吾妻",
+      "jptext": "この所……貴方様と、\n共に時を重ね過ぎたようです。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Mang thân phận là kẻ dõi theo bước chân của con người và Mã Nương, vậy mà...... tôi lại lỡ bước tới quá gần mất rồi.",
+      "jpname": "吾妻",
+      "jptext": "人とウマ娘の歩みを見守る身ながら、\n……いささか、近づき過ぎました。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Đã đến lúc tôi phải nhìn nhận lại bổn phận và vị trí của chính mình.",
+      "jpname": "吾妻",
+      "jptext": "今一度、\n己が在り方を見つめ直さねば。",
+      "choice_data_list": [
+        "Bổn phận và vị trí ư? Là sao cơ ạ......?"
+      ],
+      "jpchoice_data_list": [
+        "在り方？どういうことですか……？"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "......Càng tiến lại gần, ta lại càng khó lòng nhìn thấu những điều ở xa xôi.",
+      "jpname": "吾妻",
+      "jptext": "……。\n近づくほどに、\n遠きものは見通し難くなるもの。"
+    },
+    {
+      "name": "Azuma",
+      "text": "<username>-sama. Suốt thời gian qua, xin chân thành cảm ơn ngài.",
+      "jpname": "吾妻",
+      "jptext": "<username>様。\n今まで、ありがとうございました。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Khoảng thời gian rực rỡ và trân quý mà ngài đã ban cho tôi...... tôi sẽ không bao giờ quên đâu.",
+      "jpname": "吾妻",
+      "jptext": "貴方様が下さった\n眩しき、尊き時間……忘れはしませぬ。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Cầu chúc cho chặng đường phía trước của ngài luôn ngập tràn may mắn và bình an.",
+      "jpname": "吾妻",
+      "jptext": "貴方様のこれからの道行きに、\nどうか幸あらんことを。"
+    },
+    {
+      "name": "",
+      "text": "Bàn tay tôi được bao bọc bởi cảm giác mát lạnh quen thuộc--",
+      "jpname": "モノローグ",
+      "jptext": "ひんやりとした、\n覚えのある感触に手を包まれ――"
+    },
+    {
+      "name": "",
+      "text": "Đến khi định thần lại, tôi đã đứng một mình giữa quảng trường trung tâm tự bao giờ.",
+      "jpname": "モノローグ",
+      "jptext": "気がつけば、\n中央広場にひとり、立っていた。",
+      "choice_data_list": [
+        "............Ơ?"
+      ],
+      "jpchoice_data_list": [
+        "…………あれ？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trên tay tôi đang cầm một túi giấy. Bên trong là bánh bao suối nước nóng và lật đật Mã Nương.",
+      "jpname": "モノローグ",
+      "jptext": "手元には紙袋。\n温泉まんじゅうとウマだるま。",
+      "choice_data_list": [
+        "......Hả......?"
+      ],
+      "jpchoice_data_list": [
+        "……、……？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chẳng hiểu sao thật bất chợt-- gương mặt của Azuma-san, người từng giúp tôi tìm tài liệu tại ban điều hành Đại lễ Tuấn Đại Tế lại hiện lên trong tâm trí.",
+      "jpname": "モノローグ",
+      "jptext": "なぜか唐突に――\n駿大祭運営本部で資料探しを手伝ってくれた\n吾妻さんの顔が思い浮かんだ。",
+      "choice_data_list": [
+        "Từ dạo ấy tới giờ vẫn chưa gặp lại nhỉ...... Hôm nào phải qua cảm ơn cô ấy mới được."
+      ],
+      "jpchoice_data_list": [
+        "あれから会ってないな……今度お礼しないと"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "\"Ký ức hóa thành ghi chép lưu lại, hễ mở trang giấy ra là tháng ngày đã qua lại ùa về--\"",
+      "jpname": "吾妻",
+      "jptext": "『記憶は記録となりて残り、\n頁を開けば、過ぎし日が蘇る――』"
+    },
+    {
+      "name": "Azuma",
+      "text": "......Trainer-sama.",
+      "jpname": "吾妻",
+      "jptext": "……トレーナー様。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Cho dù ngài có lãng quên đi chăng nữa...... thì chỉ riêng tôi sẽ vẫn mãi ghi nhớ.",
+      "jpname": "吾妻",
+      "jptext": "貴方様が忘れたとしても……\n私だけは覚えておりましょう。"
+    }
+  ]
+}

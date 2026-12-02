@@ -1,0 +1,312 @@
+{
+  "title": "Dẫu có chọn con đường nào đi nữa",
+  "jptitle": "どんな道を選ぼうと",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Từng đoàn khách đông đúc bước xuống từ mấy chiếc xe buýt liền. Tôi vội vã chạy tới lữ quán Yukoma để phụ giúp hai người họ tiếp đón đoàn khách...",
+      "jpname": "モノローグ",
+      "jptext": "何台ものバスから降りてくる団体客。\nそのおもてなしをするふたりを手伝いに、\nゆこま旅館へと駆けつけた――"
+    },
+    {
+      "name": "Yunohana Bloom",
+      "text": "Đoàn khách đông kín sức chứa của lữ quán Yukoma luôn rồi. Hihi, phen này đúng dịp để trổ tài rồi đây ạ!",
+      "jpname": "ユノハナブルーム",
+      "jptext": "ゆこま旅館のキャパいっぱいの団体様。\nうふふ、これは腕が鳴りますね～！"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Cậu nữa, hôm nay trông cậy vào cậu cả đấy. Chị kỳ vọng ở cậu như một tay đắc lực luôn nhé.",
+      "jpname": "保科健子",
+      "jptext": "あんたも、今日はよろしく頼むよ。\n戦力として期待してるからね。",
+      "choice_data_list": [
+        "Em sẽ cố gắng hết sức ạ!"
+      ],
+      "jpchoice_data_list": [
+        "頑張ります！"
+      ]
+    },
+    {
+      "name": "Khách A",
+      "text": "Xin lỗi cho hỏi ạ! Phòng tiệc lớn có phải đi lối đằng kia không nhỉ?",
+      "jpname": "客A",
+      "jptext": "すみませ～ん！\n宴会会場ってあっちでしょうか？"
+    },
+    {
+      "name": "Yunohana Bloom",
+      "text": "Dạ vâng ạ. Tuy nhiên vẫn còn sớm một chút trước giờ khai tiệc. Trong lúc chờ đợi, xin mời quý khách cứ về phòng nghỉ ngơi thư thả trước ạ.",
+      "jpname": "ユノハナブルーム",
+      "jptext": "はい。ですがまだお時間が\nございます。それまでどうぞ、\nお部屋でごゆるりとお過ごしくださいませ。"
+    },
+    {
+      "name": "Yunohana Bloom",
+      "text": "...À xem nào, sắp đến lúc phải bày biện món ăn rồi. Phù, bận rộn quá đi mất, bận rộn thật đấy.",
+      "jpname": "ユノハナブルーム",
+      "jptext": "……ええと、そろそろお食事を\n盛り付け始めないと。\nふうー、忙しい、忙しい。"
+    },
+    {
+      "name": "Khách B",
+      "text": "A, bà chủ ơi! Tôi nhặt được đồ đánh rơi ở khu suối nước nóng này...",
+      "jpname": "客B",
+      "jptext": "あっ、女将さん！\n温泉で落とし物見つけたんですけど……。"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Ôi chà, cảm ơn quý khách nhiều lắm ạ. Để tôi xin phép giữ giúp tại đây nhé.",
+      "jpname": "保科健子",
+      "jptext": "あらあら、ありがとうございます。\nこちらでお預かりいたしますね。"
+    },
+    {
+      "name": "Nhân viên giao hàng",
+      "text": "Xin chào! Bên vận chuyển Cà Rốt tới giao hàng đây ạ! Xin cho ký nhận vào phiếu này nhé!",
+      "jpname": "配達業者",
+      "jptext": "こんにちはー！\nキャロット運輸です～。\n受け取り印お願いしまーす！"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Vâng, cảm ơn anh vất vả rồi. Nhờ anh chuyển vào chỗ quen thuộc giúp tôi nhé.",
+      "jpname": "保科健子",
+      "jptext": "はい、お疲れ様です。\nいつもの場所までお願いいたしますね。"
+    },
+    {
+      "name": "",
+      "text": "Hết chạy sang phải lại lao sang trái, bà chủ và cô chủ nhỏ cứ thế tất bật ngược xuôi. Đôi chân họ chẳng ngừng nghỉ lấy một giây...",
+      "jpname": "モノローグ",
+      "jptext": "右に左に、女将と若女将たちが駆けまわる。\nその足が止まることはなく――",
+      "choice_data_list": [
+        "(Đúng là bận tối mắt tối mũi thật sự...!)"
+      ],
+      "jpchoice_data_list": [
+        "（これは本当に大忙しだ……！）"
+      ]
+    },
+    {
+      "name": "Mã Nương nhíu mày",
+      "text": "...À ừm, cho em hỏi chút ạ.",
+      "jpname": "困り眉のウマ娘",
+      "jptext": "……あのぅ、すみません。",
+      "choice_data_list": [
+        "Vâng, có chuyện gì thế em?"
+      ],
+      "jpchoice_data_list": [
+        "はい、どうしましたか？"
+      ]
+    },
+    {
+      "name": "Mã Nương nhíu mày",
+      "text": "Dạ... em nghe nói có thể trị liệu phục hồi bằng suối nước nóng... Nhưng mà các loại bể với thứ tự ngâm mình thế nào thì em không rành lắm...",
+      "jpname": "困り眉のウマ娘",
+      "jptext": "えっと……温泉で療養できるって聞いて……。\nでも、種類とか、入る順番わからなくて……。"
+    },
+    {
+      "name": "Mã Nương nhíu mày",
+      "text": "Em lỡ dẫm trúng vật cứng nên phần móng bị viêm... Không biết phải đi ngâm các bể theo trình tự nào mới hiệu quả ạ...?",
+      "jpname": "困り眉のウマ娘",
+      "jptext": "固い物踏んじゃって、爪が炎症起こしてて……\nどう巡れば、効果的なんでしょうか……？"
+    },
+    {
+      "name": "",
+      "text": "Cách chữa trị chấn thương kiểu này thì tôi nắm rõ. Nhưng nếu bàn về trình tự ngâm suối nước nóng sao cho hiệu quả nhất, hẳn bà chủ vẫn là người am hiểu tường tận nhất.",
+      "jpname": "モノローグ",
+      "jptext": "このケガの治療法ならわかる。\nだが効果的な温泉の入り方となると、\n女将が一番詳しいだろう。",
+      "choice_data_list": [
+        "...Em chờ một chút nhé!"
+      ],
+      "jpchoice_data_list": [
+        "……少々お待ちを！"
+      ]
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Ra thế. Cứ làm theo những gì cậu cho là đúng đi.",
+      "jpname": "保科健子",
+      "jptext": "なるほどね。\nあんたが正しいと思うことをやりな。",
+      "choice_data_list": [
+        "Hả?"
+      ],
+      "jpchoice_data_list": [
+        "えっ？"
+      ]
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Chị chỉ có thể nói với cậu bấy nhiêu thôi.",
+      "jpname": "保科健子",
+      "jptext": "言えることはそれだけさ。",
+      "choice_data_list": [
+        "Ơ, sao lại thế được ạ...!?"
+      ],
+      "jpchoice_data_list": [
+        "そ、そんな……！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "...Chị ấy đi mất rồi. Không thể bỏ mặc Mã Nương đang đứng chờ lại đó được, tôi đành vắt óc suy nghĩ hết công suất.",
+      "jpname": "モノローグ",
+      "jptext": "……行ってしまった。\n残されたウマ娘をそのままにできず、\n必死に頭を働かせる。"
+    },
+    {
+      "name": "",
+      "text": "Em ấy nói đã dẫm phải vật cứng. Về cơ bản, xuất huyết bầm tụ bên trong thì ban đầu phải chườm lạnh, đợi triệu chứng dịu xuống mới làm ấm dần lên, thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "固い物を踏んだと言っていた。\n基本的に内出血は最初は冷やして、\n症状が治まったら温めていくが……。"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Nguyên nhân chấn thương ấy mà, nhiều khi còn do vấn đề tư thế nữa đấy. Như thói quen co cơ chẳng hạn. Sau khi làm ấm và thả lỏng kỹ càng rồi mới từ từ điều chỉnh lại.",
+      "jpname": "保科健子",
+      "jptext": "ケガの原因にね、姿勢の問題もあるんだよ。\n筋肉の癖とかね。十分に温めてほぐした後、\nゆっくり矯正していくのさ。"
+    },
+    {
+      "name": "Mã Nương nhíu mày",
+      "text": "À, ừm, hay là thôi em... không phiền nữa đâu ạ... xin lỗi vì đã làm phiền đúng lúc mọi người đang bận...",
+      "jpname": "困り眉のウマ娘",
+      "jptext": "あ、あの、やっぱり私……いいです……\nすみません、忙しいときに……。",
+      "choice_data_list": [
+        "...Trước hết, mình cùng làm cho máu lưu thông tốt hơn đã nhé!"
+      ],
+      "jpchoice_data_list": [
+        "……まず、血行をよくしましょう！"
+      ]
+    },
+    {
+      "name": "Mã Nương nhíu mày",
+      "text": "Dạ?",
+      "jpname": "困り眉のウマ娘",
+      "jptext": "え？"
+    },
+    {
+      "name": "",
+      "text": "...Nếu là bà chủ, có lẽ chị ấy sẽ đưa ra một phương án khác. Nhưng phương án tốt nhất mà tự tôi suy tính ra được chính là cách này.",
+      "jpname": "モノローグ",
+      "jptext": "……女将なら、別の方法を出すかもしれない。\nだが、自分なりに考えた最善は、これだ。",
+      "choice_data_list": [
+        "(Tin vào bản thân và thử làm xem sao...!)"
+      ],
+      "jpchoice_data_list": [
+        "（自分を信じて、やってみよう……！）"
+      ]
+    },
+    {
+      "name": "Mã Nương nhíu mày",
+      "text": "...Tuyệt quá. Cơ thể em cử động linh hoạt và rộng mở hơn hẳn mọi ngày luôn ạ!",
+      "jpname": "困り眉のウマ娘",
+      "jptext": "……すごい。\nいつもより体が大きく動きます！",
+      "choice_data_list": [
+        "...! May quá rồi!"
+      ],
+      "jpchoice_data_list": [
+        "……！よかった！"
+      ]
+    },
+    {
+      "name": "Mã Nương nhíu mày",
+      "text": "...Người ta vẫn bảo cách em vận động cơ thể có thói quen lệch chuẩn. Nhưng em chẳng biết sửa sao nên cứ để nguyên như vậy suốt...",
+      "jpname": "困り眉のウマ娘",
+      "jptext": "……体の使い方に、癖があるって言われてて。\nでも直し方がわからなくて、\nずっと、そのままだったんです……。"
+    },
+    {
+      "name": "Mã Nương nhíu mày",
+      "text": "Hóa ra phải thả lỏng từ gốc rễ trước mới được ạ. Hì hì, em thật sự... cảm ơn rất nhiều ạ...!",
+      "jpname": "困り眉のウマ娘",
+      "jptext": "元からほぐしていかないと、\nダメだったんですね。ふふっ、本当に……\nありがとうございました……！"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Ừm ừm, xem ra cậu xử lý ổn thỏa phết rồi đấy chứ.",
+      "jpname": "保科健子",
+      "jptext": "うんうん、上手くやったみたいじゃないか。"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Chị đã bảo rồi mà, cứ làm theo những gì cậu thấy đúng đi.",
+      "jpname": "保科健子",
+      "jptext": "言ったろう、\nあんたが正しいと思うことをやりな、って。",
+      "choice_data_list": [
+        "...Tại sao chị lại nói với em như vậy ạ?"
+      ],
+      "jpchoice_data_list": [
+        "……なんで、そう言ってくれたんですか？"
+      ]
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Vì chị nghĩ là cậu làm được chứ sao.",
+      "jpname": "保科健子",
+      "jptext": "できるだろうと思ったからさ。"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Cậu là một \"Trainer\" đã nghiêm túc học hỏi về việc chăm sóc phục hồi cho các Mã Nương cơ mà.",
+      "jpname": "保科健子",
+      "jptext": "あんたはウマ娘の療養について、\n真剣に学んできた“トレーナー”だ。"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Lần này cũng là kết quả từ việc cậu vận dụng tối đa vốn kiến thức của bản thân đó chứ gì?",
+      "jpname": "保科健子",
+      "jptext": "今回だって、自分の中の知識を\nフル活用した結果なんだろう？",
+      "choice_data_list": [
+        "Nhưng thực lực của em chưa xứng với sự kỳ vọng của chị đâu ạ..."
+      ],
+      "jpchoice_data_list": [
+        "ですが、期待していただくほどの実力は……"
+      ]
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Khiêm tốn quá mức là thành tự ti đấy nhé. Với lại...",
+      "jpname": "保科健子",
+      "jptext": "謙遜しすぎは卑下になるよ。\nそれにね――"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Cậu cứ làm theo cách mình muốn cũng chẳng sao hết đâu.",
+      "jpname": "保科健子",
+      "jptext": "あんたがやりたいようにやったって、\n問題ないんだよ。"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Vì có chị ở đây rồi mà.",
+      "jpname": "保科健子",
+      "jptext": "あたしが、いるからね。",
+      "choice_data_list": [
+        "Chị chủ...!"
+      ],
+      "jpchoice_data_list": [
+        "女将さん……！"
+      ]
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Chừng nào chị còn đứng đây trông chừng, cậu cứ thoải mái mà sai sót đi!",
+      "jpname": "保科健子",
+      "jptext": "あたしが見ているうちは、\n存分に間違えていい！"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Cứ tự do mà thử sức. Lúc này đây, cậu được phép làm điều đó mà!",
+      "jpname": "保科健子",
+      "jptext": "自由におやり。\n今は、それが許されているんだから！"
+    },
+    {
+      "name": "",
+      "text": "...Tôi cảm nhận được đó là nụ cười đáng tin cậy hơn bất cứ điều gì. Không phải người dè chừng để tôi khỏi ngã, mà là người sẵn sàng đỡ tôi đứng dậy dẫu có vấp ngã.",
+      "jpname": "モノローグ",
+      "jptext": "――何よりも頼もしい微笑だと感じた。\n転ばぬよう、ではなく、\n転んでも起こしてくれる人がいる。"
+    },
+    {
+      "name": "Hoshina Kenko",
+      "text": "Hửm? Sao thế? Trông cứ tủm tỉm cười vui vẻ thế kia.",
+      "jpname": "保科健子",
+      "jptext": "うん？　どうしたんだい？\n嬉しそうに、にこにこと。"
+    },
+    {
+      "name": "",
+      "text": "...Trong lúc người này vẫn đang dõi theo bảo bọc, mình hãy thử sức thật nhiều điều hơn nữa. Đó là sự việc đã khiến tôi nghĩ được như vậy.",
+      "jpname": "モノローグ",
+      "jptext": "……この人が見守ってくれているうちに、\nいろいろやってみよう。\nそう思えた、出来事であった。"
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "title": "Định đoạt đỉnh cao! Quyết chiến ngôi Vua",
+  "jptitle": "決めろ頂点！王様対決",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Khi đi ngang qua quảng trường, tôi thấy có tiếng ồn ào huyên náo. Lại gần xem thử thì――",
+      "jpname": "モノローグ",
+      "jptext": "広場を通りかかると何やら騒がしい。\n様子を見に行くと――"
+    },
+    {
+      "name": "Orfevre",
+      "text": "......Ta cho phép ngươi phát biểu lại lần nữa đấy, Gold Ship.",
+      "jpname": "オルフェーヴル",
+      "jptext": "……今一度、発言を許そう。ゴールドシップ。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ờ nhé. Dạo này bà đây đang mê sưu tầm danh hiệu lắm. Nào là Nghệ nhân nhào đất sét dầu hạng 3, Nhà phát minh thiên tài trong phòng ba chiếu, Người mót lúa danh dự trọn đời vân vân và mây mây.",
+      "jpname": "ゴールドシップ",
+      "jptext": "おうよ。今、称号集めに凝っててな。\n3級油粘土捏ね師、三畳間の天才発明家、\n終身名誉落穂拾い等々。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Giờ đây mọi danh hiệu trên thế giới coi như nằm gọn trong tay bà đây rồi. Vậy nên, Orfevre―― hãy đánh cược danh hiệu \"Vua\" để đấu một trận phân tài cao thấp ngôi Vua đi nào!",
+      "jpname": "ゴールドシップ",
+      "jptext": "今や世界中の称号がアタシの手に\nあるも同然だ。だからよ、オルフェーヴル――\n“王”の称号を賭けて、王様勝負だッッッ！"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......Hì hì, nghe thật sự thú vị quá nhỉ. Vậy thì...... để xem nào, chúng ta ra đằng kia nói chuyện một chút được không?",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……ふふ、それはなんとも愉快そうだ。\nでは……そうですね、\n少し、あちらでお話しませんか？"
+    },
+    {
+      "name": "Orfevre",
+      "text": "――Được rồi, Chị. Diệt trừ kẻ phản nghịch cũng là bổn phận của bậc quân vương.",
+      "jpname": "オルフェーヴル",
+      "jptext": "――よい、姉上。\n反逆者を屠るのも、王の務め。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Này, kẻ đằng kia. Ta bổ nhiệm ngươi làm người chứng kiến. Hãy xem đó là vinh dự mà dốc sức làm cho tốt đi.",
+      "jpname": "オルフェーヴル",
+      "jptext": "おい、そこの。\n貴様を見届け人に任命する。\n栄誉と心得、存分に励めよ。",
+      "choice_data_list": [
+        "Hả, tôi ấy à!?",
+        "Hả, là tôi sao!?"
+      ],
+      "jpchoice_data_list": [
+        "え、俺が！？",
+        "え、私が！？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Nào, \"Cuộc thi làm vua\" sao ạ. Nên tiến hành thế nào đây nhỉ――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "さて、『王様勝負』ですか。\nどう進めたものか――"
+    },
+    {
+      "name": "Các bầy tôi",
+      "text": "\"A, kia, Orfevre-san, x-xin nhận món này......\" \"Thưa Đức Vua của thần. Xin hãy thu nhận vật này ạ\" \"Ngài Orfe, thần xin dâng hiến tất cả của mình......!\"",
+      "jpname": "臣下たち",
+      "jptext": "『あ、あのオルフェさん、こ、これを……』\n『我が王よ。こちらをお納めくださいませ』\n『オルフェ様、私の全てを捧げます……！』"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Gì đây lũ này, kéo nhau lếch thếch từng đoàn cầm quà trên tay thế hả.",
+      "jpname": "ゴールドシップ",
+      "jptext": "なんだこいつら、プレゼント片手に\nゾロゾロとよぉ。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Thỉnh thoảng có những người bị uy nghiêm đế vương của Or chinh phục, nên họ mới mang quà đến dâng thế này đấy ạ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "時折、オルの王威にあてられた方々が、\nこうしてプレゼントをご持参下さるのです。",
+      "choice_data_list": [
+        "Được tặng quà như thế này, công nhận giống vua thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "贈り物をされるって、確かに王様っぽいかも"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Thật không đấy!? Thế thì ai tới sinh nhật cũng thành vua hết à!? Còn ông già Noel thì không làm vua được sao hả!?",
+      "jpname": "ゴールドシップ",
+      "jptext": "そうか～～？\nなら誕生日のヤツはみんな王様か！？\nサンタは王様になれないってか！？",
+      "choice_data_list": [
+        "Th-Thôi nào, bình tĩnh đã......"
+      ],
+      "jpchoice_data_list": [
+        "ま、まあまあ……"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "......Kẻ đằng kia, đó là lễ vật cống nạp cho ta phải không. Sao còn chưa dâng lên.",
+      "jpname": "オルフェーヴル",
+      "jptext": "……そこの、それは余への貢ぎものであろう。\nなぜ捧げぬ。"
+    },
+    {
+      "name": "Bầy tôi nhút nhát",
+      "text": "À, cái đó...... Thần vẫn nghĩ chiếc khăn tay thần tự thêu này không xứng làm quà dâng lên Đức Vua đâu ạ......",
+      "jpname": "気弱な臣下",
+      "jptext": "あ、その……やはり私が刺繍を入れた\nハンカチなど、王への贈り物として\nふ、相応しくないと思いまして……。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Không sao cả. Một khi đã nằm trong tay ta thì mọi thứ đều cao quý như nhau. Nào, dâng lên đi.",
+      "jpname": "オルフェーヴル",
+      "jptext": "構わぬ。余の手に収まった時点で、\nそれは等しく尊い。\nさあ、捧げよ。"
+    },
+    {
+      "name": "Bầy tôi nhút nhát",
+      "text": "V-Vâng ạ! Thần vô cùng đội ơn và hạnh phúc ạ!",
+      "jpname": "気弱な臣下",
+      "jptext": "は、はい！　ありがたき幸せです！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hứ, đến tận góc khuất như thế mà cũng không bỏ sót, kiếp trước mày là chuồn chuồn đấy à.",
+      "jpname": "ゴールドシップ",
+      "jptext": "はん、そんなすみっこまで見逃さねーなんて\nオメーの前世トンボかよ。"
+    },
+    {
+      "name": "???",
+      "text": "\"Ồ, kia rồi, Golshi——\" \"Tìm thấy ngài rồi, Golshi-dono!!\"",
+      "jpname": "？？？",
+      "jptext": "『お、いたいたゴルシ――』\n『見つけましたぞ、ゴルシ殿！！』"
+    },
+    {
+      "name": "Mã Nương mê mực",
+      "text": "Này, tiền của chuyến du hành câu mực toàn quốc hôm trước bao giờ cậu mới chịu trả hả! Đây là hóa đơn, trả đủ từng xu cho tôi nhé!",
+      "jpname": "イカ好きウマ娘",
+      "jptext": "あんたこの前のイカ釣り全国行脚の代金、\nいつ払ってくれるのさ！\nこれ請求書、耳揃えて払ってもらうよ！"
+    },
+    {
+      "name": "Mã Nương chế tạo",
+      "text": "Món Mì xào King DX biến hình hoàn toàn theo đơn đặt hàng của ngài đã hoàn thành rồi đây ạ! Đây là hóa đơn. Xin hãy thanh toán sớm giúp tôi ạ.",
+      "jpname": "クリエイターウマ娘",
+      "jptext": "ご依頼の完全変形DXキングヤキソバ、\n完成しましたぞ！\nこちら請求書です。お早めに頼みますぞ。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cái...... Đ-Đếch cần! Thứ đó chẳng hợp với bậc đế vương chút nào!",
+      "jpname": "ゴールドシップ",
+      "jptext": "なっ……い、いらねー！\nそんなもん王様には似合わねー！",
+      "choice_data_list": [
+        "Hóa đơn thì chắc không tính là quà tặng được đâu nhỉ......",
+        "Hóa đơn thì e là không tính thành quà tặng được đâu......"
+      ],
+      "jpchoice_data_list": [
+        "請求書は、贈り物にはならないかもな……",
+        "請求書は、贈り物にはならないかもね……"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "――Vua, là kẻ nắm giữ sức mạnh.",
+      "jpname": "オルフェーヴル",
+      "jptext": "――王とは、力ありし者。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Hỡi đám đông. Hãy khắc ghi dáng chạy của Đức Vua vào tận đáy mắt đi.",
+      "jpname": "オルフェーヴル",
+      "jptext": "観衆よ。\n王の走り、とくとその目に焼きつけよ。"
+    },
+    {
+      "name": "Mã Nương ngỗ ngược",
+      "text": "Hứ, chỉ vì chạy nhanh hơn chút xíu mà làm bộ làm tịch như vua chúa, buồn cười chết đi được――",
+      "jpname": "反抗的なウマ娘",
+      "jptext": "はっ、ちょっと速いからって王様気取りとか\nマジ笑える――"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Hàaaaaaaaa!",
+      "jpname": "オルフェーヴル",
+      "jptext": "はあああああああああああ！"
+    },
+    {
+      "name": "Mã Nương ngỗ ngược",
+      "text": "Khừừừ!! ......Khốn thật. Cái cú bứt tốc quái gì thế kia......!",
+      "jpname": "反抗的なウマ娘",
+      "jptext": "～～～～ッ！　……くそっ。\nなんだよ、あの伸び……っ！"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Xóa tan mọi tạp âm chỉ trong khoảnh khắc...... Đây mới chính là bước chạy của \"Đức Vua\" đấy ạ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "いかなる雑音も一瞬で搔き消す……\nこれこそ、“王”の走りですね。",
+      "choice_data_list": [
+        "Đúng thật...... Thế còn Gold Ship đang làm gì――"
+      ],
+      "jpchoice_data_list": [
+        "確かに……で、ゴールドシップは何を――"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Starlight, Shooting Star, tiếp nối bằng...... Tèn ten! Tư thế Grand Cross!",
+      "jpname": "ゴールドシップ",
+      "jptext": "スターライッ、シューティンスタッ、からの\nはい！　グランドクロスのポーズ！"
+    },
+    {
+      "name": "Các Mã Nương hóng chuyện",
+      "text": "\"Đang làm cái quái gì thế Golshi!\" \"Chạy nhanh lên điii!\"",
+      "jpname": "ヤジウマ娘たち",
+      "jptext": "『何やってんだゴルシー！』\n『はやく走れー！』"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Im hết đi! Giờ bà đây đang tập Yoga Ngân Hà để thu thập năng lượng vũ trụ đấy―― Let's Galaxy!",
+      "jpname": "ゴールドシップ",
+      "jptext": "おだまり！　アタシは今、\nギャラクシーヨガで宇宙パワーを\n集めてんだ――レッツ・ギャラクシー！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hí há! Tới rồi tới rồi! Tông thẳng tới tận cùng dải ngân hà luôn đâyyy!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ヒャッハー！　来た来た！\n銀河の果てまでぶっこむぜー！"
+    },
+    {
+      "name": "Mã Nương hóng chuyện A",
+      "text": "Nhanh vãi! Tư thế chạy lộn xộn thế kia mà sao vẫn bung tốc độ được vậy hả!?",
+      "jpname": "ヤジウマ娘A",
+      "jptext": "はっや！　あんな滅茶苦茶なフォームで\nなんでスピード出せるのさ！？"
+    },
+    {
+      "name": "",
+      "text": "――Sau cùng, trận phân tài ngôi Vua kết thúc bằng chiến thắng áp đảo của Orfevre, mà thật ra ngay từ đầu có gọi đó là một cuộc thi đấu hay không cũng đáng nghi lắm. Thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "――結局、王様勝負はオルフェーヴルの完勝、\nというかそもそも勝負の体にさえ\nなっていたかも怪しい。しかし――"
+    },
+    {
+      "name": "Orfevre",
+      "text": "............",
+      "jpname": "オルフェーヴル",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Các Mã Nương hóng chuyện",
+      "text": "\"Chẳng hiểu mô tê gì hết, nhưng công nhận vui thật đấy!\" \"Xem Golshi là chẳng bao giờ thấy chán luôn, đỉnh quá đi\"",
+      "jpname": "ヤジウマ娘たち",
+      "jptext": "『意味わかんね～、けどやっぱおもれ～わ！』\n『ゴルシ見てると退屈しないよね、最高～』"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Hôn quân thì không ai theo. Khả năng thu hút người khác một cách mãnh liệt cũng là tư chất của bậc quân vương sao.",
+      "jpname": "オルフェーヴル",
+      "jptext": "愚王に人はつかぬ。\n人々を強烈に惹きつけるもまた、王の資質か。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Không chừng sẽ tạo nên một triều đại cai trị thú vị ngoài mong đợi đấy――",
+      "jpname": "オルフェーヴル",
+      "jptext": "存外、愉快な統治を成すかもしれぬな――"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cai trị á? Hứ, mấy chuyện phiền phức nhọc xác đó bà đây xin kiếu nhé!",
+      "jpname": "ゴールドシップ",
+      "jptext": "統治？　はっ、そんなダルいこと\nアタシは御免だね！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Mấy việc như đứng trên cao giám sát hay dạy dỗ đám chó con hay cắn càn, trên đời chắc chỉ có thằng điên như mày mới thích làm nổi thôi đấy.",
+      "jpname": "ゴールドシップ",
+      "jptext": "お高いとこからの監視業務とか噛みつく\nわんこのしつけとか、好き好んでできる\nイカレ野郎はオメーぐらいのもんだっつうの。",
+      "choice_data_list": [
+        "......Ủa? Nghe kỹ lại thì hình như đang khen đấy à?"
+      ],
+      "jpchoice_data_list": [
+        "……あれ？よく聞くと褒めてる？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Hì hì...... Đúng vậy nhỉ. Phóng tầm mắt bao quát, dẫn dắt đi đúng hướng―― ít nhất cô ấy cũng hiểu rõ những phẩm chất cần có ở một vị vua đấy chứ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ふふ……そうですね。\n広く目を配り、よき方へ導く――少なくとも、\n王に必要な資質は理解されているのかと。",
+      "choice_data_list": [
+        "Có khi thành một vị vua tốt thật ấy chứ",
+        "Nói thẳng thắn hơn một chút có phải hơn không",
+        "Vẫn định tiếp tục \"Cuộc thi làm vua\" nữa sao?",
+        "Vẫn còn định chơi \"Cuộc thi làm vua\" tiếp à?"
+      ],
+      "jpchoice_data_list": [
+        "本当にいい王様になれるかも",
+        "もっと素直に言えばいいのに",
+        "『王様勝負』まだ続けるのか？",
+        "『王様勝負』まだ続けるの？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Hì hì...... Đúng vậy nhỉ. Phóng tầm mắt bao quát, dẫn dắt đi đúng hướng―― ít nhất cô ấy cũng hiểu rõ những phẩm chất cần có ở một vị vua đấy chứ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ふふ……そうですね。\n広く目を配り、よき方へ導く――少なくとも、\n王に必要な資質は理解されているのかと。",
+      "choice_data_list": [
+        "Có khi thành một vị vua tốt thật ấy chứ",
+        "Nói thẳng thắn hơn một chút có phải hơn không",
+        "Vẫn định tiếp tục \"Cuộc thi làm vua\" nữa sao?",
+        "Vẫn còn định chơi \"Cuộc thi làm vua\" tiếp à?"
+      ],
+      "jpchoice_data_list": [
+        "本当にいい王様になれるかも",
+        "もっと素直に言えばいいのに",
+        "『王様勝負』まだ続けるのか？",
+        "『王様勝負』まだ続けるの？"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Không đời nào nhé. Thứ tôi muốn chỉ là cái danh hiệu Vua thôi...... khoan đã, sao tự dưng mình lại đi thèm mấy thứ đó làm quái gì nhỉ?",
+      "jpname": "ゴールドシップ",
+      "jptext": "ならねーっつの。アタシが欲しいのは\n王の称号だけ……いや待てよ、\nなんでそんなもん欲しがってたんだ？"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cần quái gì mấy cái danh xưng! Chỉ riêng cái tên \"Gold Ship\" thôi là đủ oách lắm rồi!",
+      "jpname": "ゴールドシップ",
+      "jptext": "肩書きなんているか！\n『ゴールドシップ』の名だけで十分だぜ！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ế, nói thế nghe tổn thương thật sự đấy nhé? Mà nói chung là bà đây chán ngấy cái trò làm vua rồi, thích làm gì thì tự mà làm lấy điii.",
+      "jpname": "ゴールドシップ",
+      "jptext": "え～、マジ心外なんですけど？\nていうかぁ、王様とかマジ飽きたしぃ、\n勝手にやってろってかんじぃ～。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Đương nhiên rồi! Cuộc phiêu lưu của Golshi-chan giờ mới thực sự bắt đầu đấy!",
+      "jpname": "ゴールドシップ",
+      "jptext": "あったり前だ！\nゴルシちゃんの冒険はこれからだぜ！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cầm lấy một cây gậy thật chất rồi tập trung tại khu ẩm thực! Để ăn mừng thành lập Băng Hải tặc Đất liền Golshi, hãy cùng cụng ly chè đậu đỏ nóng nào!",
+      "jpname": "ゴールドシップ",
+      "jptext": "いい感じの棒を持ってフードコートに集え！\nゴルシ陸海賊団結成を祝して、\nおしるこで乾杯だ！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "......Định nói thế cơ mà, do phản ứng ngược từ bài yoga lúc nãy nên giá bán lẻ ớt xanh shishito ngoài chợ bắt đầu tăng vọt mất rồi.",
+      "jpname": "ゴールドシップ",
+      "jptext": "……と言いたいとこだが、\nさっきのヨガの反動でししとうの店頭価格が\n上がりはじめちまった。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cứ đà này thì tiệm tempura chịu tổn thất nặng nề mất. Vì vậy hôm nay tôi xin phép biến hình chuồn lẹ trước đây!",
+      "jpname": "ゴールドシップ",
+      "jptext": "このままじゃ天ぷら屋が大打撃だ。\nだから本日はドロンさせてもらうぜ！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nào, phân thắng bại dứt điểm luôn chứ? Bằng trò chơi tối thượng để quyết định chân mệnh thiên tử―― Trò chơi Nhà vua phiên bản Golshi-chan đây!",
+      "jpname": "ゴールドシップ",
+      "jptext": "さあ、決着をつけようか？\n真の王を決める究極のゲーム――\nゴルシちゃん流王様ゲームでな！"
+    }
+  ]
+}

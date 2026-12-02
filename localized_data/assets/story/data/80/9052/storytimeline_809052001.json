@@ -1,0 +1,184 @@
+{
+  "title": "Vị vu nữ huyền diệu, Azuma",
+  "jptitle": "妙なる巫女、吾妻",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Có một lễ hội được tổ chức mười hai năm một lần nhằm tôn vinh sợi dây gắn kết giữa Mã Nương và con người. --Tên gọi của nó là \"Đại lễ Ngọ Thức Tuấn Đại Tế\".",
+      "jpname": "モノローグ",
+      "jptext": "ウマ娘とヒトの絆を尊び、\n十二年に一度行われる祭りが存在する。\n――その名は、“午式駿大祭”。"
+    },
+    {
+      "name": "",
+      "text": "Nghe nói trong tiết học của <chrname> cũng có nhắc tới lễ hội này, và lần này còn có bài tập báo cáo với chủ đề \"Sợi dây gắn kết giữa Mã Nương và con người\".",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>の授業でも取り上げられ、\n今回、『ウマ娘とヒトの絆』をテーマにした\nレポート課題が出されたという。",
+      "choice_data_list": [
+        "Nếu cần tìm tài liệu thì tiện lúc làm việc tôi sẽ giúp một tay!",
+        "Nếu cần tìm tài liệu thì tiện lúc làm việc tôi sẽ giúp một tay!",
+        "Nếu cần tìm tài liệu, tôi sẽ tranh thủ giữa giờ làm việc để hỗ trợ."
+      ],
+      "jpchoice_data_list": [
+        "資料探しなら、仕事のついでに手伝うぞ！",
+        "資料探しなら、仕事のついでに手伝うよ！",
+        "資料探しなら、仕事の合間にお手伝いします"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Khi tôi tìm đến trụ sở Đại lễ Tuấn Đại Tế, vị vu nữ phụ trách điều phối lễ hội -- Azuma-san đã có mặt ở đó.",
+      "jpname": "モノローグ",
+      "jptext": "駿大祭本部へ足を運ぶと、祭事の\nとりまとめ役である巫女・吾妻さんがいた。"
+    },
+    {
+      "name": "Azuma",
+      "text": "--Trainer-sama. Nghe nói ngài đang tìm kiếm sách vở phải không ạ?",
+      "jpname": "吾妻",
+      "jptext": "――トレーナー様。\nなんでも、書物をお探しだとか。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Trong phòng tư liệu có lưu giữ vô số thư tịch ghi chép lại sự giao lưu giữa Mã Nương và con người. Hẳn ngài cũng sẽ tìm thấy tài liệu mình cần thôi.",
+      "jpname": "吾妻",
+      "jptext": "資料室には、ウマ娘と人の交流を記した\n書物が数多、保管されております。\n求める資料も、見つかることでしょう。",
+      "choice_data_list": [
+        "Xin cảm ơn cô rất nhiều......!"
+      ],
+      "jpchoice_data_list": [
+        "ありがとうございます……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Đúng như lời Azuma-san nói, trong phòng tư liệu có rất nhiều sách vở thú vị.",
+      "jpname": "モノローグ",
+      "jptext": "吾妻さんの言う通り、\n資料室には興味深い書物が揃っていた。",
+      "choice_data_list": [
+        "Ồ...... Ngay từ trong thần thoại đã có dấu hiệu giao lưu rồi cơ à."
+      ],
+      "jpchoice_data_list": [
+        "へえ……神話にも交流の兆しはあったんだ"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "--......",
+      "jpname": "吾妻",
+      "jptext": "――……。",
+      "choice_data_list": [
+        "Cả trong sự phát triển của văn hóa, các Mã Nương cũng có đóng góp vô cùng to lớn."
+      ],
+      "jpchoice_data_list": [
+        "文化の発展にもウマ娘の大きな貢献があった"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trang sử nơi con người và Mã Nương tay nắm tay cùng đồng hành, trang nào cũng khiến lòng tôi rạo rực, đến mức tay lật sách mãi chẳng thể ngừng.",
+      "jpname": "モノローグ",
+      "jptext": "ウマ娘と手を携え\n歩んできた歴史は、どれも心躍るもので、\nページを捲る手が止まらなかった。",
+      "choice_data_list": [
+        "Đã muộn thế này rồi sao-- Ơ, Azuma-san!?"
+      ],
+      "jpchoice_data_list": [
+        "もうこんな時間か――あっ、吾妻さん！？"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "......Hô hô. Ngài đã để tâm đọc suốt một hồi lâu rồi nhỉ.",
+      "jpname": "吾妻",
+      "jptext": "……ほほ。\n長き時、心入れておられましたね。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Thấy ngài cảm nhận sâu sắc lịch sử giữa Mã Nương và con người như vậy, tôi lấy làm hoan hỉ lắm.",
+      "jpname": "吾妻",
+      "jptext": "ウマ娘と人の歴史を深く感じて\nいただけること、喜ばしく思います。",
+      "choice_data_list": [
+        "Thật ngại quá...... nhưng mà"
+      ],
+      "jpchoice_data_list": [
+        "恐縮です……ですが"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vì mải mê đọc quá nên tôi mới chỉ chạm tới vài cuốn. Phải tìm thêm nhiều tài liệu dùng được mới xong--",
+      "jpname": "モノローグ",
+      "jptext": "熱中するあまり、\nまだ数冊にしか触れられていない。\n使えそうな資料をもっと探さなければ――"
+    },
+    {
+      "name": "Azuma",
+      "text": "Hừm. Hôm nay ngài ghé qua đây là vì bài \"report\" của <chrname>-sama phải không ạ.",
+      "jpname": "吾妻",
+      "jptext": "ふむ。\n本日訪れられたのは<chrname>様の\n“れぽぉと”のためでございましたね。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Chỉ cần ngài cho tôi biết khái quát những tư liệu mình cần, tôi sẽ dẫn ngài tới tận nơi lưu giữ toàn bộ số sách đó.",
+      "jpname": "吾妻",
+      "jptext": "必要とする資料の概要をお伝えいただければ、\n保管場所を全て、ご案内いたしましょう。",
+      "choice_data_list": [
+        "Cô nhớ hết vị trí đặt của toàn bộ sách luôn sao!?"
+      ],
+      "jpchoice_data_list": [
+        "本の置き場所を全部覚えているんですか！？"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "Vâng. Bởi tôi đã trông coi kho sách này suốt một thời gian dài rồi mà.",
+      "jpname": "吾妻",
+      "jptext": "ええ。長いこと、\nこの書庫を管理しておりますので。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Nếu số lượng sách cần đến quá nhiều, xin để tôi trực tiếp thuật lại nội dung cho ngài nghe.",
+      "jpname": "吾妻",
+      "jptext": "書物が数多に及ぶようでしたら、\n私の口より、内容をお伝えいたしましょう。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Bởi toàn bộ những cuốn sách trong đây, tôi đều đã thuộc nằm lòng rồi.",
+      "jpname": "吾妻",
+      "jptext": "こちらも全て、諳んじておりますゆえ。",
+      "choice_data_list": [
+        "Cô thuộc lòng...... hết cả kho sách luôn sao......?"
+      ],
+      "jpchoice_data_list": [
+        "書庫の本を……全部暗記……？"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "Phải vậy. Sách vở chính là bước chân của lịch sử. Đều là những điều đáng quý chẳng nỡ lãng quên.",
+      "jpname": "吾妻",
+      "jptext": "左様。\n書は、歴史の歩みそのもの。\n忘れるには惜しきものですから。"
+    },
+    {
+      "name": "Azuma",
+      "text": "Nếu có điểm nào chưa tường minh về cách lý giải, xin ngài cứ hỏi tôi.",
+      "jpname": "吾妻",
+      "jptext": "解釈について不明な点があれば、\nご質問下さいませ。"
+    },
+    {
+      "name": "",
+      "text": "Nghe cô thản nhiên nói ra điều đó mà tôi nhất thời nghẹn lời. Quả thực vượt xa người thường, nhưng...... nếu là vu nữ của Đại lễ Ngọ Thức Tuấn Đại Tế, hẳn đó là lẽ đương nhiên chăng?",
+      "jpname": "モノローグ",
+      "jptext": "さらりと言ってのけられ、言葉を失う。\nあまりに常人離れしているが……\n午式駿大祭の巫女なら、当然なのだろうか？",
+      "choice_data_list": [
+        "Th-Thật sự giúp ích cho tôi nhiều lắm ạ......"
+      ],
+      "jpchoice_data_list": [
+        "ひ、非常に助かります……"
+      ]
+    },
+    {
+      "name": "Azuma",
+      "text": "Ngài đừng bận tâm. Chỉ là chuyện nhỏ nhặt thôi mà.",
+      "jpname": "吾妻",
+      "jptext": "お気になさらず。\n易きことにございます。"
+    }
+  ]
+}

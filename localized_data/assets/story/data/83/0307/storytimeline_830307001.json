@@ -1,0 +1,336 @@
+{
+  "title": "Thử thách! Chúa hồ bất bại",
+  "jptitle": "挑戦！不敗のヌシ",
+  "text_block_list": [
+    {
+      "name": "Kiseki",
+      "text": "Đượcccccc rồiiiiii!! Vẽ thôiiiiii!!",
+      "jpname": "キセキ",
+      "jptext": "よぉぉぉぉぉしっ！！\n描くぞぉぉぉぉぉっ！！",
+      "choice_data_list": [
+        "C-cái gì tự dưng vậy em!?",
+        "Ơ... sao tự dưng lại thế em!?"
+      ],
+      "jpchoice_data_list": [
+        "な……なんだいきなり！？",
+        "な……何いきなり！？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Á!? Em xin lỗi ạ! Thật ra là em vừa nhận được lời mời vẽ manga từ Ban Tuyên truyền của học viện đấy!",
+      "jpname": "キセキ",
+      "jptext": "はっ！？　すみません！\n実は、学園の広報委員から、\n漫画の執筆依頼が来まして！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Họ bảo chỉ cần làm sao thành bộ manga ai đọc cũng thấy vui là được...... còn lại thì giao toàn quyền cho em quyết định! Đời họa sĩ sáng tác được tin tưởng thế này còn gì bằng nữa chứ!",
+      "jpname": "キセキ",
+      "jptext": "誰もが楽しめる漫画にしてほしいとのこと\nですが……そのほかはあたしに一任！\nクリエイターとして冥利に尽きますよ！",
+      "choice_data_list": [
+        "Vậy... em định vẽ manga gì?"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ……どんな漫画を？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Anh hỏi đúng trọng tâm lắm! Chính xác là...... \"Đời thường của mọi người ở Học viện\"!",
+      "jpname": "キセキ",
+      "jptext": "よくぞ聞いてくれました！\nずばりですね……『学園のみんなの日常』！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nội dung sẽ là hài hước nhộn nhịp! Vốn dĩ mọi người ai cũng cá tính ngời ngời rồi, em sẽ nhào nặn thành siêu phẩm giải trí đỉnh cao cho xem!",
+      "jpname": "キセキ",
+      "jptext": "内容としてはドタバタコメディ！\nただでさえ個性豊かなみんなの姿を、\n最強のエンタメに仕上げてみせます！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Chất liệu thượng hạng cộng với tình yêu manga đang sục sôi trong em! Hihihi...... Anh cứ chờ đón ngày hoàn thành nhé!",
+      "jpname": "キセキ",
+      "jptext": "極上の素材と、あたしの、この漲る漫画愛！\nふふふ……完成を期待していてください！",
+      "choice_data_list": [
+        "Em hừng hực khí thế quá nhỉ",
+        "Em hừng hực khí thế quá nha"
+      ],
+      "jpchoice_data_list": [
+        "燃えてるなぁ",
+        "燃えてるねぇ"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ehehe...... À mà, ý tưởng chi tiết thì em vẫn chưa chốt đâu. Cứ đi phỏng vấn rồi quan sát mọi người, từ từ rồi em ủ mưu sau!",
+      "jpname": "キセキ",
+      "jptext": "えへへ……まぁ、具体的なネタは\nまだなんですが。そこはみんなを取材したり\n観察したりで、おいおい練っていきます！"
+    },
+    {
+      "name": "",
+      "text": "Sau chuyện đó vài hôm...... Đang đi dạo quanh công viên có hồ câu cá, tôi tình cờ bắt gặp bóng dáng Almond Eye và mọi người.",
+      "jpname": "モノローグ",
+      "jptext": "そんなことがあって、数日後……\n釣り堀のある公園を散歩していると、\nアーモンドアイたちの姿を見かけた。"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Á á, tức ghê! Lại bị nó giật đứt dây câu rồi......!",
+      "jpname": "アーモンドアイ",
+      "jptext": "ああっ、も～！\n糸を切られちゃった……！",
+      "choice_data_list": [
+        "Có chuyện gì thế?",
+        "Có chuyện gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "どうした？",
+        "どうしたの？"
+      ]
+    },
+    {
+      "name": "Fusaichi Pandora",
+      "text": "Chuyện là thế này nè. Hình như cái hồ câu ở đây có một con \"Chúa hồ\" siêu nổi tiếng hay sao ấy.",
+      "jpname": "フサイチパンドラ",
+      "jptext": "それがさぁ。ここの釣り堀、な～んか\n超有名な“ヌシ”がいるらしーんだけど。"
+    },
+    {
+      "name": "Fusaichi Pandora",
+      "text": "Nghe bảo là một con cá chép dài vượt xa cả 1 mét luôn cơ. Chưa từng có ai câu được nó cả.",
+      "jpname": "フサイチパンドラ",
+      "jptext": "なんか、1mとかよゆーで超えてる\nコイだかで。誰も釣ったことないんだって～。"
+    },
+    {
+      "name": "Fusaichi Pandora",
+      "text": "Thế là mình mới nghĩ \"Cỡ đó thì mình giật cái một chứ gì?\" rồi thử câu xem sao...... ai dè, đúng là kèo bất khả thi thật sự luônnn.",
+      "jpname": "フサイチパンドラ",
+      "jptext": "そんなん、あたしなら速攻釣れんじゃね？\nって思ってやってみたんだけど……\nマ～ジ、無理ゲーでさ～～。"
+    },
+    {
+      "name": "Fusaichi Pandora",
+      "text": "......Xong rồi Ai-chan đứng xem nãy giờ bỗng bảo \"Để mình thử xem\". Mà tính con bé này một khi đã đụng vào là say máu luôn đấy.",
+      "jpname": "フサイチパンドラ",
+      "jptext": "……で、ずっと見てたアイちゃんが\n『わたしもやる』って。そ～なると、\nハマっちゃうのがこの子なんだよね～。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hihihi, lời thách thức gửi tới Chúa hồ bất bại! Diễn biến này rực lửa quá đi chứ!",
+      "jpname": "キセキ",
+      "jptext": "ふふふ、不敗のヌシへの挑戦！\nこれは熱い展開ですよ！",
+      "choice_data_list": [
+        "...Mà khoan, Kiseki cũng ở đây à!?"
+      ],
+      "jpchoice_data_list": [
+        "……って、キセキもいたの！？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hihi, hôm nay em chỉ đi dạo chơi thôi đấy chứ! Nhưng gặp sự kiện thú vị thế này, chẳng có lý do gì lại không đưa vào làm tư liệu manga cả!",
+      "jpname": "キセキ",
+      "jptext": "ふふ、今日は遊びに来ただけ\nだったんですけどね！　こんな面白い出来事、\n漫画のネタに使わない手はないかなって！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ưm...... Anh nhìn thử gương mặt nghiêm túc kia của Ai-chan xem...... Quá đáng giá để phóng tác phát triển tình tiết luôn đấy chứ!",
+      "jpname": "キセキ",
+      "jptext": "う～む。見てくださいよ、アイちゃんの\nあの真剣な表情……展開の膨らませ甲斐が\nあるってものですよ！",
+      "choice_data_list": [
+        "Ví dụ như?"
+      ],
+      "jpchoice_data_list": [
+        "例えば？"
+      ]
+    },
+    {
+      "name": "Seiun Sky",
+      "text": "Hô hô hô, xem ra con đang chật vật lắm nhỉ. Để lão phu cho con mượn chút sức mạnh vậy.",
+      "jpname": "セイウンスカイ",
+      "jptext": "ふぉふぉふぉ、苦戦しているようじゃな。\n力を貸してしんぜよう。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ví dụ như màn hợp lực của các chiến hữu câu cá! Trận đồng tâm hiệp lực cùng các cao thủ câu cá của Học viện Tracen! Hoặc là――",
+      "jpname": "キセキ",
+      "jptext": "例えば、釣り仲間たちの協力！\nトレセン学園釣り名人たちとの共闘展開！\nあるいは――"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Đây chính là \"Đảo Câu Cá\" trong truyền thuyết...... Nhất định đâu đó trên đảo có bia đá khắc bí kíp siêu câu thuật......",
+      "jpname": "アーモンドアイ",
+      "jptext": "ここが伝説の“釣り島”……どこかに、\n超釣り技の秘密が刻まれた\n石碑があるはずだけど……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Kiểu như thế này nè...... Lên chốn bí cảnh tu luyện, trưởng thành rồi quay lại phục thù!",
+      "jpname": "キセキ",
+      "jptext": "こんな感じで……秘境で修行を積み、\n成長してからのリベンジ展開！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hướng nào cũng hứa hẹn hay ho hết! Nào...... với tư cách người sáng tác, nên bẻ lái câu chuyện theo hướng nào đây nhỉ......",
+      "jpname": "キセキ",
+      "jptext": "どちらも面白くなる予感！\nさ～て、クリエイターとして、\nどう転がしたものですかね……。",
+      "choice_data_list": [
+        "(...Kiểu manga thiếu niên cháy hết nấc thế này có ổn không đấy?)",
+        "(...Kiểu manga thiếu niên cháy hết nấc thế này có ổn không vậy?)"
+      ],
+      "jpchoice_data_list": [
+        "（……そんな少年漫画全開でいいのか？）",
+        "（……そんな少年漫画全開でいいの？）"
+      ]
+    },
+    {
+      "name": "Fusaichi Pandora",
+      "text": "Á chà, lại bị đứt dây nữa rồi kìa. Ai-chan nè, bỏ qua chuyện cá mú đi được không? Tụi mình đi ăn bánh crepe đi, nhé?",
+      "jpname": "フサイチパンドラ",
+      "jptext": "あちゃ～～、ま～た糸を切られちった。\nアイちゃんさ～、もう魚とかいーじゃん。\nクレープでも食べ行こうよ、ね？"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "............Không! Cuối cùng mình cũng nhìn thấu cách công phá rồi!",
+      "jpname": "アーモンドアイ",
+      "jptext": "…………いいえ！\nやっと、攻略法がわかったわ！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "!? Ánh...... ánh mắt đó là......!? Ánh mắt của nhân vật chính trước thềm lội ngược dòng sao!?",
+      "jpname": "キセキ",
+      "jptext": "！？　あ……あの目は……！？\n逆転展開を前にした、主人公の目！？",
+      "choice_data_list": [
+        "V-vậy hả em?",
+        "V-vậy sao em?"
+      ],
+      "jpchoice_data_list": [
+        "そ……そうなのか？",
+        "そ……そうなの？"
+      ]
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Hừm―― Cắn câu rồi nhé! Ngươi lại định giật đứt dây để trốn thoát chứ gì.",
+      "jpname": "アーモンドアイ",
+      "jptext": "むっ――食いついてきたわね！\nまた、糸を切って逃げればいいと\n思っているのかしら。"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Nhưng mà...... hết cửa rồi! Tuyệt đối không để ngươi thoát đâu!",
+      "jpname": "アーモンドアイ",
+      "jptext": "でも……もう、不可能よ！\n絶対、逃がさない！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ồ ồ!? Ch-Chúa hồ đã bị dụ vào khu vực nước nông rồi kìa!",
+      "jpname": "キセキ",
+      "jptext": "おおっ！？　ヌ、ヌシが、\n水深の浅いエリアに誘い出されたッ！",
+      "choice_data_list": [
+        "Nước nông thì sao hả em?",
+        "Nước nông thì thế nào vậy em?"
+      ],
+      "jpchoice_data_list": [
+        "浅いとどうなるんだ？",
+        "浅いとどうなるの？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Th-theo như em quan sát...... Chúa hồ không chỉ dùng sức giật dây, mà còn khéo léo quấn dây vào đá dưới đáy hồ để cắt đứt nữa đấy!",
+      "jpname": "キセキ",
+      "jptext": "あ、あたしが見たところ……ヌシは、\n糸を力で引くだけではなく、池底の岩などに\nうまく引っかけ、断ち切っていますッ！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Thế nhưng...... ở chỗ bãi cạn không có vật cản nào để mắc dây vào cả! Nói cách khác, Chúa hồ đã hết đường lợi dụng địa hình để cắt dây rồi!",
+      "jpname": "キセキ",
+      "jptext": "しかし……浅瀬には、糸が引っかかるような\n障害物がないッ！　つまり、ヌシが地形を\n利用して糸を切ることはできなくなったッ！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nh-nhưng mà...... Chúa hồ cũng tung hết sức thật rồi! Cứ đà này cần câu chịu không nổi mất―― Phải làm sao đây!? Ai-chan!",
+      "jpname": "キセキ",
+      "jptext": "だ、だが……ヌシも本気を出しているッ！\nこのままじゃ、釣り竿のほうが\nもたないッ――どうする！？　アイちゃん！"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Nếu vậy thì―― Chiêu này, thấy sao hảaaaaaaa!!!!",
+      "jpname": "アーモンドアイ",
+      "jptext": "だったら――\nこれなら、どうだぁぁぁぁぁぁ！！！！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "K-không thể tin được! Cố tình uốn cong cần câu tới giới hạn, xoay vần Chúa hồ như rồng lượn―― và giật lên bờ luôn rồiiii!!",
+      "jpname": "キセキ",
+      "jptext": "な、なんと！　あえて、釣り竿を\nギリギリまでしならせ、龍のごとく\nヌシを翻弄し――釣り上げたぁぁぁ！！"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Làm được rồi! Chúa hồ bất bại―― phần thắng thuộc về mình rồi nhé!!",
+      "jpname": "アーモンドアイ",
+      "jptext": "やったぁ！　不敗のヌシ――\nわたしの勝ちよ！！",
+      "choice_data_list": [
+        "Câu lên ngoạn mục thật đấy!",
+        "Câu lên xuất sắc thật đấy!"
+      ],
+      "jpchoice_data_list": [
+        "見事に釣り上げたな！",
+        "見事に釣り上げたね！"
+      ]
+    },
+    {
+      "name": "Fusaichi Pandora",
+      "text": "Đỉnh quá đi mất! Quá tuyệt vời luôn, Ai-chaaan♡",
+      "jpname": "フサイチパンドラ",
+      "jptext": "すっご～～～！\nやったじゃん、アイちゃ～～ん♡"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hừ, hừ, hừ......!!",
+      "jpname": "キセキ",
+      "jptext": "ぬ、ぬ、ぬ……！！",
+      "choice_data_list": [
+        "Ơ, sao thế em!?",
+        "Ơ, có chuyện gì thế em!?"
+      ],
+      "jpchoice_data_list": [
+        "え、どうした！？",
+        "え、どうしたの！？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Dù đứt dây bao nhiêu lần vẫn không ngừng thách thức, đúng là tinh thần bất khuất. Cộng thêm nhãn quan quan sát bình tĩnh nhìn thấu bí mật đằng sau việc đứt dây.",
+      "jpname": "キセキ",
+      "jptext": "……何度糸を切られても挑み続ける、\n不屈の精神。そして、糸切断の秘密を\n冷静に見切っていた観察眼。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Và rồi―― cuối cùng biến nghịch cảnh thành lợi thế, giật lấy chiến thắng! ......Chuyện này chẳng phải――",
+      "jpname": "キセキ",
+      "jptext": "そして――最後は逆境をプラスに変え、\n掴んだ勝利！　……これって――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Còn kịch tính và thú vị hơn cả mấy ý tưởng em nghĩ ra trong đầu nữa sao trời!? Thực tế ăn đứt luôn rồiiii!?",
+      "jpname": "キセキ",
+      "jptext": "あたしが考えてたネタより！　現実のほうが、\n熱くて、面白かったじゃないですかぁ～！？",
+      "choice_data_list": [
+        "Ra... ra là vậy à",
+        "Ra... ra vậy sao"
+      ],
+      "jpchoice_data_list": [
+        "そ……そう、か",
+        "そ……そう、かな"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Cảm giác thất bại đang chạy dọc khắp cơ thể này......! E-em...... đã thua trước thực tế mất rồi......!",
+      "jpname": "キセキ",
+      "jptext": "体中を駆け巡る、この敗北感……！\nあ、あたしは……現実に、負けた……！"
+    },
+    {
+      "name": "",
+      "text": "......Tôi cũng thấy màn bình luận của Kiseki góp phần không nhỏ làm thực tế thêm phần kịch tính, cơ mà...... dù sao thì chính chủ vẫn có vẻ không cam tâm cho lắm.",
+      "jpname": "モノローグ",
+      "jptext": "……キセキの解説も、現実を面白くするのに\nだいぶ寄与していた気もするが……\nとにかく、本人は納得いかない様子だった。"
+    }
+  ]
+}
