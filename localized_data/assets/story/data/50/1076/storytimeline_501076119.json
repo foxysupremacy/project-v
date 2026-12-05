@@ -1,0 +1,304 @@
+{
+  "title": "Buổi lễ ăn mừng cùng anh",
+  "jptitle": "貴方と祝うセレモニー",
+  "text_block_list": [
+    {
+      "name": "Người dẫn chương trình",
+      "text": "Xin mời Sakura Laurel-san và Trainer <username>, những người đã có màn thể hiện vô cùng xuất sắc trong năm nay, cùng bước lên sân khấu ạ!",
+      "jpname": "司会者",
+      "jptext": "それでは本年大活躍された\nサクラローレルさんと\n<username>トレーナーの登壇です！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Trainer-san, họ đang gọi mình kìa anh!",
+      "jpname": "サクラローレル",
+      "jptext": "トレーナーさん、呼ばれてますよ！",
+      "choice_data_list": [
+        "À, ừ!",
+        "Ừ, ừm!"
+      ],
+      "jpchoice_data_list": [
+        "あ、ああ！",
+        "う、うん！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi cùng Sakura Laurel tiến lên bục sân khấu nơi người dẫn chương trình đang chờ sẵn.",
+      "jpname": "モノローグ",
+      "jptext": "サクラローレルと、\n司会者が待つ壇上へと向かう。"
+    },
+    {
+      "name": "",
+      "text": "Sau giải Arima Kinen, tôi và Sakura Laurel ngày càng thường xuyên được mời tham dự những buổi lễ vinh danh thế này.",
+      "jpname": "モノローグ",
+      "jptext": "『有馬記念』後、\nこのようなセレモニーにサクラローレルと\n呼ばれることが多くなっていた。"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "――Trên đây là toàn bộ các sự kiện đã gửi lời mời tới Sakura Laurel-san và Trainer lần này ạ.",
+      "jpname": "駿川たづな",
+      "jptext": "――以上が、今回サクラローレルさんたちに\n招待のご連絡をいただいたイベントです。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Em hiểu rồi ạ. Vậy thì em sẽ tham dự hết tất cả luôn!",
+      "jpname": "サクラローレル",
+      "jptext": "わかりました。\nでは全部出席します！",
+      "choice_data_list": [
+        "Khoan đã, khoan đã nào!"
+      ],
+      "jpchoice_data_list": [
+        "待って、待って！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tinh thần nhiệt huyết là điểm tốt của em ấy, nhưng nếu nhận lời hết tất cả thì Sakura Laurel sẽ chẳng còn chút thời gian riêng tư nào mất.",
+      "jpname": "モノローグ",
+      "jptext": "意欲的な姿勢は彼女のよい部分だが、\n全て受諾してしまうとサクラローレルの\nプライベートな時間もなくなってしまう。",
+      "choice_data_list": [
+        "Để anh chọn lọc lại nhé, kẻo em lại bị quá tải",
+        "Mình chọn lọc lại đi em, để khỏi thành gánh nặng cho em"
+      ],
+      "jpchoice_data_list": [
+        "選ぼう、君に負担がかからないように",
+        "選ぼう、貴方に負担がかからないように"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "............ Em hiểu rồi ạ.",
+      "jpname": "サクラローレル",
+      "jptext": "…………。\nわかりました。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vậy thì em xin chọn phương án \"không chọn lọc\".",
+      "jpname": "サクラローレル",
+      "jptext": "では『選ばない』を選びます。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Bởi vì em muốn lan tỏa lịch sử mà em đã cùng anh viết nên đến với thật nhiều người hơn nữa.",
+      "jpname": "サクラローレル",
+      "jptext": "貴方と描いてきた私の歴史を、\nもっとみんなに広めたいので。"
+    },
+    {
+      "name": "Người dẫn chương trình",
+      "text": "Sakura Laurel-san đã xuất sắc hoàn thành cú Grand Slam trong năm với cả Tam Miện Senior Mùa Xuân lẫn Tam Miện Senior Mùa Thu! Xin Laurel-san hãy chia sẻ đôi lời cảm nghĩ của mình lúc này được không ạ?",
+      "jpname": "司会者",
+      "jptext": "サクラローレルさんは春シニア三冠、\n秋シニア三冠という年間グランドスラムを\n見事達成！　そのご感想を頂戴できますか？",
+      "color_text_info_list": [
+        "Tam Miện Senior Mùa Xuân",
+        "Tam Miện Senior Mùa Thu"
+      ],
+      "jpcolor_text_info_list": [
+        "春シニア三冠",
+        "秋シニア三冠"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vâng ạ. Trước hết, xin cho phép em được bày tỏ lòng biết ơn vì đã được vinh danh trước sự hiện diện của mọi người ngày hôm nay.",
+      "jpname": "サクラローレル",
+      "jptext": "はいっ。まずは\nみなさんの前で表彰いただけることへの\n感謝を述べさせてください。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Còn về cảm nghĩ của em thì......",
+      "jpname": "サクラローレル",
+      "jptext": "そして感想ですが……。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Kỷ lục này tuyệt đối không phải là điều mà chỉ riêng một mình em có thể đạt được. Bởi bản thân em chỉ đơn giản là đã không ngừng chạy mà thôi.",
+      "jpname": "サクラローレル",
+      "jptext": "この記録は私1人の力で\n達成できるものでは絶対にありません。\n自分はただ走ってきただけなので。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Hướng về niềm ngưỡng mộ. Hướng về ánh sáng. Và――hướng về ước mơ.",
+      "jpname": "サクラローレル",
+      "jptext": "憧れに向かって。光に向かって。\nそして――夢に向かって。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Trong cuộc sống này, \"điều bất khả thi\" là có tồn tại.",
+      "jpname": "サクラローレル",
+      "jptext": "……生きる上で“不可能”は存在します。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Đôi chân của em hồi mới debut cũng tràn ngập những điều chẳng thể làm nổi. Vừa yếu ớt vô cùng, lại chẳng biết lúc nào sẽ gãy gục.",
+      "jpname": "サクラローレル",
+      "jptext": "私の脚もデビューした当初は、\nできないことだらけでした。\nとても弱くて、いつ壊れるかわからなくて。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Thế nhưng, \"điều khả thi\" cũng tồn tại.",
+      "jpname": "サクラローレル",
+      "jptext": "けれど、“可能”も存在するんです。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Nếu ngay lúc này đây có ai đó vừa đánh mất một giấc mơ, xin hãy để em được gửi tặng người ấy đôi lời này.",
+      "jpname": "サクラローレル",
+      "jptext": "もしも今、夢をひとつ失った人がいたなら、\nどうかこの言葉を贈らせてください。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Bạn vẫn còn sức mạnh để tiếp tục mơ ước. Bạn hoàn toàn có thể lắng nghe nhịp rung động của trái tim mình và thẳng tiến về phía trước.",
+      "jpname": "サクラローレル",
+      "jptext": "貴方にはまだ夢を見る力がある。\n心を動かす情動に従い、\n突き進むことだってできる。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Ngay cả khi từng có \"những điều bạn không thể làm\", thì chắc chắn vẫn có \"những điều bạn có thể làm được\".",
+      "jpname": "サクラローレル",
+      "jptext": "『できないことがあった』としても、\n貴方に『できることだってある』んです。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Và nếu có một người xuất hiện để cùng bạn theo đuổi ước mơ, xin hãy thật trân trọng người đó.",
+      "jpname": "サクラローレル",
+      "jptext": "そして共に夢を追いかける人が生まれたなら、\nその人を大切にしてください。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "――Bởi vì người ấy nhất định sẽ dạy cho bạn biết thế nào là lòng dũng cảm vô giá.",
+      "jpname": "サクラローレル",
+      "jptext": "――その人はかけがえのない勇気を\n教えてくれるはずですから。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Ưm......!",
+      "jpname": "サクラローレル",
+      "jptext": "ん～……！",
+      "choice_data_list": [
+        "Em vất vả rồi"
+      ],
+      "jpchoice_data_list": [
+        "お疲れ様"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Không có gì đâu ạ. Em vừa có một bài phát biểu dốc hết tâm huyết nên thấy mãn nguyện lắm rồi.",
+      "jpname": "サクラローレル",
+      "jptext": "いえいえ。\n渾身のスピーチをしたので満足です。",
+      "choice_data_list": [
+        "Hay là mình ghé đâu đó nghỉ một lát rồi hẳn về nhé"
+      ],
+      "jpchoice_data_list": [
+        "どこかひと息入れてから帰ろうか"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Được không ạ? Vậy thì tiện lúc uống trà, em xin gọi thêm cả đồ ngọt thật ngọt nữa nhé.",
+      "jpname": "サクラローレル",
+      "jptext": "いいんですか？\nではお茶のついでに\n甘ーいお菓子も希望します。"
+    },
+    {
+      "name": "Sakura Bakushin O",
+      "text": "Xin hãy dừng bước đã nào!!",
+      "jpname": "サクラバクシンオー",
+      "jptext": "お待ちをーっ！！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Á, Baku-chan đấy à? Cả Chiyo-chan nữa......",
+      "jpname": "サクラローレル",
+      "jptext": "わっ、バクちゃん？\nチヨちゃんも……。"
+    },
+    {
+      "name": "Sakura Chiyono O",
+      "text": "À, ừm...... chúng tôi cũng đã chuẩn bị một buổi lễ đặc biệt riêng đấy! Không biết hai người có thể nán lại tham dự không ạ!",
+      "jpname": "サクラチヨノオー",
+      "jptext": "あっ、あの……私たちも、\n特別セレモニーを用意したので！\nぜひ出席いただけないかと！",
+      "choice_data_list": [
+        "B-Buổi lễ nữa sao!?"
+      ],
+      "jpchoice_data_list": [
+        "せ、セレモニー！？"
+      ]
+    },
+    {
+      "name": "Sakura Bakushin O",
+      "text": "Vâng! Đó là buổi lễ do các thành viên xuất thân từ CLB Victory tổ chức để khao mừng chiến tích thống trị Grand Prix ạ! Thành phần tham dự gồm hai người và chúng tôi, tổng cộng là 4 người!",
+      "jpname": "サクラバクシンオー",
+      "jptext": "ハイッ！　ヴィクトリー倶楽部出身者による\nグランプリ制覇を労おうセレモニーです！\n出席者は貴方がたと私たち4名となります！",
+      "choice_data_list": [
+        "Nói cách khác, ý là một buổi tiệc liên hoan nhỏ......?"
+      ],
+      "jpchoice_data_list": [
+        "それはつまり、打ち上げ的な……？"
+      ]
+    },
+    {
+      "name": "Sakura Bakushin O",
+      "text": "Không phải! Là một buổi lễ đàng hoàng đấy ạ!",
+      "jpname": "サクラバクシンオー",
+      "jptext": "いいえ！　セレモニーです！"
+    },
+    {
+      "name": "Sakura Bakushin O",
+      "text": "Dạo gần đây tuy Laurel-san rất bận rộn, nhưng tôi nghe phong phanh rằng cứ hễ là buổi lễ vinh danh thì Laurel-san sẽ không từ chối đâu ạ!",
+      "jpname": "サクラバクシンオー",
+      "jptext": "最近のローレルさんはお忙しいですが、\nセレモニーならお断りされないらしいと\n風の噂で聞きましたので！"
+    },
+    {
+      "name": "Sakura Chiyono O",
+      "text": "Tuy chỉ là một buổi lễ nhỏ bé đơn sơ thôi, nhưng chúng tôi có chuẩn bị sẵn đồ ngọt với nước uống rồi đây. Mọi người cùng ngồi lại thư giãn với nhau một chút nhé......?",
+      "jpname": "サクラチヨノオー",
+      "jptext": "小規模でささやかなものですが、\n甘味とドリンクを用意しましたのでっ。\n一緒にゆっくり過ごしませんか……？"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......! Fufu.",
+      "jpname": "サクラローレル",
+      "jptext": "……！　ふふっ。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Trainer-san, mình tham dự cả buổi lễ bên này rồi hẳn về nhé anh?",
+      "jpname": "サクラローレル",
+      "jptext": "トレーナーさん、\nこっちのセレモニーにも\n出席して帰りましょう？",
+      "choice_data_list": [
+        "Ừ, vậy mình nhận tấm lòng của mọi người rồi hẳn về nhé",
+        "Ừm, để mọi người chung vui chúc mừng một chút rồi về ha"
+      ],
+      "jpchoice_data_list": [
+        "ああ、労わってもらおうか",
+        "うん、労わってもらおうか"
+      ]
+    },
+    {
+      "name": "Cả hai",
+      "text": "......! Tuyệt quá đi!!",
+      "jpname": "2人",
+      "jptext": "……！\nやったー！！",
+      "choice_data_list": [
+        "Hai em cũng vất vả nhiều rồi, thật sự cảm ơn vì tất cả nhé",
+        "Cảm ơn hai em rất nhiều vì mọi thứ suốt thời gian qua nhé"
+      ],
+      "jpchoice_data_list": [
+        "君たちも、本当に色々とありがとう",
+        "貴方たちも、本当に色々とありがとう"
+      ]
+    },
+    {
+      "name": "Sakura Chiyono O",
+      "text": "Không có gì đâu ạ! Vậy chúng tôi đã bày sẵn ở tấm bạt dã ngoại đằng kia rồi, xin mời hai người qua đó ạ!",
+      "jpname": "サクラチヨノオー",
+      "jptext": "いえいえっ！\nではあちらのレジャーシートに\n用意しておりますので、どうぞ！"
+    },
+    {
+      "name": "",
+      "text": "Thế là ngày hôm đó, tôi và Sakura Laurel đã tiếp tục tham dự buổi lễ vinh danh thứ hai...... hay nói đúng hơn là buổi dã ngoại liên hoan mừng công cùng mọi người.",
+      "jpname": "モノローグ",
+      "jptext": "こうしてこの日は続けて\n2つ目のセレモニー……もとい\nお疲れさま会ピクニックに出席したのだった。"
+    }
+  ]
+}

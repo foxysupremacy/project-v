@@ -1,0 +1,540 @@
+{
+  "title": "Valentine",
+  "jptitle": "バレンタイン",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Mùa Valentine―― tại một hội trường nọ. Các Mã Nương tình nguyện tụ họp lại, tổ chức một sự kiện Valentine.",
+      "jpname": "モノローグ",
+      "jptext": "バレンタインシーズン――ある会場にて。\nウマ娘の有志が集まり、\nバレンタインイベントを開いていた。"
+    },
+    {
+      "name": "",
+      "text": "Dưới những món đồ trang trí xinh xắn, mọi người tự tay làm bánh kẹo theo sở thích rồi cùng thưởng thức. Vừa ngắm nhìn bầu không khí ấm áp của hội trường ấy――",
+      "jpname": "モノローグ",
+      "jptext": "愛らしい装飾の下で、思い思いに\nお菓子を作り、みんなで食べる。\nそんな温かな雰囲気の会場を眺めながら――"
+    },
+    {
+      "name": "",
+      "text": "Tôi cùng Fenomeno đi tuần tra quanh khu vực sự kiện.",
+      "jpname": "モノローグ",
+      "jptext": "フェノーメノと、\n会場のパトロールをしていた。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Boss! Hiện tại chưa phát hiện bất thường gì ạ!",
+      "jpname": "フェノーメノ",
+      "jptext": "ボス！\n現在、異常なしであります！",
+      "choice_data_list": [
+        "Em vất vả rồi, bên phía anh cũng bình thường"
+      ],
+      "jpchoice_data_list": [
+        "お疲れ様、こちらも異常はないよ"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Chính ở những sự kiện vui vẻ thế này thì sự lơ là mất cảnh giác lại càng dễ xảy ra!",
+      "jpname": "フェノーメノ",
+      "jptext": "楽しいイベントでこそ、\n気のゆるみは起こり得るもの！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Nào là vượt giờ giới nghiêm, làm hư hại tường, thậm chí mang cả thiết bị DJ vào quẩy xập xình suốt đêm, những vụ việc từng bị xử lý trước đây không có gì đảm bảo sẽ không tái diễn!",
+      "jpname": "フェノーメノ",
+      "jptext": "門限破り、壁の損壊、果てにはDJ機材を\n持ち込み夜通しズンチャカなど、過去に取り\n締まった事態が再び起こらぬとは限りません！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Tôi luôn tin tưởng mọi người! Nhưng không có gì là tuyệt đối cả! Đợi tới khi sự cố xảy ra rồi mới xử lý thì đã muộn!",
+      "jpname": "フェノーメノ",
+      "jptext": "私は皆さんを信じております！\nが、絶対はない！\n事件が起こってからでは遅いのです！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Bởi vậy vào đúng ngày diễn ra sự kiện, tôi dự định sẽ xin đăng ký đi tuần tra ạ!",
+      "jpname": "フェノーメノ",
+      "jptext": "よって当日は、\nパトロールを申し出るつもりであります！"
+    },
+    {
+      "name": "",
+      "text": "Nghe em ấy nói thế, tôi nghĩ hai người đi cùng vẫn hơn một người nên đã đồng hành cùng em ấy suốt buổi tối.",
+      "jpname": "モノローグ",
+      "jptext": "そんな彼女の話を聞き、\nひとりよりふたりのほうがよいだろう\nということで、付き合っていたのだった。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Thế nhưng...... vào một đêm lạnh giá thế này mà lại khiến anh phải đi cùng thế này―― giờ nghĩ lại, tôi thấy vô cùng áy náy ạ.",
+      "jpname": "フェノーメノ",
+      "jptext": "しかし……このような寒い夜に、\nお付き合いいただいてしまい――\n今更ながら、大変恐縮であります。",
+      "choice_data_list": [
+        "Đâu có, do anh thích làm thế mà―― hắt xì"
+      ],
+      "jpchoice_data_list": [
+        "いやいや、好きでやってる――くしゅんっ"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Ấy, bên ngoài cũng chẳng thấy có gì bất thường cả, hay chúng ta chuyển sang tuần tra bảo vệ bên trong nhà đi ạ!",
+      "jpname": "フェノーメノ",
+      "jptext": "はっ、異常は見当たりませんでしたし、\n屋内警備へと切り替えましょうか！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Nào, chúng ta đi thôi!",
+      "jpname": "フェノーメノ",
+      "jptext": "さ、行きましょう！"
+    },
+    {
+      "name": "",
+      "text": "Tôi gật đầu bước theo―― ngay khoảnh khắc ấy. Trong bụi cây phía sau lưng Fenomeno, có thứ gì đó khẽ cựa quậy.",
+      "jpname": "モノローグ",
+      "jptext": "頷き、歩きだした――その時。\nフェノーメノの後方の茂みで、\nなにかがゆっくりと動いた。",
+      "choice_data_list": [
+        "(......Chim chóc à? Không――)"
+      ],
+      "jpchoice_data_list": [
+        "（……鳥？いや――）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Là người. Trên tay cầm một vật hình chữ nhật―― là điện thoại thông minh, đang chĩa thẳng về phía Fenomeno.",
+      "jpname": "モノローグ",
+      "jptext": "人だ。長方形の――スマホを持ち、\nフェノーメノへぴったりと向けている。",
+      "choice_data_list": [
+        "(Chụp lén......!)"
+      ],
+      "jpchoice_data_list": [
+        "（盗撮……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Có lẽ nhận ra ánh mắt của tôi, bóng người đó lặng lẽ lẩn mất vào sâu trong khu rừng.",
+      "jpname": "モノローグ",
+      "jptext": "こちらの視線に気づいたのか、その人物は\n音もなく森の奥へと姿を消した。"
+    },
+    {
+      "name": "",
+      "text": "Lẽ ra nên trình báo ngay. Nhưng nếu để hắn trốn thoát trước mất thì...... chẳng biết hắn sẽ lợi dụng bức ảnh vào mục đích xấu gì!",
+      "jpname": "モノローグ",
+      "jptext": "通報すべきだろう。しかしまず逃がして\nしまっては……どう悪用されるかわからない！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Boss!? Anh đi đâu thế――",
+      "jpname": "フェノーメノ",
+      "jptext": "ボス！？　どこへ――",
+      "choice_data_list": [
+        "Em cứ đứng yên ở đó đi!",
+        "Em đứng yên ở đó nhé!"
+      ],
+      "jpchoice_data_list": [
+        "君はそこに居てくれ！",
+        "貴方はそこに居て！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Những chuyện như bị chụp lén thế này thì tốt nhất em ấy không nên biết làm gì. Tôi bỏ qua lời giải thích chi tiết, để Fenomeno ở lại rồi lao đi đuổi theo.",
+      "jpname": "モノローグ",
+      "jptext": "盗撮された事実など、できれば知りたくは\nないだろう。詳細な説明は省き、\nフェノーメノを置いて、追いかけた。"
+    },
+    {
+      "name": "Gã đàn ông khả nghi",
+      "text": "Hộc! Hà! Á à...... chết tiệt! Phiền phức quá đi!",
+      "jpname": "怪しい男",
+      "jptext": "ぜえ！　はあ！\nああっ……くそっ！　うざいな！"
+    },
+    {
+      "name": "",
+      "text": "Ngay sau đó, tôi đã bắt kịp bóng dáng hắn. Và rồi―― chạy mãi, chạy mãi, cuối cùng tôi cũng đuổi sát tới tầm với tay.",
+      "jpname": "モノローグ",
+      "jptext": "あの後、すぐに姿を捉えた。\nそして――走って走って、ようやく\n手の届く範囲まで追いついたのだった。",
+      "choice_data_list": [
+        "Xin lỗi, dừng lại nói chuyện một chút!"
+      ],
+      "jpchoice_data_list": [
+        "すみません、ちょっと話を！"
+      ]
+    },
+    {
+      "name": "Gã đàn ông khả nghi",
+      "text": "Đừng có bám theo tôi nữa, tôi báo cảnh sát tội theo dõi quấy rối đấy nhé!?",
+      "jpname": "怪しい男",
+      "jptext": "ついてこないでください、\nストーカーで訴えますよ！？"
+    },
+    {
+      "name": "",
+      "text": "――Nói đoạn, có lẽ vì thấy không trốn nổi nữa, hắn liền quay ngược lại tiến về phía tôi với vẻ đe dọa.",
+      "jpname": "モノローグ",
+      "jptext": "――と、逃げることを諦めたのか、\n威嚇するようにこちらへ向かってきた。"
+    },
+    {
+      "name": "",
+      "text": "Hắn đẩy mạnh vào vai tôi, ép sát khoảng cách đầy hung hăng.",
+      "jpname": "モノローグ",
+      "jptext": "勢いよく肩を押され、\n圧をかけるように距離を詰められる。"
+    },
+    {
+      "name": "",
+      "text": "Trong lúc vừa cố xoa dịu vừa lùi bước, tôi chợt...... nhận ra sợi dây móc điện thoại đang thò ra từ túi áo khoác của hắn.",
+      "jpname": "モノローグ",
+      "jptext": "なだめながら後ずさるうち、ふと……\n彼の上着のポケットから、スマホの\nストラップがのぞいていることに気づいた。",
+      "choice_data_list": [
+        "(......――)"
+      ],
+      "jpchoice_data_list": [
+        "（……――）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Bịch!)",
+      "jpname": "モノローグ",
+      "jptext": "（ドンッ）"
+    },
+    {
+      "name": "",
+      "text": "――Bất ngờ một cú va chạm ập tới. Người tôi văng sang ngang. Hai chân vấp vào nhau, hai tay quờ quạng giữa không trung rồi――",
+      "jpname": "モノローグ",
+      "jptext": "――と、衝撃が走る。体が横へ飛んだ。\n足がもつれ、手は空を切って――"
+    },
+    {
+      "name": "",
+      "text": "Đến khi kịp nhận ra thì tôi đã rơi xuống hồ rồi.",
+      "jpname": "モノローグ",
+      "jptext": "気づけば、池に落ちていた。"
+    },
+    {
+      "name": "Người phụ nữ khả nghi",
+      "text": "Hà, hà......! Trời ơi, làm sao mà để người ta đuổi theo tới tận đây thế hả!",
+      "jpname": "怪しい女",
+      "jptext": "はぁ、はぁ……！\nもう、何追われてんのよ！",
+      "choice_data_list": [
+        "(Chết rồi, hắn còn có đồng bọn nữa sao......!)",
+        "(Chết rồi, thì ra hắn có đồng bọn......!)"
+      ],
+      "jpchoice_data_list": [
+        "（しまった、仲間がいたのか……！）",
+        "（しまった、仲間がいたんだ……！）"
+      ]
+    },
+    {
+      "name": "Gã đàn ông khả nghi",
+      "text": "Tên này dai như đỉa ấy......! Cho hắn ăn một phát. Dạy cho hắn biết thế nào là lễ độ.",
+      "jpname": "怪しい男",
+      "jptext": "こいつ、しつこくて……！\n一発シバく。わからせてやる。"
+    },
+    {
+      "name": "",
+      "text": "Gã đàn ông tiến thẳng về phía tôi. Đúng lúc tôi đang loay hoay vùng vẫy tìm cách lấy lại thăng bằng thì――",
+      "jpname": "モノローグ",
+      "jptext": "こちらへ向かってくる男。\nなんとか体勢を立て直すべく\nもがいていると――"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "............Boss!? Sao anh lại ở dưới hồ――",
+      "jpname": "フェノーメノ",
+      "jptext": "…………ボス！？　なぜ池に――",
+      "choice_data_list": [
+        "!"
+      ],
+      "jpchoice_data_list": [
+        "！"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Hừ!!! Chính là ngươi à à à!!",
+      "jpname": "フェノーメノ",
+      "jptext": "……ッ！！！\n貴様かぁあ゛あ゛！！"
+    },
+    {
+      "name": "Gã đàn ông khả nghi",
+      "text": "Nguy rồi, Mã Nương đấy, chuồn mau!",
+      "jpname": "怪しい男",
+      "jptext": "やべ、ウマ娘だ、逃げるぞ！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "KHÔNG ĐƯỢC CHẠY, ĐỨNG LẠI ĐÓOOOOO!!",
+      "jpname": "フェノーメノ",
+      "jptext": "逃゛け゛る゛な゛止゛ま゛れ゛ぇ゛え゛！！"
+    },
+    {
+      "name": "Gã đàn ông khả nghi",
+      "text": "Hiiiiii!!",
+      "jpname": "怪しい男",
+      "jptext": "ひいいい！！"
+    },
+    {
+      "name": "",
+      "text": "Với khuôn mặt dữ dội như quỷ thần, em ấy đuổi kịp và chắn ngang trước mặt bọn chúng. Fenomeno vươn tay túm lấy cổ áo hai kẻ đang khuỵu xuống――",
+      "jpname": "モノローグ",
+      "jptext": "鬼の形相で彼らに追いつき、立ちはだかる。\n座り込むふたりの襟首に\nフェノーメノは手を伸ばし――",
+      "choice_data_list": [
+        "Fenomeno, dừng lại!!",
+        "Fenomeno, chờ đã!!"
+      ],
+      "jpchoice_data_list": [
+        "フェノーメノ、待て！！",
+        "フェノーメノ、待って！！"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "――Hự!",
+      "jpname": "フェノーメノ",
+      "jptext": "――ッ！"
+    },
+    {
+      "name": "",
+      "text": "Dẫu bản thân tôi cũng chẳng hay ho gì, nhưng tuyệt đối không thể để em ấy gặp chuyện gì rắc rối được. Hơn nữa――",
+      "jpname": "モノローグ",
+      "jptext": "自分の行動を棚に上げることになるが、\n彼女になにかがあってはいけない。それに――",
+      "choice_data_list": [
+        "Không sao đâu...... Sẽ đưa hắn ra trước pháp luật được thôi, chắc thế!",
+        "Không sao đâu mà...... Sẽ trừng trị được hắn thôi, chắc thế!"
+      ],
+      "jpchoice_data_list": [
+        "大丈夫だ……裁ける、多分！",
+        "大丈夫……裁ける、多分！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vừa run cầm cập vì nước lạnh buốt, tôi vừa giơ bàn tay phải―― bàn tay đang nắm chặt chiếc điện thoại mà tôi đã kịp giật lấy từ túi tên thủ phạm―― vẫy vẫy trước mặt em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "水の寒さに震えながら、右手を――\n犯人からくすねたスマートフォンを\n握った右手を振ってみせた。"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, chúng tôi giao nộp chiếc điện thoại cùng đơn trình báo thiệt hại cho đồn cảnh sát và hoàn tất mọi thủ tục cần thiết.",
+      "jpname": "モノローグ",
+      "jptext": "その後、警察署へスマートフォンと\n被害届を出し、諸々の手続きを済ませた。"
+    },
+    {
+      "name": "",
+      "text": "Theo điều tra từ phía cảnh sát sau khi kiểm tra chiếc điện thoại, xem ra đây là một tên tội phạm chuyên nghiệp quen thói, và đã có những Mã Nương khác cũng từng trở thành nạn nhân.",
+      "jpname": "モノローグ",
+      "jptext": "スマートフォンを調べた警察によると、\nどうやら常習性のある犯人で、\n他のウマ娘も被害にあっていたようだ。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "――Rồi sao nữa hả, Boss.",
+      "jpname": "フェノーメノ",
+      "jptext": "――して、ボス。",
+      "choice_data_list": [
+        "Hửm?"
+      ],
+      "jpchoice_data_list": [
+        "うん？"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "ANH ĐANG LÀM CÁI GÌ VẬY HẢ!",
+      "jpname": "フェノーメノ",
+      "jptext": "何゛を゛し゛て゛\nお゛ら゛れ゛る゛の゛て゛す゛か゛！",
+      "choice_data_list": [
+        "!?"
+      ],
+      "jpchoice_data_list": [
+        "！？"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Chỉ có một mình! Chẳng thèm bàn bạc với tôi lấy một lời! Mà dám liều mình đuổi theo tên chụp lén!!",
+      "jpname": "フェノーメノ",
+      "jptext": "たったひとりで！　私に相談なく！\n盗撮犯を追いかけて！！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Anh đã bị ngã xuống hồ! Đối phương lại có tới hai người! Lại còn hung hãn! Nếu tôi không kịp tới nơi thì anh đã――",
+      "jpname": "フェノーメノ",
+      "jptext": "貴方は池に落ちていた！　相手は二人組！\n好戦的！　私が到着しなければ、貴方は――"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Anh...... thật là, cái con người này......!! Trời ơi, đúng là――",
+      "jpname": "フェノーメノ",
+      "jptext": "貴方は……っ、貴方って人はっ！！\n～～～このっ、この――"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "ĐỒ ĐẠI NGỐC NÀY!!",
+      "jpname": "フェノーメノ",
+      "jptext": "大゛は゛か゛も゛の゛！！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Hà, hà, hà......!!",
+      "jpname": "フェノーメノ",
+      "jptext": "……はぁ、はぁ、はぁ……っ！！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Ư, ư...... hức......!",
+      "jpname": "フェノーメノ",
+      "jptext": "う、うぅ……ぐす……！",
+      "choice_data_list": [
+        "......! X-xin lỗi em nhé, Fenomeno!"
+      ],
+      "jpchoice_data_list": [
+        "……！ご、ごめんフェノーメノ！"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Kh-không ạ!",
+      "jpname": "フェノーメノ",
+      "jptext": "……っ、いえ！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "T-từ giờ về sau nhất định! Xin hãy nhờ tôi hỗ trợ rồi mới hành động đấy ạ!",
+      "jpname": "フェノーメノ",
+      "jptext": "こっ、今後はきちんと！\n私に協力を仰ぎ、行動するようお願いします！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Tôi biết anh làm vậy vì lo nghĩ cho tôi! Nhưng mà hơn hết――! Bản thân tôi không sao cả đâu ạ!",
+      "jpname": "フェノーメノ",
+      "jptext": "気遣っていただいたのかとは存じます！\nでもそれよりも――！　私は大丈夫ですから！",
+      "choice_data_list": [
+        "A-anh hiểu rồi! ......Là anh sai rồi",
+        "A-anh biết rồi mà! ......Anh xin lỗi em"
+      ],
+      "jpchoice_data_list": [
+        "わ、わかった！……申し訳なかった",
+        "わ、わかった！……ごめんなさい"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Không, chính tôi mới là người...... để cảm xúc lấn át mất bình tĩnh, thật sự xin lỗi anh.",
+      "jpname": "フェノーメノ",
+      "jptext": "……いえ、こちらこそ……\n取り乱してしまい、\n申し訳ございませんでした。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......À, phải rồi. Lúc nãy tôi vừa mới mua xong. Nghĩ rằng người anh đang bị lạnh nên......!",
+      "jpname": "フェノーメノ",
+      "jptext": "……と、そうでした。先ほど購入したのです。\n体が冷えていらっしゃるかと思いまして……！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Sô-cô-la nóng đấy ạ. Nếu được xin anh hãy dùng đi!",
+      "jpname": "フェノーメノ",
+      "jptext": "ホットチョコレートです。\nよろしければどうぞ！",
+      "choice_data_list": [
+        "Cảm ơn em......!"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう……！"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Không có gì ạ! ......Đừng để bị bỏng đấy nhé, Boss.",
+      "jpname": "フェノーメノ",
+      "jptext": "いえ！\n……火傷しないでくださいね、ボス。"
+    },
+    {
+      "name": "",
+      "text": "Chiếc cốc giấy được trao tận tay tôi nóng đến mức khiến đầu ngón tay tê rần.",
+      "jpname": "モノローグ",
+      "jptext": "手渡された紙コップは、\n指先がしびれるほどに熱かった。"
+    },
+    {
+      "name": "",
+      "text": "Vừa nghe tôi khẽ lẩm bẩm như vậy, Fenomeno liền ôm lấy đầu.",
+      "jpname": "モノローグ",
+      "jptext": "そう呟くと、\nフェノーメノは頭を抱えた。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "............ Hà......",
+      "jpname": "フェノーメノ",
+      "jptext": "…………。\nはぁー……。",
+      "choice_data_list": [
+        "Thật lòng xin lỗi em nhiều lắm......"
+      ],
+      "jpchoice_data_list": [
+        "本当にすみません……"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Ơ? À không! Ý tôi không phải vậy! Tôi chỉ đang tự thở dài với chính mình thôi ạ!",
+      "jpname": "フェノーメノ",
+      "jptext": "……？\nああ、いえ！　そういう意味では！\n自分に対してのため息であります！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Chẳng là...... ban đầu tôi dự định sẽ phân tích rành mạch có lý có tình để nhắc nhở anh cơ.",
+      "jpname": "フェノーメノ",
+      "jptext": "その……当初の予定では、もう少々\n理路整然とお伝えする予定だったのです。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Thế nhưng cứ hễ nhớ lại cảnh tượng lúc đó...... lồng ngực tôi lại thắt lại――",
+      "jpname": "フェノーメノ",
+      "jptext": "しかし、あの場面を思い出すうち……\n胸が苦しくなってしまって――"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Cảm xúc cứ trào dâng.",
+      "jpname": "フェノーメノ",
+      "jptext": "……感情が。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "............",
+      "jpname": "フェノーメノ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Tôi xin anh đấy, hãy hứa với tôi là sẽ không lặp lại sai lầm tương tự nữa đi.",
+      "jpname": "フェノーメノ",
+      "jptext": "後生ですから、\n同じ過ちは犯さぬようお約束ください。",
+      "choice_data_list": [
+        "Ừ, anh hứa với em",
+        "Ừm, anh hứa đấy"
+      ],
+      "jpchoice_data_list": [
+        "ああ、約束するよ",
+        "うん、約束するよ"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Vâng ạ.",
+      "jpname": "フェノーメノ",
+      "jptext": "……はい。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Cơ mà trời lạnh thật đấy ạ. Chắc anh cũng đói bụng rồi phải không? Chúng ta mau về học viện thôi!",
+      "jpname": "フェノーメノ",
+      "jptext": "しかし、寒いでありますね。\nお腹もすいていらっしゃいますよね？\n早く学園へ帰りましょう！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Mua cả hộp cơm với...... ――chắc mua thêm bánh kem sô-cô-la nữa nhé.",
+      "jpname": "フェノーメノ",
+      "jptext": "お弁当と……\n――チョコレートケーキでも買って。"
+    },
+    {
+      "name": "",
+      "text": "Bất chợt, tôi nhận ra một hương thơm ngọt ngào thoảng qua từ đâu đó. Trên bờ vai em ấy khi bắt đầu bước đi tìm tiệm bánh, một bông tuyết khẽ rơi xuống rồi tan biến.",
+      "jpname": "モノローグ",
+      "jptext": "ふと、どこからか漂う甘い香りに気づいた。\nケーキ屋を探して歩き始めた彼女の肩に、\n雪がひとひら、落ちて消えた。"
+    }
+  ]
+}

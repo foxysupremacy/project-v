@@ -1,0 +1,424 @@
+{
+  "title": "Trò chơi \"Connect\"",
+  "jptitle": "“コネクト”遊戯",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Trên đường về sau buổi đi chơi cùng Neo Universe—— em ấy chợt dừng bước.",
+      "jpname": "モノローグ",
+      "jptext": "ネオユニヴァースと出かけた帰り道――\n彼女がふと立ち止まる。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "——Trainer. Neo Universe muốn \"thử nghiệm\" trò \"oẳn tù tì cà rốt\".",
+      "jpname": "ネオユニヴァース",
+      "jptext": "――トレーナー。ネオユニヴァースは、\n『にんじんじゃんけん』を“試行”したい。",
+      "choice_data_list": [
+        "Hả? C-Chuyện gì thế, tự dưng lại vậy?",
+        "Hả? C-Chuyện gì thế, tự dưng lại vậy?"
+      ],
+      "jpchoice_data_list": [
+        "えっ？ど、どうしたんだ突然？",
+        "えっ？ど、どうしたの突然？"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Phát ngôn\" của Agnes Digital——",
+      "jpname": "ネオユニヴァース",
+      "jptext": "アグネスデジタルの“発言”――"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Oẳn tù tì cà rốt là món kinh điển trên đường về nhà\". Thế nên em muốn chơi.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『にんじんじゃんけんは帰り道のテッパン』。\nだから、したい。"
+    },
+    {
+      "name": "",
+      "text": "Đã hiếm khi em ấy hứng thú thế này, tôi rất muốn chiều theo ý em. Nhưng trò này có đông người chơi mới vui hơn.",
+      "jpname": "モノローグ",
+      "jptext": "せっかく彼女が興味を持ったなら、\nぜひ叶えてやりたい。だが、\nこの遊びは人数がいたほうが楽しいものだ。",
+      "choice_data_list": [
+        "Nếu vậy thì rủ thêm ai đó nữa——"
+      ],
+      "jpchoice_data_list": [
+        "それなら、他にも誰か誘って――"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "Oẳn tù tì cà rốt à! Nghe thú vị đấy chứ.",
+      "jpname": "？？？",
+      "jptext": "にんじんじゃんけん！\n興味あるねぇ。"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Tôi cũng từng nghe mấy người bạn mới quen ở đây kể về trò này rồi. Nào Mirako, bọn mình cũng xin nhập hội luôn đi!",
+      "jpname": "タップダンスシチー",
+      "jptext": "こっちでできた仲間から聞いたことある。\nなぁミラ子、アタシらも交ぜてもらおう！"
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "Aha, được đấy! Việc mua đồ cho ký túc xá cũng xong xuôi rồi mà. Nhớ ghê á, trò oẳn tù tì cà rốt.",
+      "jpname": "ヒシミラクル",
+      "jptext": "あは、いいよ～寮の買い出しも終わったしね。\n懐かしいなぁ、にんじんじゃんけん。",
+      "choice_data_list": [
+        "Cảm ơn nhé! Vậy thì chơi thôi nào!"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう！それじゃ、やろっか！"
+      ]
+    },
+    {
+      "name": "Mọi người",
+      "text": "Oẳn tù tì cà rốt, kéo búa bao nào!",
+      "jpname": "みんな",
+      "jptext": "にんじんじゃんけん、じゃんけんぽーん！"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "——\"Bao\". Phần \"chiến thắng\" thuộc về Neo Universe rồi nhỉ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "――『パー』。\nネオユニヴァースの『勝利』、だね。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Q-U-Ả-D-Ứ-A—— vậy là Neo Universe \"dẫn đầu\" rồi.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "パ・イ・ナ・ツ・プ・ル――\nこれで、ネオユニヴァースが『先頭』。"
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "Rồi, cứ thế tiến tiếp nào! Kéo búa bao——",
+      "jpname": "ヒシミラクル",
+      "jptext": "よーし、どんどんいこう！\nじゃーんけーん――"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "——Lời giải tối ưu là cân bằng Nash. Nếu \"suy xuất\" từ xác suất hành động, thì nước tiếp theo sẽ là......",
+      "jpname": "ネオユニヴァース",
+      "jptext": "――最適解は、ナッシュ均衡。\n行動確率から“導出”すれば、次の手は……。"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Ra nào! ——What the hell? Lại một mình Universe thắng nữa hả trời!",
+      "jpname": "タップダンスシチー",
+      "jptext": "ぽん！　――What the hell?\nまたユニヴァースの1人勝ちかよ！"
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "Còn người đứng chót là Trainer-san à. Bị bỏ lại xa tít tắp rồi kìa.",
+      "jpname": "ヒシミラクル",
+      "jptext": "で、ビリはトレーナーさんですかぁ。\nだーいぶ離れちゃいましたねぇ。"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Haha, cách cỡ 30 mét rồi chứ gì? Thua một cách sảng khoái ra phết đấy!",
+      "jpname": "タップダンスシチー",
+      "jptext": "ハハ、30m差くらいか？\n清々しいくらいの負けっぷりだな！",
+      "choice_data_list": [
+        "Haha, chịu thua thật rồi đấy!"
+      ],
+      "jpchoice_data_list": [
+        "あはは、参ったな～！"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "——?",
+      "jpname": "ネオユニヴァース",
+      "jptext": "――？"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Trainer...... đang \"vui mừng\"......? Dù tình huống đang là \"thất bại\" cơ mà......?",
+      "jpname": "ネオユニヴァース",
+      "jptext": "トレーナーは……『嬉しい』……？\n状況は『敗北』、なのに……？"
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "Ừm, cơ mà khoảng cách cứ nới rộng mãi thế này. Hay là áp dụng luật cứu trợ chút nhỉ.",
+      "jpname": "ヒシミラクル",
+      "jptext": "ん～、にしても差が開く一方だねぇ。\nそろそろ救済措置しますかぁ。"
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "Thế thì từ bây giờ, mỗi lần hòa nhau thì chỉ người đứng chót mới được tiến lên nhé!",
+      "jpname": "ヒシミラクル",
+      "jptext": "そいじゃ～今から、あいこのときは\nビリの人だけが進めるってことにしま～す！"
+    },
+    {
+      "name": "Mọi người",
+      "text": "Kéo búa bao nào!!",
+      "jpname": "みんな",
+      "jptext": "じゃーんけーんぽん！！",
+      "choice_data_list": [
+        "Hòa rồi! C-À-R-Ố-T!"
+      ],
+      "jpchoice_data_list": [
+        "あいこだ！に・ん・じ・ん！"
+      ]
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "Ồ! Đuổi kịp sát nút luôn rồi kìa.",
+      "jpname": "ヒシミラクル",
+      "jptext": "おお～！\nだいぶ追いつきましたねぇ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Khoảng cách với Neo Universe còn 3 mét...... \"bước nhảy vọt\" đấy nhỉ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ネオユニヴァースとの距離、3m……\n“躍進”、だね。",
+      "choice_data_list": [
+        "Cảm ơn nhé!!"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう！！"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "——!",
+      "jpname": "ネオユニヴァース",
+      "jptext": "――！"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......? Trong lồng ngực, \"chỉ số\" đang tăng lên......? \"Dò thấy\" một cảm giác không rõ tên......",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……？　胸が、“値”の上昇、を……？\n不明の感覚を“検知”……。"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Ra vậy, hóa ra đây là luật cứu trợ à. Mà cục diện trận đấu cũng bắt đầu khó lường rồi, thú vị đấy chứ?",
+      "jpname": "タップダンスシチー",
+      "jptext": "なるほどねぇ、これが救済措置か。\nま、勝負もわかんなくなってきたし\n面白いんじゃないか？"
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "Đúng đó! Với lại, thấy ấm áp sao ấy nhỉ! Cái cảm giác cả nhóm cùng nhau chơi đùa rôm rả thế này nè.",
+      "jpname": "ヒシミラクル",
+      "jptext": "そそっ！　それに、なんかあったかいよね～！\nみんなでワイワイ遊べる感じがさ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......! \"Ấm áp\"...... đây chính là......",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……！\n『あったかい』……これが……。"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Ngon lành, tới đích rồi! Đúng là một màn rượt đuổi nảy lửa phết đấy!",
+      "jpname": "タップダンスシチー",
+      "jptext": "おっしゃ、到着！\nなかなか燃えるデッドヒートだったな！"
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "Công nhận nha. Trời ơi, lâu lắm rồi mới được chơi nô đùa hết mình thế này á.",
+      "jpname": "ヒシミラクル",
+      "jptext": "そうだねぇ。いや～、\n久しぶりにはしゃいじゃったなぁ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Lượng vận động chỉ ở mức dưới \"bình thường\". Thế nhưng...... cảm giác \"ấm áp\" vẫn đang tiếp diễn......",
+      "jpname": "ネオユニヴァース",
+      "jptext": "運動量は、“平常”以下。でも……\n『あったかい』は続いてる……。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Đây là cái gì thế......?",
+      "jpname": "ネオユニヴァース",
+      "jptext": "これは、なに……？",
+      "choice_data_list": [
+        "Đó chẳng phải chính là cảm giác \"vui vẻ\" sao"
+      ],
+      "jpchoice_data_list": [
+        "それが『楽しい』ってことじゃないかな"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Vui vẻ\"......",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『楽しい』……。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Trainer có thấy \"vui vẻ\" không? Có \"ấm áp\" không......?",
+      "jpname": "ネオユニヴァース",
+      "jptext": "トレーナーは、『楽しい』になった？\n『あったかい』……？",
+      "choice_data_list": [
+        "Ừ, chơi cùng Universe vui lắm đấy",
+        "Ừ, chơi cùng Universe vui lắm đấy"
+      ],
+      "jpchoice_data_list": [
+        "ああ、ユニヴァースと遊ぶの楽しいよ",
+        "うん、ユニヴァースと遊ぶの楽しいよ"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "——!",
+      "jpname": "ネオユニヴァース",
+      "jptext": "――！"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Vui vẻ\"...... vẫn còn là \"Dark Matter\". Nhưng mà...... Neo Universe cũng cảm thấy giống như vậy.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『楽しい』は……まだ、“ダークマター”。\nだけど……ネオユニヴァースも、同じ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Ấm áp\"...... \"vui vẻ\"...... giống với mọi người.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『あったかい』……\n『楽しい』……みんなと、同じ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Đã \"giao tín\" được rồi......",
+      "jpname": "ネオユニヴァース",
+      "jptext": "“交信”、できた……。"
+    },
+    {
+      "name": "",
+      "text": "Neo Universe chậm rãi chiêm nghiệm lại cảm giác ấy. Liệu tôi đã phần nào giúp em ấy trải nghiệm được \"ký ức ấm áp bình dị của tuổi thơ\" rồi chăng.",
+      "jpname": "モノローグ",
+      "jptext": "ゆっくりと噛み締めるネオユニヴァース。\n『普遍的な子どものあたたかい思い出』を\n彼女にも少し経験させてやれただろうか。",
+      "choice_data_list": [
+        "Người thắng cuộc thì phải có phần thưởng nhỉ",
+        "Người thắng cuộc thì phải có phần thưởng nhỉ",
+        "Hãy cùng nhau tạo thật nhiều kỷ niệm thế này nữa nhé",
+        "Chơi xong rồi thì phải đi ăn vặt nhỉ",
+        "Chơi xong rồi thì phải đi ăn vặt nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "勝った子には、賞品が必要だな",
+        "勝った子には、賞品が必要だね",
+        "こういう思い出も、いっぱい作っていこう",
+        "遊んだ後は、おやつだな",
+        "遊んだ後は、おやつだね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Neo Universe chậm rãi chiêm nghiệm lại cảm giác ấy. Liệu tôi đã phần nào giúp em ấy trải nghiệm được \"ký ức ấm áp bình dị của tuổi thơ\" rồi chăng.",
+      "jpname": "モノローグ",
+      "jptext": "ゆっくりと噛み締めるネオユニヴァース。\n『普遍的な子どものあたたかい思い出』を\n彼女にも少し経験させてやれただろうか。",
+      "choice_data_list": [
+        "Người thắng cuộc thì phải có phần thưởng nhỉ",
+        "Người thắng cuộc thì phải có phần thưởng nhỉ",
+        "Hãy cùng nhau tạo thật nhiều kỷ niệm thế này nữa nhé",
+        "Chơi xong rồi thì phải đi ăn vặt nhỉ",
+        "Chơi xong rồi thì phải đi ăn vặt nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "勝った子には、賞品が必要だな",
+        "勝った子には、賞品が必要だね",
+        "こういう思い出も、いっぱい作っていこう",
+        "遊んだ後は、おやつだな",
+        "遊んだ後は、おやつだね"
+      ]
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "À, đúng thật đó! Hồi xưa hay có vụ khao bánh kẹo lắm nè!",
+      "jpname": "ヒシミラクル",
+      "jptext": "ああ、確かに！\nなんかお菓子奢ったりしてたな～！"
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "Hôm nay Universe-chan về nhất mà nhỉ. Phải cống nạp đàng hoàng mới được.",
+      "jpname": "ヒシミラクル",
+      "jptext": "今日はユニヴァースちゃんが\n1番だったもんね。ちゃんと貢がなきゃだ。"
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "Thế nên, phần của mình xin mời kẹo nhé!",
+      "jpname": "ヒシミラクル",
+      "jptext": "というわけで、\nわたしからはお菓子をど～ぞ！"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Còn tôi thì mời bánh mì nhé!",
+      "jpname": "タップダンスシチー",
+      "jptext": "アタシからはパンをやろう！",
+      "choice_data_list": [
+        "Còn phần của anh là nước ngọt!",
+        "Còn phần của anh là nước ngọt!"
+      ],
+      "jpchoice_data_list": [
+        "俺からはジュース！",
+        "私からはジュース！"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "——Sphira. Đây chính là...... \"trân quý\" nhỉ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "――スフィーラ。\nこれは……『大切』、だね。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Affirmative. Em muốn...... \"tạo kỷ niệm\".",
+      "jpname": "ネオユニヴァース",
+      "jptext": "アファーマティブ。\n『思い出作り』……したい。"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Nếu vậy thì lần tới để tôi chỉ cho em mấy trò chơi ngoài trời của Mỹ nhé? Rồi lần sau sẽ đấu nghiêm túc một phen!",
+      "jpname": "タップダンスシチー",
+      "jptext": "なら、今度はアタシが\nアメリカの外遊びを教えてやろうか？\nそんで、次は真剣勝負だ！"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "——! \"Đấu nghiêm túc\"...... đây cũng là \"giao tín\" nhỉ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "――！\n『真剣勝負』……これも“交信”、だね。"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Trước tiên là trò nhảy lò cò nhé! Ra quảng trường là hợp nhất đấy, đi thôi nào!!",
+      "jpname": "タップダンスシチー",
+      "jptext": "まずはホップスコッチだ！\n広場がいいな、行こう！！"
+    },
+    {
+      "name": "",
+      "text": "——Cứ thế, chúng tôi mải miết chơi các trò ngoài trời cho đến tận khi mặt trời khuất bóng.",
+      "jpname": "モノローグ",
+      "jptext": "――そうして、日が沈み切るまで\n外遊びに明け暮れたのだった。"
+    },
+    {
+      "name": "",
+      "text": "Chơi ngoài trời thấm mệt rồi thì đi ăn vặt, đó cũng là thông lệ quen thuộc của lũ trẻ.",
+      "jpname": "モノローグ",
+      "jptext": "外遊びで疲れた後はおやつを食べる、\nというのも子どもたちのテッパンだ。"
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "Hay quá nhỉ. Tôi biết một quán okonomiyaki ngon lắm luôn đấy.",
+      "jpname": "ヒシミラクル",
+      "jptext": "いいですね～。わたし、おすすめの\nお好み焼き屋さんがあるんですよ～。"
+    },
+    {
+      "name": "Hishi Miracle",
+      "text": "Thật sự là ngon xuất sắc luôn ấy. Tiện thể thế này thì cả nhóm cùng đi ăn nhé.",
+      "jpname": "ヒシミラクル",
+      "jptext": "ほんと、めちゃくちゃおいしいんで。\nせっかくだし、みんなで食べましょ～。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Chia sẻ\" món \"gợi ý\"...... Điều đó thật sự rất Sphira.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『おすすめ』の“共有”……\nそれは、とてもスフィーラ。"
+    },
+    {
+      "name": "",
+      "text": "Thế là bốn người chúng tôi cùng đến quán okonomiyaki—— và được Hishi Miracle chia sẻ cho hương vị kỷ niệm của cô ấy.",
+      "jpname": "モノローグ",
+      "jptext": "そうして、4人でお好み焼き屋へ行き――\nヒシミラクルの思い出の味を\n共有させてもらうのだった。"
+    }
+  ]
+}

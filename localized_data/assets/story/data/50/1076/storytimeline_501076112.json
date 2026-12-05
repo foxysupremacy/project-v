@@ -1,0 +1,516 @@
+{
+  "title": "Chuyến du lịch suối nước nóng",
+  "jptitle": "温泉旅行",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ khi chuỗi ngày bận rộn đã lắng xuống, Sakura Laurel ghé sang phòng tìm tôi.",
+      "jpname": "モノローグ",
+      "jptext": "忙しかった日々が落ち着いたある日、\nサクラローレルが部屋に訪ねてきた。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Trainer-san, ngày hẹn đã tới rồi đấy ạ! Anh đã chuẩn bị xong hết chưa?",
+      "jpname": "サクラローレル",
+      "jptext": "トレーナーさん、約束の日が来ましたよ！\n準備はできていますか？"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Thẳng tiến tới suối nước nóng thôi nào♪",
+      "jpname": "サクラローレル",
+      "jptext": "いざ、温泉へ♪"
+    },
+    {
+      "name": "",
+      "text": "Với tấm \"Vé du lịch suối nước nóng\" trúng thưởng ở khu phố thương mại hồi đầu năm, cả hai chúng tôi chuyển tàu điện để di chuyển đến khu nghỉ dưỡng.",
+      "jpname": "モノローグ",
+      "jptext": "以前お正月に商店街で当てた『温泉旅行券』\n施設までは電車で乗り継いでいく。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Trời ấm áp hơn hẳn rồi anh nhỉ. Có khi chẳng cần mặc áo khoác nữa ấy chứ?",
+      "jpname": "サクラローレル",
+      "jptext": "だいぶ暖かくなってきましたね。\nそろそろ上着もいらないかも？",
+      "choice_data_list": [
+        "Anh mua chút nước mát nhé, em thích uống gì?"
+      ],
+      "jpchoice_data_list": [
+        "冷たい飲み物でも買おうか、何がいい？"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Ôi, được thế ạ? Vậy thì...... ừm, cho em trà xanh nhé anh♪",
+      "jpname": "サクラローレル",
+      "jptext": "えっ、いいんですか？\nでは……んー、緑茶をお願いします♪"
+    },
+    {
+      "name": "",
+      "text": "Trước tiên mua đồ uống cho Sakura Laurel đã. Khi tôi ấn nút trên máy bán hàng tự động thì......",
+      "jpname": "モノローグ",
+      "jptext": "まずはサクラローレルの飲み物から買おう。\n自販機のボタンを押すと……。"
+    },
+    {
+      "name": "Tiếng máy bán hàng tự động",
+      "text": "\"7777! Xin chúc mừng quý khách! Tặng thêm một chai nữa ạ!\"",
+      "jpname": "自販機の音声",
+      "jptext": "『7777！　おめでとうございます！\nもう一本プレゼントです！』",
+      "choice_data_list": [
+        "Hả!"
+      ],
+      "jpchoice_data_list": [
+        "えっ！"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Oa, cái vòng quay đó trúng thật luôn hả anh! Hôm nay Trainer-san may mắn quá trời luôn!",
+      "jpname": "サクラローレル",
+      "jptext": "わっ、そのルーレット当たることあるんだ！\nついてますね、トレーナーさん！"
+    },
+    {
+      "name": "",
+      "text": "Đúng là lâu lâu cũng gặp được vận may hiếm có thật. Tôi lấy chai nước từ máy bán hàng tự động rồi bước lên tàu.",
+      "jpname": "モノローグ",
+      "jptext": "珍しく幸運なこともあるものだ。\n自販機から出てきた飲み物を取り、\n電車に乗り込んだ。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......! Trainer-san nhìn kia kìa! Đằng ấy, xem kìa anh.",
+      "jpname": "サクラローレル",
+      "jptext": "……！　トレーナーさん見てください！\nあそこ、ほらっ。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Có cả hiện tượng lạ thế này nữa à anh. Trời chẳng hề mưa mà lại hiện lên cầu vồng cơ đấy......",
+      "jpname": "サクラローレル",
+      "jptext": "こんな現象もあるんですね。\n雨が降っていないのに、虹なんて……。"
+    },
+    {
+      "name": "Chủ lữ quán",
+      "text": "Xiiin chúc mừng quý khách! Hai vị chính là vị khách thứ 10 vạn của lữ quán chúng tôi đấy ạ!",
+      "jpname": "旅館の主人",
+      "jptext": "お～～めでとうございます～！\nあなた方は当館の10万人目のお客様です！"
+    },
+    {
+      "name": "Chủ lữ quán",
+      "text": "Ngoài những dịch vụ đã đặt trước, hôm nay chúng tôi xin phép phục vụ miễn phí thêm cho hai vị ạ!",
+      "jpname": "旅館の主人",
+      "jptext": "ご予約いただいていた内容以外にも、\n本日は無料でサービスさせていただきますね！",
+      "choice_data_list": [
+        "Hảảả!?"
+      ],
+      "jpchoice_data_list": [
+        "えっっっ！？"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Đỉnh...... đỉnh quá đi mất! Trainer-san gặp may liên hoàn luôn kìa!",
+      "jpname": "サクラローレル",
+      "jptext": "すっ……ごい、すごい！\n立て続けにラッキーですね、トレーナーさん！",
+      "choice_data_list": [
+        "Ngược lại anh thấy hơi rờn rợn luôn rồi đấy......"
+      ],
+      "jpchoice_data_list": [
+        "逆に怖いくらいだよ……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chuyện may mắn nối tiếp nhau đến mức này thật sự chẳng dễ gặp bao giờ. Khi tôi còn đang vừa mừng vừa bất an tự hỏi rốt cuộc có chuyện gì đang xảy ra thì......",
+      "jpname": "モノローグ",
+      "jptext": "ここまでラッキーが重なるなんて\nそうそうない。なにが起きているのか、\n喜びと同時に不安も感じていると……。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Không sao đâu mà♪ Hôm nay chỉ đơn giản là một ngày như thế thôi anh ạ.",
+      "jpname": "サクラローレル",
+      "jptext": "怖くない、怖くない♪\n今日はそういう日だっただけです。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Đã mất công đến đây rồi thì mình tận dụng hết các dịch vụ để hưởng thụ thật xa hoa luôn đi anh? Vừa thư giãn thả lỏng cơ thể thật nhẹ nhàng nhé.",
+      "jpname": "サクラローレル",
+      "jptext": "せっかくならサービスも使い倒して\n贅沢の限りを尽くしましょう？\n体をじ～んわりほぐしながら。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Theo đà này thì nước suối nóng ở đây chắc chắn cũng tuyệt hảo lắm cho mà xem.",
+      "jpname": "サクラローレル",
+      "jptext": "この調子なら、\n温泉もきっと素晴らしいお湯だと思いますし。"
+    },
+    {
+      "name": "",
+      "text": "Đang ngâm mình trong suối nước nóng......",
+      "jpname": "モノローグ",
+      "jptext": "入浴中……。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Hàa...... Phong cảnh nhìn từ bồn tắm lộ thiên cũng đỉnh chóp luôn...... Xứng đáng 3 sao luôn đấy ạ......♪",
+      "jpname": "サクラローレル",
+      "jptext": "はぁ～……露天風呂から見える\n景色も最高でした……星3つです……♪",
+      "choice_data_list": [
+        "Lữ quán ở đây tuyệt thật đấy em nhỉ......",
+        "Lữ quán này đúng là tuyệt vời thật đấy nhỉ......"
+      ],
+      "jpchoice_data_list": [
+        "ここ、本当にいい旅館だな……",
+        "ここ、本当にいい旅館だね……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trái với nỗi lo thoáng qua ban đầu, từ suối nước nóng cho tới ẩm thực, mọi thứ ở đây đều đạt điểm tuyệt đối.",
+      "jpname": "モノローグ",
+      "jptext": "一瞬抱いた不安はよそに、\n温泉も料理も何もかもが満点だった。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vậy thì sắp tới lúc mình đi chưa anh nhỉ. Tới cái chỗ hay có ở mấy khu suối nước nóng ấy!",
+      "jpname": "サクラローレル",
+      "jptext": "ではそろそろ行きましょうか。\n温泉によくある、アレに！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Nghe bảo ở phòng ngay bên cạnh có dịch vụ châm cứu mát-xa đấy anh ạ.",
+      "jpname": "サクラローレル",
+      "jptext": "この隣の部屋で鍼灸マッサージを\nやっているそうで。",
+      "choice_data_list": [
+        "Nhớ không nhầm thì em từng bảo mình thuộc tuýp hay thử mát-xa mà nhỉ",
+        "Hình như em từng nói mình thích thử dịch vụ mát-xa lắm mà nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "確かマッサージは試す派って言ってたな",
+        "確かマッサージは試す派って言ってたね"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vâng ạ♪ Thật ra lúc nãy em đã nhờ cô phục vụ đặt chỗ trước dưới tên em với Trainer-san rồi――",
+      "jpname": "サクラローレル",
+      "jptext": "はい♪　実は先ほど仲居さんを通して、\n私とトレーナーさんの名前で予約して――"
+    },
+    {
+      "name": "Chuyên viên châm cứu trông quen quen",
+      "text": "Ái chà!! Chào mừng tới――",
+      "jpname": "どこかで見た鍼灸師",
+      "jptext": "あら～！！　いらっしゃ――"
+    },
+    {
+      "name": "",
+      "text": "(Xoạt, rầm!)",
+      "jpname": "モノローグ",
+      "jptext": "（シャーッ、バタン！）",
+      "choice_data_list": [
+        "......Thật sự là đúng phòng này không em?"
+      ],
+      "jpchoice_data_list": [
+        "……この部屋で本当に合ってる？"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "V-Vâng ạ! Trên tờ giấy nhận được lúc đặt lịch cũng ghi rõ là căn phòng này mà......",
+      "jpname": "サクラローレル",
+      "jptext": "は、はい！\n予約した際にいただいた紙にも\nこのお部屋だと書いてあったんですけど……。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vì đây là khu nghỉ dưỡng hàng đầu nên em nghĩ họ chẳng tuyển người khả nghi nào đâu ạ......",
+      "jpname": "サクラローレル",
+      "jptext": "こんな一流の施設なんですから、\n怪しい人を雇っているわけではないと\n思いますし……。"
+    },
+    {
+      "name": "Chuyên viên châm cứu trông quen quen",
+      "text": "Ôi trời ơi, tự dưng đóng cửa kéo cái rầm làm tôi giật hết cả mình đấy nhé!",
+      "jpname": "どこかで見た鍼灸師",
+      "jptext": "んも～、いきなりふすまを閉めるから\nビックリしちゃったわよぉ！"
+    },
+    {
+      "name": "Chuyên viên châm cứu trông quen quen",
+      "text": "Nhưng mà tôi sẽ đặc cách bỏ qua cho-đấy-nhé!",
+      "jpname": "どこかで見た鍼灸師",
+      "jptext": "でも特別に許してア・ゲ・ル！"
+    },
+    {
+      "name": "",
+      "text": "(Xoạt, rầm!)",
+      "jpname": "モノローグ",
+      "jptext": "（シャーッ、バタン！）",
+      "choice_data_list": [
+        "(Quả nhiên tôi có linh cảm chẳng lành......!)"
+      ],
+      "jpchoice_data_list": [
+        "（やっぱり嫌な予感がする……！）"
+      ]
+    },
+    {
+      "name": "Chuyên viên châm cứu trông quen quen",
+      "text": "Khoan khoan khoan đã nào! Lòng nhẫn nại cũng chỉ có giới hạn thôi nhé! Nào, mau lên bàn trị liệu đi nào♪",
+      "jpname": "どこかで見た鍼灸師",
+      "jptext": "ちょっとちょっとちょっと～！\n仏の顔も3度までよ！\nほーら、施術台に上がって～♪",
+      "choice_data_list": [
+        "Ối, bị tóm mất rồi!?",
+        "Hả, bị tóm rồi sao!?"
+      ],
+      "jpchoice_data_list": [
+        "うわあっ、捕まった！？",
+        "なっ、捕まった！？"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Trainer-san!?",
+      "jpname": "サクラローレル",
+      "jptext": "トレーナーさん！？"
+    },
+    {
+      "name": "Chuyên viên châm cứu trông quen quen",
+      "text": "Nào, chọn gói dịch vụ nào đây? Huyệt đạo mang lại sức sống khỏe khoắn? Hay là tăng sức hút quyến rũ?",
+      "jpname": "どこかで見た鍼灸師",
+      "jptext": "さぁて、メニューは何にする？\n元気で健康になれる秘孔？\nそれとも魅力アップ？"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "À ừm...... Trainer-san ơi, hay để em vào trị liệu trước thay anh nhé?",
+      "jpname": "サクラローレル",
+      "jptext": "あの……トレーナーさん、\n代わりに私が先に施術してもらいましょうか？"
+    },
+    {
+      "name": "Chuyên viên châm cứu trông quen quen",
+      "text": "Ái chà, thế sao? Vậy cô bé nằm sấp lên bàn bên cạnh nhé.",
+      "jpname": "どこかで見た鍼灸師",
+      "jptext": "あら、そ～ぉ？\nじゃあ隣の台にうつ伏せになってね。",
+      "choice_data_list": [
+        "Không, xin hãy làm cho tôi trước đi ạ!!",
+        "Không, làm ơn hãy bắt đầu từ tôi trước đi ạ!!"
+      ],
+      "jpchoice_data_list": [
+        "いや、俺からでお願いします！！",
+        "いや、私からでお願いします！！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi không nghi ngờ gì cơ sở nghỉ dưỡng này, nhưng ngoại hình của người chuyên viên châm cứu này cứ khiến lòng tôi bồn chồn bất an không yên.",
+      "jpname": "モノローグ",
+      "jptext": "施設に不安はないのだが、\nどうしても鍼灸師のビジュアルに\n胸がざわついてしまう。"
+    },
+    {
+      "name": "",
+      "text": "An toàn hay không. Trước khi biết rõ, tôi tuyệt đối không muốn để người này đụng dù chỉ một đầu ngón tay vào cơ thể Sakura Laurel. Đến nước này đành hạ quyết tâm――",
+      "jpname": "モノローグ",
+      "jptext": "安心か、否か。わかるまでは\nサクラローレルの体には指一本も\n触れさせたくない。ここは覚悟を決めて――"
+    },
+    {
+      "name": "Chuyên viên châm cứu trông quen quen",
+      "text": "Nào, thả lỏng người ra nhé...... Phập một cái nào!!",
+      "jpname": "どこかで見た鍼灸師",
+      "jptext": "さあ力を抜いて～……ブスッとな！！",
+      "choice_data_list": [
+        "Ư......!"
+      ],
+      "jpchoice_data_list": [
+        "う゛……！"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Trainer-san!? Vừa rồi anh vừa rên lên một tiếng đấy ạ......",
+      "jpname": "サクラローレル",
+      "jptext": "トレーナーさん！？\n今、うめき声をあげましたけど……。",
+      "choice_data_list": [
+        "Không hề đau......! Cơ thể nhẹ nhõm hẳn luôn!",
+        "Không đau chút nào......! Người nhẹ bẫng luôn rồi!"
+      ],
+      "jpchoice_data_list": [
+        "痛く、ない……！すごい体が楽だ！",
+        "痛く、ない……！すごい体が楽！"
+      ]
+    },
+    {
+      "name": "Chuyên viên châm cứu",
+      "text": "Thành thật xin lỗi quý khách! Tôi tới trễ mất rồi! Đây là quý khách Sakura Laurel đã đặt hẹn và――",
+      "jpname": "鍼灸師",
+      "jptext": "大変申し訳ございません！　遅くなりました！\nご予約いただいていた\nサクラローレル様と――"
+    },
+    {
+      "name": "Chuyên viên châm cứu",
+      "text": "......Cô là ai vậy? Cô đâu phải nhân viên chỗ chúng tôi đúng không......?",
+      "jpname": "鍼灸師",
+      "jptext": "……あなた、誰？\nうちのスタッフじゃないわよね……？",
+      "choice_data_list": [
+        "Hả......?"
+      ],
+      "jpchoice_data_list": [
+        "えっ……？"
+      ]
+    },
+    {
+      "name": "Chuyên viên châm cứu trông quen quen",
+      "text": "Kyahaa!",
+      "jpname": "どこかで見た鍼灸師",
+      "jptext": "きゃは～～！"
+    },
+    {
+      "name": "Chuyên viên châm cứu",
+      "text": "Khoan đã! Đ-Đứng lại ngay!!",
+      "jpname": "鍼灸師",
+      "jptext": "ちょっ！　ま、待ちなさ～い！！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "À ừm......",
+      "jpname": "サクラローレル",
+      "jptext": "えっと……。",
+      "choice_data_list": [
+        "......Để nhân viên đàng hoàng trị liệu cho em nhé"
+      ],
+      "jpchoice_data_list": [
+        "……ちゃんとした人に施術してもらおう"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vâng, đúng thế ạ...... ahaha.",
+      "jpname": "サクラローレル",
+      "jptext": "そうですね……あはは。"
+    },
+    {
+      "name": "",
+      "text": "Phía khu nghỉ dưỡng đã rối rít xin lỗi hết lần này đến lần khác, và Sakura Laurel đã được nhân viên có lai lịch rõ ràng thực hiện mát-xa một cách an toàn.",
+      "jpname": "モノローグ",
+      "jptext": "施設の人からは何重にも謝られ、\nサクラローレルは無事、身元が確かな\nスタッフのマッサージを受けたのだった。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Tuy có gặp phải một vị kỳ lạ thật, nhưng xét cho cùng thì vẫn may mắn anh nhỉ. Người của Trainer-san hình như cũng được thả lỏng ra nhiều rồi nữa.",
+      "jpname": "サクラローレル",
+      "jptext": "……不思議な方との出会いもありましたけど、\n最終的にはラッキーでしたね。\nトレーナーさんの体もほぐれたみたいですし。",
+      "choice_data_list": [
+        "Đúng là trong cái rủi có cái may em ạ"
+      ],
+      "jpchoice_data_list": [
+        "不幸中の幸いだったよ"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Fufufu. May mắn, sao ạ.",
+      "jpname": "サクラローレル",
+      "jptext": "ふふっ。幸い、ですか。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Trainer-san. Anh còn nhớ chuyện trước lúc chúng ta lập đội một chút không?",
+      "jpname": "サクラローレル",
+      "jptext": "……トレーナーさん。\n私たちがチームを組む少し前のことを\n覚えていますか？",
+      "choice_data_list": [
+        "À ừm――"
+      ],
+      "jpchoice_data_list": [
+        "ええっと――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Lần đầu tôi ngỏ lời ký hợp đồng với Sakura Laurel là vào dịp cuộc đua tuyển chọn của em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "サクラローレルに初めて契約を\n持ちかけたのは、彼女の選抜レースでのこと。"
+    },
+    {
+      "name": "",
+      "text": "Khi nghe em ấy kể về giấc mơ và tôi nói rằng \"Anh muốn cùng em thực hiện giấc mơ đó\", tôi từng bị Sakura Laurel xin hoãn lại một lần.",
+      "jpname": "モノローグ",
+      "jptext": "彼女の夢を聞き、\n『夢を一緒にかなえたい』と告げた時、\nサクラローレルから1度待ったをかけられた。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "\"Nếu như, tấm lòng đó của anh là thật, nhưng mà còn khá xa...... Liệu anh có thể chờ đợi cho tới tận một mùa thật xa sau này không ạ?\"",
+      "jpname": "サクラローレル",
+      "jptext": "『もし、\nその気持ちが本物でも、かなり先……。\n遠い季節まで待っていてもらえますか？』"
+    },
+    {
+      "name": "",
+      "text": "Và rồi mùa xuân cũng tới, tôi lại một lần nữa gặp lại em ấy...... và bắt đầu cùng nhau hướng tới giấc mơ.",
+      "jpname": "モノローグ",
+      "jptext": "そして春が来て、自分は再び彼女と出会い\n……夢を目指し始めた。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Hồi đó em cứ nghĩ nếu đợi thêm một chút nữa, biết đâu đôi chân mình sẽ trở nên ổn hơn chăng.",
+      "jpname": "サクラローレル",
+      "jptext": "あの時はもう少し待てば、\nもっと脚がよい状態になるかなって\n考えていたんです。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vì thế em mới nhờ anh chờ đợi. ......Nhưng đôi chân em vẫn chẳng hề thay đổi chút nào.",
+      "jpname": "サクラローレル",
+      "jptext": "だから貴方に待ってもらった。\n……でも私の脚は変わらないままでした。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Cộng thêm việc thời kỳ trưởng thành thật sự cũng đã tới rồi, nên em từng bất an kinh khủng. Cứ sợ rằng liệu mình có để lỡ luôn cơ hội debut không nữa.",
+      "jpname": "サクラローレル",
+      "jptext": "もう本格化が来ていることも相まって、\nすごく不安になりました。\n私、デビューの機会も逃しちゃうのかなって。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Nghĩ lại thì ngay từ giai đoạn debut trước cả cấp Classic, có lẽ em đã sốt ruột lắm rồi anh nhỉ.",
+      "jpname": "サクラローレル",
+      "jptext": "……思えばクラシック級よりも前の\nデビューの段階から、\n私は焦っていたのかもしれませんね。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Thậm chí cũng có thoáng chốc em từng nghĩ vẩn vơ nữa đấy. Rằng tại sao mình lại là một Mã Nương sinh ra ở phía \"thiếu thốn\" đến nhường này cơ chứ.",
+      "jpname": "サクラローレル",
+      "jptext": "さすがに一瞬考えたことだってあります。\n自分はなぜこんなに『持っていない』側の\nウマ娘なんだろうって。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "――Thế nhưng em đã nắm giữ được hạnh phúc rồi.",
+      "jpname": "サクラローレル",
+      "jptext": "――でも私、幸せをつかめました。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Được cùng anh chạy suốt chặng đường qua, em đã được nếm trải một niềm hạnh phúc vô cùng tuyệt vời.",
+      "jpname": "サクラローレル",
+      "jptext": "貴方と駆けてこられた私は、\nとても素晴らしい幸せを味わえました。",
+      "choice_data_list": [
+        "......Anh cũng hạnh phúc lắm em ạ",
+        "......Anh cũng thấy vô cùng hạnh phúc đấy"
+      ],
+      "jpchoice_data_list": [
+        "……俺もすごく幸せだよ",
+        "……私もすごく幸せだよ"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Fufufu......",
+      "jpname": "サクラローレル",
+      "jptext": "ふふっ……。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "\"On n'a qu'une vie.\" ――Đời người chỉ có một lần.",
+      "jpname": "サクラローレル",
+      "jptext": "『On n'a qu'une vie.』\n――人生は1度きり。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Thật tốt quá khi người đồng hành trong cuộc đời duy nhất ấy của em, lại chính là anh.",
+      "jpname": "サクラローレル",
+      "jptext": "その1度のパートナーが、\n貴方でよかったです。"
+    },
+    {
+      "name": "",
+      "text": "Đó là khoảnh khắc mà tôi cảm nhận được sợi dây gắn kết không gì thay thế được giữa tôi và Sakura Laurel......",
+      "jpname": "モノローグ",
+      "jptext": "サクラローレルとの間に、\nかけがえのない絆を感じた\nひとときだった……。"
+    }
+  ]
+}

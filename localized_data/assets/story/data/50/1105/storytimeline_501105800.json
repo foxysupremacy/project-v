@@ -1,0 +1,324 @@
+{
+  "title": "Cuộc phiêu lưu dưới ánh trăng",
+  "jptitle": "ルナティック・アドベンチャー",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Khi tôi đang đi cùng Neo Universe và Zenno Rob Roy mua sắm, một quầy hàng rong khả nghi bỗng thu hút ánh nhìn——",
+      "jpname": "モノローグ",
+      "jptext": "ネオユニヴァースとゼンノロブロイの\n買い物に付き添っていた時、\n怪しげな露店が目を引いた――"
+    },
+    {
+      "name": "Người bán hàng rong",
+      "text": "Đêm nay là đêm ngắm trăng đấy nhỉ...... Hì hì hì hì hì. Nếu vậy, thỏ cung trăng thì thế nào ạ?",
+      "jpname": "露天商",
+      "jptext": "今夜はお月見ですよねぇ……フフフフフ。\nでしたら、月のウサギはいかがです？",
+      "choice_data_list": [
+        "Tôi không đặc biệt tìm thỏ đâu nhưng......"
+      ],
+      "jpchoice_data_list": [
+        "ウサギは特に探していないのですが……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Người bán hàng rong khẽ giơ tay chỉ về phía xa. Nơi đó hiện ra bóng lưng một sinh vật trắng muốt đang chạy vụt đi——",
+      "jpname": "モノローグ",
+      "jptext": "スッと露天商が遠くを指差した。\nそこには白い生き物が走り去る後ろ姿が――",
+      "choice_data_list": [
+        "Sao giữa phố lại có thỏ thế này!?",
+        "Sao giữa phố lại có thỏ thế này!?"
+      ],
+      "jpchoice_data_list": [
+        "なんで街にウサギがいるんだ！？",
+        "なんで街にウサギがいるの！？"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Kia là...... \"Singularity\". Một \"EBE\" không thể cố định trên \"Terra\"......!",
+      "jpname": "ネオユニヴァース",
+      "jptext": "あれは……“シンギュラリティ”。\n“テラ”に固定させられない“EBE”……！"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Si-Singularity ạ? Có chuyện gì thế ạ, Uni-san......!",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "し、シンギュラリティ？\nどうしたんですか、ユニさん……！",
+      "choice_data_list": [
+        "Dù sao trước mắt cứ đuổi theo xem sao!"
+      ],
+      "jpchoice_data_list": [
+        "とにかく後を追ってみよう！"
+      ]
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Ơ, ơ, đây là đâu thế này ạ......! Rõ ràng vừa nãy vẫn đang ở ngoài phố cơ mà......?",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "えっ、えっ、なんですかここ……！\n街にいたはずじゃ……？"
+    },
+    {
+      "name": "Neo Universe?",
+      "text": "Thấy sao hả? Xứ sở thần tiên do ta tạo ra đấy! Trông cũng sành điệu phết chứ hả?",
+      "jpname": "ネオユニヴァース？",
+      "jptext": "どう？　オイラが作ったワンダーランド！\nなかなかシャレオツだろぉ～？",
+      "choice_data_list": [
+        "Không khí khác hẳn mọi khi thế nhỉ!?"
+      ],
+      "jpchoice_data_list": [
+        "いつもの雰囲気と違わない！？"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Sự \"bóp méo\" chiều không gian là không thể chấp nhận. Yêu cầu quay trở về \"LUNA\" ngay đấy.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "次元の“ディストーション”は許されない。\n“LUNA”に回帰を要求するよ。"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Có tận hai Uni-san sao ạ!? Ch-ch-chuyện này là thế nào vậy ạ!?",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "ユニさんが2人！？\nどどど、どういうことでしょう！？",
+      "choice_data_list": [
+        "A, anh cũng chẳng hiểu đầu cua tai nheo gì cả......!",
+        "A, anh cũng chẳng hiểu đầu cua tai nheo gì cả......!"
+      ],
+      "jpchoice_data_list": [
+        "お、俺も何が何やら……！",
+        "わ、私も何が何やら……！"
+      ]
+    },
+    {
+      "name": "Neo Universe giả",
+      "text": "Nhảy tưng tưng tưng! Sợ xanh mặt rồi kìaaa! Á há há, vui quá đi mấttt!!",
+      "jpname": "偽ネオユニヴァース",
+      "jptext": "ぴょんぴょんぴょん！　ビビってやんの～！\nあー、おもしれぇ～～！！",
+      "choice_data_list": [
+        "Universe biến thành thỏ rồi à!?"
+      ],
+      "jpchoice_data_list": [
+        "ユニヴァースがウサギになった！？"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Neo Universe đã lỡ kéo mọi người vào \"MAST\" mất rồi...... \"Xin lỗi\".",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ネオユニヴァースが、“MAST”に\n巻き込んでしまった……『ごめんなさい』。"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Đ-đừng xin lỗi mà ạ. Bởi vì——",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "あ、謝らないでください。だって――"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "——Tôi thích mấy chuyện thế này lắm luôn ấy ạ! Đuổi theo chú thỏ rồi lạc vào Xứ sở Thần tiên, cứ như chuyện cổ tích trong mơ vậy đó ạ......!",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "――こういうの大好きです！\nウサギを追ってワンダーランドへなんて、\n夢のようなおとぎ話ですよ……！"
+    },
+    {
+      "name": "Thỏ",
+      "text": "Cái gì cơ!? Láo toét thật đấy! Vậy thì đỡ chiêu này xem saooo!!",
+      "jpname": "ウサギ",
+      "jptext": "なにっ！？　ナマイキな～！\nだったら、こいつでどうだ～！！"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Lần này cơ thể bỗng nhẹ bẫng đi......! Oaaa, cứ như ma pháp trọng lực vậy đó ạ......!",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "今度は体が軽くなった……！\nはぁ～～、まるで重力魔法みたいです……！"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Hì, hì hì...... Ừm, đúng là \"sứa vũ trụ\" nhỉ. \"PUKA\"...... \"Thật dễ chịu\".",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ふ、ふふ……うん、“宇宙クラゲ”だね。\n“PUKA”……『気持ちいい』。"
+    },
+    {
+      "name": "Thỏ",
+      "text": "Hề hề, nhân lúc này ta chuồn lẹ đây. Ngồi giã bánh mochi trên cung trăng mãi sao chịu nổi chứ!",
+      "jpname": "ウサギ",
+      "jptext": "へへっ、今のうちにずらかるぜ。\n月で餅つきなんてやってられっかよ～！",
+      "choice_data_list": [
+        "Á, con thỏ chạy mất kìa!"
+      ],
+      "jpchoice_data_list": [
+        "あ、ウサギが逃げる！"
+      ]
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Ch-chuyện đó nguy to đúng không ạ? Cứ thế này thì thế giới sẽ bị vặn xoắn mãi mất......!",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "そ、それってマズイですよね？\nこのままだと世界が捻じれたまま……！"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "......Chúng ta hãy bắt lấy con thỏ đó đi ạ. Để giành lại bình yên và giải cứu thế giới này......!",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "……ウサギを捕まえましょう。\n平穏を取り戻し、世界を救うんです……！"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Luminescence\". Biến trạng thái không trọng lực thành sức mạnh—— là \"Anti-Gravity Boost\" đấy.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "“ルミネセンス”。無重力を力に――\n“アンチ・グラビティ・ブースト”だよ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......Hãy nắm tay nhau nào. Để khi thực hiện \"Parabolic Flight\", chúng ta không bị hút ra ngoài vũ trụ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……手を、つなごう。\n“パラボリック・フライト”で、\n外宇宙に引かれないように。"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Vâng ạ! Dồn lực vào đôi chân...... và truyền ma lực tối đa vào ạ!",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "はい！　脚に力を……魔導出力をこめて！"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Sphira! Mọi người cùng nhau......!",
+      "jpname": "ネオユニヴァース",
+      "jptext": "スフィーラ！　みんなで……！",
+      "choice_data_list": [
+        "Đi nào, một hai ba——"
+      ],
+      "jpchoice_data_list": [
+        "行こう、せーの――"
+      ]
+    },
+    {
+      "name": "Ba người",
+      "text": "Anti-Gravity Boost!!",
+      "jpname": "3人",
+      "jptext": "アンチ・グラビティ・ブースト！！"
+    },
+    {
+      "name": "Thỏ",
+      "text": "Nh-nhanh thếee!?",
+      "jpname": "ウサギ",
+      "jptext": "は、はえぇぇぇ～～～！？"
+    },
+    {
+      "name": "",
+      "text": "Vậy là con thỏ bị bắt lại, với vẻ mặt mãn nguyện thốt lên \"Quả nhiên mặt đất vẫn vui thật đấy\", rồi quay trở về mặt trăng——",
+      "jpname": "モノローグ",
+      "jptext": "こうして捕まったウサギは、\n『やっぱ地上は楽しいぜ』と満足げな顔で、\n月へ帰っていった――"
+    },
+    {
+      "name": "",
+      "text": "Đến khi nhận ra thì chúng tôi đã quay lại khu phố quen thuộc từ lúc nào. Những hiện tượng vừa rồi rốt cuộc là......",
+      "jpname": "モノローグ",
+      "jptext": "気づくと、見慣れた街に戻っていた。\nこれまでの現象は一体……。"
+    },
+    {
+      "name": "Người bán hàng rong",
+      "text": "Chuyến phiêu lưu cùng chú thỏ vừa rồi có làm quý vị hài lòng không ạ? À, tiền nong thì miễn cho ạ...... Hẹn gặp lại lần sau nhé.",
+      "jpname": "露天商",
+      "jptext": "ウサギとの冒険はお気に召しましたか？\nああ、お代は結構です……では、また。",
+      "choice_data_list": [
+        "Ơ, khoan đã! ......Ông ta đi mất rồi"
+      ],
+      "jpchoice_data_list": [
+        "あ、ちょっと！……行っちゃった"
+      ]
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Thật sự là một trải nghiệm vô cùng quý giá luôn ấy ạ......! Cứ như lạc vào thế giới cổ tích vậy...... Haa.",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "すごく貴重な体験でしたね……！\nまるでおとぎ話の世界で……はぁ～～。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Hì hì...... \"Cảm biến siêu dẫn\" đang phản ứng kìa. Rob Roy đang rất \"ENJI\" nhỉ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ふふ……“超伝導センサ”が反応している。\nロブロイは“ENJI”だね。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......Khi nào \"hoa văn thiên cầu\" làm mờ nhòa ranh giới, chúng ta lại cùng nhau bước vào \"cuộc phiêu lưu\"...... thêm lần nữa nhé.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……“天球模様”が境界を曖昧にしたら、\n『冒険』へ……再び、みんなと。",
+      "choice_data_list": [
+        "Ý em là lại có hiện tượng tương tự xảy ra nữa sao?",
+        "Haha...... Dù có bảo tất cả chỉ là mơ anh cũng tin đấy",
+        "Haha...... Dù có bảo tất cả chỉ là mơ anh cũng tin đấy"
+      ],
+      "jpchoice_data_list": [
+        "また似た現象が起きるってこと？",
+        "はは……全部夢って言われても信じるな",
+        "はは……全部夢って言われても信じるね"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......Khi nào \"hoa văn thiên cầu\" làm mờ nhòa ranh giới, chúng ta lại cùng nhau bước vào \"cuộc phiêu lưu\"...... thêm lần nữa nhé.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……“天球模様”が境界を曖昧にしたら、\n『冒険』へ……再び、みんなと。",
+      "choice_data_list": [
+        "Ý em là lại có hiện tượng tương tự xảy ra nữa sao?",
+        "Haha...... Dù có bảo tất cả chỉ là mơ anh cũng tin đấy",
+        "Haha...... Dù có bảo tất cả chỉ là mơ anh cũng tin đấy"
+      ],
+      "jpchoice_data_list": [
+        "また似た現象が起きるってこと？",
+        "はは……全部夢って言われても信じるな",
+        "はは……全部夢って言われても信じるね"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Khi \"sóng không gian\" của mặt trăng bị nhiễu loạn, hiện tượng \"kết hợp lượng tử\" sẽ tạo ra độ méo đấy.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "月の“宙間波”が乱れると、\n“コヒーレンス”によって歪みが生じるよ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......Có lẽ có thể tạo ra \"cộng hưởng Schumann\" đấy. Thử nghiệm là \"SX\"...... Em thử gọi xem nhé.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……“シューマン共振”できるかも。\n試行は“SX”……呼んでみる。"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Ồ, lại sắp có chuyện kỳ lạ xảy ra nữa sao ạ! Tôi cũng...... Hự ư ư ư ư......!",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "おお、また不思議なことが起きるんですね。\nわ、私も……ふぐぐぐぐ～～……！"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Ưm...... Rob Roy, \"Up Quark\" rồi. Neo Universe cũng \"hự ư\" thử...... Hì hì.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ん……ロブロイ、“アップクォーク”。\nネオユニヴァースも『ふぐぐ』……ふふっ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Dù là trong mơ, các sự kiện vẫn là phần nối dài của \"vòng Mobius\". Cả \"Meteor Tour\" lẫn chuyến \"du hành Voie Lactee\" vẫn đang chờ phía trước đấy.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "夢でも、事象は“メビウスの輪”の延長。\n“ミーティアツアー”も、\n“ヴォア・ラクテ渡り”も待っている。"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Ng-nghe cứ như một sự kiện thú vị lắm vậy ạ......! À ừm, Uni-san kể chi tiết hơn cho tôi nghe được không ạ!?",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "な、なんだか楽しげなイベント……！\nあの、詳しいお話うかがえますか！？"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Hì hì hì...... Sphira. Neo Universe sẽ \"kể cho nghe\" nhé.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ふふふ……スフィーラ。\nネオユニヴァースが『教える』よ。"
+    },
+    {
+      "name": "",
+      "text": "Thế là Neo Universe và Zenno Rob Roy say sưa trò chuyện rôm rả về những bí ẩn chưa từng biết của vũ trụ!",
+      "jpname": "モノローグ",
+      "jptext": "ネオユニヴァースとゼンノロブロイは、\n未知なる宇宙トークに花を咲かせるのだった！"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "title": "Rendezvous mô phỏng",
+  "jptitle": "模倣のランデブー",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Trên đường về sau buổi đi chơi. Neo Universe đang nhìn chằm chằm vào một điểm——",
+      "jpname": "モノローグ",
+      "jptext": "お出かけの帰り道。\nネオユニヴァースが一点を見つめていた――"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Tí nữa đi đâu bây giờ? Đi karaoke, xong ghé buffet đồ ngọt luôn không?",
+      "jpname": "ウマ娘A",
+      "jptext": "これからどーする？\nカラオケにー、スイーツバイキングも行くっ？"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Hay đấy! À đúng rồi, ở tiệm game có món quà tớ muốn gắp lắm cơ......",
+      "jpname": "ウマ娘B",
+      "jptext": "いいねっ！　あとさー、\nゲーセンで取りたい景品あるんだけど～……。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "............",
+      "jpname": "ネオユニヴァース",
+      "jptext": "…………。",
+      "choice_data_list": [
+        "Em tò mò à?"
+      ],
+      "jpchoice_data_list": [
+        "気になる？"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......\"Có lẽ\". Nhưng mà, Neo Universe thấy \"mơ hồ\".",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……『多分』。\nでも、ネオユニヴァースは“不明瞭”。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Mục đích, phương pháp—— là \"ẩn số\". Do đó không thể làm việc \"cùng nhau\" được.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "目的、方法――“未知数”。\nゆえに『一緒に』ができないよ。"
+    },
+    {
+      "name": "",
+      "text": "Ý em ấy là vì không rành mấy trò vui chơi nên không thể chơi cùng mọi người được sao......?",
+      "jpname": "モノローグ",
+      "jptext": "遊びに疎いから一緒に遊べない、\nということだろうか……？",
+      "choice_data_list": [
+        "Vậy thì đi tìm hiểu xem vui chơi là thế nào nhé!"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ、遊びを知りに行こう！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trước hết là karaoke. Khi tôi chỉ cho em ấy cách chơi ở chế độ chấm điểm——",
+      "jpname": "モノローグ",
+      "jptext": "まずはカラオケだ。\n採点モードでの遊び方を教えると――"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Âm giai, tiết tấu, kỹ thuật trùng khớp...... sẽ quy thành con số sao? Vậy thì \"bước sóng\" của Neo Universe là——",
+      "jpname": "ネオユニヴァース",
+      "jptext": "音階、リズム、技術の一致……数字になる？\nなら、ネオユニヴァースの“波長”は――"
+    },
+    {
+      "name": "Máy karaoke",
+      "text": "\"100 điểm! Giọng hát không chê vào đâu được!\"",
+      "jpname": "カラオケマシーン",
+      "jptext": "『100点！　文句なしの歌唱力です！』",
+      "choice_data_list": [
+        "Hả!? Đỉnh thật đấy......!"
+      ],
+      "jpchoice_data_list": [
+        "ええ！？すごいっ……！"
+      ]
+    },
+    {
+      "name": "Máy game",
+      "text": "\"Hoàn thành! Phá kỷ lục điểm cao nhất!\"",
+      "jpname": "ゲームマシーン",
+      "jptext": "『コンプリート！　ハイスコア更新！』"
+    },
+    {
+      "name": "Khách",
+      "text": "Trời ơi, bắn trúng quái vật không trượt phát nào luôn!? Tay bắn tỉa...... không, thiện xạ thiên tài à!?",
+      "jpname": "客",
+      "jptext": "えええっ、モンスターに全弾命中！？\nスナイパー……いや、天才ガンマンかよ！？",
+      "choice_data_list": [
+        "Đỉnh đến mức mãn nhãn luôn......"
+      ],
+      "jpchoice_data_list": [
+        "鮮やかすぎる……"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......Hừm.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……ふむ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "So sánh chủng loại và nồng độ thành phần dưỡng ẩm, đối chiếu với giá thành thì sản phẩm B là đáp án tối ưu—— tức là \"hời\" nhỉ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "保湿成分の種類と濃度を比較、\n値段と照らし合わせるとBの商品が\n最適解――『お得』だね。"
+    },
+    {
+      "name": "Nhân viên cửa hàng",
+      "text": "M-Mở mang tầm mắt quá đi mất......!",
+      "jpname": "店員",
+      "jptext": "た、ためになる～～……！"
+    },
+    {
+      "name": "",
+      "text": "Cứ như vậy, Neo Universe liên tiếp khiến mọi người ở khắp những nơi ghé qua phải kinh ngạc......",
+      "jpname": "モノローグ",
+      "jptext": "こうして、ネオユニヴァースは\n訪れた先々で人々を驚かせ続けた……。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Trainer, cách chơi của Neo Universe đã \"chính xác\" chưa?",
+      "jpname": "ネオユニヴァース",
+      "jptext": "トレーナー、\nネオユニヴァースの遊び方は『正解』？"
+    },
+    {
+      "name": "",
+      "text": "Chính xác hay không thì nhìn cách em ấy lập kỷ lục điểm cao ở khắp nơi, lại còn am hiểu mọi thứ thế kia......",
+      "jpname": "モノローグ",
+      "jptext": "正解も何も、各地で高得点をたたき出し、\nあらゆるものに詳しい様子は……。",
+      "choice_data_list": [
+        "Chẳng lẽ em đã chơi rành hết rồi sao......?"
+      ],
+      "jpchoice_data_list": [
+        "もしや、もう遊び尽くしてた……？"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Không...... với Neo Universe thì mọi thứ vẫn rất \"mơ hồ\" đấy.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ううん……\nネオユニヴァースには“不明瞭”だったよ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Karaoke\" thì em chỉ \"khớp\" \"bước sóng\" của Neo Universe vào \"quang phổ\" của máy thôi.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『カラオケ』はマシンの“スペクトル”に\nネオユニヴァースの“波長”を『合わせた』。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Tiệm game\" thì phân tích \"thuật toán\"—— phần lớn chuyển động đều là ứng dụng của đường cong \"sin\" cả đấy.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『ゲームセンター』は、“アルゴリズム”を\n解析――大体の動きが“sin”カーブの応用\nだったよ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Còn mỹ phẩm là \"INTI\" của Neo Universe, chẳng có gì đặc biệt đâu.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "化粧品はネオユニヴァースの“INTI”、\n特別なことはないね。"
+    },
+    {
+      "name": "",
+      "text": "Nếu có thể lập tức thấu hiểu cơ chế của trò chơi ngay tại chỗ rồi ứng biến như vậy thì——",
+      "jpname": "モノローグ",
+      "jptext": "その場で即座に遊びの仕組みを理解し、\n対応してみせたのなら――",
+      "choice_data_list": [
+        "Thế thì đã là bậc thầy trò chơi rồi còn gì......!"
+      ],
+      "jpchoice_data_list": [
+        "それはもう、遊びのプロだよ……！"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......!",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……！",
+      "choice_data_list": [
+        "Hãy đi chơi cùng mọi người để khiến họ bất ngờ nào!",
+        "Anh đúng là không biết lượng sức khi định chỉ em cách chơi......"
+      ],
+      "jpchoice_data_list": [
+        "みんなと遊んで驚かせよう！",
+        "遊びを教えようなんてとんでもなかった……"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Lần tới là \"MUTX\"—— Neo Universe cũng hơi \"hồi hộp\" nhỉ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "次は“MUTX”――\nネオユニヴァースも少し『緊張』だね。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Nhưng mà, là \"niềm ngưỡng vọng\". Chắc chắn em sẽ làm được.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "でも、『憧れ』。\nきっとやってみせるよ。"
+    },
+    {
+      "name": "",
+      "text": "Tôi cổ vũ cho Neo Universe đang tràn đầy quyết tâm. Tôi mong chờ ngày được nhìn thấy em ấy vui đùa cùng bạn bè ngoài phố.",
+      "jpname": "モノローグ",
+      "jptext": "意気込むネオユニヴァースを応援する。\n町中で友人と遊ぶ姿を目にする日を\n楽しみに思うのだった。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Ơ? Tại sao? Neo Universe thấy \"vui\" mà.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "？　なんで？\nネオユニヴァースは『嬉しい』。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Bởi vì nhìn Neo Universe, trông Trainer rất \"hân hoan\" mà.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "トレーナー、ネオユニヴァースを見て\nとても『喜び』になったから。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......Lần sau, lại cùng đi chơi nhé.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……また、遊ぼうね。"
+    },
+    {
+      "name": "",
+      "text": "Lời nói của Neo Universe khiến sống mũi tôi cay cay. Tôi liền hẹn với em ấy rằng nhất định sẽ có lần sau.",
+      "jpname": "モノローグ",
+      "jptext": "ネオユニヴァースの言葉に鼻の奥が\nツンと痛くなる。きっと、またと\n彼女と約束をしたのだった。"
+    }
+  ]
+}

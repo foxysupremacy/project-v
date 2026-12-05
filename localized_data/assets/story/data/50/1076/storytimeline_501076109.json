@@ -1,0 +1,410 @@
+{
+  "title": "Giáng sinh",
+  "jptitle": "クリスマス",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Sau buổi tập luyện, tôi gọi Sakura Laurel vào phòng Trainer.",
+      "jpname": "モノローグ",
+      "jptext": "トレーニング後、\nトレーナー室にサクラローレルを呼ぶ。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Lịch trình sau \"Arima Kinen\" sao ạ?",
+      "jpname": "サクラローレル",
+      "jptext": "……『有馬記念』後の予定ですか？",
+      "choice_data_list": [
+        "Ừ, sang năm mới cũng sắp tới rồi mà",
+        "Ừm, sang năm mới cũng sắp đến rồi đấy"
+      ],
+      "jpchoice_data_list": [
+        "ああ、もう来年も近いからな",
+        "うん、もう来年も近いからね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nếu hướng tới \"Prix de l'Arc de Triomphe\" thì đã đến lúc bàn bạc cụ thể những việc như thời điểm xuất ngoại rồi.",
+      "jpname": "モノローグ",
+      "jptext": "『凱旋門賞』に向かうなら\nそろそろ渡航時期など\n具体的な話を始めるタイミングだ。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Nên điều chỉnh thật kỹ lưỡng tại Nhật Bản rồi mới lên đường, hay là kéo dài thời gian viễn chinh ở bên kia hơn một chút......",
+      "jpname": "サクラローレル",
+      "jptext": "日本で念入りに調整してから向かうか、\n向こうでの遠征期間を長めにとるか……。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Đúng là lựa chọn khiến người ta phải đắn đo anh nhỉ.",
+      "jpname": "サクラローレル",
+      "jptext": "……悩ましい選択ですね。",
+      "choice_data_list": [
+        "Em không cần phải quyết định ngay bây giờ đâu"
+      ],
+      "jpchoice_data_list": [
+        "今すぐには決めなくていいから"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vâng ạ. Em sẽ cân nhắc thêm.",
+      "jpname": "サクラローレル",
+      "jptext": "わかりました。\n検討しておきます。"
+    },
+    {
+      "name": "",
+      "text": "Và rồi tối hôm đó, tôi nhận được tin nhắn từ Sakura Laurel bảo rằng trưa mai em ấy có chuyện muốn nói.",
+      "jpname": "モノローグ",
+      "jptext": "そして、その晩。\nサクラローレルから\n明日の昼に話がしたいという連絡が届いた。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Mình cùng đi mua sắm thôi! Trainer-san!",
+      "jpname": "サクラローレル",
+      "jptext": "買い物をしましょう！\nトレーナーさん！",
+      "choice_data_list": [
+        "Sao tự dưng lại thế!?"
+      ],
+      "jpchoice_data_list": [
+        "なんで！？"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Thật ra tối qua em đã hỏi ý kiến Hishi Ama-chan, với tư cách là người đi trước có kinh nghiệm viễn chinh đấy ạ.",
+      "jpname": "サクラローレル",
+      "jptext": "実は昨晩ヒシアマちゃんに相談したんです。\n遠征の先輩ってことで。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Thế là cậu ấy bảo rằng \"Hãy đi mua một chiếc vali đi\".",
+      "jpname": "サクラローレル",
+      "jptext": "そしたら\n『スーツケースを買いに行きな』と。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Cậu ấy nói rằng \"Trong lúc chuẩn bị thì cảm giác chân thực sẽ tự nhiên dâng lên, nhờ vậy suy nghĩ về việc mình muốn làm gì cũng sẽ được sắp xếp gọn gàng hơn đấy\".",
+      "jpname": "サクラローレル",
+      "jptext": "『実感は準備をしているうちに湧く、\nどうしたいかの考えも\n整理できるだろう』って言われまして。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vậy nên mình cùng đi xem đồ dùng cho chuyến xuất ngoại, tính luôn cả phần của Trainer-san nữa nhé anh?",
+      "jpname": "サクラローレル",
+      "jptext": "ということでトレーナーさんの分も、\n渡航用グッズを見に行きませんか？"
+    },
+    {
+      "name": "",
+      "text": "Thế là tôi cứ vậy bị Sakura Laurel kéo thẳng tới một khu trung tâm thương mại đông đúc người qua lại――",
+      "jpname": "モノローグ",
+      "jptext": "そしてそのままサクラローレルに、\n人でにぎわうモールへと連れて行かれ――"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Ừm...... Nếu tính cả việc để vừa móng ngựa dự phòng, thì chắc em muốn cỡ chừng này nhỉ......",
+      "jpname": "サクラローレル",
+      "jptext": "うーん……蹄鉄の予備は入れるとして、\nこれくらいのサイズは欲しいかなー……。"
+    },
+    {
+      "name": "",
+      "text": "Chiếc vali mà Sakura Laurel đang ngắm nghía có phần nhỏ hơn so với những gì tôi hình dung.",
+      "jpname": "モノローグ",
+      "jptext": "サクラローレルが眺めているスーツケースは\n想像していたものよりも小さめだ。",
+      "choice_data_list": [
+        "......Cỡ đó liệu có đủ không em?"
+      ],
+      "jpchoice_data_list": [
+        "……その大きさで足りるかな？"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Ngoài chiếc này ra, em sẽ mang theo riêng một chiếc vali xách tay nữa mà.",
+      "jpname": "サクラローレル",
+      "jptext": "これとは別に\n手荷物用のスーツケースを\n分けて持っていきますから。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Dù sao thì những thứ cơ bản có thể mua tại chỗ chắc cũng không cần mang đâu ạ. Tận dụng dịch vụ giặt ủi nữa thì số lượng trang phục cũng giảm bớt được nhiều mà.",
+      "jpname": "サクラローレル",
+      "jptext": "とはいえ基本現地で調達できるものは、\n不要かなと。ランドリーサービスも\n活用すればウェアの数も減らせますし。",
+      "choice_data_list": [
+        "Em quen việc quá nhỉ",
+        "Em thành thạo thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "手慣れているな",
+        "手慣れているね"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Hồi trước cứ mỗi năm một lần, em lại sang Pháp thăm bố em đang ở bên đó mà. Nên chắc cũng thuộc dạng khá quen tay rồi ạ.",
+      "jpname": "サクラローレル",
+      "jptext": "昔、1年に1度の頻度で、フランスにいる\nお父さんに会いに行っていたので。\nそこそこ慣れている方かもです。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Càng giảm nhẹ hành lý tối đa thì càng dễ di chuyển đấy anh ạ. Cũng tránh được nhiều rắc rối nữa.",
+      "jpname": "サクラローレル",
+      "jptext": "できる限り荷物は\n減らしておいた方が動きやすいですよ。\nトラブルも避けられますから。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Cơ mà du lịch với viễn chinh thì có khi nguyên lý lại hoàn toàn khác nhau cũng nên.",
+      "jpname": "サクラローレル",
+      "jptext": "とはいっても旅行と遠征じゃ\n全く違うセオリーになるかもしれませんが。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Fufufu. \"Viễn chinh\" à.",
+      "jpname": "サクラローレル",
+      "jptext": "……ふふっ。『遠征』か。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Trainer-san ơi. Tự lúc nào mà em đã trở thành một Mã Nương có thể nắm trong tay tấm vé tới \"Prix de l'Arc de Triomphe\" rồi anh nhỉ.",
+      "jpname": "サクラローレル",
+      "jptext": "トレーナーさん。私、\nいつの間にか『凱旋門賞』へのチケットを\n手にできるウマ娘になれたんですね。",
+      "choice_data_list": [
+        "Đúng vậy, em có thực lực vững vàng mà",
+        "Đúng thế, em sở hữu thực lực chắc chắn mà"
+      ],
+      "jpchoice_data_list": [
+        "そう、君には確かな実力がある",
+        "そう、貴方には確かな実力がある"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Và cả đôi chân đủ sức chịu đựng các trận đua nữa.",
+      "jpname": "サクラローレル",
+      "jptext": "そしてレースに耐えうる脚も。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "............",
+      "jpname": "サクラローレル",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Này, Trainer-san. Tiếp theo mình đi tìm phần của anh nhé!",
+      "jpname": "サクラローレル",
+      "jptext": "ねえ、トレーナーさん。\n次はトレーナーさんの分を探しましょう！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vali của Trainer-san thì em nghĩ càng to càng tốt đấy ạ.",
+      "jpname": "サクラローレル",
+      "jptext": "トレーナーさんのスーツケースは\nできる限り大きいものがいいと思うんです。",
+      "choice_data_list": [
+        "Hình như hơi khác với chuyện lúc nãy anh nghe......?"
+      ],
+      "jpchoice_data_list": [
+        "さっき聞いた話とは違うような……？"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Lớn bao trọn nhỏ mà anh!",
+      "jpname": "サクラローレル",
+      "jptext": "大は小を兼ねる、ですよ！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Hơn nữa, biết đâu lỡ có món đồ nào không nhét hết vào vali em thì em có thể nhờ anh giúp đỡ sao? Em cũng có chút kỳ vọng ngọt ngào như thế đấy.",
+      "jpname": "サクラローレル",
+      "jptext": "それにもし入りきらない荷物があったら\n助けてもらえるかも？　という\n甘い期待もあります。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Bởi vì mỗi khi em gặp khó khăn, anh nhất định sẽ luôn chìa tay ra giúp đỡ em mà.",
+      "jpname": "サクラローレル",
+      "jptext": "私が困った時、貴方は必ず\n手を差し伸べてくださいますから。"
+    },
+    {
+      "name": "",
+      "text": "Khi hai đứa mua sắm xong, bên ngoài trời đã tối đen. Tôi ghé quầy hàng bên ngoài mua sô cô la nóng, tiện thể mua luôn phần của Sakura Laurel.",
+      "jpname": "モノローグ",
+      "jptext": "買い物を終えると、外は真っ暗だった。\n外の売店にあったホットチョコレートを、\nサクラローレルの分も合わせて購入する。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Phù...... Xung quanh đã ngập tràn không khí Giáng sinh hết rồi anh nhỉ.",
+      "jpname": "サクラローレル",
+      "jptext": "ふぅ～……。\n周りはすっかりクリスマスですね。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Một năm trôi qua nhanh thật đấy......",
+      "jpname": "サクラローレル",
+      "jptext": "あっという間に、\n1年って過ぎちゃうんだなー……。"
+    },
+    {
+      "name": "",
+      "text": "Hơi thở từ miệng hòa lẫn cùng làn khói ấm của thức uống. Hai vệt khói trắng ấy thoắt cái đã tan biến vào bầu trời mùa đông.",
+      "jpname": "モノローグ",
+      "jptext": "口から出た息と飲み物の湯気が混じり合う。\n2つの白はあっという間に\n冬の空へと溶けていくのだった。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vali cũng quan trọng thật đấy, nhưng vì là chuyến đi dài ngày nên bộ đồ du lịch có dầu gội cỡ nhỏ là thứ không thể thiếu đâu anh!",
+      "jpname": "サクラローレル",
+      "jptext": "スーツケースもですけど、\n長旅ですので、小さいシャンプーが入った\nトラベルセットは必需品ですよ！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "À ừm, rồi đồ dưỡng ẩm chăm sóc da nữa, mua luôn cả chiếc ô gấp gọn nhẹ nữa nhé♪",
+      "jpname": "サクラローレル",
+      "jptext": "ええっと、保湿ケア用品に\n軽くて小さい折りたたみ傘も\n買っちゃいましょう♪",
+      "choice_data_list": [
+        "Em mua nhiều quá rồi đấy à......?"
+      ],
+      "jpchoice_data_list": [
+        "買い過ぎじゃない……？"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Lúc đóng gói hành lý em sẽ phụ anh một tay mà♪",
+      "jpname": "サクラローレル",
+      "jptext": "荷造りする時は手伝いますから♪"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "À, sáp vuốt tóc cũng là món bắt buộc đấy nhé! Sang Paris là phải ăn mặc thật chỉnh tề mới được!",
+      "jpname": "サクラローレル",
+      "jptext": "あっ、整髪料もマストですね！\nパリには正装で行かないと！"
+    },
+    {
+      "name": "",
+      "text": "Thế là tôi cứ vừa bị sự hào hứng của Sakura Laurel lôi kéo, vừa đi dạo khắp từng ngóc ngách trong khu trung tâm thương mại.",
+      "jpname": "モノローグ",
+      "jptext": "こうしてサクラローレルの元気に\n引っ張られながら、\nモール内をくまなく歩き続けた。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "――A.",
+      "jpname": "サクラローレル",
+      "jptext": "――あ。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Tiện thể lấy luôn món này nữa. Fufufu......♪",
+      "jpname": "サクラローレル",
+      "jptext": "……これもついでに。\nふふっ……♪"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Anh vất vả rồi, Trainer-san. Hôm nay mình đi bộ nhiều ghê anh nhỉ♪",
+      "jpname": "サクラローレル",
+      "jptext": "お疲れさまでした、トレーナーさん。\nたくさん歩きましたね～♪",
+      "choice_data_list": [
+        "Ừ, anh mệt rã rời rồi......"
+      ],
+      "jpchoice_data_list": [
+        "うん、クタクタだ……"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Fufufu, em xin lỗi nhé. Tại em hơi phấn khích một chút ấy mà.",
+      "jpname": "サクラローレル",
+      "jptext": "ふふっ、ごめんなさい。\nちょっぴり浮かれちゃいました。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Và rồi――",
+      "jpname": "サクラローレル",
+      "jptext": "そして――"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Món này, em tặng anh.",
+      "jpname": "サクラローレル",
+      "jptext": "……こちらを、貴方に。",
+      "choice_data_list": [
+        "Hả......! Cái này là......"
+      ],
+      "jpchoice_data_list": [
+        "えっ……！これって……"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Lúc Trainer-san không để ý, em đã lén mua đấy.",
+      "jpname": "サクラローレル",
+      "jptext": "トレーナーさんが目を離したすきに\nこっそり買っちゃいました。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vì em muốn gửi tặng anh một món quà mà.",
+      "jpname": "サクラローレル",
+      "jptext": "貴方に贈り物をしたくて。"
+    },
+    {
+      "name": "",
+      "text": "Bên trong hộp là một chiếc mũ lưỡi trai có chất liệu sờ vào rất thích. Gần phần lưỡi trai có họa tiết lá nguyệt quế đang tỏa sáng lấp lánh.",
+      "jpname": "モノローグ",
+      "jptext": "箱の中には手触りのよいキャップが\n入っていた。つばの近くには、\n月桂樹の葉の意匠が輝いていた。",
+      "choice_data_list": [
+        "Cảm ơn em......! Nhưng từ phía anh thì――",
+        "Cảm ơn em nhiều......! Nhưng anh lại chưa――"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう……！でも俺からは――",
+        "ありがとう……！でも私からは――"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Không sao đâu ạ. Em chỉ muốn anh đội chiếc mũ \"Laurel\" giống đôi với em thôi mà.",
+      "jpname": "サクラローレル",
+      "jptext": "……いいんです。\n私が貴方にお揃いの“ローレル”を\nつけてほしかっただけなので。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Ý nghĩa loài hoa nguyệt quế Laurel là \"Vinh quang và Chiến thắng\". Hai chúng ta hãy cùng đội chung một chiếc vương miện nhé.",
+      "jpname": "サクラローレル",
+      "jptext": "ローレルの花言葉は『栄誉と勝利』\n2人で同じ冠を被りましょう。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "――Chiếc vương miện mang tên chiến thắng tại \"Prix de l'Arc de Triomphe\".",
+      "jpname": "サクラローレル",
+      "jptext": "――『凱旋門賞』の勝利という冠を。",
+      "choice_data_list": [
+        "Vương miện sao......"
+      ],
+      "jpchoice_data_list": [
+        "冠か……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi đội chặt chiếc mũ nhận được từ Sakura Laurel lên đầu để nó không bị rơi ra.",
+      "jpname": "モノローグ",
+      "jptext": "サクラローレルにもらった帽子を\n自分の頭から外れないように、深くかぶる。",
+      "choice_data_list": [
+        "Hãy biến chiến thắng từ giấc mơ thành hiện thực nhé"
+      ],
+      "jpchoice_data_list": [
+        "勝利を、夢から現実にしよう"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Vâng ạ. Bởi vì khoảnh khắc đó sắp đến rồi.",
+      "jpname": "サクラローレル",
+      "jptext": "……はい。\nもうすぐその時が来ますから。"
+    },
+    {
+      "name": "",
+      "text": "Giải \"Prix de l'Arc de Triomphe\" mà hai năm trước vốn chỉ là giấc mơ, lúc này tôi cảm giác nó đã hiện lên rõ mồn một như con đường mà cả hai phải bước tiếp.",
+      "jpname": "モノローグ",
+      "jptext": "2年前、夢でしかなかった\n『凱旋門賞』が、2人の進むべき道として\nくっきりと見えた気がしたのだった。"
+    }
+  ]
+}

@@ -1,0 +1,858 @@
+{
+  "title": "Sau Kinko Sho - Giấc Mộng Ban Ngày",
+  "jptitle": "金鯱賞の後に・Daydreams",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "(Oaaaaaa......!!)",
+      "jpname": "モノローグ",
+      "jptext": "（わあああああああ……！！）"
+    },
+    {
+      "name": "",
+      "text": "――Những tiếng hò reo cuộn trào như sóng. Niềm kỳ vọng, sự phấn khích, những tiếng gào thét dành cho các Mã Nương họ cổ vũ...... dĩ nhiên, tiếng gọi tên Still in Love cũng vang lên không ít......",
+      "jpname": "モノローグ",
+      "jptext": "――歓声が渦巻く。応援しているウマ娘への\n期待、興奮、絶叫……もちろん、\nスティルインラブを呼ぶ声も多く……。"
+    },
+    {
+      "name": "Các khán giả",
+      "text": "Still ơiii!! Still in Love ơi!! Đừng thua nhé, giữ vững thế đi!! Tiến lên đi mà!! Cố lênnnn!!",
+      "jpname": "観客たち",
+      "jptext": "スティル～～！　スティルインラブー！！\n負けるな、そのままーー！！\n行け～～っっ！　頑張れーーーー！！",
+      "choice_data_list": [
+        "(Có biết bao nhiêu người yêu quý em đến nhường này――)",
+        "(Biết bao nhiêu người đang dành tình cảm cho em thế này――)"
+      ],
+      "jpchoice_data_list": [
+        "（こんなに、君を愛する人がいる――）",
+        "（こんなに、貴方を愛する人がいる――）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Ấy vậy mà, em ấy lại sắp kết thúc tại đây. Sẽ chẳng còn được thấy bước chạy này nữa――",
+      "jpname": "モノローグ",
+      "jptext": "それでも、彼女はここで終わり。\nもうこの走りは見られない――"
+    },
+    {
+      "name": "",
+      "text": "Ban đầu, tôi chỉ đơn thuần bị mê hoặc...... bởi bước chạy mãnh liệt mà bản năng của em tạo nên. Thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "最初は、彼女の本能が見せる、\n強烈な走りに……ただ魅入られていた。\nだが――"
+    },
+    {
+      "name": "",
+      "text": "Trong quãng thời gian đồng hành cùng nhau mỗi ngày, tôi lại muốn chở che cho chính con người em―― một cô gái khiêm nhường, hết lòng cố gắng...... và luôn chống chọi với số phận của mình.",
+      "jpname": "モノローグ",
+      "jptext": "一緒に日々を過ごすうちに、控えめで、\n一生懸命で……自分の運命に抗う、\n彼女そのものを支えたくなっていた。",
+      "choice_data_list": [
+        "(Tôi chẳng muốn kết thúc thế này chút nào...... nhưng mà――)"
+      ],
+      "jpchoice_data_list": [
+        "（これで終わりなんて嫌だ……でも――）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Em ấy...... lúc mỉm cười vẫn là xinh đẹp nhất.",
+      "jpname": "モノローグ",
+      "jptext": "彼女は……笑っているのが、一番美しい。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Haaaaaa......!!",
+      "jpname": "スティルインラブ",
+      "jptext": "はぁあああああああ……っっ！！",
+      "choice_data_list": [
+        "Still...... cố lên em ơiii!!"
+      ],
+      "jpchoice_data_list": [
+        "スティル……っ、頑張れーー！！"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Ư, phù...... phù......",
+      "jpname": "スティルインラブ",
+      "jptext": "……っ、ふぅ……ふぅ……。"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Húuu! Fantastic!",
+      "jpname": "タップダンスシチー",
+      "jptext": "ヒュウッ！\nFantastic!"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Tính toán...... trật lất rồi. Xem ra con monster đó biến mất thật rồi nhỉ.",
+      "jpname": "タップダンスシチー",
+      "jptext": "アテは……外れたが。\n本当にmonsterは消えたらしいな。"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Thế thì đổi mục tiêu thôi! Nào, kho báu tiếp theo ở đâu đây!?",
+      "jpname": "タップダンスシチー",
+      "jptext": "なら狙いを変えるだけさ！\nさあ、次の宝はどこだ！？"
+    },
+    {
+      "name": "Admire Groove",
+      "text": "Mình bung sức hơi sớm một chút à? Nhưng về cơ bản là đúng như hình dung rồi.",
+      "jpname": "アドマイヤグルーヴ",
+      "jptext": "少し仕掛けが早かった？\nでも、ほぼイメージ通り。"
+    },
+    {
+      "name": "Admire Groove",
+      "text": "Tổng hợp lại rồi báo cáo cho Air Groove-san. ......Lần sau, mình sẽ chạy trọn vẹn hoàn hảo.",
+      "jpname": "アドマイヤグルーヴ",
+      "jptext": "まとめて、エアグルーヴさんに報告。\n……次は、完璧に走り切る。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(......Lòng mình, tĩnh lặng như mặt biển lặng gió)",
+      "jpname": "スティルインラブ",
+      "jptext": "（……心が、凪のよう）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(Trái tim mình không còn hướng về đường đua nữa rồi. Kẻ không còn xứng đáng thì phải rời đi thôi......)",
+      "jpname": "スティルインラブ",
+      "jptext": "（もう私の心は、レースにはない。\n相応しくない者は、去らなくちゃ……）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Để rồi từ đó, bắt đầu những ngày tháng mới――!",
+      "jpname": "スティルインラブ",
+      "jptext": "そうして、\n新しい日々を始めるの――！"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(Trainer-san, Trainer-san......! Mình sẽ làm gì đây, sẽ bắt đầu từ việc gì trước đây?)",
+      "jpname": "スティルインラブ",
+      "jptext": "（トレーナーさん、トレーナーさん……！\n何をしましょう、何から始めましょう？）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(Tương lai phía trước là một trang giấy trắng tinh...... mình có thể làm bất cứ điều gì...... nên làm thế nào đây nhỉ――)",
+      "jpname": "スティルインラブ",
+      "jptext": "（これから先の未来は真っ白……\nなんでもできるわ……どうしましょうか――）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "............Ơ?",
+      "jpname": "スティルインラブ",
+      "jptext": "…………え？"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Trainer-san...... sao anh lại......",
+      "jpname": "スティルインラブ",
+      "jptext": "トレーナーさん……\nどうして……。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Anh đang khóc đấy à......?",
+      "jpname": "スティルインラブ",
+      "jptext": "泣いていらっしゃるんですか……？",
+      "choice_data_list": [
+        "Xin lỗi em nhé, tại anh vui quá......",
+        "Anh xin lỗi, vì anh mừng quá......"
+      ],
+      "jpchoice_data_list": [
+        "ごめんな、嬉しくて……",
+        "ごめんね、嬉しくて……"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "Trainer-san......",
+      "jpname": "スティルインラブ",
+      "jptext": "トレーナーさん……。",
+      "choice_data_list": [
+        "Em có nghe thấy không? Still......"
+      ],
+      "jpchoice_data_list": [
+        "聞こえる？スティル……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Oaaaaaa......!!)",
+      "jpname": "モノローグ",
+      "jptext": "（わあああああ……！！）"
+    },
+    {
+      "name": "Các fan",
+      "text": "Chà, Still in Love! Hôm nay vẫn ngầu quá trời luôn!",
+      "jpname": "ファンたち",
+      "jptext": "いやぁ、スティルインラブ！\n今日もカッコよかったなぁ！"
+    },
+    {
+      "name": "Các fan",
+      "text": "Đúng là Mã Nương Triple Tiara của thời đại chúng ta có khác! Sau này cũng tiếp tục ủng hộ em ấy nhé!",
+      "jpname": "ファンたち",
+      "jptext": "さすが私たちの時代の、\nトリプルティアラウマ娘！\nこれからも応援しよう！"
+    },
+    {
+      "name": "Still in Love",
+      "text": "............――",
+      "jpname": "スティルインラブ",
+      "jptext": "…………――",
+      "choice_data_list": [
+        "Bước chạy của em...... tuyệt vời nhất đấy",
+        "Dáng chạy của em...... là tuyệt nhất trần đời đấy em"
+      ],
+      "jpchoice_data_list": [
+        "君の走りは……最高なんだ",
+        "貴方の走りは……最高なんだよ"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "!",
+      "jpname": "スティルインラブ",
+      "jptext": "！",
+      "choice_data_list": [
+        "Tốt quá rồi, thật sự―― tốt quá rồi em......"
+      ],
+      "jpchoice_data_list": [
+        "よかったよ、本当に――よかった……"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "Trainer-san......",
+      "jpname": "スティルインラブ",
+      "jptext": "トレーナーさん……。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(......Em thích anh)",
+      "jpname": "スティルインラブ",
+      "jptext": "（……好き）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(Em thích người đã rơi nước mắt vì em. Cả nét mặt ngượng ngùng ấy nữa, tất cả mọi thứ......)",
+      "jpname": "スティルインラブ",
+      "jptext": "（私のために、泣いてくれる貴方が好き。\nはにかむ表情も、全部……）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(Em―― yêu người nhiều lắm)",
+      "jpname": "スティルインラブ",
+      "jptext": "（貴方が――大好き）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(......Em biết mà. Điều khiến người vui nhất chính là―― việc em tiếp tục chạy)",
+      "jpname": "スティルインラブ",
+      "jptext": "（……わかってる。貴方が一番、\n喜んでくれるのは――私が、走り続けること）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(Thế nhưng...... nếu làm vậy, rồi lại――)",
+      "jpname": "スティルインラブ",
+      "jptext": "（でも……そうすれば、また――）"
+    },
+    {
+      "name": "",
+      "text": "\"――Quái vật\"",
+      "jpname": "モノローグ",
+      "jptext": "『――化け物』"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(Không muốn...... Nhưng mà...... em muốn anh ấy vui. ......Nhưng không, không, không muốn đâu!)",
+      "jpname": "スティルインラブ",
+      "jptext": "（嫌……。でも……喜んでほしい。\n……でも、嫌、嫌、嫌！）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(Cái bộ dạng thô lỗ đó, cái vẻ chẳng giống người bình thường đó......! Hơn nữa...... dù thế nào đi nữa, cũng chẳng quay lại được nữa rồi)",
+      "jpname": "スティルインラブ",
+      "jptext": "（はしたないのも、普通じゃないのも……！\nそれに……どっちにしろ、戻れやしないわ）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(――Thế nhưng......)",
+      "jpname": "スティルインラブ",
+      "jptext": "（――でも……）"
+    },
+    {
+      "name": "",
+      "text": "Thu dọn mọi thứ xong xuôi, trên đường quay trở về học viện――",
+      "jpname": "モノローグ",
+      "jptext": "全ての支度を終え、\n学園へと戻る途中――",
+      "choice_data_list": [
+        "Anh đi gọi báo một chút nhé",
+        "Anh ra liên hệ một lát nhé em"
+      ],
+      "jpchoice_data_list": [
+        "俺、ちょっと連絡してくる",
+        "私、ちょっと連絡してくるね"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "Hở? ......Anh định gọi cho đâu thế ạ?",
+      "jpname": "スティルインラブ",
+      "jptext": "へ？\n……どこへ、ですか？",
+      "choice_data_list": [
+        "Học viện Tracen. ......Thì, còn phải làm thủ tục nữa mà"
+      ],
+      "jpchoice_data_list": [
+        "トレセン学園。……ほら、手続きがあるから"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "!",
+      "jpname": "スティルインラブ",
+      "jptext": "！"
+    },
+    {
+      "name": "Still in Love",
+      "text": "............",
+      "jpname": "スティルインラブ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "À anh ơi. Anh có thể...... chờ thêm một chút nữa được không ạ?",
+      "jpname": "スティルインラブ",
+      "jptext": "あの。\n少しだけ……待っていただけませんか？",
+      "choice_data_list": [
+        "Hả?"
+      ],
+      "jpchoice_data_list": [
+        "え？"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Ngày mai. Xin anh hãy chờ...... đến ngày mai. Rồi sau đó――",
+      "jpname": "スティルインラブ",
+      "jptext": "……明日。\n明日まで……お待ちください。それで――"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Anh có thể lại...... đi chơi cùng em một buổi được không ạ......?",
+      "jpname": "スティルインラブ",
+      "jptext": "また……\nおでかけしてくださいませんか……？"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Trainer-san. Chào buổi sáng ạ.",
+      "jpname": "スティルインラブ",
+      "jptext": "トレーナーさん。\nおはようございます。",
+      "choice_data_list": [
+        "Ủa, em đến sớm thế. ......Đừng nói hôm nay cũng――",
+        "Ơ, em tới sớm vậy à. ......Chẳng lẽ hôm nay em lại――"
+      ],
+      "jpchoice_data_list": [
+        "あれ、早いな。……まさか今日も――",
+        "あれ、早いね。……まさか今日も――"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "K-Không có đâu ạ......! Hôm nay là em mới vừa tới thật đấy......!",
+      "jpname": "スティルインラブ",
+      "jptext": "い、いえ……！\n今日は、ちゃんと今来ました……！"
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Mới vừa tới cách đây...... 2 tiếng thôi ạ. ......Mình đi thôi anh.",
+      "jpname": "スティルインラブ",
+      "jptext": "……2時間前の、今、です。\n……行きましょうっ。"
+    },
+    {
+      "name": "",
+      "text": "Thế là giống như hồi Valentine, tôi được Still in Love rủ ra ngoài dạo chơi――",
+      "jpname": "モノローグ",
+      "jptext": "こうして、バレンタインの時同様、\nスティルインラブに誘われ、\n外出することになり――"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Oa...... đông người quá......",
+      "jpname": "スティルインラブ",
+      "jptext": "わ……人が多い……。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Đông thế này...... lỡ mà lạc nhau một cái là chắc chẳng tìm lại được nhau mất.",
+      "jpname": "スティルインラブ",
+      "jptext": "これは……一度はぐれたら、\nもうお会いできなさそう。",
+      "choice_data_list": [
+        "Không sao đâu. Anh giỏi tìm ra em lắm mà!",
+        "Đừng lo. Chuyện tìm thấy em thì anh rành lắm!"
+      ],
+      "jpchoice_data_list": [
+        "大丈夫。君を見つけるのは得意だから！",
+        "大丈夫。貴方を見つけるのは得意だから！"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "A......",
+      "jpname": "スティルインラブ",
+      "jptext": "あ……。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Vâng, đúng thật nhỉ. Vậy thì...... em nhờ cả vào anh nhé.",
+      "jpname": "スティルインラブ",
+      "jptext": "……そうですね。\nでは……お願いいたします。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "――A, dễ thương quá......",
+      "jpname": "スティルインラブ",
+      "jptext": "――あ、可愛い……。",
+      "choice_data_list": [
+        "Hửm, cái nào thế em?"
+      ],
+      "jpchoice_data_list": [
+        "ん、どれ？"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "À, ờm...... cái móc khóa chú dơi nhỏ đặt cạnh quầy thu ngân ấy ạ.",
+      "jpname": "スティルインラブ",
+      "jptext": "あ、あの……\nレジ横の、コウモリさんのキーホルダーです。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Người ta cách điệu khéo quá anh nhỉ. Đôi mắt tròn xoe long lanh...... trông đáng yêu ơi là đáng yêu.",
+      "jpname": "スティルインラブ",
+      "jptext": "うまくデフォルメされていますね。\nおめめがつやつや……とっても愛らしい。",
+      "choice_data_list": [
+        "Nếu em thích thì để anh mua cho nhé?"
+      ],
+      "jpchoice_data_list": [
+        "気に入ったなら、買おうか？"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "K-Không, không cần đâu ạ......! Em không sao mà. Chỉ là thấy vui mắt nên ngắm thôi......",
+      "jpname": "スティルインラブ",
+      "jptext": "い、いえいえ……！\n大丈夫です。嬉しかっただけなので……。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Thật ra thì, loài dơi vốn dĩ hay bị người ta ghét bỏ đúng không ạ.",
+      "jpname": "スティルインラブ",
+      "jptext": "……本当は、コウモリさんって、\n嫌われ者じゃないですか。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Thế mà lại được làm cho dễ thương đến nhường này...... Nếu thế này thì chắc chắn sẽ được yêu thương anh nhỉ.",
+      "jpname": "スティルインラブ",
+      "jptext": "けれどこんなに、可愛くしてもらって……\nこれなら、愛されるでしょう。",
+      "choice_data_list": [
+        "Still......"
+      ],
+      "jpchoice_data_list": [
+        "スティル……"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Mình sang chỗ tiếp theo nhé anh.",
+      "jpname": "スティルインラブ",
+      "jptext": "……次のところへ、行きましょうか。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Một ngày trôi qua nhanh quá anh nhỉ.",
+      "jpname": "スティルインラブ",
+      "jptext": "……あっという間の一日でしたね。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Trainer-san, hôm nay anh có vui không ạ?",
+      "jpname": "スティルインラブ",
+      "jptext": "トレーナーさんは、\n楽しかったですか？",
+      "choice_data_list": [
+        "Dĩ nhiên rồi"
+      ],
+      "jpchoice_data_list": [
+        "もちろん"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "............",
+      "jpname": "スティルインラブ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Xin lỗi anh, em đi vệ sinh một lát nhé.",
+      "jpname": "スティルインラブ",
+      "jptext": "すみません、\nお手洗いに行ってきます。",
+      "choice_data_list": [
+        "(......Still?)"
+      ],
+      "jpchoice_data_list": [
+        "（……スティル？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Không biết có phải do tôi tưởng tượng không. Dưới ánh hoàng hôn hắt lên gương mặt, trông em thoáng chốc―― như đượm nét u buồn.",
+      "jpname": "モノローグ",
+      "jptext": "気のせいだろうか。夕日に照らされた\n彼女の表情が、一瞬――悲しそうに見えた。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Ư, ......",
+      "jpname": "スティルインラブ",
+      "jptext": "……っ、……。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Quả nhiên đúng là thế mà. Chẳng phải mình đã biết thừa rồi sao...... rằng hoàn toàn khác hẳn.",
+      "jpname": "スティルインラブ",
+      "jptext": "……やっぱり、そうよね。\nわかってたじゃない……全然、違うってこと。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(Hôm nay Trainer-san cũng tỏ ra rất vui vẻ. Mình tin đó cũng là thật lòng...... nhưng mà――)",
+      "jpname": "スティルインラブ",
+      "jptext": "（今日のトレーナーさんも、\n楽しそうにしてくれていた。\nそれも本心だと思う……でも――）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(――So với nụ cười anh ấy dành cho mình sau mỗi trận đua, hoàn toàn...... chẳng giống chút nào......)",
+      "jpname": "スティルインラブ",
+      "jptext": "（――レースのあとに見せてくれる笑顔と、\n全然……違う……っ）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(――Ánh mắt mà mình khao khát được đón nhận. Thứ cảm xúc đó...... không phải là sự dịu dàng này......!)",
+      "jpname": "スティルインラブ",
+      "jptext": "（――私が向けられたい眼差しは。\n感情は……優しさじゃない……！）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(Chính là sự mãnh liệt ấy...... ánh nhìn cháy bỏng khôn nguôi hướng về bước chạy của mình sau khi cuộc đua khép lại)",
+      "jpname": "スティルインラブ",
+      "jptext": "（あの、レース終わりに見せてくれる……\n私の走りに焦がれてやまない――激しさ）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(......Mình đã mơ một giấc mộng. Về một tương lai êm đềm bên cạnh người......――)",
+      "jpname": "スティルインラブ",
+      "jptext": "（……夢を見ていた。\n貴方と、穏やかに過ごす未来を……――）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "\"Trainer-san! Lối này ạ......!\"",
+      "jpname": "スティルインラブ",
+      "jptext": "『トレーナーさん！\nこちらです……！』"
+    },
+    {
+      "name": "Still in Love",
+      "text": "\"Đẹp lắm đúng không anh? Em đã luôn muốn cho anh ngắm cảnh này......\"",
+      "jpname": "スティルインラブ",
+      "jptext": "『綺麗でしょう？\nずっと、貴方に見せたかったの……』"
+    },
+    {
+      "name": "Still in Love",
+      "text": "\"Aaa...... hạnh phúc quá. Này anh, còn anh thì sao......?\"",
+      "jpname": "スティルインラブ",
+      "jptext": "『ああ……幸せ。\nねえ、貴方は……？』"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(――......Không phải)",
+      "jpname": "スティルインラブ",
+      "jptext": "（――……違う）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "(Điều khiến người ấy hạnh phúc nhất chính là――)",
+      "jpname": "スティルインラブ",
+      "jptext": "（あの方が、一番幸せでいられるのは――）"
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Em xin lỗi, đã để anh phải đợi lâu rồi ạ.",
+      "jpname": "スティルインラブ",
+      "jptext": "……すみません、お待たせしました。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Mình cũng sắp về thôi nhỉ――",
+      "jpname": "スティルインラブ",
+      "jptext": "そろそろ、帰りましょうか――",
+      "choice_data_list": [
+        "À, trước khi về...... tặng em cái này"
+      ],
+      "jpchoice_data_list": [
+        "あ、その前に……これ"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "Cái này là...... Chú dơi nhỏ sao......?",
+      "jpname": "スティルインラブ",
+      "jptext": "これって……。\nコウモリさん……？"
+    },
+    {
+      "name": "",
+      "text": "Thứ tôi trao cho em là chiếc móc khóa hình chú dơi mà lúc nãy em cứ ngắm mãi. Tôi đã tranh thủ mua nó trong lúc em đi vắng.",
+      "jpname": "モノローグ",
+      "jptext": "渡したのは、先ほど彼女が\n見ていたコウモリのキーホルダー。\n彼女が席を外している間に購入してきた。",
+      "choice_data_list": [
+        "Tại anh thấy nó...... rất đáng yêu mà"
+      ],
+      "jpchoice_data_list": [
+        "とても、……愛らしいと思ったから"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "Trainer-san......",
+      "jpname": "スティルインラブ",
+      "jptext": "トレーナーさん……。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Người...... dịu dàng quá mức rồi――",
+      "jpname": "スティルインラブ",
+      "jptext": "貴方は……優しすぎます――"
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Trainer-san à.",
+      "jpname": "スティルインラブ",
+      "jptext": "……トレーナーさんは。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Dù em có trở thành thế nào đi nữa...... anh cũng vẫn sẽ chấp nhận em đúng không ạ.",
+      "jpname": "スティルインラブ",
+      "jptext": "どんな私でも……\n受け入れてくださるのですよね。",
+      "choice_data_list": [
+        "......Dĩ nhiên rồi. Kể cả khi em không chạy nữa",
+        "......Chắc chắn rồi. Dù em có không chạy nữa anh vẫn thế"
+      ],
+      "jpchoice_data_list": [
+        "……もちろん。走らない君も",
+        "……もちろん。走らない貴方も"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "......――",
+      "jpname": "スティルインラブ",
+      "jptext": "……――"
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Kể cả một em tiếp tục chạy, cũng vậy chứ ạ?",
+      "jpname": "スティルインラブ",
+      "jptext": "……走り続ける、私も？",
+      "choice_data_list": [
+        "......Hả......?"
+      ],
+      "jpchoice_data_list": [
+        "……え……？"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "Xin anh đừng liên lạc về học viện nữa.",
+      "jpname": "スティルインラブ",
+      "jptext": "学園への連絡は、しないでください。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Em, từ nay về sau...... vẫn sẽ tiếp tục ra trận.",
+      "jpname": "スティルインラブ",
+      "jptext": "私、この先も……\nレースに、出ます。",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "Anh không thích điều đó sao?",
+      "jpname": "スティルインラブ",
+      "jptext": "お嫌でしょうか？",
+      "choice_data_list": [
+        "K-Không phải...... nhưng mà......"
+      ],
+      "jpchoice_data_list": [
+        "い、いや……でも……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi bất giác ngập ngừng không nói nên lời. ......Still in Love khẽ nở một nụ cười đượm buồn.",
+      "jpname": "モノローグ",
+      "jptext": "思わず、言いよどんでしまった。\n……スティルインラブは、寂しそうに微笑む。",
+      "choice_data_list": [
+        "......Có chuyện gì vậy em?",
+        "......Sao đột nhiên lại thế hả em?"
+      ],
+      "jpchoice_data_list": [
+        "……どうしたんだ？",
+        "……どうしたの？"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "Sau khi chạy ở \"Kinko Sho\"...... em bỗng muốn mơ nhiều hơn, nhiều hơn nữa......",
+      "jpname": "スティルインラブ",
+      "jptext": "『金鯱賞』を走って……\nもっと、もっと……夢を見たくなったのです。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "――Xin anh hãy chỉ cho em trận đua tiếp theo. Hãy vạch ra giấc mơ tiếp theo...... cho em đi.",
+      "jpname": "スティルインラブ",
+      "jptext": "――次のレースを。\n次の夢を……示してください。"
+    },
+    {
+      "name": "",
+      "text": "Ánh mắt Still in Love nghiêm túc đến lạ. Xem ra đây là quyết định xuất phát từ tận đáy lòng em.",
+      "jpname": "モノローグ",
+      "jptext": "スティルインラブの瞳は真剣そのものだ。\nどうやら本心からの決断らしい。"
+    },
+    {
+      "name": "",
+      "text": "Có biết bao điều tôi cần phải hỏi cho rõ. Thế nhưng...... thứ đầu tiên trào dâng trong lồng ngực tôi lại là――",
+      "jpname": "モノローグ",
+      "jptext": "聞くべきことはたくさんある。しかし……\n真っ先に、胸中に浮かんだのは――"
+    },
+    {
+      "name": "",
+      "text": "Chiến thắng tiếp theo. Là niềm mong chờ cháy bỏng đối với chặng đua mới mà em ấy sắp khắc tên mình lên.",
+      "jpname": "モノローグ",
+      "jptext": "次なる勝利。\n彼女が新たに刻む、レースへの期待だった。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Trainer-san?",
+      "jpname": "スティルインラブ",
+      "jptext": "トレーナーさん？",
+      "choice_data_list": [
+        "......Ư, anh hiểu rồi, chúng ta hãy tiếp tục chạy nhé......!"
+      ],
+      "jpchoice_data_list": [
+        "……っ、わかった、走り続けよう……！"
+      ]
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Quả nhiên.",
+      "jpname": "スティルインラブ",
+      "jptext": "……やっぱり。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Người...... ở bộ dạng ấy mới thật là tuyệt vời nhất.",
+      "jpname": "スティルインラブ",
+      "jptext": "貴方は……そっちのほうが、素敵です。"
+    },
+    {
+      "name": "",
+      "text": "Sau khi bàn bạc, trận tiếp theo được ấn định là \"Takarazuka Kinen\"―― giải đua nơi người hâm mộ đang đặt nhiều kỳ vọng vào một Mã Nương Triple Tiara như em. Thế nhưng......",
+      "jpname": "モノローグ",
+      "jptext": "話し合いの結果、次走はトリプルティアラ\nウマ娘としてファンの期待も集まっていた、\n『宝塚記念』に決まった。しかし……。",
+      "choice_data_list": [
+        "(......Tôi bị làm sao thế này chứ――)",
+        "(......Tôi đang bị làm sao thế này――)"
+      ],
+      "jpchoice_data_list": [
+        "（……どうしちゃったんだ、俺――）",
+        "（……どうしちゃったの、私――）"
+      ],
+      "color_text_info_list": [
+        "Takarazuka Kinen"
+      ],
+      "jpcolor_text_info_list": [
+        "宝塚記念"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Khóe môi tôi bất giác giãn ra. Thay vì lo lắng cho sự thay đổi tâm ý của em, tôi lại không kìm nổi niềm vui sướng trong lòng...... và cảm thấy một nỗi ớn lạnh kỳ lạ trước chính bản thân mình――",
+      "jpname": "モノローグ",
+      "jptext": "頬が緩む。彼女の心変わりを気にするよりも、\n嬉しさを抑えきれない自分に……\n何か恐ろしいものを感じた――"
+    },
+    {
+      "name": "Still in Love",
+      "text": "............",
+      "jpname": "スティルインラブ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Tỉnh dậy đi.",
+      "jpname": "スティルインラブ",
+      "jptext": "……起きて。"
+    },
+    {
+      "name": "Sắc Đỏ Nội Tâm",
+      "text": "......Aha♡",
+      "jpname": "内なる紅",
+      "jptext": "……あはっ♡"
+    },
+    {
+      "name": "Sắc Đỏ Nội Tâm",
+      "text": "Ta biết chắc ngươi thế nào cũng sẽ đánh thức ta dậy mà...... Bởi vì ngươi――",
+      "jpname": "内なる紅",
+      "jptext": "必ず、ワタシを目覚めさせると思ってた……。\nだってアナタは――"
+    },
+    {
+      "name": "Sắc Đỏ Nội Tâm",
+      "text": "Cực kỳ tham lam...... và cực kỳ―― đói khát kia mà......",
+      "jpname": "内なる紅",
+      "jptext": "とんでもなく、強欲で……\nとぉんでもなく――飢えているもの……。"
+    },
+    {
+      "name": "Sắc Đỏ Nội Tâm",
+      "text": "Này, ngươi đã hạ quyết tâm rồi đúng không? Nghĩa là――",
+      "jpname": "内なる紅",
+      "jptext": "ねえ、覚悟が決まったのよね？\nつまり――"
+    },
+    {
+      "name": "Sắc Đỏ Nội Tâm",
+      "text": "Ta   muốn   làm   gì   cũng   được, đúng không nào......!?",
+      "jpname": "内なる紅",
+      "jptext": "好　　き　　に　　し　　て、\nいいってことよねェ……！？"
+    },
+    {
+      "name": "Still in Love",
+      "text": "......Được thôi. Để chiến thắng...... ta cần có ngươi mà.",
+      "jpname": "スティルインラブ",
+      "jptext": "……いいわ。\n勝つためには……貴方が必要だもの。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Hãy cho ta mượn sức mạnh của ngươi nhiều hơn trước nữa. ......Ngươi cứ việc hoành hành tùy thích.",
+      "jpname": "スティルインラブ",
+      "jptext": "これまで以上に、貴方の力を貸して。\n……暴れて構わない。"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Miễn là người ấy vui lòng――",
+      "jpname": "スティルインラブ",
+      "jptext": "あの方が、喜んでくれるなら――"
+    },
+    {
+      "name": "Still in Love",
+      "text": "Dù có phải hóa thành quái vật, ta cũng cam lòng.",
+      "jpname": "スティルインラブ",
+      "jptext": "化け物にだって、なってやる。"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "title": "Hồ sơ phá án tâm linh",
+  "jptitle": "オカルト捕物帳",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm đó, tôi cùng Fenomeno đi dạo quanh phố kết hợp tuần tra. Dù nói vậy, đường phố vẫn yên bình lạ thường——",
+      "jpname": "モノローグ",
+      "jptext": "この日は、フェノーメノと共に\nパトロールがてら街を散策していた。\nとはいえ、街は平和そのもので――"
+    },
+    {
+      "name": "Các bé gái",
+      "text": "Áaaaa!",
+      "jpname": "女の子たち",
+      "jptext": "きゃあぁー！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Tiếng hét của trẻ con!? ——Lập tức tới hiện trường!",
+      "jpname": "フェノーメノ",
+      "jptext": "子どもの悲鳴！？　――急行します！"
+    },
+    {
+      "name": "Bé gái A",
+      "text": "Nh-nhanh lên, nhanh lên! Nếu bị bắt thì bọn mình cũng......!",
+      "jpname": "女の子A",
+      "jptext": "は、早く、早く！\n捕まったら私たちも……！"
+    },
+    {
+      "name": "Bé gái B",
+      "text": "Ơ, kia là, một, một người to lớn...... Đằng này cũng có Ngài Furlong sao!?",
+      "jpname": "女の子B",
+      "jptext": "え、あれ、お、大きな人が……\nこっちにもハロン様ーっ！？",
+      "choice_data_list": [
+        "B-bình tĩnh nào! Bọn anh tới giúp các em đây!",
+        "B-bình tĩnh nào các em! Bọn anh đến cứu rồi đây!"
+      ],
+      "jpchoice_data_list": [
+        "お、落ちついて！助けにきたんだ！",
+        "お、落ちついて！助けにきたの！"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Th-thế rồi...... cho tôi hỏi cái gọi là Ngài Furlong đó rốt cuộc là ai vậy......?",
+      "jpname": "フェノーメノ",
+      "jptext": "そ、それで……そのハロン様というのは\nいったい何者か伺っても……。"
+    },
+    {
+      "name": "Bé gái A",
+      "text": "Ngài Furlong là...... một quái nhân cao kều mặc đồ sọc ngang đỏ trắng...... Gần đây ai cũng đồn ầm lên chuyện đó......",
+      "jpname": "女の子A",
+      "jptext": "ハロン様は……赤白のボーダーを着た\n背の高い怪人なの……。\n最近、みんなの間で噂になってて……。"
+    },
+    {
+      "name": "Bé gái B",
+      "text": "B-bọn em ban đầu chẳng tin chút nào đâu, nhưng mà...... vừa nãy, bọn em, nhìn thấy mất rồi...... Kh-không ngờ lại có thật......",
+      "jpname": "女の子B",
+      "jptext": "わ、私たちは全然信じてなかったんだけど、\nでも……さっき、み、見ちゃったんです……。\nほ、本当に、本当にいたなんて……。",
+      "choice_data_list": [
+        "Chuyện này không thể làm ngơ được rồi, Fenomeno",
+        "Chuyện này đúng là không thể bỏ qua được, Fenomeno"
+      ],
+      "jpchoice_data_list": [
+        "これは捨て置けないな、フェノーメノ",
+        "これは捨て置けないね、フェノーメノ"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "............",
+      "jpname": "フェノーメノ",
+      "jptext": "…………。",
+      "choice_data_list": [
+        "Meno? ......Em ổn không đấy?"
+      ],
+      "jpchoice_data_list": [
+        "メノ？……大丈夫？"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "T-tôi, tôi, tôi vẫn ổn ạ......!",
+      "jpname": "フェノーメノ",
+      "jptext": "だ、だ、だ、大丈夫であります……！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Tr-trước hết cứ theo nghiệp vụ cơ bản, đ-đi hỏi thăm thu thập thông tin trước đã!!",
+      "jpname": "フェノーメノ",
+      "jptext": "ま、まずは捜査の基本、\nき、聞き込みから始めます！！"
+    },
+    {
+      "name": "Người dân phố mua sắm A",
+      "text": "À, đó là truyền thuyết đô thị mới nổi gần đây đấy. Con nhà tôi cũng kể suốt: \"Hễ bị bắt là biến thành cọc mốc furlong đấy\".",
+      "jpname": "商店街の人A",
+      "jptext": "ああー、最近流行ってる都市伝説よ。\nうちの子も言ってたわ。\n『捕まるとハロン棒にされる～』って。"
+    },
+    {
+      "name": "Thanh niên mê tâm linh",
+      "text": "Nghe bảo nếu giữa phố tự dưng mọc lên một chiếc cọc mốc furlong lạc quẻ thì đó chính là kết cục của nạn nhân đấy. Cô cũng cẩn thận nhé?",
+      "jpname": "オカルト好きの青年",
+      "jptext": "街中に不自然なハロン棒があれば、\nそれは犠牲者の成れの果てなんだってよ。\nあんたも気をつけな？"
+    },
+    {
+      "name": "Ông lão đầy ẩn ý",
+      "text": "Những thứ như thế hiếm khi bén mảng ra phố lắm đấy. Chẳng hay đây có phải điềm báo cho một tai họa lớn sắp ập tới không nữa......",
+      "jpname": "意味深な老人",
+      "jptext": "ああいうモノは滅多に街へは来ない\nものなのだがな。これは何か大きな災いの\n先触れかもしれんのう……。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Th-th-thông tin cũng thu thập được, kh-khá nhiều rồi ạ......",
+      "jpname": "フェノーメノ",
+      "jptext": "だ、だ、だ、だいぶ情報が、\n集まってき、きたであります……。",
+      "choice_data_list": [
+        "......Chẳng lẽ, em đang sợ à?"
+      ],
+      "jpchoice_data_list": [
+        "……もしかして、怖い？"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "L-làm gì có chuyện đó!! Một người mang chí hướng làm Đồng minh của chính nghĩa sao có thể s-sợ ma quỷ được ch——",
+      "jpname": "フェノーメノ",
+      "jptext": "ま……まさか！！　正義の味方を志す者が\nお、お化けをこ、怖がるなどありえな――"
+    },
+    {
+      "name": "Bé gái C",
+      "text": "Áaaaaa!",
+      "jpname": "女の子C",
+      "jptext": "きゃああぁー！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Áaa!?!?",
+      "jpname": "フェノーメノ",
+      "jptext": "きゃあぁ！？！？"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Hự!? Không...... vừa rồi là tiếng trẻ con hét!",
+      "jpname": "フェノーメノ",
+      "jptext": "っ！？　いや……今のは子どもの悲鳴！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Không lẽ nào!!",
+      "jpname": "フェノーメノ",
+      "jptext": "……まさか！！"
+    },
+    {
+      "name": "Bé gái C",
+      "text": "Cứu vớiiiiii!!",
+      "jpname": "女の子C",
+      "jptext": "誰かぁぁぁ～～～！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Em có sao không, đấy——",
+      "jpname": "フェノーメノ",
+      "jptext": "大丈夫であります、か――"
+    },
+    {
+      "name": "",
+      "text": "Ở sâu trong con hẻm, bóng dáng quái nhân sọc đỏ trắng đang uốn éo chao đảo...... Vừa phát hiện ra chúng tôi——",
+      "jpname": "モノローグ",
+      "jptext": "路地の奥で、赤白のボーダー模様の怪人が\nゆらりとうごめく……。\nこちらを認識するや否や――",
+      "choice_data_list": [
+        "Này, đứng lại! Đừng có chạy!"
+      ],
+      "jpchoice_data_list": [
+        "あ、待て！逃げるな！"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Á, a, aaa......",
+      "jpname": "フェノーメノ",
+      "jptext": "あ、ああ、あああっ……。"
+    },
+    {
+      "name": "Bé gái C",
+      "text": "Huhu, oa oa!! Sợ quá đi mất!!",
+      "jpname": "女の子C",
+      "jptext": "う、うわああん！　こわいよぉぉおお～～！！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Hự............ khứ!!",
+      "jpname": "フェノーメノ",
+      "jptext": "ッ、…………くぅう！！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Tr-trẻ con...... trẻ con đang khóc lóc ngay trước mặt thế kia...... sao mình có thể vì sợ hãi mà chùn bước...... được chứ!!",
+      "jpname": "フェノーメノ",
+      "jptext": "こ、子ども……子どもが泣いているのに……\n怖くて、怖気づいて……い、いられるかぁ！！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Ừ, ừm, gừ, gừoooo! Tuyệt đối kh-không thể để các em nhỏ phải chịu thêm cảnh sợ hãi nào nữa!",
+      "jpname": "フェノーメノ",
+      "jptext": "う、うぅ、うお、おおおお！\nこれ以上、こ、子どもたちを怖い目に\nあわせるわけにはい、いかないであります！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "ĐỨNGGGGG LẠIIIIII ĐÓOOOOO! KHÔNGGGGGG THOÁTTTTT ĐÂUUUUU!",
+      "jpname": "フェノーメノ",
+      "jptext": "ま゛あ゛あ゛て゛え゛え゛え゛え゛！\nに゛か゛さ゛ん゛そ゛お゛お゛゛！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "ĐÃ BẮT GỌN——!!!",
+      "jpname": "フェノーメノ",
+      "jptext": "確保ーーー！！！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Không ngờ lại chỉ là một người bình thường cải trang...... Thật tình, gây náo loạn thiên hạ cũng vừa phải thôi chứ!",
+      "jpname": "フェノーメノ",
+      "jptext": "まさか、変装した人間だったとは……。\nまったく、人騒がせにも程がある！",
+      "choice_data_list": [
+        "Em lập công lớn rồi đấy, Fenomeno",
+        "Em lập công lớn rồi nhé, Fenomeno"
+      ],
+      "jpchoice_data_list": [
+        "お手柄だったな、フェノーメノ",
+        "お手柄だったね、フェノーメノ"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Không có gì đâu, tôi chỉ làm chuyện đương nhiên phải làm thôi ạ! Vậy tôi xin phép đi báo ngay cho các em nhỏ biết mối đe dọa từ Ngài Furlong đã qua rồi đây!",
+      "jpname": "フェノーメノ",
+      "jptext": "いえ、当然のことをしたまでであります！\nでは、さっそく子どもたちに\nハロン様の脅威は去ったと伝えてまいります！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "(Hihi, nụ cười của lũ trẻ hiện lên trong tâm trí mình rồi...... Đúng thế, cuối cùng mình cũng đã làm được!)",
+      "jpname": "フェノーメノ",
+      "jptext": "（ふふ、脳裏に広がる子どもたちの笑顔……\nそう、ついに私はやり遂げたのだ！）"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "(Giờ chỉ cần truyền đạt thật rõ ràng, rành mạch tin vui đáng mừng này cho các em ấy nữa thôi!)",
+      "jpname": "フェノーメノ",
+      "jptext": "（あとはこの喜ばしい事実を！\n明瞭に、はっきりと！\n伝えてあげるべしっ！）"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "NÀYYYYY! MỌI NGƯỜI ƠIIII!",
+      "jpname": "フェノーメノ",
+      "jptext": "お゛お゛お゛ーい゛！　み゛ん゛な゛ー！"
+    },
+    {
+      "name": "Các em nhỏ",
+      "text": "Áaaaaa! Q-quái nhân kìaaaaa!",
+      "jpname": "子どもたち",
+      "jptext": "ぎゃああああ！　か、怪人だあぁー！"
+    },
+    {
+      "name": "",
+      "text": "Lũ trẻ chạy tán loạn như bầy nhện vỡ tổ, để lại một mình Fenomeno đứng trơ trọi giữa đường——",
+      "jpname": "モノローグ",
+      "jptext": "蜘蛛の子を散らすように子どもたちは逃げ、\n後にはフェノーメノだけが残された――",
+      "choice_data_list": [
+        "Gọi to bất thình lình thế thì đúng là hơi đáng sợ thật đấy em nhỉ",
+        "......Thôi mà, chẳng cần nói thì sự thật cũng sớm lan truyền thôi em"
+      ],
+      "jpchoice_data_list": [
+        "さすがにいきなり声をかけるのは怖いかもね",
+        "……まあ、言わずとも真相はすぐ広まるよ"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Vì mừng rỡ khi phá được án nên tôi lỡ...... Xin nghiêm khắc tự kiểm điểm ạ!!",
+      "jpname": "フェノーメノ",
+      "jptext": "事件を解決できた嬉しさで、つい……。\n猛省いたします！！"
+    },
+    {
+      "name": "",
+      "text": "Fenomeno đỏ bừng cả mặt vì sự thiếu sót của bản thân.",
+      "jpname": "モノローグ",
+      "jptext": "自身のいたらなさに顔が熱くなる\nフェノーメノだった。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Đúng, nhỉ. Các em nhỏ ơi, giờ thì yên tâm được rồi nhé.",
+      "jpname": "フェノーメノ",
+      "jptext": "……そう、ですね。\n子どもたちよ、もう安心であります。"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng mấy ngày sau, thay thế cho quái nhân Ngài Furlong, một truyền thuyết đô thị mới mang tên \"Quái Nhân La Hét\" lại bắt đầu lan truyền khắp phố.",
+      "jpname": "モノローグ",
+      "jptext": "だが後日、怪人ハロン様に代わり、\n新たな都市伝説『スクリーミングガミガミ』\nの噂が流れ始めるのだった。"
+    }
+  ]
+}

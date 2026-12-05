@@ -1,0 +1,300 @@
+{
+  "title": "Món tâm đắc, Bon appétit!",
+  "jptitle": "とっておきをBon appétit!",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Sau khi đi chơi cùng Sakura Laurel, em ấy đã ngỏ lời mời tôi.",
+      "jpname": "モノローグ",
+      "jptext": "サクラローレルと出かけた後、\n彼女からお誘いがあった。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Lát nữa em định mượn căn bếp ở nhà ăn để pha một tách espresso đấy ạ.",
+      "jpname": "サクラローレル",
+      "jptext": "このあとカフェテリアのキッチンを\n借りて、エスプレッソを作る予定なんです。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Thế nên là...... nếu được, anh nếm thử cùng em nhé?",
+      "jpname": "サクラローレル",
+      "jptext": "それで……よかったら、\nぜひ召し上がっていただけないでしょうか？",
+      "choice_data_list": [
+        "Em định pha cho anh uống à?",
+        "Em pha cho anh thưởng thức sao?"
+      ],
+      "jpchoice_data_list": [
+        "俺に飲ませてくれるのか？",
+        "私に飲ませてくれるの？"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vâng ạ. ......Thật ra dạo gần đây em đang nghiên cứu cách pha chế nên muốn nghe đủ mọi cảm nhận từ anh lắm.",
+      "jpname": "サクラローレル",
+      "jptext": "はいっ。\n……実は、最近淹れ方を研究してるんですが\nいろいろと感想を聞きたくって。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Mục tiêu của em là tái hiện lại hương vị \"Espresso kiểu Pháp\" để pha cho bố uống đấy ạ!",
+      "jpname": "サクラローレル",
+      "jptext": "『フランスのエスプレッソ』を再現して、\nお父さんに飲んでもらうことが目標なんです！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Trong thời gian bố về nước và ở bên này, em nghĩ nếu có hương vị thân quen thì bố sẽ vui lắm!",
+      "jpname": "サクラローレル",
+      "jptext": "帰国してこっちにいる間も、親しみの\nある味があったら嬉しいと思うんですよ！",
+      "choice_data_list": [
+        "Nếu là vì chuyện đó thì anh sẵn lòng giúp ngay"
+      ],
+      "jpchoice_data_list": [
+        "そういうことなら、喜んで協力するよ"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Hừm hừm hưm......♪ Ừm, được rồi! Chắc nén cà phê thế này cũng ổn áp rồi nhỉ.",
+      "jpname": "サクラローレル",
+      "jptext": "ふっふふん、ふん……♪　うん、よしっ！\nタンピングもいい感じにできてるかな。",
+      "choice_data_list": [
+        "Em làm thuần thục thật đấy!",
+        "Em thao tác khéo tay ghê nhỉ!"
+      ],
+      "jpchoice_data_list": [
+        "すごく手際がいいな！",
+        "すごく手際がいいね！"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Ufufu, thật ra em đã được Cafe-chan chỉ dạy rồi tập luyện rất nhiều lần đấy ạ!",
+      "jpname": "サクラローレル",
+      "jptext": "うふふっ、実はカフェちゃんに教わって\nた～っくさん練習したんです！"
+    },
+    {
+      "name": "",
+      "text": "Sakura Laurel hào hứng bắt đầu kể lại chuyện lúc em ấy luyện tập――",
+      "jpname": "モノローグ",
+      "jptext": "サクラローレルは、練習した時のことを\n楽しそうに話し始めた――"
+    },
+    {
+      "name": "Manhattan Cafe",
+      "text": "Rang cà phê là cuộc chạy đua với thời gian đấy...... Xin hãy nhanh tay lấy hạt cà phê ra khỏi máy rồi làm nguội đi ạ.",
+      "jpname": "マンハッタンカフェ",
+      "jptext": "焙煎は、時間との勝負です……。\nコーヒー豆を機械から\n手早く取り出して、冷ましてください。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Ừ, mình hiểu rồi! Phải thật nhanh tay nhỉ!",
+      "jpname": "サクラローレル",
+      "jptext": "うん、わかった！　手早くだね！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Á...... nóng quá......! Máy rang cà phê lại nóng đến mức này sao!?",
+      "jpname": "サクラローレル",
+      "jptext": "あっ……つぅ……！\n焙煎機ってこんなに熱くなるんだ！？"
+    },
+    {
+      "name": "Manhattan Cafe",
+      "text": "Laurel-san có sao không ạ......? Nếu bị bỏng thì nên chườm đá vào sẽ tốt hơn đấy.",
+      "jpname": "マンハッタンカフェ",
+      "jptext": "大丈夫ですか……？\nヤケドしたなら、氷を当てた方がいいですよ。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Không sao, mình chỉ chạm khẽ thôi nên ổn mà! Quan trọng hơn là phải nhanh tay lên đúng không!",
+      "jpname": "サクラローレル",
+      "jptext": "ううん、軽く触っただけだから平気！\nそれよりも急がないと、だよね！"
+    },
+    {
+      "name": "Manhattan Cafe",
+      "text": "Tiếp theo là bước xay hạt...... Pha espresso thì cần xay siêu mịn. ......Thế nhưng với cối xay cầm tay thì kích thước hạt sẽ không đồng đều được.",
+      "jpname": "マンハッタンカフェ",
+      "jptext": "次は豆を挽いていきます……。\nエスプレッソには極細挽き。……ですが、\n手持ちのミルだと大きさが均一になりません。"
+    },
+    {
+      "name": "Manhattan Cafe",
+      "text": "Laurel-san hãy xay lại nhiều lần bằng cối xay nhé...... Kiên nhẫn...... hết lần này đến lần khác.",
+      "jpname": "マンハッタンカフェ",
+      "jptext": "何度かミルで挽き直してください……。\n根気強く……何回もです。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "............Ừm, đều rồi nhỉ? Cỡ này được chưa cậu?",
+      "jpname": "サクラローレル",
+      "jptext": "…………うん、均一になったかな？\nこんな感じでどう？"
+    },
+    {
+      "name": "Manhattan Cafe",
+      "text": "......Thêm một chút nữa nhé. Xin hãy gom những hạt có kích thước gần giống nhau lại...... Xay lại thêm lần nữa là sẽ đều tăm tắp ngay thôi.",
+      "jpname": "マンハッタンカフェ",
+      "jptext": "……もう少しですね。\n近い大きさの豆を集めてください……。\n挽き直せば、整うと思いますので。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Ra thế......! Ừ, mình hiểu rồi. Mình sẽ xoay thật nhiều cho tới khi pha ra vị thật ngon!",
+      "jpname": "サクラローレル",
+      "jptext": "そっか……！　うん、わかった。\nおいしくなるまで、たくさん回すね！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Phù...... hoàn thành rồi, nhỉ!? Đây chính là tách espresso của mình......!",
+      "jpname": "サクラローレル",
+      "jptext": "ふぅ……完成、かな！？\nこれが私のエスプレッソ……！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Vậy thì...... mình xin phép thưởng thức đây!",
+      "jpname": "サクラローレル",
+      "jptext": "それでは……いただきます！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Ưm...... ưm?! Đắng ghê gớm luôn!! Sao lại thế nhỉ......!?",
+      "jpname": "サクラローレル",
+      "jptext": "ん……んんっ？　かなり苦いっ！！\nどうして……！？"
+    },
+    {
+      "name": "Manhattan Cafe",
+      "text": "......Có lẽ là do...... từ lúc lấy hạt ra khỏi máy rang cho tới khi làm nguội hơi bị mất thời gian đấy ạ. Trong khoảng thời gian đó, hạt vẫn tiếp tục bị rang chín thêm......",
+      "jpname": "マンハッタンカフェ",
+      "jptext": "……焙煎機から取り出した豆を冷ますまで……\n時間を要してしまったため、かと。\nその間にも、焙煎は進んでしまうのです……。"
+    },
+    {
+      "name": "Manhattan Cafe",
+      "text": "Với lại...... dù Laurel-san đã xoay cối rất nhiều lần rồi nhưng...... vẫn còn thiếu một chút xíu. ......Hương vị vẫn hơi thiếu độ đồng nhất một chút.",
+      "jpname": "マンハッタンカフェ",
+      "jptext": "それと……ミルをたくさん回して\nいただいたのですが……もう少しでしたね。\n……味に、少々バラつきが感じられます。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Hừm hừm...... Kể cả sau khi lấy ra khỏi máy thì hạt vẫn tiếp tục chín thêm...... rồi kích thước hạt cũng làm hương vị thay đổi theo, ra là vậy.",
+      "jpname": "サクラローレル",
+      "jptext": "ふむふむ……。機械から出した後も\n豆の焙煎が進んで……豆の大きさで\n味わいも変わってくる、と。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Nói cách khác, tùy thuộc vào cách rang và cách xay hạt mà mình cũng có thể tinh chỉnh hương vị được nhỉ!",
+      "jpname": "サクラローレル",
+      "jptext": "……ということは、焙煎や豆の挽き方次第で、\n味の微調整もできるんだね！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Được rồi, tiến thêm một bước! Hướng tới hương vị bố thích, dù bao nhiêu lần mình cũng sẽ thử lại!",
+      "jpname": "サクラローレル",
+      "jptext": "よーし、一歩前進！\nお父さんの好きな味を目指して、\n何回でもトライするよ！"
+    },
+    {
+      "name": "Manhattan Cafe",
+      "text": "Fufu...... Hành trình pha nên tách espresso lý tưởng...... tôi cũng sẽ...... giúp sức tới cùng.",
+      "jpname": "マンハッタンカフェ",
+      "jptext": "ふふっ……理想のエスプレッソ作り……\n私も、最後まで……お手伝いします。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Thời gian chiết xuất chuẩn xác luôn...... Ừm! Màu caramel đẹp quá! Lớp crema cũng hoàn hảo luôn♪",
+      "jpname": "サクラローレル",
+      "jptext": "抽出時間はぴったりで……うん！\nキレイなキャラメル色！　クレマもばっちり♪"
+    },
+    {
+      "name": "",
+      "text": "Sakura Laurel chăm chút tỉ mỉ cho tách cà phê đến tận công đoạn cuối cùng. Có thể thấy em ấy đã không ngừng thử thách bản thân qua biết bao lần thất bại để làm chủ được kỹ thuật này.",
+      "jpname": "モノローグ",
+      "jptext": "サクラローレルは最後まで丁寧にコーヒーと\n向き合う。何度も失敗しながら挑戦を続け、\n技術を習得したことがうかがえる。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Đây ạ, tách espresso tuyệt hảo nhất! Mời Trainer-san thưởng thức nhé♪",
+      "jpname": "サクラローレル",
+      "jptext": "はいっ、最高のエスプレッソです！\n召し上がれ、トレーナーさん♪"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Hương vị thế nào hả anh......?",
+      "jpname": "サクラローレル",
+      "jptext": "お味はどうですか……？",
+      "choice_data_list": [
+        "Ừm...... 100 điểm luôn!"
+      ],
+      "jpchoice_data_list": [
+        "うん……100点！"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Oaa, 100 điểm cơ à! Tuyệt vời, thích quá đi♪",
+      "jpname": "サクラローレル",
+      "jptext": "わあ、100点！　やったやった～♪"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Nào nào, em cũng uống thử xem sao! Em xin phép nhé!",
+      "jpname": "サクラローレル",
+      "jptext": "さてさて、私も飲んでみようっと！\nいただきまーす！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Ưm...... ừm! Ngon thật đấy! Nhưng mà――",
+      "jpname": "サクラローレル",
+      "jptext": "ん……うん！　おいしい！\nでも――"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Bố em thích vị chua thanh dễ uống, nên chắc vị êm dịu hơn một chút nữa thì sẽ hợp hơn nhỉ. ――Ừm, cố lên nào!",
+      "jpname": "サクラローレル",
+      "jptext": "お父さんは口当たりのいい酸味が好きだから、\nもうすこしまろやかな味がいいかな。\n――うん、頑張ろっ！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Trainer-san, lần sau em lại nhờ anh nếm thử tiếp nữa được không ạ?",
+      "jpname": "サクラローレル",
+      "jptext": "トレーナーさん、また次も\n味見、お願いできますか？",
+      "choice_data_list": [
+        "Tất nhiên rồi!",
+        "Vị cà phê hiện tại anh cũng thấy ngon và thích lắm rồi"
+      ],
+      "jpchoice_data_list": [
+        "もちろん！",
+        "今のコーヒーの味も美味しくて好きだよ"
+      ]
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Cứ giao cho em ạ! Em nhất định sẽ vượt xa cả sự kỳ vọng của Trainer-san cho xem!",
+      "jpname": "サクラローレル",
+      "jptext": "任せてください！\nトレーナーさんの期待を飛び越えてみせます！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Á, hay là lần tới em thử làm thêm cả bánh ngọt ăn kèm với espresso nữa nhé?",
+      "jpname": "サクラローレル",
+      "jptext": "あっ、今度はエスプレッソに合うお菓子も\n一緒に作ってみようかな？"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Lúc đó cũng nhờ anh nếm thử cả món ấy nữa nhé, Trainer-san♪",
+      "jpname": "サクラローレル",
+      "jptext": "そっちの味見もお願いしますね、\nトレーナーさん♪"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Đây là khẩu vị của Trainer-san sao...... Hừm hừm, em sẽ ghi nhớ kỹ ạ.",
+      "jpname": "サクラローレル",
+      "jptext": "これがトレーナーさんの好み……。\nふむふむ、覚えておきます。"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "......Fufu, thật tốt quá vì đã được anh thưởng thức tách cà phê này!",
+      "jpname": "サクラローレル",
+      "jptext": "……ふふっ、トレーナーさんに\n飲んでもらってよかったです！"
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Được anh khen ngon làm em có thêm tự tin nhiều lắm ạ♪",
+      "jpname": "サクラローレル",
+      "jptext": "おいしいって言ってもらえて\nすごく自信がつきました♪"
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Trên đường cùng Oguri Cap đi chơi về, tôi ghé ngang qua khu phố mua sắm. Thế rồi—",
+      "jpname": "モノローグ",
+      "jptext": "オグリキャップと出かけた帰りに、\n商店街へと立ち寄った。すると――"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Mùi thơm quá... Khu phố mua sắm vào tầm giờ này kích thích vị giác thật đấy.",
+      "jpname": "オグリキャップ",
+      "jptext": "いい匂いがする……。\nこの時間帯の商店街は、食欲がそそられるな。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "À... Tôi đói bụng rồi...",
+      "jpname": "オグリキャップ",
+      "jptext": "ああ……\nお腹が、すいた……。"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Nào nào, Lễ hội Bốc thăm Đại Cát đầu xuân đang diễn ra đây! Giải Đặc biệt lại là \"Vé du lịch suối nước nóng\" đấy nhé!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Vé du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Giải Nhất là \"Hamburg cà rốt thượng hạng\", giải Nhì là \"Cà rốt chất đầy núi\", giải Ba là \"1 củ cà rốt\"!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Hai người trông thân thiết đằng kia ơi! Nếu tiện thì ghé vào quay thử một lượt đi nào!",
+      "jpname": "商店街の人",
+      "jptext": "そこの仲良しそうなお2人！\nよければやっていかないかい～！"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Hamburg cà rốt thượng hạng, cơ à...!",
+      "jpname": "オグリキャップ",
+      "jptext": "特上にんじんハンバーグ、だと……！"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Trainer! Chơi đi... bốc thăm ấy!",
+      "jpname": "オグリキャップ",
+      "jptext": "トレーナー！\nやろう……福引を！"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "1 lần... ừ, chỉ cần 1 lần thôi cũng được. Trainer, cho tôi một cơ hội được không?",
+      "jpname": "オグリキャップ",
+      "jptext": "1回……うん、1回だけでいいんだ。\n私にチャンスをくれないか？"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Nếu quay 1 lần mà chẳng trúng gì, tôi sẽ dứt khoát bỏ cuộc. Vậy nên, làm ơn... nhờ anh đấy!",
+      "jpname": "オグリキャップ",
+      "jptext": "1回で何も出なければ、潔く諦める。\nだから、どうか……頼む！",
+      "choice_data_list": [
+        "Tất nhiên là được chứ",
+        "Được thôi, em cứ chơi đi"
+      ],
+      "jpchoice_data_list": [
+        "もちろんいいぞ",
+        "もちろんいいよ"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "...! Cảm ơn anh!",
+      "jpname": "オグリキャップ",
+      "jptext": "……っ！\nありがとう！"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Cơ hội đã nhận, tôi nhất định sẽ nắm lấy. Tôi sẽ mang món hamburg cà rốt thượng hạng về!",
+      "jpname": "オグリキャップ",
+      "jptext": "もらったチャンスは、必ず活かす。\n特上にんじんハンバーグを、手に入れてくる！",
+      "choice_data_list": [
+        "Khoan đã, trước hết phải có vé bốc thăm đã chứ!",
+        "Khoan đã nào, trước hết em phải có vé bốc thăm đã!"
+      ],
+      "jpchoice_data_list": [
+        "待て、まず福引券を手に入れないと！",
+        "待って、まず福引券を手に入れないと！"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Ưm, vé bốc thăm à? Thứ đó lấy ở đâu vậy?",
+      "jpname": "オグリキャップ",
+      "jptext": "む、福引券？\nそれはどこで手に入るんだ？",
+      "choice_data_list": [
+        "Mua đồ xong là được tặng đấy",
+        "Cứ mua đồ xong là người ta phát cho ngay ấy mà"
+      ],
+      "jpchoice_data_list": [
+        "買い物をしたらもらえるぞ",
+        "買い物をしたらもらえるよ"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Tôi hiểu rồi. Vậy để tôi mua chút đồ ăn vặt.",
+      "jpname": "オグリキャップ",
+      "jptext": "わかった。\nおやつでも買っておこう。"
+    },
+    {
+      "name": "",
+      "text": "...Thế là chúng tôi đã có được 1 tấm vé bốc thăm.",
+      "jpname": "モノローグ",
+      "jptext": "……ということで、福引券1枚をゲットした。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Được rồi...! Đi thôi, Trainer!",
+      "jpname": "オグリキャップ",
+      "jptext": "よし……！\n行こう、トレーナー！"
+    },
+    {
+      "name": "",
+      "text": "Với vẻ mặt nghiêm túc, Oguri Cap đặt tay lên lồng quay số. Không khí căng thẳng cứ như thể trước giờ xuất phát một trận đua vậy...",
+      "jpname": "モノローグ",
+      "jptext": "真剣な表情のオグリキャップが、\n抽選器に手をかける。\nまるでレース前のような緊張感だ……。"
+    },
+    {
+      "name": "",
+      "text": "Và rồi— em ấy xoay mạnh tay quay! Kết quả là—",
+      "jpname": "モノローグ",
+      "jptext": "そして――力強く回した！\n結果は――"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Trời ơi là trời! Xin chúc mừng haaaai vị!! Giải Đặc biệt \"Vé du lịch suối nước nóng\" đã nổ rồiiii!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Cái gì...! Du lịch suối nước nóng...!",
+      "jpname": "オグリキャップ",
+      "jptext": "なっ……！\n温泉旅行……！"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Quay trúng giải này là được đưa đi du lịch suối nước nóng luôn sao!?",
+      "jpname": "オグリキャップ",
+      "jptext": "この福引は、\n温泉旅行に連れて行ってくれるのか！？",
+      "choice_data_list": [
+        "Ừ, đó là vé giải Đặc biệt đấy",
+        "Phải rồi, vé giải Đặc biệt luôn đó em"
+      ],
+      "jpchoice_data_list": [
+        "ああ、特賞のチケットだ",
+        "うん、特賞のチケットだよ"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Ra là vậy. Lúc nãy tôi chỉ nghe lọt mỗi chữ hamburg cà rốt thượng hạng thôi...",
+      "jpname": "オグリキャップ",
+      "jptext": "そうだったのか。特上にんじんハンバーグ\nしか聞こえていなかった……。",
+      "choice_data_list": [
+        "Không phải hamburg nên em thấy tiếc à?"
+      ],
+      "jpchoice_data_list": [
+        "ハンバーグじゃなくて残念？"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "...Không, tôi vui lắm. Thậm chí còn vui hơn cả trúng hamburg nữa.",
+      "jpname": "オグリキャップ",
+      "jptext": "……いや、すごく嬉しい。\nむしろ、ハンバーグよりも嬉しいな。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Tôi thích suối nước nóng lắm. Ở quê nhà, tôi cũng hay đi dạo qua mấy suối nước nóng ẩn mình.",
+      "jpname": "オグリキャップ",
+      "jptext": "温泉は大好きなんだ。\n故郷でも、よく秘湯巡りをしたものだ。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Ra vậy, được đi suối nước nóng thật sao...",
+      "jpname": "オグリキャップ",
+      "jptext": "そうか、温泉に行けるのか……。",
+      "choice_data_list": [
+        "Em rủ bạn bè nào đi cùng xem"
+      ],
+      "jpchoice_data_list": [
+        "誰か友だちを誘っておいで"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Bạn bè... ưm, khó nghĩ thật đấy. Người bạn mà tôi muốn cùng đi suối nước nóng...",
+      "jpname": "オグリキャップ",
+      "jptext": "友だち……ううん、悩むな。\n一緒に温泉に行きたい、友だち……。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "...Này, tấm vé này, anh giữ hộ tôi một thời gian được không?",
+      "jpname": "オグリキャップ",
+      "jptext": "……なあ、この券、\nしばらく預かっておいてくれないか？",
+      "choice_data_list": [
+        "Được thôi... nhưng sao thế em?"
+      ],
+      "jpchoice_data_list": [
+        "いいけど……どうして？"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Dù sao đi nữa, bây giờ chắc cũng chưa đi ngay được đâu. Cả tôi lẫn mọi người đều còn nhiều việc phải làm.",
+      "jpname": "オグリキャップ",
+      "jptext": "いずれにせよ、いますぐには行けないだろう。\n私もみんなも、やるべきことがある。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Vậy thì anh giữ vẫn an toàn hơn. Để tôi giữ khéo lại cho vào máy giặt quay chung với quần áo mất.",
+      "jpname": "オグリキャップ",
+      "jptext": "なら、キミが持っていた方が安全だ。\n私だと、洗濯物と一緒に回しかねない。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Vì vậy, nhờ anh giữ giúp nhé.",
+      "jpname": "オグリキャップ",
+      "jptext": "だから、よろしく頼む。"
+    },
+    {
+      "name": "",
+      "text": "...Thấy em ấy nói cũng có lý, nên tôi nhận giữ hộ tấm vé du lịch suối nước nóng.",
+      "jpname": "モノローグ",
+      "jptext": "……一理あると思ったので、\n温泉旅行券を預かることになった。"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Xin chúc mừng, trúng giải Nhất rồi! Phần thưởng là \"Hamburg cà rốt thượng hạng\" đây ạ!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Ôi...! Ôi ôi...!",
+      "jpname": "オグリキャップ",
+      "jptext": "おお……！\nおおおお……！"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Đây chính là hamburg cà rốt thượng hạng sao...! Sao mà to thế này, sao mà dày thế này...!",
+      "jpname": "オグリキャップ",
+      "jptext": "これが特上にんじんハンバーグ……！\nなんという大きさ、なんという厚さ……！"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "...Ực.",
+      "jpname": "オグリキャップ",
+      "jptext": "……ごくっ。",
+      "choice_data_list": [
+        "Chưa được đâu đấy, Oguri",
+        "Chưa ăn được đâu nhé, Oguri"
+      ],
+      "jpchoice_data_list": [
+        "まだだぞ、オグリ",
+        "まだだよ、オグリ"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "...Không sao đâu. Tôi không làm cái chuyện ăn ngấu nghiến ngay tại đây đâu.",
+      "jpname": "オグリキャップ",
+      "jptext": "……大丈夫だ。\nここで食べるような真似はしない。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Vậy nên, mau về thôi. Trước khi cái miệng của tôi mất kiểm soát!",
+      "jpname": "オグリキャップ",
+      "jptext": "だから、早く帰ろう。\n私の口が、暴走しないうちに！"
+    },
+    {
+      "name": "",
+      "text": "...Sau đó, tôi phải cố sức đuổi theo bước chân rảo nhanh hơn hẳn ngày thường của Oguri Cap, cuối cùng cũng được thưởng thức một bữa thịnh soạn ngon lành.",
+      "jpname": "モノローグ",
+      "jptext": "……その後、いつもよりもだいぶ早歩きな\nオグリキャップを必死で追いかけ、\nなんとか美味しいごちそうを頂いたのだった。"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Giải Nhì đây!! Phần thưởng là \"Cà rốt chất đầy núi\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Ưm, cà rốt chất đầy núi à... Kiểu này cũng vui phết đấy chứ!",
+      "jpname": "オグリキャップ",
+      "jptext": "む、にんじん山盛りか……。\nこれはこれで、嬉しいものだな！"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Nhưng mà, hamburg... Quả nhiên tôi vẫn muốn ăn thử ghê...",
+      "jpname": "オグリキャップ",
+      "jptext": "だが、ハンバーグ……\nやっぱり、食べたかったな……。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "...A.",
+      "jpname": "オグリキャップ",
+      "jptext": "……あ。",
+      "choice_data_list": [
+        "Sao thế em?",
+        "Có chuyện gì vậy em?"
+      ],
+      "jpchoice_data_list": [
+        "どうしたんだ？",
+        "どうしたの？"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Hamburg cà rốt, suy cho cùng nguyên gốc cũng từ cà rốt mà ra. Nói cách khác, đống cà rốt này—",
+      "jpname": "オグリキャップ",
+      "jptext": "にんじんハンバーグは、元を辿ればにんじん。\nつまりこのにんじんたちは――"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Cũng có thể coi là hamburg rồi. Ừ... ổn đấy!",
+      "jpname": "オグリキャップ",
+      "jptext": "ハンバーグでもあるということだ。\nうん……いける！"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, tôi cùng Oguri Cap ôm cả đống cà rốt vui vẻ mang về.",
+      "jpname": "モノローグ",
+      "jptext": "その後オグリキャップと、\nたくさんのにんじんを抱えて\n仲良く持ち帰った。"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Giải Ba đây! Phần thưởng là \"1 củ cà rốt\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "...M-Một củ...",
+      "jpname": "オグリキャップ",
+      "jptext": "……い、1本……。",
+      "choice_data_list": [
+        "...Em có sao không?",
+        "...Em ổn chứ?"
+      ],
+      "jpchoice_data_list": [
+        "……大丈夫か？",
+        "……大丈夫？"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "...Tôi ổn mà. Tôi chợt nhớ ra một chuyện...",
+      "jpname": "オグリキャップ",
+      "jptext": "……大丈夫だ。\n思い出したんだ……。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Hồi còn nhỏ ở quê nhà... có lần tôi đói cồn cào không chịu nổi.",
+      "jpname": "オグリキャップ",
+      "jptext": "幼い頃、故郷で……\nどうしてもお腹がすいたときがあった。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Lúc ấy, Ông Shige gặp bên đường đã cho tôi 1 củ cà rốt.",
+      "jpname": "オグリキャップ",
+      "jptext": "そのとき道端で会ったシゲさんが、\n1本のにんじんをくれたんだ。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Khi cắn vào củ cà rốt đó, tôi thấy nó ngọt... hơn bất kỳ củ cà rốt nào mình từng ăn trước đó.",
+      "jpname": "オグリキャップ",
+      "jptext": "それをかじった時、それまで食べた\nどのにんじんよりもずっと……甘く感じた。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "...Tôi có cảm giác, củ cà rốt này chắc hẳn cũng sẽ có hương vị như thế.",
+      "jpname": "オグリキャップ",
+      "jptext": "……このにんじんも、きっと\nそんな味がする……気がする。"
+    },
+    {
+      "name": "",
+      "text": "Vừa ngắm nhìn Oguri Cap nâng niu nhấm nháp từng miếng củ cà rốt trên tay, hôm đó chúng tôi thong thả ra về...",
+      "jpname": "モノローグ",
+      "jptext": "1本のにんじんを大切にかじる\nオグリキャップを眺めつつ、\nその日はゆっくり帰った……。"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Tiếc quá, trật mất rồi! Quà tham gia là \"Khăn giấy\" đây nhé.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "...! Khăn giấy... là khăn giấy sao...",
+      "jpname": "オグリキャップ",
+      "jptext": "……っ！\nティッシュ……ティッシュか……。"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "...Nếu đem luộc lên, liệu có ăn được không nhỉ...",
+      "jpname": "オグリキャップ",
+      "jptext": "……茹でれば、\n食べられたりしないだろうか……。"
+    },
+    {
+      "name": "",
+      "text": "Để Oguri Cap không làm điều dại dột, tôi đã phải hết sức dỗ dành an ủi em ấy...",
+      "jpname": "モノローグ",
+      "jptext": "オグリキャップが早まらないよう、\n必死に慰めたのだった……。"
+    }
+  ]
+}

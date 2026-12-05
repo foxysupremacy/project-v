@@ -1,0 +1,522 @@
+{
+  "title": "CASE. Tuần tra liên lạc",
+  "jptitle": "CASE.　巡回連絡",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "'CASE. Tuần tra liên lạc'",
+      "jpname": "モノローグ",
+      "jptext": "『CASE.　巡回連絡』"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Hà a a a......!",
+      "jpname": "フェノーメノ",
+      "jptext": "はぁぁぁぁ……！"
+    },
+    {
+      "name": "Meno & Biko",
+      "text": "Hự a a a a! Hà a a!",
+      "jpname": "メノ＆ビコー",
+      "jptext": "せぇぇぇぇぇぇい！\nはぁぁーーー！"
+    },
+    {
+      "name": "",
+      "text": "(Bốp!)",
+      "jpname": "モノローグ",
+      "jptext": "（スパーン！）",
+      "choice_data_list": [
+        "Fenomeno, 1 điểm!!"
+      ],
+      "jpchoice_data_list": [
+        "フェノーメノ、1本！！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Hôm nay Fenomeno nhận lời mời của Biko Pegasus—một Mã Nương cự ly ngắn mang chí hướng chính nghĩa—cùng giao đấu kiếm đạo tại võ đường trong học viện.",
+      "jpname": "モノローグ",
+      "jptext": "この日フェノーメノは、\n正義の志を持つ短距離ウマ娘ビコーペガサス\nに誘われ、学内の道場で剣を交えていた。",
+      "color_text_info_list": [
+        "Biko Pegasus"
+      ],
+      "jpcolor_text_info_list": [
+        "ビコーペガサス"
+      ]
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "Phù! Tiền bối Fenomeno đánh kiếm cũng giỏi quá trời luôn!",
+      "jpname": "ビコーペガサス",
+      "jptext": "ぷは～！\nフェノーメノ先輩は剣も強いなー！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Hahaha. Tại từ nhỏ tôi đã được cha đặc huấn bằng báo cuộn tròn rồi mà.",
+      "jpname": "フェノーメノ",
+      "jptext": "はははっ。幼い頃から丸めた新聞紙で\n父に特訓していただきましたので。"
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "! Giống hệt em luôn! ......Chắc tại bố của tiền bối Fenomeno với bố của em đều làm cảnh sát nhỉ?",
+      "jpname": "ビコーペガサス",
+      "jptext": "！　うちと一緒！\n……フェノーメノ先輩のお父ちゃんも\nアタシのお父ちゃんも警察官だから？"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Hahaha. Có lẽ đó là chuyện thường thấy ở nhà cảnh sát chăng.",
+      "jpname": "フェノーメノ",
+      "jptext": "はははは。\nあるある、なのかもしれませんね。"
+    },
+    {
+      "name": "Bamboo Memory",
+      "text": "Fenomeno, hóa ra ở đây à!",
+      "jpname": "バンブーメモリー",
+      "jptext": "フェノーメノ、ここにいたっスか！"
+    },
+    {
+      "name": "Bamboo Memory",
+      "text": "Chào cả Biko và Trainer-san nữa nhé! Xin lỗi đã làm phiền!",
+      "jpname": "バンブーメモリー",
+      "jptext": "ビコーもトレーナーさんも！\nどもっス！",
+      "color_text_info_list": [
+        "Biko"
+      ],
+      "jpcolor_text_info_list": [
+        "ビコー"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Người vừa xuất hiện là Bamboo Memory. Trưởng ban của Ủy ban Kỷ luật mà Fenomeno đang trực thuộc.",
+      "jpname": "モノローグ",
+      "jptext": "現れたのはバンブーメモリー。\nフェノーメノが所属する\n風紀委員会の委員長だ。",
+      "choice_data_list": [
+        "Chào cậu. Việc cậu tới tận đây nghĩa là......",
+        "Chào cậu. Cậu đích thân tới đây nghĩa là......"
+      ],
+      "jpchoice_data_list": [
+        "こんにちは。君が来たってことは……",
+        "こんにちは。貴方が来たってことは……"
+      ],
+      "color_text_info_list": [
+        "Bamboo Memory"
+      ],
+      "jpcolor_text_info_list": [
+        "バンブーメモリー"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Ở ủy ban có vụ việc gì xảy ra sao?",
+      "jpname": "フェノーメノ",
+      "jptext": "何か、委員会で事件が？"
+    },
+    {
+      "name": "Bamboo Memory",
+      "text": "Không, nói là vụ việc ở ủy ban thì không phải! Mà là chuyện liên quan tới mấy cậu đấy! Fenomeno!",
+      "jpname": "バンブーメモリー",
+      "jptext": "いえ、委員会で事件というより！\nアンタたちのことっス！　フェノーメノ！"
+    },
+    {
+      "name": "Bamboo Memory",
+      "text": "Cậu có sao không vậy!? Có bị tổn thương gì trong lòng không đấy!? Mọi người trong Ủy ban Kỷ luật lo lắng lắm luôn!",
+      "jpname": "バンブーメモリー",
+      "jptext": "大丈夫っスか！？　心痛めてないっスか！？\n風紀委員のみんなも心配してたっス！",
+      "choice_data_list": [
+        "Lo lắng chuyện liên quan tới bọn anh với Fenomeno sao......?"
+      ],
+      "jpchoice_data_list": [
+        "フェノーメノたちのことで心配……？"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Người hâm mộ của tôi đã có hành động kỳ lạ nào trên mạng sao......?",
+      "jpname": "フェノーメノ",
+      "jptext": "私のファンの方々が、\nインターネットで妙な行動を……？"
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "......Oa! Chẳng lẽ là cái này sao......?",
+      "jpname": "ビコーペガサス",
+      "jptext": "……わ！\nもしかして、これか……？"
+    },
+    {
+      "name": "",
+      "text": "Vụ lùm xùm trên mạng xã hội ấy ban đầu chỉ nhen nhóm từ một mồi lửa nhỏ.",
+      "jpname": "モノローグ",
+      "jptext": "そのSNSでの騒ぎは、\n最初は小さな火種から始まっていた。"
+    },
+    {
+      "name": "@0x0_987654",
+      "text": "'[Review lần đầu đi xem đua] Trường đua Kyoto đẹp xỉu luôn ấy! Lần đầu đi mà choáng ngợp ghê'",
+      "jpname": "＠0x0_987654",
+      "jptext": "『【初めてのレースレポ】\n京都レース場ってすっごい綺麗なんだね！\n初めて行ったけど感動しちゃった』"
+    },
+    {
+      "name": "@0x0_987654",
+      "text": "'Hài nhất là một Mã Nương tên Gold Ship hay gì đó! Mang cả robot vào trường đua luôn...... Hóa ra đua giải cũng cho tấu hài thoải mái ghê!'",
+      "jpname": "＠0x0_987654",
+      "jptext": "『特に面白かったのがゴールドシップ？\nってウマ娘！　ロボットを持ち込んでて……\n意外とレースっておふざけOKなんだね！』"
+    },
+    {
+      "name": "@GolshiOsushi3",
+      "text": "'Gửi bạn @0x0_987654, trường hợp đó cá biệt lắm...... Các bạn khác đều nghiêm túc cả đấy ạ......'",
+      "jpname": "＠ごるしおすし3",
+      "jptext": "『＠0x0_987654　さん\nあれはかなり特殊なので……\n他は真面目な子ばっかりなんです……』"
+    },
+    {
+      "name": "@00RaceRace00",
+      "text": "'Ối giời...... bài đăng đang bị lan truyền kia hơi căng rồi đấy? Tenno Sho Mùa Xuân là sân khấu danh giá mà. Tự dưng người mới lại hiểu lầm tai hại thế này'",
+      "jpname": "＠00レースレース00",
+      "jptext": "『げ～……拡散されてる投稿まずくない？\n春天は品格がある舞台なのに。\n新規にひどい勘違いされてるー』"
+    },
+    {
+      "name": "@BanHangRao01",
+      "text": "'Golshi vốn thuộc hệ tấu hài mà. Nghiêm túc với bả là thua chắc haha'",
+      "jpname": "＠ラチ友01",
+      "jptext": "『ゴルシは面白枠やから。\n本気にしたら負けwwww』"
+    },
+    {
+      "name": "@ShibaTaro",
+      "text": "'Coi thường quá đà rồi đấy. Golshi cũng từng vô địch Kikuka Sho đấy nhé. Mà cũng ghét cái kiểu để thiên hạ coi thường của Golshi nữa'",
+      "jpname": "＠芝太郎",
+      "jptext": "『舐めすぎ。ゴルシも菊花賞獲ってるし。\nつか舐めさせてるゴルシもやだ』"
+    },
+    {
+      "name": "@MeCon_MaNuong",
+      "text": "'Nhìn những cô gái nỗ lực thầm lặng không được đánh giá đúng, còn thời buổi nay cứ làm trò gây chú ý là thắng thế mà thấy buồn thật. Đua giải từ bao giờ lại dễ dãi thế?'",
+      "jpname": "＠ハハ娘_ウマ娘",
+      "jptext": "『裏で頑張っている娘が評価されずに、\n目立った者勝ちの今が正直、悲しい。\nレースってそんなに緩かった？』"
+    },
+    {
+      "name": "@MenoMenon",
+      "text": "'Fenomeno mới là đồng minh của chính nghĩa! Khác một trời một vực với cái cô Golshi chuyên phá đám!'",
+      "jpname": "＠メノメノン",
+      "jptext": "『フェノーメノは正義の味方！\nひっかき回すゴルシとは全然違う！』"
+    },
+    {
+      "name": "@DânCỏXanh",
+      "text": "'Golshi lo làm chuyện chính đáng thay vì bày trò đi chứ! Fenomeno, cứ dạy cho cô ta bài học nhớ đời liên tục vào!'",
+      "jpname": "＠芝の民",
+      "jptext": "『ゴルシは遊ぶよりもやることあんだろ！\nフェノーメノ、お灸据え続けてくれよ！』"
+    },
+    {
+      "name": "SNS",
+      "text": "'Golshi thì——' 'Golshi là——' 'Golshi đúng là——' 'Golshi——'",
+      "jpname": "SNS",
+      "jptext": "『ゴルシは――』『ゴルシは――』\n『ゴルシは――』『ゴルシは――』",
+      "choice_data_list": [
+        "Ơ, hình như chuyện này có gì đó......"
+      ],
+      "jpchoice_data_list": [
+        "え、なんかこれって……"
+      ]
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "Ai nấy đều giận dữ hết...... Cứ như thể tiền bối Golshi là kẻ xấu vậy......",
+      "jpname": "ビコーペガサス",
+      "jptext": "みんな怒ってる……。\nゴルシ先輩が悪者みたいだ……。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Hơn nữa cứ đà này, việc tôi chiến thắng cô ấy cũng bị gán thêm một ý nghĩa khác mất......",
+      "jpname": "フェノーメノ",
+      "jptext": "それにこれでは、\n私が彼女に勝つことに別の意味まで……。"
+    },
+    {
+      "name": "Bamboo Memory",
+      "text": "......Tớ thấy tình hình này chẳng ổn chút nào đâu.",
+      "jpname": "バンブーメモリー",
+      "jptext": "……この状況はよくないと思うっス。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Cảm ơn cậu đã báo tin. May mà tôi nắm được tình hình vào đúng lúc này.",
+      "jpname": "フェノーメノ",
+      "jptext": "ご報告ありがとうございます。\nこのタイミングで把握できてよかったです。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Chỉ vì tôi được tung hô là 'đồng minh của chính nghĩa' mà khiến cho...... Golshi-san bị đối xử như thế này thì...... chuyện đó......——......",
+      "jpname": "フェノーメノ",
+      "jptext": "私が“正義の味方”として扱われるように\nなったせいで……ゴルシさんがこのような\n扱いになるなら……それは……――……。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "............Tuyệt đối không hay chút nào.",
+      "jpname": "フェノーメノ",
+      "jptext": "…………、よろしくなどありません。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Chúng ta phải làm sao đây, Boss! Tôi lên mạng viết bài đính chính giải thích thì liệu có ổn không ạ!?",
+      "jpname": "フェノーメノ",
+      "jptext": "どういたしましょう、ボス！\n釈明はこのインターネットに書き込めば、\nよいでしょうか！？",
+      "choice_data_list": [
+        "......Không, hành động đó e là hơi khinh suất đấy"
+      ],
+      "jpchoice_data_list": [
+        "……いや、その行動は不用意かも"
+      ]
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "——Á!! Đúng rồi, những lúc như thế này thì......!!",
+      "jpname": "ビコーペガサス",
+      "jptext": "――あっ！！\nそうだ、こういう時は……！！"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Hừm hừm. Thế nên mới tìm đến Curren để xin lời khuyên đây mà! Vậy thì em xin phép đi thẳng vào vấn đề nhé♪",
+      "jpname": "カレンチャン",
+      "jptext": "ふむふむ。\nそれで、カレンアドバイスを求めてっ！\nではでは失礼しますね♪",
+      "color_text_info_list": [
+        "Curren"
+      ],
+      "jpcolor_text_info_list": [
+        "カレン"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Mã Nương cự ly ngắn Curren Chan được Biko Pegasus giới thiệu là một trong những cao thủ sử dụng mạng xã hội hàng đầu trong học viện.",
+      "jpname": "モノローグ",
+      "jptext": "ビコーペガサスに紹介された\n短距離ウマ娘・カレンチャンは、\n学内有数のSNS巧者だ。",
+      "color_text_info_list": [
+        "Curren Chan"
+      ],
+      "jpcolor_text_info_list": [
+        "カレンチャン"
+      ]
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Hồ hồ...... ra là vậy, hiểu rồi ạ.",
+      "jpname": "カレンチャン",
+      "jptext": "ほうほう……なるほど、なるほど。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Hừmmm......! Kiểu này e là khó mà giải quyết ngay lập tức được. Em nói về những điều cần lưu ý trước có được không ạ?",
+      "jpname": "カレンチャン",
+      "jptext": "ん～……！\nこのタイプはすぐ解決は難しいかも。\n気をつけたいことの話、でもいいですか？",
+      "choice_data_list": [
+        "Ừ, thế cũng giúp ích lắm rồi",
+        "Ừm, vậy cũng đỡ lắm rồi"
+      ],
+      "jpchoice_data_list": [
+        "ああ、それでも助かるよ",
+        "うん、それでも助かるよ"
+      ]
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Rõ luôn ạ! Vậy thì——",
+      "jpname": "カレンチャン",
+      "jptext": "りょーかいです！\nでは――"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Fenomeno-san này. Tuyệt đối không được nhắn tin hay nhắc tên trực tiếp gửi tới những người này đâu nhé. Kích động họ là hỏng bét đấy ạ!",
+      "jpname": "カレンチャン",
+      "jptext": "フェノーメノさん。この人たち宛てに\n直接メンションでメッセージは\nしちゃいけません。刺激はブッブーです！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Hự, vậy sao ạ......",
+      "jpname": "フェノーメノ",
+      "jptext": "ぐっ、そうでありますか……。",
+      "choice_data_list": [
+        "Còn điều gì khác cần lưu ý nữa không?"
+      ],
+      "jpchoice_data_list": [
+        "ほかに気を付けることはある？"
+      ]
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Cốt lõi vẫn là phải chú ý hành động để ngọn lửa không bùng lên quá lớn, với lại......",
+      "jpname": "カレンチャン",
+      "jptext": "やっぱりベースは、\n炎がとびっきり大きくならないよう、\n行動に気をつけるのと……。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Hay là lập luôn tài khoản chính thức cho Fenomeno-san cũng được đấy ạ♪ Làm thế sẽ có tác dụng kiềm chế rất tốt.",
+      "jpname": "カレンチャン",
+      "jptext": "フェノーメノさんの公式アカウントは\n設立してもいいかもしれません♪\n抑制にはなりますから。",
+      "choice_data_list": [
+        "Kiềm chế sao?"
+      ],
+      "jpchoice_data_list": [
+        "抑制？"
+      ]
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Nó giống như một lời thông báo rằng 'Ngay cả trên không gian mạng, nhóm Fenomeno-san cũng đang theo dõi đấy nhé' ạ♪",
+      "jpname": "カレンチャン",
+      "jptext": "『インターネットの分野も、\nフェノーメノさんたちは見てるよ～』\nというお知らせ代わりです♪"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Và khi nào có điều nhất định phải truyền đạt, Fenomeno-san hãy đăng bài bằng tài khoản đó. ......Bằng những câu chữ thật chuẩn mực nhé!",
+      "jpname": "カレンチャン",
+      "jptext": "そしてどうしても伝えたいことがあった時は、\nそのアカウントで投稿してください。\n……適切な言葉で！",
+      "choice_data_list": [
+        "Điều nhất định phải truyền đạt sao......"
+      ],
+      "jpchoice_data_list": [
+        "どうしても伝えたいことか……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau đó chúng tôi còn nán lại nhờ Curren Chan chỉ bảo thêm một lúc rồi mới rời khỏi quán.",
+      "jpname": "モノローグ",
+      "jptext": "その後もしばらくカレンチャンに\n指導を仰いでから、店を出た。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Điều mà hiện tại tôi có thể làm là 'không tạo thêm kích thích châm ngòi cho mồi lửa'......",
+      "jpname": "フェノーメノ",
+      "jptext": "今、私ができることは\n『火種になるような刺激を与えない』\nこと……。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Chắc khó mà hành xử như bình thường được nhỉ. Curren-san cũng đã dặn rằng việc đáp trả rất dễ gây phản tác dụng.",
+      "jpname": "フェノーメノ",
+      "jptext": "普段通り、とまではいきませんよね。\n反応するのは逆効果になりやすいと、\nカレンさんに教わりましたし。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Và làm sao để Golshi-san không bị coi là kẻ xấu nữa......",
+      "jpname": "フェノーメノ",
+      "jptext": "かつゴルシさんが\n悪者扱いされないように……。",
+      "choice_data_list": [
+        "Những chỗ khác có thể xử lý được thì cứ để anh lo liệu cho"
+      ],
+      "jpchoice_data_list": [
+        "ほかにできそうな所は、対応しておくよ"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Khiến anh phải bận tâm lo liệu, thật xin lỗi ạ.",
+      "jpname": "フェノーメノ",
+      "jptext": "……お手を煩わせてしまい、\n申し訳ございません。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Thế nhưng trước nay có bao giờ xuất hiện những ý kiến kiểu này đâu, tự dưng sao lại......",
+      "jpname": "フェノーメノ",
+      "jptext": "けれどこんな意見など\n今までなかったのに、突然どうして……。",
+      "choice_data_list": [
+        "......Vì đối lập với cái ác là chính nghĩa mà"
+      ],
+      "jpchoice_data_list": [
+        "……悪の反対は正義だから"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......? Đúng là người ta thường coi như vậy, nhưng......",
+      "jpname": "フェノーメノ",
+      "jptext": "……？\n確かに、そのように扱われますが……。",
+      "choice_data_list": [
+        "Chắc là họ muốn đứng ở phía đúng đắn thôi"
+      ],
+      "jpchoice_data_list": [
+        "自分が正しいほうでいたいんじゃないかな"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Muốn đứng ở phía đúng đắn......",
+      "jpname": "フェノーメノ",
+      "jptext": "正しいほうでいたい……。",
+      "choice_data_list": [
+        "Tất nhiên, cũng có thể không hẳn là như vậy"
+      ],
+      "jpchoice_data_list": [
+        "もちろん、そうじゃないかもしれないけど"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "............",
+      "jpname": "フェノーメノ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Đúng là sự đúng đắn luôn đi kèm với bên có tính chính danh.",
+      "jpname": "フェノーメノ",
+      "jptext": "……確かに正しさとは、\n正当性がある側に伴います。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Thế nhưng, nếu quay ngược lại nghĩ rằng vì mình ở phe đúng nên mọi hành động của mình đều chính đáng thì vô cùng nguy hiểm......",
+      "jpname": "フェノーメノ",
+      "jptext": "けれど、正しい側だから\n自分の行動すべてに正当性があると\n逆に考えるようになるのは危険で……。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Cha tôi là cảnh sát từng nói rằng: nếu quá tự phụ tin mình đúng rồi gán cho đối phương làm kẻ ác, thì bi kịch hoàn toàn có thể xảy ra.",
+      "jpname": "フェノーメノ",
+      "jptext": "警官の父が言っていたのです。\n自分が正しいと過信しすぎて、\n相手を悪にしてしまうと悲劇が起こりうると。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Golshi-san không phải là kẻ ác.",
+      "jpname": "フェノーメノ",
+      "jptext": "……ゴルシさんは悪ではありません。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Boss à. Golshi-san là người luôn theo đuổi sự thú vị.",
+      "jpname": "フェノーメノ",
+      "jptext": "ボス。\nゴルシさんは面白さを追求する方です。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Vì thế trong một cuộc đua nghiêm túc, cô ấy không bao giờ nương tay. Vậy thì.",
+      "jpname": "フェノーメノ",
+      "jptext": "なので本気のレースで\n手を抜くことはありません。ならば。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Nếu trận đấu tiếp theo trở thành cuộc so tài mà cả hai cùng dốc cạn thực lực từ tận đáy lòng...... biết đâu sẽ có những người thay đổi cách nhìn nhận.",
+      "jpname": "フェノーメノ",
+      "jptext": "次がこれまで以上に\n底から本気を引き出し合う勝負になれば……\n見方を変える方もいるのではないでしょうか。",
+      "choice_data_list": [
+        "Đáng để thử sức đấy",
+        "Chuyện đó rất đáng giá đấy chứ"
+      ],
+      "jpchoice_data_list": [
+        "その価値はありそうだ",
+        "その価値はありそうだね"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "——! Rõ ạ!!",
+      "jpname": "フェノーメノ",
+      "jptext": "――！　はっ！！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Theo tin đưa về trận 'Takarazuka Kinen' sắp tới mà chúng ta dự kiến tham dự, ngoài chúng tôi ra còn có cả Orfe-san và Gentil-san cũng góp mặt.",
+      "jpname": "フェノーメノ",
+      "jptext": "現在出走予定の『宝塚記念』には我々のほか、\nオルフェさんやジェンティルさんの\n出走が報じられております。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Giữa đấu trường đó, với tư cách đối thủ của Golshi-san! Tôi xin thề ngay tại đây rằng sẽ cùng nhau khơi dậy trọn vẹn ý chí chiến đấu của đối phương!!",
+      "jpname": "フェノーメノ",
+      "jptext": "その中でも私はゴルシさんのライバルとして！\n闘志を互いに引き出し合ってみせると、\n今ここに誓います！！"
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "title": "Dù không truyền đạt được vẫn muốn gửi trao",
+  "jptitle": "伝わらなくても伝えたい",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Trên đường về sau buổi đi chơi. Chúng tôi bắt gặp Eishin Flash trông có vẻ đang băn khoăn điều gì đó——",
+      "jpname": "モノローグ",
+      "jptext": "お出かけの帰り道。\n何やら迷っている様子の\nエイシンフラッシュに出会った――"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Tôi được một người bạn từ Đức sắp sang Nhật nhờ dẫn đường, nhưng việc đi khảo sát trước lại đang gặp khó khăn......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ドイツから来日する友人に\n案内を頼まれたのですが、\nその下見に難航しておりまして……。",
+      "choice_data_list": [
+        "Ra là vậy......"
+      ],
+      "jpchoice_data_list": [
+        "なるほど……"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Cô ấy nói có một nhà hàng truyền thống muốn ghé, nhưng cả địa điểm chính xác lẫn tên quán đều không rõ chi tiết...... Thông tin duy nhất chỉ có \"tên nhà ga gần nhất\" mà thôi.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "行きたい料亭があると言われたものの、\n正確な場所も、店名すら詳細不明……。\n唯一の情報は『最寄りの駅名』のみです。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "............ Neo Universe cũng muốn \"đi cùng\".",
+      "jpname": "ネオユニヴァース",
+      "jptext": "…………。\nネオユニヴァースも『同行する』をしたい。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Hở?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "え？"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Việc \"đi khảo sát trước\", Neo Universe cũng \"đồng hành\"—— có được phép không?",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『下見する』、ネオユニヴァースも\n“同行”――許可してもらえる？"
+    },
+    {
+      "name": "",
+      "text": "Hiếm khi thấy Neo Universe chủ động đề nghị giúp đỡ như vậy. Đã thế, cả ba chúng tôi quyết định cùng nhau đi tìm quán——",
+      "jpname": "モノローグ",
+      "jptext": "ネオユニヴァースが積極的に協力を\n申し出るのも珍しい。せっかくなので、\n3人で店探しをすることにしたのだが――"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Trước mắt thì chúng ta đã tới được nhà ga gần nhất rồi đấy ạ. Chỉ là từ đây nên làm thế nào tiếp đây......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ひとまず最寄り駅までは来られましたね。\nただここからどうすればよいのか……。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Dùng \"phép phối cảnh một điểm tụ\"...... rồi thêm \"hàm lượng giác\" là có thể khoanh vùng vị trí—— có lẽ vậy.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "“1点透視図法”……それから\n“三角関数”を使えば場所を絞れる――かも。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Dựa vào \"địa điểm nổi bật\" xuất hiện trong ảnh...... lấy đó làm mốc để tính ra \"radian\" và \"khoảng cách\" nhé.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "写真に写る“ランドマーク”……\nそれをポイントとして、\n“ラジアン”と“ディスタンス”を求めるよ。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Thật xin lỗi. Ngay cả ảnh chụp điểm đến tôi cũng không có theo bên mình......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……申し訳ありません。\n目的地の写真も、持ち合わせておらず……。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Áu......",
+      "jpname": "ネオユニヴァース",
+      "jptext": "あう……。",
+      "choice_data_list": [
+        "Trước mắt, chúng ta thử hỏi người dân địa phương xem sao nhé"
+      ],
+      "jpchoice_data_list": [
+        "ひとまず、地元の人に聞いてみようか"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......\"METI\", \"không suôn sẻ\" rồi nhỉ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……“METI”、『うまくいかない』だね。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đã đi bộ được 82 phút 25 giây rồi...... Phải chăng chúng ta đã đi nhầm đường rồi sao.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "歩き始めて82分と25秒……\n道を間違えてしまったのでしょうか。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......\"Vị trí hiện tại\" có thể xác định qua vị trí các vì sao đấy. Xét theo kinh độ và vĩ độ thì chỗ này là——",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……“カレントロケーション”、\n星の位置でわかるよ。\nここは経緯度で言うと――　"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......Không thấy sao đâu cả......",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……星が見えない……。",
+      "choice_data_list": [
+        "Vì đang là ban ngày mà......",
+        "Vì đang là ban ngày mà......"
+      ],
+      "jpchoice_data_list": [
+        "昼だからな……",
+        "昼だからね……"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Áu......",
+      "jpname": "ネオユニヴァース",
+      "jptext": "あう……。"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, dù Neo Universe vẫn rất tích cực tìm kiếm điểm đến nhưng——",
+      "jpname": "モノローグ",
+      "jptext": "それからも、ネオユニヴァースは積極的に\n目的地を探そうとしてくれているものの――"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"EMGY\"...... Tiến độ thật \"tệ hại\"......",
+      "jpname": "ネオユニヴァース",
+      "jptext": "“EMGY”……\n進捗は『最悪』……。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Xin đừng nản lòng. Nỗ lực của Universe-san đã truyền đạt đến tôi rất đầy đủ rồi ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "落ち込まないでください。\nユニヴァースさんの努力は充分に\n伝わっていますから。",
+      "choice_data_list": [
+        "Cơ mà hôm nay em chủ động thật đấy",
+        "Cơ mà hôm nay em chủ động thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "それにしても、今日は積極的だな",
+        "それにしても、今日は積極的だね"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......Em muốn đáp lễ chuyện quá khứ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……過去の応酬――したかった。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Ơ, chuyện quá khứ...... sao ạ?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "えっ、過去……？"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đậu phụ thì quán này ngon lắm đấy ạ. Đậu phụ chiên dày cũng rất đáng thử nữa.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "お豆腐はここのお店が美味しいですよ。\n厚揚げもおすすめですね。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Nhận thức\"—— Từ lần sau sẽ không bị lạc nữa. Eishin Flash thật \"tốt bụng\".",
+      "jpname": "ネオユニヴァース",
+      "jptext": "“認知”――今度から迷わない。\nエイシンフラッシュ、『親切』。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Eishin Flash đã \"dẫn đường\" cho Neo Universe. Neo Universe muốn \"trả ơn\" cho Eishin Flash.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ネオユニヴァースを“誘導”してくれた。\nエイシンフラッシュに\n『恩返しする』をやりたい。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Để trả lễ cho chuyện lần đó...... sao ạ? Chỉ vì chuyện nhỏ nhặt thế thôi mà Universe-san lại đi cùng đến tận đây......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "あの時のお礼を……ですか？\nそれだけのことで、ここまで付き合って\nくださったなんて……。"
+    },
+    {
+      "name": "",
+      "text": "Có lẽ đó chỉ là một cử chỉ tốt bụng nhỏ nhoi. Nhưng đối với Neo Universe, đó lại là một sự kiện không thể nào quên.",
+      "jpname": "モノローグ",
+      "jptext": "ほんの些細な親切だったのかもしれない。\nただ、ネオユニヴァースにとっては\n忘れられない出来事だったのだ。",
+      "choice_data_list": [
+        "......Chắc chắn sẽ tìm thấy thôi!"
+      ],
+      "jpchoice_data_list": [
+        "……きっと見つけられるよ！"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Nhưng mà, \"trả ơn\" thật khó quá—— ......?",
+      "jpname": "ネオユニヴァース",
+      "jptext": "でも、『恩返しする』は難しい――\n……？"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......!",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……！",
+      "choice_data_list": [
+        "Có chuyện gì thế!?",
+        "Có chuyện gì thế!?"
+      ],
+      "jpchoice_data_list": [
+        "どうしたんだ！？",
+        "どうしたの！？"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đ-Đến nơi rồi......! Nhưng mà, làm sao lại tìm ra được thế ạ?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "つ、着きました……！\nですが、どうして？"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Nhìn thấy\" hệ thống vận chuyển...... \"cáp treo\".",
+      "jpname": "ネオユニヴァース",
+      "jptext": "運搬設備……『ロープウェイ』が『見えた』。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Nhà hàng truyền thống\" ở nơi có độ dốc cao...... em nghĩ biết đâu họ dùng nó để chở \"nguyên liệu\".",
+      "jpname": "ネオユニヴァース",
+      "jptext": "傾斜の激しい場所の『料亭』……\n『食材』、運んでいるかもって。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Ra là vậy...... Khả năng quan sát thật tuyệt vời. Cảm ơn Universe-san rất nhiều ạ!",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "なるほど……すばらしい観察眼ですね。\nありがとうございます、ユニヴァースさん！"
+    },
+    {
+      "name": "",
+      "text": "Hành động có vẻ hơi khác thường, nhưng em ấy đã suy nghĩ theo cách của riêng mình để tìm ra nhà hàng truyền thống. Có thể nói đây là một màn trả ơn thành công rồi.",
+      "jpname": "モノローグ",
+      "jptext": "行動は突飛に思えたが、\n彼女なりに考えて料亭を見つけた。\nこれは、恩返し成功といえるだろう。",
+      "choice_data_list": [
+        "Em làm được rồi đấy!",
+        "Em làm được rồi đấy!",
+        "Anh bất ngờ trước sự đa dạng trong ý tưởng của em thật đấy......"
+      ],
+      "jpchoice_data_list": [
+        "やりきったな！",
+        "やりきったね！",
+        "発想の手数が多くて驚いた……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Hành động có vẻ hơi khác thường, nhưng em ấy đã suy nghĩ theo cách của riêng mình để tìm ra nhà hàng truyền thống. Có thể nói đây là một màn trả ơn thành công rồi.",
+      "jpname": "モノローグ",
+      "jptext": "行動は突飛に思えたが、\n彼女なりに考えて料亭を見つけた。\nこれは、恩返し成功といえるだろう。",
+      "choice_data_list": [
+        "Em làm được rồi đấy!",
+        "Em làm được rồi đấy!",
+        "Anh bất ngờ trước sự đa dạng trong ý tưởng của em thật đấy......"
+      ],
+      "jpchoice_data_list": [
+        "やりきったな！",
+        "やりきったね！",
+        "発想の手数が多くて驚いた……"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......Sphira! Những lúc thế này thì, đúng rồi.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……スフィーラ！\nこういう時は、そう。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "——\"Không có chi đâu\".",
+      "jpname": "ネオユニヴァース",
+      "jptext": "――『どういたしまして』。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Ôi...... hì hì. Sau này cũng xin nhờ mọi người giúp đỡ ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "まあ……ふふ。\nこれからも、よろしくお願いいたします。"
+    },
+    {
+      "name": "",
+      "text": "Nỗ lực hết mình của Neo Universe là một chuyện khiến lòng người thấy thật ấm áp.",
+      "jpname": "モノローグ",
+      "jptext": "ネオユニヴァースの奮闘に\n心が温かくなった出来事であった。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......Vì em nhất định muốn làm được việc \"trả ơn\" mà.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……必ず『恩返しする』をやりたかったから。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Tôi xin trân trọng ghi nhận tấm lòng này. Sau này cũng hãy cho phép tôi được cậy nhờ đến bạn nhé.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ご恩は確かに受け取りました。\nこれからも頼りにさせてください。"
+    },
+    {
+      "name": "",
+      "text": "Trước lời nói của Eishin Flash, Neo Universe hơi ngượng ngùng cúi nhẹ đầu xuống.",
+      "jpname": "モノローグ",
+      "jptext": "エイシンフラッシュの言葉に、\nネオユニヴァースは照れて少しうつむいた。"
+    },
+    {
+      "name": "",
+      "text": "Nhờ chứng kiến những chuyện diễn ra suốt ngày hôm nay, tôi cảm thấy mình đã thấu hiểu thêm phần nào về Neo Universe.",
+      "jpname": "モノローグ",
+      "jptext": "今日1日の出来事を見たことで、\nネオユニヴァースに対する理解が\n少し深まった気がしたのだった。"
+    }
+  ]
+}

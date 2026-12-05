@@ -1,0 +1,534 @@
+{
+  "title": "CASE. Điều tra lấy lời khai",
+  "jptitle": "CASE.　聞き取り調査",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm nay là Đại lễ Tri Ân người hâm mộ mùa xuân. Các Mã Nương sẽ tham gia vô số nội dung thi đấu phong phú ngay trước mắt người hâm mộ.",
+      "jpname": "モノローグ",
+      "jptext": "今日は春のファン大感謝祭。\nウマ娘たちはファンの前で、\nバラエティ豊かな競技に参加する。"
+    },
+    {
+      "name": "",
+      "text": "Fenomeno cũng tham gia một trong số các nội dung đó, cơ mà......",
+      "jpname": "モノローグ",
+      "jptext": "フェノーメノも\n競技のひとつに参加するのだが……。",
+      "choice_data_list": [
+        "'Chạy đua thay đồ 2000m' sao?"
+      ],
+      "jpchoice_data_list": [
+        "『お着替え競走2000m』？"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Vâng! Vì các Mã Nương tham gia nội dung này sẽ 'lên đồ thật lộng lẫy' để chạy, nên được người hâm mộ vô cùng yêu thích ạ!",
+      "jpname": "フェノーメノ",
+      "jptext": "はい！　この競技は\n出走ウマ娘が“おめかし”をして走るため、\nファンに大変人気なのであります！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Đặc biệt là phần trang phục đó nghe bảo rất đánh trúng tâm lý lũ trẻ......",
+      "jpname": "フェノーメノ",
+      "jptext": "特にその衣装については、\n子どもたちの琴線に触れるらしく……。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Đây chính là diệu kế của tôi. ——Để chiếm được sự yêu mến từ các em nhỏ.",
+      "jpname": "フェノーメノ",
+      "jptext": "私の秘策なのです。\n――子ども人気を得るための。"
+    },
+    {
+      "name": "",
+      "text": "'CASE. Điều tra lấy lời khai'",
+      "jpname": "モノローグ",
+      "jptext": "『CASE.　聞き取り調査』"
+    },
+    {
+      "name": "Verxina",
+      "text": "Chà, thật vinh hạnh quá. Dù chỉ là trong Lễ Tri Ân, nhưng thật tuyệt khi có cơ hội được chạy cùng Fenomeno-san.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "まあ、光栄ですわ。\n感謝祭といえどフェノーメノさんと\n走る機会をいただけるなんて。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "(Verxina-san. Cô ấy là người cùng khóa với tôi, một Mã Nương đã tiến bước trên đường đua Tiara.)",
+      "jpname": "フェノーメノ",
+      "jptext": "（ヴィルシーナさん。彼女は同期で、\nティアラ路線へ向かったウマ娘だ）",
+      "color_text_info_list": [
+        "Verxina",
+        "đường đua Tiara"
+      ],
+      "jpcolor_text_info_list": [
+        "ヴィルシーナ",
+        "ティアラ路線"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Tôi mới phải cảm ơn chứ. Verxina-san cũng thử sức với 'Chạy đua thay đồ' sao ạ.",
+      "jpname": "フェノーメノ",
+      "jptext": "こちらこそ。\nヴィルシーナさんも、\n『お着替え競走』に挑むのですね。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Vâng. Tại cô em gái Vivlos năn nỉ mãi...... hì hì.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ええ。\n妹のヴィブロスにせがまれて……ふふっ。",
+      "color_text_info_list": [
+        "Vivlos"
+      ],
+      "jpcolor_text_info_list": [
+        "ヴィブロス"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Môn này là 'thay đồ' sang váy đầm rồi chạy đúng không ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "これ、ドレスに\n“お着替え”する競技っすもんね。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "(Win Variation-san. Cô ấy là một người chăm chỉ thuộc thế hệ trên tôi 1 khóa, đồng thời cũng là bạn đồng niên của Orfe-san.)",
+      "jpname": "フェノーメノ",
+      "jptext": "（ウインバリアシオンさん。\n努力家な彼女はひとつ上の世代で、\nあのオルフェさんの同期のウマ娘だ）",
+      "color_text_info_list": [
+        "Win Variation"
+      ],
+      "jpcolor_text_info_list": [
+        "ウインバリアシオン"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Em hiểu tâm trạng của em gái bạn đấy ạ. Chắc là muốn được ngắm dáng vẻ xinh đẹp của chị gái mình đây mà.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "妹さんの気持ち、わかるっす。\nお姉さんの綺麗な姿を見たいんでしょう。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Ồ, Shion-san cũng tham gia môn này để cho ai đó ngắm nhìn sao?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "あら、シオンさんも\n誰かに見てもらうためこの競技に？",
+      "color_text_info_list": [
+        "Shion"
+      ],
+      "jpcolor_text_info_list": [
+        "シオン"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Hả!? À—— không đâu ạ, em chỉ là......",
+      "jpname": "ウインバリアシオン",
+      "jptext": "へっ！？\nあ――いえ、あたしは……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "......Để tự ép mình vào thế khó thôi ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……追い込むためっす。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Em nghĩ biết đâu nếu tham gia môn thi thu hút nhiều sự chú ý và chịu áp lực, bản thân mình sẽ thay đổi được chút nào chăng.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "注目の競技で、プレッシャーでも浴びれば、\n自分でも変われるのかなって。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Ồ, Shion-san......!!",
+      "jpname": "フェノーメノ",
+      "jptext": "おお、シオンさん……！！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Bản quan cũng có lý do tương tự đấy ạ!! Hãy cùng nhau dốc toàn lực nhé!",
+      "jpname": "フェノーメノ",
+      "jptext": "本官も似たような理由です！！\n互いに全力を尽くしましょう！"
+    },
+    {
+      "name": "Mã Nương bình luận viên",
+      "text": "Vậy bây giờ xin được bắt đầu nội dung 'Chạy đua thay đồ 2000m'!",
+      "jpname": "実況のウマ娘",
+      "jptext": "それでは開始します、\n『お着替え競走2000m』！"
+    },
+    {
+      "name": "Mã Nương bình luận viên",
+      "text": "Các thí sinh sau khi rút chủ đề trên bàn hãy thay sang trang phục tương ứng rồi mới xuất phát nhé! Chuẩn bị......——",
+      "jpname": "実況のウマ娘",
+      "jptext": "出走者は、机からお題を取ったのち、\n該当の衣装に着替えてから走ってください！\nよーい……――"
+    },
+    {
+      "name": "Mã Nương bình luận viên",
+      "text": "BẮT ĐẦU!!",
+      "jpname": "実況のウマ娘",
+      "jptext": "スタート！！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Hà a a a——!",
+      "jpname": "フェノーメノ",
+      "jptext": "はあぁぁっ――！"
+    },
+    {
+      "name": "Mã Nương bình luận viên",
+      "text": "Ồ, người lao ra đầu tiên chính là Fenomeno! Cô đã chộp lấy đề bài và tiến vào buồng thay đồ!",
+      "jpname": "実況のウマ娘",
+      "jptext": "なんと一番に飛び出したのは\nフェノーメノ！　お題を掴み取り、\n更衣室ボックスへと入ります！"
+    },
+    {
+      "name": "Mã Nương bình luận viên",
+      "text": "Tiếp nối ngay sau đó, các Mã Nương khác cũng đã vào buồng thay đồ! Nào, ai sẽ là người bứt ra chạy trước đây——!?",
+      "jpname": "実況のウマ娘",
+      "jptext": "続いてほかのウマ娘も更衣室へイン！\nさあ、誰が先に走り出すのか――！？"
+    },
+    {
+      "name": "Mã Nương bình luận viên",
+      "text": "Hai người lao ra dẫn đầu trước chính là Verxina và Win Variation!!",
+      "jpname": "実況のウマ娘",
+      "jptext": "先に飛び出したのは、\nヴィルシーナとウインバリアシオン！！"
+    },
+    {
+      "name": "Các fan",
+      "text": "'Oaa, tuyệt quá đi!' 'Bồng bềnh quá đi!' 'Nhìn kìa, ai cũng xinh đẹp hết á!'",
+      "jpname": "ファンたち",
+      "jptext": "『わーー、素敵ーー！』『ふあふあ～！』\n『見て、みんなお綺麗よー！』"
+    },
+    {
+      "name": "Mã Nương bình luận viên",
+      "text": "Trong khi mọi người đã bắt đầu chạy, Fenomeno, người lao vào đầu tiên, vẫn còn ở trong buồng thay đồ!? Liệu cô ấy có kịp không đây!?",
+      "jpname": "実況のウマ娘",
+      "jptext": "みんなが走り出した中、\n一番に飛び込んだフェノーメノはまだ\n更衣室の中だ！？　果たして間に合うのか！？"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Hừm...... Không được phép hoảng loạn......!",
+      "jpname": "フェノーメノ",
+      "jptext": "フッ……\n慌ててはなりません……！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Bởi đây chính là 'Đại tác chiến Đồng minh của chính nghĩa luôn xuất hiện muộn' mà!",
+      "jpname": "フェノーメノ",
+      "jptext": "これは、\n『正義の味方は遅れてくる大作戦』ですから！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "(Đây là quy luật kinh điển được kế thừa qua bao bộ phim trinh thám lừng danh. Lật kèo ngoạn mục từ thế bối rối, hoang mang!)",
+      "jpname": "フェノーメノ",
+      "jptext": "（名だたる刑事ドラマでも、\n受け継がれてきたセオリーであります。\n困惑、戸惑いからの大逆転！）"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "(Và trên nền tảng đó sẽ phô diễn dáng chạy chuẩn mực! Hoàn hảo! Bản quan sẽ chạy thật nghiêm túc để bù lại khoảng cách bị bỏ lại!)",
+      "jpname": "フェノーメノ",
+      "jptext": "（そのうえで正しい走りで見せる！\n完璧です！　本官は後れを取り戻すため、\n真面目に走るのでありますから！）"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "(Vừa thu hút ánh nhìn, vừa truyền tải được tinh thần không bỏ cuộc tới lũ trẻ! ——Kế hoạch này không hề có một kẽ hở!!)",
+      "jpname": "フェノーメノ",
+      "jptext": "（目を引きながら、\n諦めない心も子どもたちに伝えられる！\n――この作戦に穴などありません！！）"
+    },
+    {
+      "name": "Mã Nương bình luận viên",
+      "text": "Ồ, ở nhóm dẫn đầu lúc này đang là cuộc bám đuổi nghẹt thở! Phải chăng Verxina đang nhỉnh hơn một chút!?",
+      "jpname": "実況のウマ娘",
+      "jptext": "おおっと、ここで先頭はデッドヒート！\nヴィルシーナがわずかにリードか！？"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Ngay lúc này! Nếu xuất phát từ đây rồi chen chân vào nhóm dẫn đầu thì!",
+      "jpname": "フェノーメノ",
+      "jptext": "今です！\nここから出発し、先頭集団に食い込めばッ！"
+    },
+    {
+      "name": "",
+      "text": "(Xoẹt!)",
+      "jpname": "モノローグ",
+      "jptext": "（ビリッ！）"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Á, ơ ơ......!? Phải thay đồ lại từ đầu rồi ạaaaa!?",
+      "jpname": "フェノーメノ",
+      "jptext": "あ、ああ……！？\n着替え直しでありまーーす！？"
+    },
+    {
+      "name": "Mã Nương bình luận viên",
+      "text": "Các Mã Nương khác cũng đang bắt nhịp tăng tốc! Nào, ai sẽ là Mã Nương chạm tay tới chiến thắng đây!",
+      "jpname": "実況のウマ娘",
+      "jptext": "ほかのウマ娘たちも流れに乗る！\nさあ、勝利を掴むのはどのウマ娘か！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Ch-Chờ đã! Chờ với!! Làm ơn chờ tôi vớiiiiii!!",
+      "jpname": "フェノーメノ",
+      "jptext": "まっ……待って！　待って！！\n待ってくださーーーーーい！！"
+    },
+    {
+      "name": "Em nhỏ A",
+      "text": "Oaaaa, ngầu quá đi mất! Verxina! Với cả Win Variation nữa!",
+      "jpname": "子どもA",
+      "jptext": "わぁぁぁ、カッコよかったね～！\nヴィルシーナ！　あとウインバリアシオンも！"
+    },
+    {
+      "name": "Fan A",
+      "text": "Ừ, đúng thật đấy! Ủa? Hình như Mã Nương cuối cùng cũng vừa về đích rồi kìa!",
+      "jpname": "ファンA",
+      "jptext": "ええ、そうね～！\nあら？　最後のウマ娘さんも\nついにゴールしたみたい！"
+    },
+    {
+      "name": "Em nhỏ A",
+      "text": "Mẹ ơi, mẹ ơi!! Mau lên, phỏng vấn của Verxina bắt đầu rồi kìa! Lại gần xem điii!",
+      "jpname": "子どもA",
+      "jptext": "ママ、ママ！！\nそれよりもヴィルシーナのインタビュー\n始まってる！　近くで見よーー！"
+    },
+    {
+      "name": "Em nhỏ B",
+      "text": "Bố ơiii! Mua cho con đồ lưu niệm của Win Variation điii! Mua đi màaa!",
+      "jpname": "子どもB",
+      "jptext": "パパー！　ウインバリアシオンの\nグッズ買ってー！　買って買ってー！"
+    },
+    {
+      "name": "",
+      "text": "Kết quả, Fenomeno đã rất nỗ lực nhưng chỉ về hạng 6. Em ấy không thể phát huy hết thực lực vốn có nên đành nhận một kết quả khá lửng lơ......",
+      "jpname": "モノローグ",
+      "jptext": "結果、フェノーメノは奮闘したが6着。\n本来の実力を出し切れずに\n微妙な結果となってしまった……。",
+      "choice_data_list": [
+        "À ừm, Fenomeno này. Diệu kế mà em bảo......?"
+      ],
+      "jpchoice_data_list": [
+        "あの、フェノーメノ。秘策って……？"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "............",
+      "jpname": "フェノーメノ",
+      "jptext": "…………。",
+      "choice_data_list": [
+        "Thay đồ xong rồi ra phía sau nói chuyện chút nhé"
+      ],
+      "jpchoice_data_list": [
+        "着替えてから、裏で話そうか"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Vâng ạ......",
+      "jpname": "フェノーメノ",
+      "jptext": "はい……。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Tôi thành thật xin lỗi ạaaaa!!",
+      "jpname": "フェノーメノ",
+      "jptext": "申し訳ございませんッッ！！"
+    },
+    {
+      "name": "",
+      "text": "Tôi nghe Fenomeno kể lại toàn bộ đầu đuôi câu chuyện. Tức là em ấy——",
+      "jpname": "モノローグ",
+      "jptext": "フェノーメノから一部始終の話を聞く。\nつまり彼女は――",
+      "choice_data_list": [
+        "Muốn chạy một trận thật 'hút khách' trước mặt lũ trẻ sao?"
+      ],
+      "jpchoice_data_list": [
+        "子どもたちに“ウケる”走りをしたかった？"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Thành thật xin lỗi ạ!! Đúng là suy nghĩ quá nông cạn!",
+      "jpname": "フェノーメノ",
+      "jptext": "……申し訳ございません！！\n安直な考えでありました！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Thật sự chẳng ra làm sao...... Bộ dạng thật thảm hại......",
+      "jpname": "フェノーメノ",
+      "jptext": "本当にしょうもなく……。\n情けない姿で……。",
+      "choice_data_list": [
+        "Tại sao em lại phải làm vậy——"
+      ],
+      "jpchoice_data_list": [
+        "どうして、そんな――"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "......Boss?",
+      "jpname": "フェノーメノ",
+      "jptext": "……ボス？"
+    },
+    {
+      "name": "",
+      "text": "Bất giác, tôi nghẹn lại trước câu nói tiếp theo.",
+      "jpname": "モノローグ",
+      "jptext": "思わず、次の言葉を言いよどむ。"
+    },
+    {
+      "name": "",
+      "text": "......Rõ ràng 'chẳng cần cố bày trò lạ lùng, chỉ cần Fenomeno là chính Fenomeno thì em ấy vẫn có thể trở thành hình mẫu ngưỡng mộ' kia mà.",
+      "jpname": "モノローグ",
+      "jptext": "……『わざわざ奇をてらわずとも、\nフェノーメノはフェノーメノのまま、\n憧れになれるはず』なのに。",
+      "choice_data_list": [
+        "(Nhưng liệu tôi có nên nói thế không?)",
+        "(Nhưng tôi có thể nói như vậy được không?)"
+      ],
+      "jpchoice_data_list": [
+        "（なんて、言っていいのか？）",
+        "（なんて、言っていいの？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "......Bởi vì không có gì đảm bảo cho điều đó, nên em ấy mới sốt ruột muốn tìm cách hành động.",
+      "jpname": "モノローグ",
+      "jptext": "……その保証がないから、\n彼女は焦って行動を起こそうと\nしていたのだ。"
+    },
+    {
+      "name": "",
+      "text": "Thế mà lại buông một câu an ủi 'Không sao đâu', chẳng phải chỉ là đang trốn tránh bằng sự vỗ về suông hay sao.",
+      "jpname": "モノローグ",
+      "jptext": "それに対して『大丈夫』だなんて声掛けは、\n気休めに逃げているだけではないだろうか。"
+    },
+    {
+      "name": "",
+      "text": "Lúc này, điều cần làm không phải là sự dịu dàng chắp vá nhất thời, mà là một hành động thực sự nghĩ cho em ấy——",
+      "jpname": "モノローグ",
+      "jptext": "今は、\nその場しのぎの優しさではなく、\n彼女のためを思った行動をしなければ――"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "PHIỀN PHỨC QUÁ ĐẤY!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "メンドくせーッ！！",
+      "choice_data_list": [
+        "......!?"
+      ],
+      "jpchoice_data_list": [
+        "……！？"
+      ]
+    },
+    {
+      "name": "Fenomeno",
+      "text": "——!? Golshi-san!?",
+      "jpname": "フェノーメノ",
+      "jptext": "――！？\nゴルシさん！？"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Này nhá, cả Meno! Cả tên Trainer đằng kia cũng nghe đây!",
+      "jpname": "ゴールドシップ",
+      "jptext": "あんなぁ、メノも！\nそこのトレーナーも聞け！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cái này ấy hả——",
+      "jpname": "ゴールドシップ",
+      "jptext": "こいつはな――"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Là thế này đây này!",
+      "jpname": "ゴールドシップ",
+      "jptext": "こういうことだよ！"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "............",
+      "jpname": "フェノーメノ",
+      "jptext": "…………。",
+      "choice_data_list": [
+        "Là sao cơ......?"
+      ],
+      "jpchoice_data_list": [
+        "どういうこと……？"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ái chà...... Thế mới bảo cái lũ đến xẻ thịt cá cũng chẳng làm nổi thì......!",
+      "jpname": "ゴールドシップ",
+      "jptext": "あ～～……これだから、\n解体もできねーヤツらは……！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Tóm lại là tới 'Satsuki Sho' đi! Không biết bơi cũng cứ tới!",
+      "jpname": "ゴールドシップ",
+      "jptext": "とにかく『皐月賞』に来い！\n泳げなくても来い！",
+      "choice_data_list": [
+        "!"
+      ],
+      "jpchoice_data_list": [
+        "！"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "——Bà bỏ lại ráng chịu đấy.",
+      "jpname": "ゴールドシップ",
+      "jptext": "――置いてくぜ。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "............",
+      "jpname": "フェノーメノ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "ĐỒ TƯƠI SỐNG LUÔN SAO ! ?",
+      "jpname": "フェノーメノ",
+      "jptext": "な　ま　も　の　を　！　？"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Ch-Chờ đã nào!! Golshi-saaaaaan!!",
+      "jpname": "フェノーメノ",
+      "jptext": "まっ……待ちなさーーい！！\nゴルシさぁぁああああん！！",
+      "choice_data_list": [
+        "(Chuyện quái gì đang diễn ra thế này......!?)",
+        "(Tình huống gì đây không biết......!?)"
+      ],
+      "jpchoice_data_list": [
+        "（なんなんだ、この状況は……！？）",
+        "（なんなの、この状況は……！？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tại sao Gold Ship lại bỏ lại một con cá ngừ rồi đi. Tại sao cô ấy lại bảo phải tới 'Satsuki Sho'.",
+      "jpname": "モノローグ",
+      "jptext": "なぜゴールドシップが、\nマグロを置いて去ったのか。\nなぜ『皐月賞』に来いと言い出したのか。",
+      "choice_data_list": [
+        "(Chẳng hiểu mô tê gì hết!)"
+      ],
+      "jpchoice_data_list": [
+        "（何もわからない！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng, sự hiện diện của cô ấy bất cứ lúc nào cũng có sức mạnh thôi thúc Fenomeno hành động.",
+      "jpname": "モノローグ",
+      "jptext": "だが、彼女の存在はどんな時でも、\nフェノーメノを動かすパワーがある。",
+      "choice_data_list": [
+        "Hừm...... ngày diễn ra 'Satsuki Sho' là——!"
+      ],
+      "jpchoice_data_list": [
+        "～～……っ、『皐月賞』の日付は――！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "——Ngay trong tháng này.",
+      "jpname": "モノローグ",
+      "jptext": "――今月だ。"
+    }
+  ]
+}
