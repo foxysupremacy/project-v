@@ -1,0 +1,602 @@
+{
+  "title": "Lễ Tri Ân người hâm mộ",
+  "jptitle": "ファン感謝祭",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm nay là Lễ Tri Ân người hâm mộ. Đó là ngày hội nơi các Mã Nương thử sức với đủ mọi nội dung thi đấu để cùng chung vui với người hâm mộ.",
+      "jpname": "モノローグ",
+      "jptext": "今日はファン感謝祭。ウマ娘たちが様々な\n競技に挑戦し、ファンと共に楽しむお祭りだ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Cuối cùng ngày này cũng đã tới rồi! Được lắm! Cùng dốc hết sức nhé, Dia!",
+      "jpname": "サトノクラウン",
+      "jptext": "遂にこの日が来たわね！\n好！　やってやるわよ、ダイヤ！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vâng! Hai chị em mình cùng cố lên nhé, chị Crown!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "うん！\n2人で頑張ろうね、クラちゃん！",
+      "choice_data_list": [
+        "Trông hai em hừng hực khí thế lắm đấy!",
+        "Trông hai em hừng hực khí thế lắm đấy!"
+      ],
+      "jpchoice_data_list": [
+        "気合いが入ってるな！",
+        "気合いが入ってるね！"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vâng, tất nhiên rồi anh! Tụi em phải đền đáp ân tình hằng ngày của mọi người hâm mộ chứ!",
+      "jpname": "サトノクラウン",
+      "jptext": "ええ、もちろんよ！　ファンのみんなに、\n日頃の恩を返さなくっちゃ！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Những lúc các Mã Nương nhà Satono không thể chạm tới chiến thắng, chính người hâm mộ là những người đã luôn ấm áp ủng hộ tụi em đấy ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "サトノのウマ娘が勝ち切れない時、温かく\n支えてくれたのは、ファンのみなさんでした。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Mỗi khi chỉ còn thiếu một bước nữa mà gục ngã định cúi đầu. Chính những tiếng cổ vũ ấy đã giúp tụi em ngẩng cao đầu hướng về phía trước.",
+      "jpname": "サトノクラウン",
+      "jptext": "あと少しが届かなくて、俯きそうになる度に。\nその声援が、私たちに前を向かせてくれた。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vì thế, hôm nay là lượt của tụi em! Giành chiến thắng ở môn thi để gửi lời cảm ơn vì đã luôn cổ vũ! Phải dùng chính hành động để bày tỏ lòng biết ơn chứ!",
+      "jpname": "サトノクラウン",
+      "jptext": "だから、今日は私たちの番！\n競技に勝って、いつも応援ありがとうって！\n感謝の気持ちを、行動でも示さないとね！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Nào, môn thi \"Chạy vượt chướng ngại vật cặp đôi\" sắp sửa bắt đầu rồi! Năm nay cũng có vô vàn chướng ngại vật hóc búa chờ đón các Mã Nương!",
+      "jpname": "イベント実況",
+      "jptext": "さあ間もなく始まります、『ペア障害物走』！\n今年も様々な障害がウマ娘たちを襲います！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Sau đây xin giới thiệu các cặp đôi tham gia tranh tài! Đầu tiên là hai gương mặt này, Satono Crown & Satono Diamond!",
+      "jpname": "イベント実況",
+      "jptext": "それでは出走メンバーを紹介しましょう！\nまずはこの2人、\nサトノクラウン＆サトノダイヤモンド！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Là những Mã Nương nhà Satono từng vượt qua biết bao bức tường thử thách, hôm nay cả hai sẽ cùng nhau vượt chướng ngại vật!",
+      "jpname": "イベント実況",
+      "jptext": "サトノ家のウマ娘として、これまで\nいくつもの壁を乗り越えてきた2人が、\n今日は障害物を越える！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Tiếp theo là cặp đôi này! Những người đang được đánh giá là ứng cử viên hàng đầu tại giải năm nay――",
+      "jpname": "イベント実況",
+      "jptext": "続いてはこの2人！\n今大会で本命と言われている――"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Duramente & Cheval Grand! Liệu bước chạy dũng mãnh trên đường đua có được tái hiện trong phần thi vượt chướng ngại vật này không đây!?",
+      "jpname": "イベント実況",
+      "jptext": "ドゥラメンテ＆シュヴァルグラン！\nレースで見せる強い走りが、\nこの障害物走でも見られるか！？",
+      "color_text_info_list": [
+        "Cheval Grand"
+      ],
+      "jpcolor_text_info_list": [
+        "シュヴァルグラン"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Cheval! Với lại Duramente-san nữa! Hai bạn cũng tham gia \"Chạy vượt chướng ngại vật cặp đôi\" sao?",
+      "jpname": "サトノクラウン",
+      "jptext": "シュヴァル！　それにドゥラメンテさん！\nあなたたちも『ペア障害物走』に参加を？",
+      "color_text_info_list": [
+        "Cheval"
+      ],
+      "jpcolor_text_info_list": [
+        "シュヴァル"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Ừ, ừm. Ưư... th-thật ra, tớ không giỏi mấy trò kiểu này đâu nhưng mà...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……う、うん。ううっ……ほ、本当は、\nこういうの苦手、なんだけど……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Mà nếu không tham dự... thì tớ cũng không muốn làm các fan thất vọng...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "で、出ないで……ファンのみんなを\nガッカリさせるのも、嫌だから……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Ta chỉ chứng minh kẻ mạnh nhất mà thôi. Chỉ thế thôi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……私は、最強を証明する。\nそれだけだ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hai bạn trông khí thế ngút trời quá nhỉ. ...Bắt đầu thấy thú vị lên rồi đấy!",
+      "jpname": "サトノクラウン",
+      "jptext": "2人とも気合いは充分ってところね。\n……面白くなってきたじゃない！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Không có nghịch cảnh tầm cỡ hai bạn thì tôi cũng chẳng thấy bùng cháy nổi đâu! Rất mong được so tài nhé, hai vị!",
+      "jpname": "サトノクラウン",
+      "jptext": "あなたたちぐらいの逆境がなければ、私も\n燃えないもの！　よろしくね、おふたりさん！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Dia ơi, sẵn sàng chưa em? Chị em mình đi giành chiến thắng nào.",
+      "jpname": "サトノクラウン",
+      "jptext": "ダイヤ、預備好未？\n勝ちに行くわよ。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vâng, tất nhiên rồi ạ! Hai chị em mình nhất định phải giành hạng nhất nhé!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "ええ、もちろん！\n私たちで絶対に1着を獲りましょうね！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Có biến cố, có cảm động, hướng tới vinh quang phía sau những chướng ngại vật, các đội lúc này――XUẤT PHÁT!",
+      "jpname": "イベント実況",
+      "jptext": "波乱あり、感動あり、障害物の先にある\n栄光を目指して、各チームが今――スタート！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Đầu tiên là \"Nhảy bước nhảy cóc liên hoàn\"! Điểm mấu chốt là làm sao giữ lại được những bệ bước sẽ biến mất ngay sau một lần giẫm lên cho người đồng đội phía sau!",
+      "jpname": "イベント実況",
+      "jptext": "まずは『ホップステップ連続ジャンプ』！\n1度踏んだらなくなる足場を、いかに\n後続の相方に残せるかがポイントです！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Nhân tiện, nếu thất bại khi nhảy liên hoàn, các thí sinh sẽ rơi vào bẫy tấm keo dính trên mặt đất và mất rất nhiều thời gian đấy!",
+      "jpname": "イベント実況",
+      "jptext": "ちなみに、連続ジャンプに失敗した場合、\n地面に設置されているとりもちシートの\n餌食となり、大きなタイムロスとなりますっ！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Ưa á, ối... B-Bệ bước để nhảy sang mất tiêu rồi...!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "うわっ、ととっ……！\nと、飛び移れる足場がっ……！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Hừm... ra vậy. Nếu tự ý di chuyển theo ý mình thì đồng đội sẽ...",
+      "jpname": "ドゥラメンテ",
+      "jptext": "む……そうか。\n自分勝手に動いては、ペアが……。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Phải, trái, phải, trái...! Nhịp độ thế này có ổn không ạ, chị Crown!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "右、左、右、左っ……！\nペースはこれで大丈夫？　クラちゃん！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Perfect! Dễ nhảy sang cực kỳ luôn! Cứ đà này băng qua thôi em!",
+      "jpname": "サトノクラウン",
+      "jptext": "Perfect!　飛び移りやすいわ！\nこのまま駆け抜けましょう！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Tiếp theo là màn đối đầu \"Máy đếm bước 1000 nhịp\"! Đeo máy đếm bước ở hông, tổng số bước của hai người đạt đủ 1000 là vượt ải!",
+      "jpname": "イベント実況",
+      "jptext": "続いては、『歩数計1000カウント』対決！\n腰に付けた歩数計を、2人の合計で1000に\n到達させたらクリアです！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Một, hai! Một, hai! Cứ tốc độ này thì chẳng mấy chốc là chạm mốc thôi!",
+      "jpname": "サトノクラウン",
+      "jptext": "一、二！　一、二！\nこの調子なら、すぐ到達できそうね！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vâng! Đúng là bõ công tụi mình xem UmaTube rồi học điệu nhảy này chị nhỉ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "うんっ！　ウマチューブを観て、\nこのダンスを覚えたかいがあったね！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Cặp nhà Satono đã tới cửa ải thứ ba rồi! Tiếp theo là \"Đố vui diễn tả hình thể\"! Một người làm người ra đề, người kia hãy đoán xem đang diễn tả ai làm gì nhé!",
+      "jpname": "イベント実況",
+      "jptext": "サトノペア、もう第三関門です！　次は\n『ジェスチャークイズ』！　片方が出題者と\nなり、誰が何をしているのか答えてください！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "..................!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "………………！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Đoán ra rồi! Chính là \"Kitasan lúc cao hứng khi đi hát karaoke\" đúng không!!",
+      "jpname": "サトノクラウン",
+      "jptext": "わかった！　『カラオケでテンションが\n上がった時のキタサン』ね！！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Chính xác ạ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "正解っ！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "X-Xin lỗi nhé, Duramente-san...! T-Tớ làm không được khéo...!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ご、ごめんなさい、ドゥラメンテさん……！\nぼ、僕、上手くできなくて……！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Không sao. ...Vẫn còn cơ hội thắng.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "構わない。\n……まだ、勝機はある。"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Đây chẳng phải là khoảng cách an toàn rồi sao!? Ngoại trừ cặp nhà Satono, các đội khác vẫn đang kẹt lại ở chướng ngại thứ nhất và thứ hai!",
+      "jpname": "イベント実況",
+      "jptext": "これはもうセーフティリードか！？\nサトノペア以外は、まだ第一、第二の障害で\n詰まったままです！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hà, hà――Tốt! Tới đây mọi thứ vẫn rất suôn sẻ!",
+      "jpname": "サトノクラウン",
+      "jptext": "はあっ、はあっ――好！\nここまでは順調ね！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vâng! Thành quả tập luyện phát huy tác dụng rồi chị nhỉ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "うん！　練習の成果が出てるね！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Quả nhiên là bõ công chị tìm hiểu trước xem những năm trước môn thi này từng có nội dung gì.",
+      "jpname": "サトノクラウン",
+      "jptext": "過去、この競技でどんな種目が出ていたか、\n事前に調べておいたかいがあったわ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nhờ vậy mà phương án đối phó cực kỳ hoàn hảo! Đúng như khi tập luyện, tụi mình toàn chọn được đáp án tối ưu nhất!",
+      "jpname": "サトノクラウン",
+      "jptext": "おかげで、対策はバッチリ！\nトレーニングどおり、最適解を出してこれた！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Cứ thế này thì không lo bị nhóm Duramente-san đuổi kịp đâu, tụi mình chắc chắn sẽ thắng trọn vẹn!",
+      "jpname": "サトノクラウン",
+      "jptext": "このままいけば、ドゥラメンテさんたちに\n追いつかれることなく、勝ち切れるはず！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Nhưng mà chị Crown ơi, đừng chủ quan...",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "だけどクラちゃん、油断は……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vô vấn đề. Chị biết mà. Dù sao chị cũng hay sơ suất vào đúng những lúc thế này lắm cơ.",
+      "jpname": "サトノクラウン",
+      "jptext": "無問題。わかっているわよ。\n私って、こういう時にやらかすものね。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chính vì thế lúc này càng phải siết chặt tinh thần! Final spurt, tiến lên nào!",
+      "jpname": "サトノクラウン",
+      "jptext": "だからこそ、いま気を引き締める！\nFinal spurt、いくわよっ！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Thử thách cuối cùng là \"Đập vỡ tảng đá lớn\"! Hãy sử dụng các dụng cụ được chuẩn bị sẵn để đập vỡ tảng đá có đường kính 1m thì mới thành công!",
+      "jpname": "イベント実況",
+      "jptext": "最終試練は『大岩砕き』です！\n用意された道具を使い、\n直径1mの大岩を砕いたら成功です！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hả? Đ-Đập vỡ tảng đá lớn á!? Trong các kỳ \"Chạy vượt chướng ngại vật cặp đôi\" mọi năm làm gì có trò đó...",
+      "jpname": "サトノクラウン",
+      "jptext": "えっ？　お、大岩砕き！？\n例年の『ペア障害物走』では、そんなの……。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "...Nh-Nhắc mới nhớ, chị Crown! Lúc hai chị em mình cùng đọc tài liệu ấy――",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "……そ、そういえば、クラちゃん！\n2人で、資料を読んでいる時に――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Có cả môn \"Đập vỡ tảng đá lớn\" nữa cơ à... 5 năm trước xuất hiện đúng một lần? Vậy chắc là do không được ưa chuộng nên bị bãi bỏ rồi nhỉ.",
+      "jpname": "サトノクラウン",
+      "jptext": "『大岩砕き』なんて種目もあるんだ……\n5年前に1度きり？　ということは、\n人気が出ずに廃止されたのかしら。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Khả năng môn này quay lại chắc thấp lắm, mà nếu chỉ là đập đá thì nội dung cũng đơn giản――mình dồn thời gian tập những môn khác đi em!",
+      "jpname": "サトノクラウン",
+      "jptext": "この種目がくる可能性は低そうだし、\n岩を砕くだけなら内容もシンプル――\n他の練習に時間を割きましょう！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Á á á á á á á!!? Ái chà, sao lúc đó chị lại...!",
+      "jpname": "サトノクラウン",
+      "jptext": "ああああああああっ！！？\n哎呀、なんで私は、あの時……！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Tóm lại chỉ cần đập vỡ tảng đá là được đúng không ạ? Có đủ thứ dụng cụ bày ra đây, thử cái này xem sao――!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "とにかく岩を砕けばいいんだよね？\n色々と道具があるけど、これで――！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "...Ưư. Đau quá. Đầu ngón tay tê rần luôn rồi...",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "……ううっ。いたい。\n指の先がビリビリする……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Khốn thật... Tới nước này rồi mà lại gặp ngay môn chưa kịp chuẩn bị――",
+      "jpname": "サトノクラウン",
+      "jptext": "くっ……ここにきて、\n準備していない競技が来るなんて――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Trời đất ơi...! Sao lúc nào chị cũng ra nông nỗi này thế hả trời!!",
+      "jpname": "サトノクラウン",
+      "jptext": "我真係……！\nどうして私は、いつもこうなのよーっ！！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Ái chà, ngay lúc này! Cặp Duramente & Cheval Grand đang bứt tốc vươn lên cực nhanh!",
+      "jpname": "イベント実況",
+      "jptext": "あーっと、ここで！\nドゥラメンテ＆シュヴァルグランペアが\n一気に上がってきたぞー！"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Không thể thua ở đây được.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……負けるわけには、いかない。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "C-Cả tớ nữa...! Ít nhất hôm nay, tớ cũng muốn thể hiện thật tốt...!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ぼ、僕だって……！\n今日くらい、いいところを……！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "――Chết tiệt! Không còn thời gian nữa rồi! Phải mau chóng ra tay thôi!",
+      "jpname": "サトノクラウン",
+      "jptext": "――くっ！　時間はないみたいね！\n早急に手を打たないと！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Làm sao mà chịu bỏ cuộc cho được! Bằng mọi giá! Chị và Dia nhất định sẽ giành chiến thắng――",
+      "jpname": "サトノクラウン",
+      "jptext": "諦めてなんてやるもんですか！　なんと\nしてでも！　ダイヤと2人で、勝利を――"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Ngay lúc này cặp dẫn đầu đã cán đích!! Đội giành chiến thắng chính là Duramente & Cheval Grand!",
+      "jpname": "イベント実況",
+      "jptext": "いま先頭のペアがゴール！！　勝ったのは、\nドゥラメンテ＆シュヴァルグランだ！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Satono Crown & Satono Diamond đã bị vượt mặt ở ngay chặng cuối cùng mất rồi...!",
+      "jpname": "イベント実況",
+      "jptext": "サトノクラウン＆サトノダイヤモンドは、\n最後に差されてしまいました……！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hừ ư ư ư!! Tức chết mất! Ngay ở phút chót mới đau chứ!!",
+      "jpname": "サトノクラウン",
+      "jptext": "むううぅ～～！！\nくやしい！　最後の最後でっ！！"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Tiếc quá đi mất! Nhưng hai đứa cố gắng lắm rồi! Cảm ơn vì đã mang lại màn thi gay cấn nhé!",
+      "jpname": "観客A",
+      "jptext": "惜しかったなー！　よく頑張った！\nワクワクさせてくれてありがとー！"
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Được xem đủ mọi môn thi đấu, vui lắm đấy! Tụi này sẽ lại cổ vũ tiếp nhé!",
+      "jpname": "観客B",
+      "jptext": "色んな競技が見られて、楽しかったよー！\nまた応援するからねー！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Mọi người...",
+      "jpname": "サトノクラウン",
+      "jptext": "みんな……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "...Đúng là những lúc thế này nhỉ. Mới thấy biết ơn vô cùng.",
+      "jpname": "サトノクラウン",
+      "jptext": "……本当、こういう時よね。\nありがたいなって感じるのは。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vâng, đúng thế ạ... Vậy nên, tụi mình cũng phải truyền đạt thật trọn vẹn tấm lòng của tụi mình tới mọi người!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "うん、そうだね……だから、\n私たちの気持ちも、ちゃんとお伝えしないと！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Trận đấu hôm nay không thể thắng trọn vẹn được, thật sự xin lỗi mọi người nhiều lắm! ――Cảm ơn sự cổ vũ của tất cả mọi người ạ!",
+      "jpname": "サトノクラウン",
+      "jptext": "今日の勝負、勝ち切れなくってごめんなさい！\n――応援、ありがとうございました！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Lần tới nhất định tụi mình sẽ đáp lại tiếng reo hò của mọi người! Sẽ không để mọi người phải thất vọng mãi đâu!",
+      "jpname": "サトノクラウン",
+      "jptext": "次こそは、みんなの声援に応えてみせるから！\nガッカリさせっぱなしでは終わらないわ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vậy nên, xin hãy dõi theo nhé! Lần tới sẽ là trên đường đua! Nhất định đấy!!",
+      "jpname": "サトノクラウン",
+      "jptext": "なので、見ていてください！\n今度はレースで！　必ずっ！！"
+    },
+    {
+      "name": "Các fan",
+      "text": "\"Đừng thua nhé!!\" \"Vẫn còn cơ hội mà!\" \"Làm ơn cho tụi này thấy cảnh chiến thắng đi!!\" \"Nghịch cảnh thì đã sao!\" \"Tiến lên!!!\"",
+      "jpname": "ファンたち",
+      "jptext": "『負けるなー！！』『まだいけるぞー！』\n『お願い、勝つところを見せてっ！！』\n『逆境がなんだー！』『いけー！！！』"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Mọi người...",
+      "jpname": "サトノクラウン",
+      "jptext": "みんな……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Phải rồi, đúng thế! Vẫn chưa kết thúc đâu. I'm confident!",
+      "jpname": "サトノクラウン",
+      "jptext": "ええ、そうね！　まだ終わりじゃない。\nI'm confident!"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "(――Suy nghĩ đi! Vận dụng cái đầu đi nào, Crown! Chính những lúc hiểm nghèo mới tuyệt đối không được ngừng tư duy!)",
+      "jpname": "サトノクラウン",
+      "jptext": "（――考えろ！　考えなさい、クラウン！\nピンチの時こそ、思考を止めては駄目よ！）"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "(Những thứ bày sẵn ở đây gồm――búa tạ, cưa, chảo rán, kéo... Nhưng nếu chỉ dùng mấy thứ này đập thẳng vào tảng đá lớn thì chẳng ăn thua――)",
+      "jpname": "サトノクラウン",
+      "jptext": "（用意されてるのは――トンカチ、ノコギリ、\nフライパン、ハサミ……でも、それらで\n大岩をただ攻撃しても、砕けそうにない――）"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vậy thì... Đúng rồi! Cho va đập ngược! Đặt thứ này xuống đất rồi tận dụng chính trọng lượng của tảng đá thì sao――!",
+      "jpname": "サトノクラウン",
+      "jptext": "なら……そうだっ！　ぶつける！\nこれを地面に置いて、自重を利用すれば――！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Dia, giúp chị một tay nào! Nâng tảng đá lớn lên rồi thả xuống đây――cho đập thẳng vào đầu búa nhé!",
+      "jpname": "サトノクラウン",
+      "jptext": "ダイヤ、手伝って！　大岩を持ち上げて、\nここに落とす――トンカチにぶつけましょう！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "À, ra vậy... Vâng ạ! Cứ giao cho em, chị Crown!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "あ、そっか……うんっ！\nまかせて、クラちゃん！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nào bắt đầu nhé, một hai ba!",
+      "jpname": "サトノクラウン",
+      "jptext": "いくわよー、せーのっ！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Ái chà!? Chuyện gì... chuyện gì thế này!? Tảng đá lớn rơi xuống mặt đất vừa xuất hiện vết nứt――V-Vỡ rồi!! Chẻ đôi gọn gàng luôn rồi!!",
+      "jpname": "イベント実況",
+      "jptext": "ああっ！？　なんと……なんとっ！？\n地面に落とした大岩に、亀裂が走り――\nわ、割れたー！！　綺麗に真っ二つだー！！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Nhà vô địch \"Chạy vượt chướng ngại vật cặp đôi\" chính là――cặp Satono Crown & Satono Diamond!!",
+      "jpname": "イベント実況",
+      "jptext": "『ペア障害物走』、優勝は――\nサトノクラウン＆サトノダイヤモンドペア！！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Tuyệt vời! Cảm ơn sự cổ vũ của mọi người! Nhờ mọi người mà tụi mình đã thắng suôn sẻ rồi!",
+      "jpname": "サトノクラウン",
+      "jptext": "好嘢！　応援ありがとうっ！\nおかげで、無事勝つことができたわ！"
+    },
+    {
+      "name": "Khán giả",
+      "text": "(Òa a a a a a a!!!)",
+      "jpname": "観客",
+      "jptext": "（わあああああああっ！！！）"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ở khoảnh khắc cuối cùng, chính nhờ tiếng cổ vũ của mọi người mà tụi mình mới thắng trọn vẹn thêm một bước cuối ấy! Mọi người đã tiếp sức cho tụi mình đấy!",
+      "jpname": "サトノクラウン",
+      "jptext": "最後、みんなの声援があったから、\nあと1歩を勝ち切れた！　力をもらえた！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Sau này cũng hãy dõi theo nhé! Chị và Dia――nhà Satono nhất định sẽ tiếp tục đáp lại mọi kỳ vọng!",
+      "jpname": "サトノクラウン",
+      "jptext": "これからも見ていて！　私とダイヤは――\nサトノはきっと、期待に応え続けるから！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Từ giờ trở đi vẫn xin nhờ mọi người cổ vũ thật nhiều ạ!",
+      "jpname": "サトノクラウン",
+      "jptext": "今後とも応援、よろしくお願いしますっ！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Hôm nay cảm ơn chị nhiều lắm, chị Crown. Em vui lắm ạ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "今日はありがとう、クラちゃん。\n楽しかった！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Thế thì tốt rồi. Chị cũng có chung cảm xúc y như em vậy.",
+      "jpname": "サトノクラウン",
+      "jptext": "それならよかったわ。\n私も、同じ気持ちだったから。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chị này, cùng tập luyện cho môn thi với Dia xong, chị lại một lần nữa phải nghĩ rằng――sao em có thể sở hữu trái tim kiên cường đến thế cơ chứ.",
+      "jpname": "サトノクラウン",
+      "jptext": "私ね、ダイヤと競技の練習をして、改めて\n思ったのよ――なんて心が強い子だろうって。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chị biết việc tập luyện vất vả lắm. Thế nhưng chưa một lần nào em buông lời than vãn... mà luôn sát cánh cố gắng cùng chị đến cùng.",
+      "jpname": "サトノクラウン",
+      "jptext": "練習、大変だったと思う。だけど、あなたが\n音を上げる瞬間は1度だってなくて……\nずっと、私と共に頑張ってくれた。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Là một người như em thì chắc chắn sẽ thắng thôi. Cố lên nhé, ở giải \"Satsuki Sho\".",
+      "jpname": "サトノクラウン",
+      "jptext": "そんなあなただから、きっと勝てる。\n頑張ってね、『皐月賞』。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "――――",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "――――"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Ra là vậy... Chị Crown, để nói câu đó mà chị đã cùng em dốc sức suốt Lễ Tri Ân này sao.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "そっか……クラちゃん、それを言うために。\n感謝祭、一緒に頑張ってくれたんだね。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vâng. Em nhất định sẽ thắng cho mà xem! Chị Crown cũng nhớ tới cổ vũ cho em đấy nhé!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "うん。私、勝ってみせるから！\nクラちゃんもぜひ、観に来てね！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Tất nhiên rồi! Chị đang rất mong chờ bước chạy đầy tự hào của nhà Satono đấy!",
+      "jpname": "サトノクラウン",
+      "jptext": "當然啦！\nサトノ家が誇る走りを、期待しているわ！"
+    }
+  ]
+}

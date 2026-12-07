@@ -1,0 +1,386 @@
+{
+  "title": "Có vẻ đủ đường đều ngon cả",
+  "jptitle": "いろいろおいしいみたいです",
+  "text_block_list": [
+    {
+      "name": "Twin Turbo",
+      "text": "Xin được lĩnh giáo!!!",
+      "jpname": "ツインターボ",
+      "jptext": "たのもーーーっ！！"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Hừm hừm. Sư phụ Turbo-san, chị đến phá võ đường sao ạ? Hình như Machan đang bị thách đấu chuyện gì đó?",
+      "jpname": "アストンマーチャン",
+      "jptext": "ぬぬぬ。ターボさん師匠、道場破りですか？\nマーちゃん、何やら挑まれています？"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Đúng thế! Turbo đến để phân thắng bại đây! Vì Turbo chắc chắn làm ngon hơn nhiều!",
+      "jpname": "ツインターボ",
+      "jptext": "そう！　ターボ勝負に来たの！\nだってターボのほうがぜったいうまいもんっ！",
+      "choice_data_list": [
+        "Ngon hơn là chuyện gì cơ?"
+      ],
+      "jpchoice_data_list": [
+        "うまいって何が？"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Này Turbo, đừng có tự tiện lao đi như thế chứ! Chị chỉ bảo là 'cứ đạp giống như Machan ấy' thôi mà.",
+      "jpname": "ヒシアマゾン",
+      "jptext": "こらターボ、勝手に突っ走るんじゃない！\nアタシは『マーチャンみたいな感じで』って\n言っただけだろうが。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Xin lỗi hai người vì tới đột ngột nhé! Thật ra là... lúc tụi mình đang đạp bột làm mì udon, chị Amazon có nói là 'Machan sẽ là hình mẫu lý tưởng đấy' thế là—",
+      "jpname": "ヒシアケボノ",
+      "jptext": "急にごめんね2人とも～！\n実は……うどんの足踏みをしてたら、\n『マーちゃんがお手本になるね』って――"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "À ha ha, không cần dồn quá nhiều sức đâu, cứ đạp nhuyễn và đều như lối chạy guồng chân ấy. Đấy, giống như Aston Machan kia kìa!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "あはは、そんなに力を入れなくていいから、\nピッチ走法みたいに細かく踏むんだよ。\nほら、アストンマーチャンみたいにさ！"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Hả!? Hóa ra Machan không chỉ chạy giỏi mà đạp bột udon cũng siêu nữa á!?",
+      "jpname": "ツインターボ",
+      "jptext": "えっ！？\nマーチャンって走るのだけじゃなく\nうどん踏むのもうまいの！？"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Nhưng mà Turbo chắc chắn làm ngon hơn cơ! Phải chứng minh mới được! Đi lôi tới đây ngay!!",
+      "jpname": "ツインターボ",
+      "jptext": "でもターボのほうがぜったいうまいもん！\nしょーめいする！　つれてくるーー！！"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Hừm hừm. Ra là vậy. Dùng bước chạy thoăn thoắt kiểu Machan để làm mì udon. Ý tưởng này quả thực chưa từng nghĩ tới.",
+      "jpname": "アストンマーチャン",
+      "jptext": "ふむふむ。なるなる。\nマーちゃん的、しゅたたな走りでおうどんを。\nその発想はなかったのです。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Cả chạy trốn lẫn đạp bột udon! Turbo đều mạnh hơn nhiều nhé!! Thế nên, quyết đấu đi!!",
+      "jpname": "ツインターボ",
+      "jptext": "逃げるのも！　うどん踏むのも！\nターボのほうが強いんだからな～～～っ！！\nとゆーわけで、勝負だっ！！"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Chà chà. Cuộc tỷ thí này nên nhận lời hay từ chối đây nhỉ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "うーむうーむ。\nこの勝負、受けるべきか断るべきか。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Trainer-san nghĩ sao ạ? Machan thì thấy đằng nào cũng 'ngon' hết.",
+      "jpname": "アストンマーチャン",
+      "jptext": "トレーナーさんはどう思いますか？\nマーちゃんはどっちも“おいしいな”と\n思います。",
+      "choice_data_list": [
+        "('Ngon'... là sao cơ chứ?)"
+      ],
+      "jpchoice_data_list": [
+        "（おいしい……とは？）　"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dù sao đi nữa, cùng mọi người nấu nướng một bữa có vẻ cũng là cách đổi gió rất hay. Cơ mà, đây có vẻ là trò chơi hơi tốn sức một chút...",
+      "jpname": "モノローグ",
+      "jptext": "なんにせよみんなで料理をするのは\nいい気分転換になりそうだ。\nしかし、少し疲れそうな遊びではある……。",
+      "choice_data_list": [
+        "Nhận lời thách đấu luôn!",
+        "Lần này xin phép kiếu trước vậy"
+      ],
+      "jpchoice_data_list": [
+        "受けて立とう！",
+        "今回は遠慮しておこう"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Vâng ạ. Hãy dùng một trận quyết đấu nảy lửa để khắc sâu dấu ấn khó phai vào lòng mọi người nhé. Turbo-san, lên sàn thôi.",
+      "jpname": "アストンマーチャン",
+      "jptext": "はい。熱ーいバトルで忘れられぬ\n爪痕を残してやりましょう。\nターボさん、勝負です。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Được rồi!! Chơi luôn chơi luôn chơi luôn!! Turbo tuyệt đối không chịu thua đâu nhé!!!",
+      "jpname": "ツインターボ",
+      "jptext": "よーっし！！　やるぞやるぞやるぞーーっ！！\nターボぜったい負けないからな～～～！！！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Thiệt tình... nhưng mà, cũng chẳng tệ chút nào. Có đối thủ cạnh tranh mới dễ lên tinh thần chứ!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "やれやれ……でもまぁ、悪くないね。\nライバルがいるほうが気合いが入るもんさ！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Những lúc thế này thì phải tổ chức thi đấu công khai mới đúng điệu! Chị đã xin phép chỗ này rồi nên cứ trổ tài hết mình đi!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "こういう時は公開勝負といこうじゃないか！\nここの許可はとって来たから存分にやりな！"
+    },
+    {
+      "name": "Các Mã Nương",
+      "text": "Gì thế gì thế? Nghe bảo có trận so tài đạp bột mì udon đấy. Ai đạp ngon hơn thì thắng à? À ha ha, hài ghê! Mà nói chứ thèm ăn quá đi♪",
+      "jpname": "ウマ娘たち",
+      "jptext": "なになに？　うどん踏み対決だってー。\nいい感じに踏めたほうが勝ち？\nあはは、ウケる～～！　てか食べたーい♪"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Độ chú ý chuẩn không cần chỉnh rồi. Hừm hừm. Quả nhiên là ngon thật.",
+      "jpname": "アストンマーチャン",
+      "jptext": "注目度はばっちり。ふんふん。\n案の定のおいしさです。",
+      "choice_data_list": [
+        "(Hóa ra 'ngon' là theo nghĩa đó...)"
+      ],
+      "jpchoice_data_list": [
+        "（おいしいってそういう……）"
+      ]
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Xong rồi, trải tấm nilon xong xuôi hết rồi nhé! Vậy thì... Thời gian là 1 phút☆ Số lần đạp tự do☆ Ai đạp ra bột ngon chuẩn Buono hơn sẽ giành chiến thắng♪",
+      "jpname": "ヒシアケボノ",
+      "jptext": "よーし、ビニール敷き終わったよ～！\nそれじゃあ……時間は1分間☆　回数は自由☆\nボーノに踏めたほうが勝ち～♪"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Nào, bắt đầu nhé! Ready... Go!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "さぁいくよっ！\nレディー……ゴーーー！"
+    },
+    {
+      "name": "Cả hai",
+      "text": "Hyaaaaa—! Hyaaaaaaa!!!",
+      "jpname": "2人",
+      "jptext": "たああああーーーー。\nたああああああ！！！"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Dừng lại! Hết giờ rồi nhé☆ Vậy thì bây giờ mình sẽ đi cắt rồi luộc mì đây ạ♪",
+      "jpname": "ヒシアケボノ",
+      "jptext": "ストーップ！　そこまで～☆\nそれじゃあ、切ってゆでてきま～す♪"
+    },
+    {
+      "name": "",
+      "text": "Và rồi đã đến lúc nếm thử thành phẩm... Rốt cuộc, phần mì của ai ngon hơn đây?",
+      "jpname": "モノローグ",
+      "jptext": "そして実食となった……。\nはたして、よりおいしいのは――？"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Buono quá đi♪ Mì udon của Machan vừa trơn mướt vừa dai sần sật, độ đàn hồi tuyệt vời luôn ấy♪",
+      "jpname": "ヒシアケボノ",
+      "jptext": "ボーノ～～♪　マーちゃんのおうどん、\nつるつるしこしこで、コシがあるね～♪"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Của Turbo hơi bị cứng quá rồi nhé. Ừm, chắc tại đạp kỹ quá tay rồi...",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ターボのはちょっと堅いねぇ。\nうーん、踏み過ぎたか……。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Hự ư ư ư...! Thật luôn ấy à... Của Turbo nhão nhão dai dai kiểu gì ấy!!",
+      "jpname": "ツインターボ",
+      "jptext": "ぐうううぅぅ……！　本当だぁ……。\nターボのなんかぐにぐにする～～！"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Hừ ừ ừ ừ, nhưng mà phần của Machan ngon thật sự luôn!! Cho thêm bát nữa!!",
+      "jpname": "ツインターボ",
+      "jptext": "うぬぬぬぬ、マーチャンのやつおいしいっ！！\nおかわりっ！"
+    },
+    {
+      "name": "Các Mã Nương",
+      "text": "Mì của Machan-san ngon thật sự luôn ấy! Không lẽ còn ngon hơn cả ngoài hàng luôn à? Đây đúng là hương vị khó mà quên nổi mất...!",
+      "jpname": "ウマ娘たち",
+      "jptext": "マーチャンさんの本当においしい～！\nお店のよりおいしくない？\nこれはちょっと忘れられない味だわ……！"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Trời ơi. Hương vị khó quên cơ đấy. Không ngờ Machan lại có thiên phú làm mì udon.",
+      "jpname": "アストンマーチャン",
+      "jptext": "なんと。忘れられない味。\nまさかマーちゃんにはうどん作りの才能が。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "À! Hay là chuyển sang làm nghệ nhân udon thay vì chạy đua, biết đâu lại lưu lại trong ký ức của mọi người sâu đậm hơn chăng?",
+      "jpname": "アストンマーチャン",
+      "jptext": "はっ。もしや走るよりうどん職人に\nなるほうが、みんなの記憶に残るのでは？"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Quyết định vậy đi. Chuyển hướng sự nghiệp thôi ạ. Mình sẽ mở một tiệm nhỏ ở góc khu phố mua sắm. Hướng tới danh hiệu quán trứ danh được yêu thích qua nhiều thế hệ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "よし。路線変更しましょう。\n商店街の一角に小さなお店を開くのです。\n世代を超えて愛される名店を目指して。",
+      "choice_data_list": [
+        "Hả"
+      ],
+      "jpchoice_data_list": [
+        "えっ"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Hihi, chỉ là chút đùa vui thôi ạ. Nơi để Machan tỏa sáng không phải ở chỗ đó đâu.",
+      "jpname": "アストンマーチャン",
+      "jptext": "ふふ、ちょっとしたジョークなのです。\nマーちゃんの輝く場所はそこではありません。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Nếu Machan mà bị lu mờ sau cái bóng của món mì udon quá ngon thì chẳng khác nào lợi bất cập hại.",
+      "jpname": "アストンマーチャン",
+      "jptext": "おいしすぎるうどんの陰に、マーちゃんが\n隠れてしまったら本末転倒ですから。"
+    },
+    {
+      "name": "",
+      "text": "Nghe em ấy nói vẫn sẽ tiếp tục sự nghiệp đua mà tôi thấy nhẹ cả người. Dù vẫn khó nắm bắt như mọi khi, nhưng hôm nay trông Aston Machan có vẻ vui hơn thường ngày một chút.",
+      "jpname": "モノローグ",
+      "jptext": "レースを続けてくれるようでほっとした。\n相変わらずつかみどころがないが、普段より\n少し楽しそうなアストンマーチャンだった。"
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Phần nào cũng Buono hết trơn luôn ấy! Làm ngon ơi là ngon luôn♪",
+      "jpname": "ヒシアケボノ",
+      "jptext": "どっちもボーノボーノだよ～！\nとってもおいしくできてる～♪"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Ừ, cả hai đều trơn mượt dễ nuốt ghê! Nhưng nếu bắt buộc phải chọn... chắc phần thắng thuộc về Turbo nhỉ?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "うん、どっちもいいのど越しだね！\nでもしいて言うなら……ターボの勝ちかな？"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Thật á!? Turbo thắng rồi á!? Hoan hôooooo!!!",
+      "jpname": "ツインターボ",
+      "jptext": "本当っ！？　ターボの勝ち！？\nやったあぁーーーーーっ！！！"
+    },
+    {
+      "name": "Các Mã Nương",
+      "text": "À ha ha ha, tại Turbo đã cố gắng hết sức mà. Ngon lắm luôn đấy!",
+      "jpname": "ウマ娘たち",
+      "jptext": "あははは、ターボ頑張ってたもんね。\nすごくおいしいよ～！"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Thế là con đường udon của Machan đành khép lại với hai chữ 'Thất bại'. Hết phim.",
+      "jpname": "アストンマーチャン",
+      "jptext": "こうしてマーちゃんのうどんロードは\n『敗北』の2文字で幕を閉じたのであった。\nちゃんちゃん。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Ngon thật đấy ạ. Ký ức về những bữa ăn rôm rả cùng mọi người luôn đọng lại thật sâu sắc trong tâm trí.",
+      "jpname": "アストンマーチャン",
+      "jptext": "おいしいですね。みんなでわいわい\n食事をした記憶は、深く深く心に残るもの。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Thật ra, nói tóm lại thì chỉ cần thế thôi với Machan cũng đã là 'ngon' rồi ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "実のところ、とどのつまり、それだけで\nマーちゃん的には『おいしい』のです。",
+      "choice_data_list": [
+        "Chẳng lẽ với em, chuyện thắng thua không quan trọng sao?"
+      ],
+      "jpchoice_data_list": [
+        "もしかして、勝敗はどうでもいい？"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Em cũng có nghĩ biết đâu thắng kịch tính sẽ để lại ấn tượng mạnh hơn. Nhưng lỡ thua rồi thì điều cốt yếu là phải biết chuyển hướng kịp thời ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "劇的に勝てばインパクトを残せるかも。\nとは考えました。\nが、敗北したので切り替えが肝心です。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Bây giờ Machan chỉ muốn dùng màn review ẩm thực đáng yêu để hút chặt ánh nhìn của mọi người thôi.",
+      "jpname": "アストンマーチャン",
+      "jptext": "今のマーちゃんは、ラブリーな食レポで\nみなさんの目をくぎづけにしたい所存。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "— Phù phù, khà khà. ...Liếc nhẹ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "――はふはふ、ふぅふぅ。\n……ちらり。"
+    },
+    {
+      "name": "",
+      "text": "Chẳng biết nên hiểu hay không hiểu nữa... Nhưng dù sao thì dáng vẻ đáng yêu của em ấy khi ăn uống ngon lành cũng đã in đậm vào mắt tôi rồi.",
+      "jpname": "モノローグ",
+      "jptext": "わかるようなわからないような……。\nともかくおいしそうに食べる彼女の\nラブリーな姿は、目に焼きついたのだった。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Phải đấy ạ. Hôm nay tạm thời xin phép kiếu trước vậy.",
+      "jpname": "アストンマーチャン",
+      "jptext": "そうですね。\n今日のところは遠慮しておきましょう。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Bằng cách cố tình không thi đấu, thực lực của Machan sẽ vẫn là một ẩn số.",
+      "jpname": "アストンマーチャン",
+      "jptext": "あえて勝負をしないことで、\nマーちゃんの実力は未知のまま。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Tương lai bất định, Machan của Schrödinger. Gọi tắt là 'Schrödin-Ma' đó ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "可変の未来、シュレディンガーのマーちゃん。\n“シュレディンマー”というわけです。"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Hảảảả!? Là sao cơ chứ!!? Tại sao tại saooooo!?",
+      "jpname": "ツインターボ",
+      "jptext": "えええーーー！？　どーゆーこと！！？\nなんでなんでーーーー！？"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Hihi, tò mò lắm đúng không ạ? Tò mò lắm phải không?",
+      "jpname": "アストンマーチャン",
+      "jptext": "ふふ、気になりますか？　気になりますよね？"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Cứ tò mò mãi, tò mò mãi, thế là trong đầu mọi người giờ đã chất đầy hình bóng của Machan mất rồi.",
+      "jpname": "アストンマーチャン",
+      "jptext": "気になって気になって、みんなの頭のなかは、\nもうマーちゃんでいっぱいなのです。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Và cứ thế giải tán luôn. Trận đấu đành để 'Lần sau' nhé. Được không?",
+      "jpname": "アストンマーチャン",
+      "jptext": "そしてそのまま解散を。\n勝負は、『また今度』。ね？"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Hừ ư! Chẳng hiểu mô tê gì hết nhưng hẹn lần sau đấy nhé? Hứa rồi đấy! Tuyệt đối không được quên đâu đấy!",
+      "jpname": "ツインターボ",
+      "jptext": "うぅ～～！　よくわかんないけどまた今度な？\n約束したからな！　ぜったい忘れるなよっ！"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Vâng. Mọi người cũng tuyệt đối đừng quên nhé.",
+      "jpname": "アストンマーチャン",
+      "jptext": "はい。みなさんも\n絶対に忘れないでいてくださいね。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Đừng quên Machan đấy.",
+      "jpname": "アストンマーチャン",
+      "jptext": "マーちゃんのこと。"
+    },
+    {
+      "name": "",
+      "text": "Ra vậy, đã nói đến mức đó thì đúng là chẳng thể nào quên được... Aston Machan mỉm cười với gương mặt đầy vẻ mãn nguyện.",
+      "jpname": "モノローグ",
+      "jptext": "なるほど、そう言われては忘れられない……。\n満足そうな顔でほほえむ\nアストンマーチャンなのだった。"
+    }
+  ]
+}

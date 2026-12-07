@@ -1,0 +1,722 @@
+{
+  "title": "Satono Crown xuất hiện!",
+  "jptitle": "サトノクラウン登場！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Điểm hẹn được chỉ định là một nhà hàng ba sao nghe nói đã kín bàn đặt trước tới tận nửa năm sau.",
+      "jpname": "モノローグ",
+      "jptext": "集合場所に指定されたのは、\n半年先まで予約が埋まっているという\n三ツ星レストランだった。"
+    },
+    {
+      "name": "Nhân viên phục vụ",
+      "text": "Quý khách là người đi cùng đúng không ạ. Vậy xin mời đi lối này.",
+      "jpname": "フロアスタッフ",
+      "jptext": "お連れ様でございますね。\nそれではご案内いたします。",
+      "choice_data_list": [
+        "V-Vâng!"
+      ],
+      "jpchoice_data_list": [
+        "は、はい！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi theo chân nhân viên tiến sâu vào phía trong. Chẳng bao lâu sau, tôi bước ra một không gian được ngăn cách bằng rèm nhung.",
+      "jpname": "モノローグ",
+      "jptext": "スタッフを追って、奥へと進む。\nしばらくするとビロードのカーテンで\n仕切られた空間に出た。"
+    },
+    {
+      "name": "Nhân viên phục vụ",
+      "text": "...Vậy xin phép tôi lui trước tại đây ạ.",
+      "jpname": "フロアスタッフ",
+      "jptext": "……それでは私は、こちらで。",
+      "choice_data_list": [
+        "Hả! V-Vâng!!"
+      ],
+      "jpchoice_data_list": [
+        "えっ！は、はい！！"
+      ]
+    },
+    {
+      "name": "Người phụ nữ mặc đồ đen",
+      "text": "Thất lễ rồi ạ. Để đề phòng, xin phép được kiểm tra an ninh.",
+      "jpname": "黒服の女性",
+      "jptext": "恐れ入ります。\n念のためボディーチェックを。"
+    },
+    {
+      "name": "Người phụ nữ mặc đồ đen",
+      "text": "Bởi từ đây trở vào là phòng VIP thưa quý khách.",
+      "jpname": "黒服の女性",
+      "jptext": "ここから先はVIP室でございますので。"
+    },
+    {
+      "name": "",
+      "text": "Chào đón tôi là chùm đèn pha lê dát vàng. Cùng chiếc bàn mang vẻ trang trọng lâu đời và bộ ghế sô-pha bọc da.",
+      "jpname": "モノローグ",
+      "jptext": "出迎えたのは、ゴールドのシャンデリア。\nそして年季の入った重厚感のあるテーブルと\n革張りのソファ。"
+    },
+    {
+      "name": "",
+      "text": "Trên chiếc sô-pha ấy, một Mã Nương đang ngồi một mình liền tiến lại gần phía tôi.",
+      "jpname": "モノローグ",
+      "jptext": "そのソファに、1人で座っていたウマ娘が\nこちらへと近づいてくる。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Trainer! Anh đến đúng giờ từng phút luôn nhé♪",
+      "jpname": "サトノクラウン",
+      "jptext": "トレーナー！　時間ピッタリね♪"
+    },
+    {
+      "name": "Chủ nhà hàng",
+      "text": "Thưa Crown-sama. Không biết quý tiểu thư muốn dùng bữa như thế nào ạ.",
+      "jpname": "お店のオーナー",
+      "jptext": "クラウン様。\nお食事の用意はいかがいたしましょう。",
+      "color_text_info_list": [
+        "Crown"
+      ],
+      "jpcolor_text_info_list": [
+        "クラウン"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Để xem nào... Ưm...",
+      "jpname": "サトノクラウン",
+      "jptext": "そうね……。\nん～……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Bác cho dọn lên được chưa ạ? Dù sao Trainer cũng đã tới đủ rồi mà.",
+      "jpname": "サトノクラウン",
+      "jptext": "はじめてくださる？\nトレーナーもそろったことだし。"
+    },
+    {
+      "name": "Chủ nhà hàng",
+      "text": "Tôi đã rõ ạ. Để nơi đây trở thành khoảng thời gian xứng đáng với ngày khởi đầu mới của Crown-sama, tôi xin dốc hết lòng phục vụ.",
+      "jpname": "お店のオーナー",
+      "jptext": "承知しました。\nクラウン様の門出に相応しい時間に\nなりますよう、誠心誠意尽くします。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Cảm ơn bác nhé.",
+      "jpname": "サトノクラウン",
+      "jptext": "ありがとう。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vậy thì Trainer. Hãy bàn ngay về chặng đường sắp tới của hai đứa mình nào.",
+      "jpname": "サトノクラウン",
+      "jptext": "それじゃあトレーナー。\n早速私たちの今後について話しましょう。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Về giải đấu bắt đầu từ buổi tập ngày mai――Twinkle Series ấy!",
+      "jpname": "サトノクラウン",
+      "jptext": "明日のトレーニングから始まる――\n『トゥインクル・シリーズ』についてっ！",
+      "color_text_info_list": [
+        "Twinkle Series"
+      ],
+      "jpcolor_text_info_list": [
+        "トゥインクル・シリーズ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Hoàn toàn không hề nao núng trước chốn sang trọng bậc nhất này, trái lại còn hòa nhập tự nhiên đến lạ――tên của em ấy là \"Satono Crown\".",
+      "jpname": "モノローグ",
+      "jptext": "いかにも高級そうなこの場で\n全くたじろがず、むしろ馴染みすぎる\n彼女の名前は“サトノクラウン”。",
+      "color_text_info_list": [
+        "Satono Crown"
+      ],
+      "jpcolor_text_info_list": [
+        "サトノクラウン"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Là tiểu thư danh giá của Tập đoàn Satono lừng lẫy――...và là Mã Nương do chính tôi phụ trách.",
+      "jpname": "モノローグ",
+      "jptext": "天下のサトノグループのご令嬢で――\n……自分の担当ウマ娘だ。",
+      "color_text_info_list": [
+        "Tập đoàn Satono"
+      ],
+      "jpcolor_text_info_list": [
+        "サトノグループ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "\"Tinh hoa\"",
+      "jpname": "モノローグ",
+      "jptext": "『エリート』"
+    },
+    {
+      "name": "",
+      "text": "Đó là danh xưng dành cho những Mã Nương thi đấu tại Twinkle Series mà ngay từ khi sinh ra đã được kỳ vọng sẽ mang về chiến thắng.",
+      "jpname": "モノローグ",
+      "jptext": "それは、トゥインクル・シリーズに出走する\nウマ娘の中でも生まれながらにして\n勝利を期待される存在。"
+    },
+    {
+      "name": "",
+      "text": "Tại ngôi học viện quy tụ những Mã Nương ưu tú bậc nhất này, cũng có những cô gái mang trong mình dòng máu của các gia tộc danh giá.",
+      "jpname": "モノローグ",
+      "jptext": "選りすぐりのウマ娘が集まるこの学園には\n名家に連なる血を持つ娘も通う。"
+    },
+    {
+      "name": "",
+      "text": "Satono Crown chính là một trong số đó.",
+      "jpname": "モノローグ",
+      "jptext": "サトノクラウンもその1人だ。"
+    },
+    {
+      "name": "",
+      "text": "Tập đoàn Satono, gia tộc tài phiệt lẫy lừng yêu mến nền văn hóa đua ngựa của các Mã Nương hết mực.",
+      "jpname": "モノローグ",
+      "jptext": "ウマ娘のレース文化をこよなく愛する\n大資産家一族、サトノグループ。"
+    },
+    {
+      "name": "",
+      "text": "Dù là một gia tộc mới nổi, nhưng ngoài các hoạt động thiện nguyện, họ còn phát triển phần mềm mới cho VR Umalator cùng vô số đóng góp khác cho giới đua.",
+      "jpname": "モノローグ",
+      "jptext": "新興の一族でありながら、慈善事業のほか\nVRウマレーターの新規ソフト開発を始め、\nレース界への貢献は数知れず。",
+      "color_text_info_list": [
+        "VR Umalator"
+      ],
+      "jpcolor_text_info_list": [
+        "VRウマレーター"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "——Giờ đây, Satono đã trở thành cái tên mà ai trong giới đua cũng biết đến rồi.",
+      "jpname": "サトノクラウン",
+      "jptext": "――今や、サトノはレース界に携わる\nみんなが知るグループになったわ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Thế nhưng Satono vẫn chưa thể chạm tới \"đóng góp lớn nhất cho giới đua\" mà các danh gia vọng tộc Mã Nương khác từng làm được.",
+      "jpname": "サトノクラウン",
+      "jptext": "けどサトノは、ウマ娘の名家が成し得てきた\n『レース界における最大の貢献』には、\nまだたどり着いていない。",
+      "choice_data_list": [
+        "\"Đóng góp lớn nhất cho giới đua\"..."
+      ],
+      "jpchoice_data_list": [
+        "『レース界における最大の貢献』……"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vâng. Đó chính là tâm nguyện bấy lâu nay của nhà Satono.",
+      "jpname": "サトノクラウン",
+      "jptext": "ええ。それこそがサトノの悲願。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chính là \"sản sinh ra từ chính gia tộc mình một Mã Nương lừng danh đủ sức chiến thắng G1\" đấy.",
+      "jpname": "サトノクラウン",
+      "jptext": "『GⅠに勝利するような名ウマ娘を\n己の一族から輩出すること』よ。",
+      "color_text_info_list": [
+        "G1"
+      ],
+      "jpcolor_text_info_list": [
+        "GⅠ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Giải đua G1. Đó là những trận đua đỉnh cao nhất trong khuôn khổ Twinkle Series.",
+      "jpname": "モノローグ",
+      "jptext": "GⅠレース。\nそれはトゥインクル・シリーズにおける\n最高峰のレースのことだ。"
+    },
+    {
+      "name": "",
+      "text": "Đẳng cấp của các cuộc tranh tài tại đây cao đến mức cực hạn. Vốn dĩ, đừng nói đến việc chạm tay vào ngôi vị cao nhất, ngay cả giành được một suất tham dự thôi cũng đã vô cùng gian nan.",
+      "jpname": "モノローグ",
+      "jptext": "繰り広げられるレースのレベルは極めて高く。\n本来なら、その頂点を掴むどころか、\n出走枠を得ることすらも至難だとされている。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ở nhà Satono cũng từng có người giành được quyền thử sức. Thế nhưng ước nguyện ấy chưa từng một lần thành hiện thực.",
+      "jpname": "サトノクラウン",
+      "jptext": "サトノでもその挑戦権を得た娘はいた。\nでもその願いが、かなうことはなかった。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nhưng mùa đông giá lạnh ấy sắp sửa khép lại rồi.",
+      "jpname": "サトノクラウン",
+      "jptext": "そんな冬の時代も終わりを告げる。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Bởi vì ngày em chính thức debut đã đến rồi mà!",
+      "jpname": "サトノクラウン",
+      "jptext": "この私がデビューする日が来たんだもの！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hơn nữa, nếu là em thì không chỉ dừng lại ở chiến thắng G1 đâu, mà còn có thể mang về cho Satono vinh quang rực rỡ nhất nữa cơ!",
+      "jpname": "サトノクラウン",
+      "jptext": "それに私なら、GⅠ勝利だけじゃなくて、\nサトノに最っ高の栄誉を届けられるはずよ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hoàn thành tâm nguyện chỉ là tiền đề, là quá trình mà thôi. Điều em đạt được sẽ còn vượt xa hơn thế nữa!",
+      "jpname": "サトノクラウン",
+      "jptext": "悲願をかなえるのは前提であり、過程。\n達成するのは、そのさらに上！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "\"Nhà Satono đã sinh ra Satono Crown, họ chính là niềm tự hào của giới Mã Nương\"――em sẽ khiến cả trong lẫn ngoài giới phải thốt lên như vậy.",
+      "jpname": "サトノクラウン",
+      "jptext": "“サトノクラウンを生み出した、\nサトノはウマ娘界の誇りだ”\nそう業界内外の人々に言わしめる。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Dù là hào quang quá khứ quá đỗi rực rỡ hay ánh sáng chói lòa của những tân tinh mới nổi, ánh sáng tỏa rạng nhà Satono cũng sẽ không bao giờ chịu thua kém.",
+      "jpname": "サトノクラウン",
+      "jptext": "強すぎる過去の光にも、新星の眩さにも、\n負けない輝きがサトノを照らすの。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Em nhất định sẽ trở thành một Mã Nương lừng danh như thế.",
+      "jpname": "サトノクラウン",
+      "jptext": "そんな名ウマ娘に、私がなるから。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Em đến muộn mất rồi ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "遅くなりました～。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Em xin lỗi nhiều lắm ạ. Xe bị kẹt giữa dòng người tắc đường mất.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "申し訳ございません。\n車が渋滞に巻き込まれてしまい。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Không sao đâu! Đừng bận tâm, Dia. Chị cũng vừa mới bắt đầu kể chuyện nhà Satono cho anh Trainer nghe thôi.",
+      "jpname": "サトノクラウン",
+      "jptext": "全然！　大丈夫よ、ダイヤ。\nちょうどサトノの話を\nトレーナーに始めたところだったわ。",
+      "color_text_info_list": [
+        "Dia"
+      ],
+      "jpcolor_text_info_list": [
+        "ダイヤ"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Trainer à, để em giới thiệu lại nhé. Cô em này là Satono Diamond.",
+      "jpname": "サトノクラウン",
+      "jptext": "トレーナー、改めて紹介するわ。\nこの子はサトノダイヤモンド。",
+      "color_text_info_list": [
+        "Satono Diamond"
+      ],
+      "jpcolor_text_info_list": [
+        "サトノダイヤモンド"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vì vẫn chưa có dấu hiệu bứt phá thực sự nên thời điểm debut vẫn chưa ấn định, nhưng... em ấy cũng là ngôi sao đầy kỳ vọng của Tập đoàn Satono giống em đấy♪",
+      "jpname": "サトノクラウン",
+      "jptext": "本格化の兆候がまだだから、\nデビューの時期は未定なんだけど……\n私と同じサトノグループ期待の星よ♪"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Xin anh giúp đỡ thật nhiều nhé! Trainer-san!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "よろしくお願いしますね！\nトレーナーさん！",
+      "choice_data_list": [
+        "Anh cũng rất mong được em giúp đỡ!"
+      ],
+      "jpchoice_data_list": [
+        "こちらこそよろしく"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Fufu. Dia đáng yêu lắm đúng không nào?",
+      "jpname": "サトノクラウン",
+      "jptext": "ふふっ。かわいいでしょ～、ダイヤは。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nhưng quyết tâm thì đã ra dáng người lớn lắm rồi đấy. Cả em ấy lẫn em đều mang chung một giấc mơ muốn thực hiện.",
+      "jpname": "サトノクラウン",
+      "jptext": "でも覚悟はすでに一人前。\nこの子も私も、かなえたい夢は同じなの。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chúng em là――những Mã Nương của nhà Satono.",
+      "jpname": "サトノクラウン",
+      "jptext": "私たちは――サトノのウマ娘。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Khi đã chọn con đường này, em cũng đã ấn định ước nguyện cho mình. \"Mang về cho Satono danh hiệu G1 đầu tiên\".",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "道を決めた時に、願いも決めました。\n『サトノへ、初のGⅠを』"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "\"Để trở thành Mã Nương lừng danh tỏa sáng rực rỡ bậc nhất trong nền văn hóa đua ngựa mà Satono hằng yêu quý\".",
+      "jpname": "サトノクラウン",
+      "jptext": "『サトノが愛するレース文化で、\nひときわ輝く名ウマ娘になるために』"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Nhà Satono sẽ không tiếc bất kỳ sự hợp tác nào dành cho hai người đâu ạ. Em xin hứa sẽ hậu thuẫn toàn diện.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "サトノはあなたがたへの協力を惜しみません。\n全面バックアップをお約束します。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chính bản thân em cũng sẵn sàng làm mọi thứ. Dù bài tập có khắc nghiệt đến đâu, em nhất định sẽ theo kịp đến cùng. Vậy nên――",
+      "jpname": "サトノクラウン",
+      "jptext": "私自身なんだってやるわ。\nどんな厳しい練習でも、必ずついていく。\nだから――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Xin hãy dẫn dắt Satono... dẫn dắt em tới chiến thắng nhé.",
+      "jpname": "サトノクラウン",
+      "jptext": "サトノを……私を勝利へと導いて。"
+    },
+    {
+      "name": "",
+      "text": "――Satono Crown là một tinh hoa thực thụ.",
+      "jpname": "モノローグ",
+      "jptext": "――サトノクラウンはエリートだ。"
+    },
+    {
+      "name": "",
+      "text": "Sinh ra đã được ưu ái về mọi mặt, mang trong tâm hồn lẫn thể chất tất cả những đặc ân ấy...",
+      "jpname": "モノローグ",
+      "jptext": "生まれた時から環境に恵まれ、\nその恩恵を心身に宿し……。",
+      "choice_data_list": [
+        "(...Một Mã Nương đủ sức gánh vác biết bao tâm tư và ước nguyện.)"
+      ],
+      "jpchoice_data_list": [
+        "（……想いや願いを背負えるウマ娘だ）"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Trainer. Cảm ơn anh đã tiễn em nhé. Với lại cái này nữa.",
+      "jpname": "サトノクラウン",
+      "jptext": "トレーナー。お見送りありがとう。\nそれとこれ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Mời anh nhận lấy.",
+      "jpname": "サトノクラウン",
+      "jptext": "どうぞ。",
+      "choice_data_list": [
+        "Cái gì đây em?"
+      ],
+      "jpchoice_data_list": [
+        "それは？"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chúng ta vẫn chưa quyết định cự ly cho Trận ra mắt đúng không? Em đưa để anh tham khảo đấy.",
+      "jpname": "サトノクラウン",
+      "jptext": "私たち、デビュー戦の距離について、\n決めてなかったでしょ？　その参考にね。"
+    },
+    {
+      "name": "",
+      "text": "Tôi nhận lấy một cuốn sổ tay từ tay em ấy. Những gì được viết bên trong là――",
+      "jpname": "モノローグ",
+      "jptext": "彼女から1冊の手帳を受け取る。\nそこに書かれていたのは――"
+    },
+    {
+      "name": "",
+      "text": "- Mua dầu xả dành riêng cho đuôi",
+      "jpname": "モノローグ",
+      "jptext": "・尻尾用コンディショナーを買う",
+      "choice_data_list": [
+        "Dầu xả...?"
+      ],
+      "jpchoice_data_list": [
+        "コンディショナー……？"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "――Á!",
+      "jpname": "サトノクラウン",
+      "jptext": "――ぁ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Em xin lỗi! Cuốn em muốn cho anh xem là cuốn này cơ!!",
+      "jpname": "サトノクラウン",
+      "jptext": "ごめんなさい！\n見せたかったのは、こっち！！"
+    },
+    {
+      "name": "",
+      "text": "Tôi trả lại cuốn sổ vừa nhận rồi mở cuốn sổ tay mới được đưa ra.",
+      "jpname": "モノローグ",
+      "jptext": "先程受け取った手帳を返し、\n新たに差し出された手帳を開く。"
+    },
+    {
+      "name": "",
+      "text": "Bên trong ghi chép chi tiết dữ liệu theo từng cự ly của Satono Crown.",
+      "jpname": "モノローグ",
+      "jptext": "そこに書かれていたのは、\nサトノクラウンの距離ごとのデータ。"
+    },
+    {
+      "name": "",
+      "text": "2000m ngày nắng. 1600m ngày mưa. 2200m khi trời nhiều mây...",
+      "jpname": "モノローグ",
+      "jptext": "晴れの日の2000m。雨の日の1600m。\n曇りの時の2200m……。"
+    },
+    {
+      "name": "",
+      "text": "Không đơn thuần chỉ là số liệu theo từng cự ly, trong sổ còn ghi chép cẩn thận cả những yếu tố về điều kiện thời tiết.",
+      "jpname": "モノローグ",
+      "jptext": "単なる距離ごとのデータではなく、\n手帳には天候の条件すらも考慮した内容が\n記載されていた。"
+    },
+    {
+      "name": "",
+      "text": "...Để thu thập được nguồn thông tin hữu ích cho Trainer thế này, không biết em ấy đã tự mình chạy trên đường đua bao nhiêu lần rồi nữa.",
+      "jpname": "モノローグ",
+      "jptext": "……トレーナーにとって有用な\nこの情報を集めるため、彼女は何度\n単独でコースを走ったことだろう。",
+      "choice_data_list": [
+        "(...Thật đáng nể, em ấy còn chu đáo hỗ trợ cho cả tôi nữa...)",
+        "(...Thật đáng nể, em ấy còn chu đáo hỗ trợ cho cả tôi nữa...)"
+      ],
+      "jpchoice_data_list": [
+        "（すごいな、俺のフォローまで……）",
+        "（すごいな、私のフォローまで……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "――Với một cô gái như em ấy, một Trainer tân binh như tôi liệu có...",
+      "jpname": "モノローグ",
+      "jptext": "――そんな彼女に、新人トレーナーの自分が。"
+    },
+    {
+      "name": "",
+      "text": "Với một cô gái khát khao chiến thắng từ tận đáy lòng như thế, tôi có thể giúp đỡ được bao nhiêu đây?",
+      "jpname": "モノローグ",
+      "jptext": "心から勝利を望む彼女に\n自分はどれほどの手助けができることだろう？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Trainer?",
+      "jpname": "サトノクラウン",
+      "jptext": "トレーナー？",
+      "choice_data_list": [
+        "(...! Không, sai rồi, không phải như thế.)"
+      ],
+      "jpchoice_data_list": [
+        "（……！いいや違う、そうじゃない）"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chính bản thân em cũng sẵn sàng làm mọi thứ. Dù bài tập có khắc nghiệt đến đâu, em nhất định sẽ theo kịp đến cùng. Vậy nên――",
+      "jpname": "サトノクラウン",
+      "jptext": "私自身なんだってやるわ。\nどんな厳しい練習でも、必ずついていく。\nだから――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Xin hãy dẫn dắt Satono... dẫn dắt em tới chiến thắng nhé.",
+      "jpname": "サトノクラウン",
+      "jptext": "サトノを……私を勝利へと導いて。"
+    },
+    {
+      "name": "",
+      "text": "Tôi giờ đây đã là Trainer của Satono Crown. Làm sao có thể để em ấy nghe thấy những lời yếu đuối như vậy được.",
+      "jpname": "モノローグ",
+      "jptext": "自分はもう、サトノクラウンのトレーナーだ。\nこんな泣き言、彼女に聞かせてたまるものか。",
+      "choice_data_list": [
+        "(Không phải là \"có làm được không\", mà là \"phải làm cho bằng được\".)"
+      ],
+      "jpchoice_data_list": [
+        "（『できる』かじゃない、『やる』んだ）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nếu em ấy là tinh hoa, thì tôi cũng đã trở thành \"Trainer phụ trách một tinh hoa\" rồi còn gì.",
+      "jpname": "モノローグ",
+      "jptext": "彼女がエリートなら、\n自分は『エリートを担当するトレーナー』に\nなったのだから。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "...Thế nào ạ? Dữ liệu đó liệu có giúp ích được không?",
+      "jpname": "サトノクラウン",
+      "jptext": "……どう？　そのデータは役に立ちそう？",
+      "choice_data_list": [
+        "Ừ, hãy cùng hướng tới chiến thắng xứng tầm với nhà Satono nào",
+        "Ừ, hãy cùng hướng tới chiến thắng xứng tầm với nhà Satono nào"
+      ],
+      "jpchoice_data_list": [
+        "ああ、サトノに相応しい勝利を目指そう",
+        "うん、サトノに相応しい勝利を目指そう"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "...!",
+      "jpname": "サトノクラウン",
+      "jptext": "……！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ừm! Nhờ cả vào anh nhé!",
+      "jpname": "サトノクラウン",
+      "jptext": "嗯！　お願いねっ！"
+    },
+    {
+      "name": "",
+      "text": "Đêm hôm đó, sau khi trở về phòng, tôi đã quyết định rõ việc mình cần làm.",
+      "jpname": "モノローグ",
+      "jptext": "その晩、部屋に戻ってからは、\nやるべきことは決まっていた。",
+      "choice_data_list": [
+        "Công sức em ấy trao cho dữ liệu quý thế này. Phải tận dụng cho thật tốt mới được."
+      ],
+      "jpchoice_data_list": [
+        "せっかくもらったデータだ。生かさないと"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nên cho em ấy thử sức ở cự ly nào trong Trận ra mắt? Giải G1 nào có lợi nhất cho Satono Crown? ...Cả núi việc đang chờ phải suy tính.",
+      "jpname": "モノローグ",
+      "jptext": "デビュー戦はどの距離で挑むべきか？\nサトノクラウンに有利なGⅠはどのレースか？\n……考えるべきことは山積みだ。",
+      "choice_data_list": [
+        "Trước tiên phải lên lại giáo án tập luyện từ ngày mai ngay!"
+      ],
+      "jpchoice_data_list": [
+        "まずは明日のトレーニングから練り直す！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Để Twinkle Series của em ấy trở thành một hành trình rực rỡ đúng với bản sắc của riêng em.",
+      "jpname": "モノローグ",
+      "jptext": "彼女のトゥインクル・シリーズが、\n彼女らしい、華々しいものとなるように。"
+    },
+    {
+      "name": "",
+      "text": "Phải vạch ra kế hoạch thật chu toàn. Để ngay từ ngày đầu tiên đã là một ngày hoàn hảo――",
+      "jpname": "モノローグ",
+      "jptext": "計画を組み立てないと。\nそれこそ初日から完璧な1日になるように――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "——...Mưa to thật đấy nhỉ.",
+      "jpname": "サトノクラウン",
+      "jptext": "――……すごい大雨、ね。",
+      "choice_data_list": [
+        "Dù dự báo thời tiết bảo hôm nay trời nắng mà nhỉ...",
+        "Dù dự báo thời tiết bảo hôm nay trời nắng mà nhỉ..."
+      ],
+      "jpchoice_data_list": [
+        "天気予報では晴れだったんだけどな……",
+        "天気予報では晴れだったんだけどね……"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vâng nhỉ. Cơ mà――",
+      "jpname": "サトノクラウン",
+      "jptext": "ねー。まあでも――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Đâu có lý do gì để phải ủ rũ đâu đúng không ạ?",
+      "jpname": "サトノクラウン",
+      "jptext": "落ち込む要素なんて、どこにもないでしょ？",
+      "choice_data_list": [
+        "Hả"
+      ],
+      "jpchoice_data_list": [
+        "えっ"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nào, Trainer. Mình bắt đầu buổi tập đúng như dự định đi anh.",
+      "jpname": "サトノクラウン",
+      "jptext": "さあ、トレーナー。\n予定どおりトレーニングを開始しましょう。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Đối với Satono Crown, chút trở ngại này chẳng thấm tháp vào đâu cả. Bởi vì dù sao đi nữa, em chính là――",
+      "jpname": "サトノクラウン",
+      "jptext": "サトノクラウンにとって\nこんな障害、苦でもないわ。\nなんていったって、私は――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "\"chuyên gia đường đua xấu\" mà!",
+      "jpname": "サトノクラウン",
+      "jptext": "“道悪巧者”だもの！",
+      "color_text_info_list": [
+        "chuyên gia đường đua xấu"
+      ],
+      "jpcolor_text_info_list": [
+        "道悪巧者"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Không kịp để tôi ngăn lại, Satono Crown đã lao vút đi. Hất tung cả làn mưa lẫn bùn đất bám lấy đôi chân.",
+      "jpname": "モノローグ",
+      "jptext": "止める間もなくサトノクラウンは駆け出す。\n脚にまとわりつく雨も泥も、\n真っ向から蹴り上げて。"
+    },
+    {
+      "name": "",
+      "text": "...Đúng vậy. Mưa to hay thời tiết xấu gì đi nữa. Đều chẳng thể nào làm đối thủ của em ấy được.",
+      "jpname": "モノローグ",
+      "jptext": "……そうだ。\n大雨など、悪天候など。\n彼女の敵にすらならないのだ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "――Hộc, hộc... hộc...",
+      "jpname": "サトノクラウン",
+      "jptext": "――はぁっ、はっ……はっ……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "...——Sao ạ? Anh đã thấy rõ thế mạnh của em chưa?",
+      "jpname": "サトノクラウン",
+      "jptext": "……――どう？\n私の強み、伝わった？"
+    },
+    {
+      "name": "",
+      "text": "Ngay cả giữa cơn mưa vẫn mải miết trút xuống chẳng màng ngơi nghỉ, đôi mắt em ấy vẫn không ngừng tỏa sáng rực rỡ.",
+      "jpname": "モノローグ",
+      "jptext": "構わず降り続ける雨の中でも、\n彼女の瞳は、強く光を放ち続ける。",
+      "choice_data_list": [
+        "...Ừ, rất rõ là đằng khác. ...Em ngầu lắm đấy",
+        "...Ừ, rất rõ là đằng khác. ...Em ngầu lắm đấy"
+      ],
+      "jpchoice_data_list": [
+        "……ああ、とても。……かっこいいよ",
+        "……うん、とても。……かっこいいよ"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Fufu! ――Thấy chưa nào?",
+      "jpname": "サトノクラウン",
+      "jptext": "ふふっ！　――でしょう？"
+    },
+    {
+      "name": "",
+      "text": "Và thế là những ngày tháng sát cánh chinh chiến cùng tiểu thư tinh hoa Satono Crown――người dù lấm lem bùn đất vẫn băng băng lao tới chiến thắng――đã chính thức bắt đầu!",
+      "jpname": "モノローグ",
+      "jptext": "こうして泥だらけでも、勝利へとひた走る\nエリートお嬢様・サトノクラウンと\n挑む日々が始まったのだった！"
+    }
+  ]
+}

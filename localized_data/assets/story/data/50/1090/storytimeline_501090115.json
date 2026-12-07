@@ -1,0 +1,648 @@
+{
+  "title": "ĐỈNH CAO",
+  "jptitle": "THE TOP",
+  "text_block_list": [
+    {
+      "name": "Verxina",
+      "text": "—Trainer-san!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "――トレーナーさん！",
+      "choice_data_list": [
+        "Verxina, Cheval—"
+      ],
+      "jpchoice_data_list": [
+        "ヴィルシーナ、シュヴァル――"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "À, chào Trainer-san ạ...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "あ、こんにちは……。",
+      "choice_data_list": [
+        "...Đang tận hưởng lắm nhỉ!",
+        "...Đang tận hưởng ghê ha!"
+      ],
+      "jpchoice_data_list": [
+        "……満喫してるな！",
+        "……満喫してるね！"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Ư, c-cái này là... chị cả ép em ăn chứ bộ...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……っ、こ、これは……\n姉さんが、無理やり……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Hì hì. Cheval rất thích bánh bao thịt đấy ạ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ふふ。シュヴァルは、\n肉まんが大好きなんですよ。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Đ-Đã bảo đừng nói ra mà. Em ăn xong rồi nên... mình đi thôi.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "い、言わなくていいって。\n食べるから……行こう。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Sắp bắt đầu rồi đấy. —Trận Japan Cup.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……始まるよ。\n――『ジャパンカップ』。"
+    },
+    {
+      "name": "",
+      "text": "Giải Japan Cup năm nào cũng náo nhiệt... Năm nay cũng thu hút rất đông khán giả đến theo dõi.",
+      "jpname": "モノローグ",
+      "jptext": "毎年賑わう『ジャパンカップ』……\n今年も多くの観客が集まっていた。"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "—Uooo...! Năm nay toàn những Mã Nương sừng sỏ hội tụ cả rồi!",
+      "jpname": "観客A",
+      "jptext": "――うおお……！\n今年もすごいウマ娘たちが集まったな！"
+    },
+    {
+      "name": "Khán giả B",
+      "text": "...Hửm. Này, bảng tỷ lệ được kỳ vọng trông có gì đó sai sai không vậy?",
+      "jpname": "観客B",
+      "jptext": "……むう。\nねー、なんか人気順おかしくない？"
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Sao Gentildonna-san lại chỉ xếp thứ 3 được yêu thích nhất thế? Độ mạnh khủng khiếp của cô ấy đã phô diễn suốt lộ trình Tiara rồi còn gì?",
+      "jpname": "観客B",
+      "jptext": "なんでジェンティルドンナさんが\n3番人気なの？\n超強いの、ティアラ路線で見せたでしょ～？"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "À thì, đáng chú ý đúng là thế thật đấy. Nhưng mà có khá nhiều yếu tố bất lợi lắm.",
+      "jpname": "観客A",
+      "jptext": "や、注目なのはそうだけどさぁ。\nかなり不安要素が多いんだよな。"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Đầu tiên là trong lịch sử chưa từng có Mã Nương nào từ lộ trình Tiara cấp Classic thắng giải này... Thêm nữa là số ô xuất phát. Trên mặt sân có lợi cho ô trong thì—",
+      "jpname": "観客A",
+      "jptext": "やっぱクラシック級のティアラ路線の子は\n歴史上、勝ってないレースなのと……\nそれに、枠順。内枠有利なバ場で――"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Gentildonna lại nằm ở ô ngoài giống Tosen Jordan. Ca này khó nhằn lắm đây.",
+      "jpname": "観客A",
+      "jptext": "ジェンティルドンナは、\nトーセンジョーダンと同じ外枠。\nこりゃ難しいだろ～。",
+      "color_text_info_list": [
+        "Tosen Jordan"
+      ],
+      "jpcolor_text_info_list": [
+        "トーセンジョーダン"
+      ]
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Hả? Nói vậy thì Orfevre-san còn ở tận ô ngoài cùng kia kìa! Thế mà vẫn được yêu thích số 1 đấy thôi?",
+      "jpname": "観客B",
+      "jptext": "は？　それで言ったら、\nオルフェーヴルさんなんて一番外じゃん！\nなのに一番人気だよ？"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Ngốc quá ông ơi, chính cái tên đó mới là yếu tố bất lợi cuối cùng đấy! Đối thủ là Orfevre đấy, Orfevre cơ mà!",
+      "jpname": "観客A",
+      "jptext": "バカお前、それが不安要素の最後だっつの！\n相手はオルフェーヴルだぞ、オルフェーヴル！"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Là Tam Miện Mã Nương Classic năm ngoái! Rồi còn xuất sắc về nhì ở giải G1 danh giá nhất nước Pháp—Prix de l'Arc de Triomphe năm nay nữa!",
+      "jpname": "観客A",
+      "jptext": "去年のクラシック三冠ウマ娘！\nそんでフランスの最高峰GⅠレース、\n今年の『凱旋門賞』堂々の2着！",
+      "color_text_info_list": [
+        "Prix de l'Arc de Triomphe"
+      ],
+      "jpcolor_text_info_list": [
+        "凱旋門賞"
+      ]
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Orfevre chính là Mã Nương mạnh nhất Nhật Bản hiện tại! Là “đỉnh cao tuyệt đối”! Nếu có điều gì đáng lo thì chắc chỉ là mệt mỏi do viễn chinh thôi nhỉ?",
+      "jpname": "観客A",
+      "jptext": "オルフェーヴルが、今の日本最強ウマ娘！\n“絶対的頂点”なの！\n懸念があるとすれば、遠征の疲労くらい？"
+    },
+    {
+      "name": "Verxina",
+      "text": "......",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Chà, đánh giá đó cũng hợp lý... nhỉ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……まあ、妥当な評価……なのかな。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Fenomeno-san, Eishin Flash-san... Ngoài ra còn có rất nhiều Mã Nương cừ khôi khác nữa, nhưng—",
+      "jpname": "シュヴァルグラン",
+      "jptext": "フェノーメノさん、\nエイシンフラッシュさん……\n他にも、すごいウマ娘がたくさんいるけど――",
+      "choice_data_list": [
+        "Quả nhiên Orfe vẫn vượt trội thật nhỉ",
+        "Quả nhiên Orfe vẫn vượt trội thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "やっぱりオルフェは突き抜けてるよな",
+        "やっぱりオルフェは突き抜けてるよね"
+      ],
+      "color_text_info_list": [
+        "Fenomeno",
+        "Eishin Flash"
+      ],
+      "jpcolor_text_info_list": [
+        "フェノーメノ",
+        "エイシンフラッシュ"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Vâng. Vị trí á quân ở Prix de l'Arc de Triomphe cũng thực sự đáng tiếc nữa...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "はい。『凱旋門賞』の2着も、\n本当に惜しかったですし……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Đúng là Orfe-san rất đáng gờm. Thế nhưng—",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……確かにオルフェさんはすごい。\nけれど――"
+    },
+    {
+      "name": "Verxina",
+      "text": "Người giành chiến thắng sẽ là Gentildonna-san.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "勝つのは、ジェンティルドンナさんよ。",
+      "choice_data_list": [
+        "...Cô tin tưởng vào sức mạnh của cô ấy nhỉ",
+        "...Cô tin vào sức mạnh của cô ấy lắm nhé"
+      ],
+      "jpchoice_data_list": [
+        "……彼女の力を信じてるんだな",
+        "……彼女の力を信じてるんだね"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "...Không như thế thì sao được chứ. Dù sao cô ấy cũng là... đối thủ truyền kiếp của tôi mà.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……そうでないと、いけませんから。\nこの私の……ライバルですもの。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Là đại diện cho lộ trình Tiara của cùng thế hệ... cô ấy phải trình diễn một màn chạy đầy kiêu hãnh cho mọi người thấy chứ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "同じ世代の、ティアラ路線の代表として……\n誇り高い走りを、見せていただきませんと。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Cô ấy sẽ chứng minh rằng cuộc chiến của hai chúng tôi cũng thuộc đẳng cấp đỉnh cao nhất. Phải không, Gentil-san—",
+      "jpname": "ヴィルシーナ",
+      "jptext": "私たちの戦いだって、最高峰だったのだと……\n証明して下さるのでしょう。\nジェンティルさん――"
+    },
+    {
+      "name": "",
+      "text": "Và quả nhiên, trận Japan Cup năm nay vừa khởi tranh đã—",
+      "jpname": "モノローグ",
+      "jptext": "果たして、始まった\n今年の『ジャパンカップ』は――"
+    },
+    {
+      "name": "Fan đua ngựa A",
+      "text": "Ối chà! Cô bé kia quả nhiên lại chạy dẫn đầu rồi!",
+      "jpname": "レースファンA",
+      "jptext": "おおっと！\nあの子、やっぱり逃げたか！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Orfe-san đang chạy ở hơi lùi về sau nhóm giữa nhỉ... Còn Gentil-san thì—",
+      "jpname": "シュヴァルグラン",
+      "jptext": "オルフェさんは、中団のやや後ろか……。\nジェンティルさんは――"
+    },
+    {
+      "name": "Verxina",
+      "text": "Cô ấy giữ vị trí tốt lắm. Chỉ có điều... Orfevre-san cũng đang dâng lên rồi.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "いい位置にいるわ。\nただ……オルフェーヴルさんも、\n上がってきてる。",
+      "choice_data_list": [
+        "Nhưng mà... cô gái dẫn đầu cũng không hề giảm tốc độ đâu",
+        "Nhưng mà... cô gái dẫn đầu cũng chẳng giảm nhịp chút nào đâu"
+      ],
+      "jpchoice_data_list": [
+        "けど……先頭の子もペース落ちないぞ",
+        "けど……先頭の子もペース落ちないよ"
+      ]
+    },
+    {
+      "name": "Fan đua ngựa B",
+      "text": "Á á, khéo cô ấy chạy bứt luôn tới đích mất!? Ơ kìa, nhưng mà—",
+      "jpname": "レースファンB",
+      "jptext": "わわっ、これ逃げ切りあるんじゃない！？\nああっ、でも――"
+    },
+    {
+      "name": "Các khán giả",
+      "text": "Quả nhiên lao lên rồi kìa!! Orfevre!! Với lại...!",
+      "jpname": "観客たち",
+      "jptext": "やっぱり来たぁああああああ！！\nオルフェーヴル～～～！！　それに……！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Gentildonna-san...!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ジェンティルドンナさん……！"
+    },
+    {
+      "name": "Hai người",
+      "text": "Haaaaaaa!!",
+      "jpname": "2人",
+      "jptext": "はぁああああああああ！！"
+    },
+    {
+      "name": "Verxina",
+      "text": "...!?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……っっ！？"
+    },
+    {
+      "name": "",
+      "text": "(Oaaaaaa!!)",
+      "jpname": "モノローグ",
+      "jptext": "（わあああああ！！）"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Khoan đã.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……待って。"
+    },
+    {
+      "name": "",
+      "text": "—Orfevre và Gentildonna. Trước màn đấu tay đôi nảy lửa giữa hai danh Mã Nương hiếm có trong lịch sử, cả trường đua vỡ òa cuồng nhiệt.",
+      "jpname": "モノローグ",
+      "jptext": "――オルフェーヴルとジェンティルドンナ。\n稀代の名ウマ娘同士の激しい一騎打ちに、\n場内は大熱狂だった。"
+    },
+    {
+      "name": "Verxina",
+      "text": "(Không phải... mình chưa từng biết... gương mặt đó của cô—...)",
+      "jpname": "ヴィルシーナ",
+      "jptext": "（違う……知らない……\n貴方の、そんな――……）"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Gentildonna! Gentildonna! Không, là Orfevre! Orfevre! Gentildonna, Orfevre!!",
+      "jpname": "実況",
+      "jptext": "ジェンティルドンナ！　ジェンティルドンナ！\nいやオルフェーヴル！　オルフェーヴル！\nジェンティルドンナ、オルフェーヴル！！"
+    },
+    {
+      "name": "Verxina",
+      "text": "(Khuôn mặt... trông thích thú đến thế sao)",
+      "jpname": "ヴィルシーナ",
+      "jptext": "（楽しそうな、顔）"
+    },
+    {
+      "name": "Orfevre",
+      "text": "...Hừ, phiền phức quá!! Tránh ra! Đồ vô lễ...!!",
+      "jpname": "オルフェーヴル",
+      "jptext": "……っ、煩わしい！！\n退け！　無礼者が……っっ！！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hô hô!! Không đâu, kẻ phải tránh ra... chính là cô đấy!! —Gục xuống đi!!",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ほほほ！！　いいえ、退くのは……貴方よ！！\n――墜ちなさいっっっ！！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Haaaaa!!!!",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "はあああああ！！！！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "“Đã bứt lên hoàn toàn! Lao lên rồi!! Dang rộng đôi cánh ước mơ... ngay lúc này! Ở đoạn thẳng cuối cùng, cô ấy đã xuyên phá tất cả!!”",
+      "jpname": "実況",
+      "jptext": "『完全に抜けた！　上がってきた！！\n夢の翼を広げ……今！\n最後の直線、突き抜けたぁああああ！！』"
+    },
+    {
+      "name": "Verxina",
+      "text": "...!!!!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……っっっっ！！"
+    },
+    {
+      "name": "Verxina",
+      "text": "(Tại sao... mình lại nhớ đến “người ấy” thế này—)",
+      "jpname": "ヴィルシーナ",
+      "jptext": "（なぜ……\n“あの方”を、思い出すの――）"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Orfevre! Gentildonna! Song song cán đích!! Có lẽ Gentildonna nhỉnh hơn một chút rồi chăng!!",
+      "jpname": "実況",
+      "jptext": "オルフェーヴル！　ジェンティルドンナ！\n並んでゴォォルイン！！\n僅かにジェンティルドンナか！！",
+      "choice_data_list": [
+        "Gentildonna đã thắng...!"
+      ],
+      "jpchoice_data_list": [
+        "ジェンティルドンナが、勝った……！"
+      ]
+    },
+    {
+      "name": "Các khán giả",
+      "text": "Uoooo...! Lịch sử đã sang trang rồi...!",
+      "jpname": "観客たち",
+      "jptext": "うおおおお……！\n歴史が変わった……！"
+    },
+    {
+      "name": "Các khán giả",
+      "text": "Mà lại còn trước cả Orfevre nữa chứ! Gentildonna... đúng là quái vật quá rồi!",
+      "jpname": "観客たち",
+      "jptext": "しかも、あのオルフェーヴルを相手に！\nジェンティルドンナ……ヤバすぎるって！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "—Thưa quý vị. Như vậy là mọi người đã hiểu rõ rồi chứ?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "――皆様。\nこれでご理解いただけたでしょう？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "“Đỉnh cao” của thời đại này... chính là tôi, Gentildonna đây.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "この時代の“頂点”は……\n私、ジェンティルドンナですわ。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Xin mời quý vị hãy tiếp tục thưởng thức nhé. Cảnh tượng sức mạnh này—",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "どうぞ、引き続きお楽しみ下さいな。\nこの力が――"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Chà đạp lên cả thế giới. Mọi đỉnh cao đều thuộc về riêng tôi...",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "世界さえ、蹂躙する所を。\nあらゆる頂点は、この私のもの……。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hô hô hô hô hô... Ô hô hô hô!!",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ほほほほほ……\nおーっほっほっほ！！"
+    },
+    {
+      "name": "Các khán giả",
+      "text": "...Th-Theo đủ mọi nghĩa thì đúng là đáng sợ thật!! Cơ mà nếu là cô ấy thì... khéo làm được thật cũng nên.",
+      "jpname": "観客たち",
+      "jptext": "……い、色んな意味で、やっぱりヤバイ！！\nでも、あの子なら……できちゃうのかも。"
+    },
+    {
+      "name": "Các khán giả",
+      "text": "Vượt hẳn khỏi khuôn khổ lộ trình rồi còn gì. Hoàn toàn luôn...",
+      "jpname": "観客たち",
+      "jptext": "路線の枠、超えてるもんなぁ。\n完全に……。"
+    },
+    {
+      "name": "Các khán giả",
+      "text": "Nói là mọi đỉnh cao thì nghĩa là... sau này chắc cô ấy cũng chẳng quay lại lộ trình Tiara nữa đâu nhỉ—",
+      "jpname": "観客たち",
+      "jptext": "あらゆる頂点ってことは……\nこの先ティアラ路線に戻る感じも、\nもうなさそうだね――"
+    },
+    {
+      "name": "Verxina",
+      "text": "!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hàà... Quá đỉnh luôn, Gentil-san...!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "はぁ……。\nすごかった、ジェンティルさん……！",
+      "choice_data_list": [
+        "Tuy hơi cay nhưng quả thật cô ấy rất mạnh nhỉ...",
+        "Tuy hơi ấm ức nhưng đúng là cô ấy mạnh thật đấy..."
+      ],
+      "jpchoice_data_list": [
+        "悔しいけど、やっぱり強いな……",
+        "悔しいけど、やっぱり強いね……"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "—...được.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "――……る。",
+      "choice_data_list": [
+        "Hả?"
+      ],
+      "jpchoice_data_list": [
+        "え？"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Á!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "っ！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Không, xin lỗi mọi người. Hình như tôi hơi say nắng ngột ngạt đám đông một chút...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "いえ、すみません。\nちょっと人酔いしてしまったみたいで……。",
+      "choice_data_list": [
+        "Cô ổn không? Ra đằng kia nghỉ chút nhé"
+      ],
+      "jpchoice_data_list": [
+        "大丈夫？向こうで休もうか"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Không sao đâu, một mình tôi ổn mà. Nhờ Trainer-san trông chừng Cheval giúp nhé.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "いえ、ひとりで平気ですわ。\nシュヴァルをお願いします。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Ư, hà, hà...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……っ、はぁ、はぁ……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Mình đã lầm rồi.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……違ったんだわ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "(Mình vốn biết cô ấy mạnh. Cũng tin rằng cô ấy sẽ thắng... thế nhưng)",
+      "jpname": "ヴィルシーナ",
+      "jptext": "（強いのは、知っていた。\n勝つとも思っていた……けれど）"
+    },
+    {
+      "name": "Verxina",
+      "text": "(Không ngờ lại mạnh vượt tầm đến mức đó!)",
+      "jpname": "ヴィルシーナ",
+      "jptext": "（あれほどまでに、強すぎるだなんて！）"
+    },
+    {
+      "name": "Verxina",
+      "text": "(Đến mức khiến mình thấy bóng dáng người mình ngưỡng mộ trùng lên cô ấy... Đến mức khiến chính mình cũng phải choáng ngợp trước sức mạnh ấy...!)",
+      "jpname": "ヴィルシーナ",
+      "jptext": "（憧れのあの人に、重なるほどに……。\nあの強さに、憧れてしまうだなんて……！）"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Khụ, đúng là đồ ngốc mà...! Cái gì mà “cuộc chiến đẳng cấp đỉnh cao nhất” chứ...!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……っ、私の、ばか……！\nなにが、『最高峰の戦いだった』よ……！"
+    },
+    {
+      "name": "Verxina",
+      "text": "(Mình cứ ngỡ hai đứa đã đứng ngang hàng rồi cơ đấy! Cứ ngỡ là đối thủ xứng tầm nhất của nhau... thế mà...)",
+      "jpname": "ヴィルシーナ",
+      "jptext": "（対等になったのだと、思っていたのに！\n最高のライバル同士なのだと……なのに……）"
+    },
+    {
+      "name": "Verxina",
+      "text": "(...Ngày hôm đó, mình đã dốc cạn tất cả mọi thứ. Vậy mà cô... vẫn chưa hề tung ra toàn bộ thực lực—)",
+      "jpname": "ヴィルシーナ",
+      "jptext": "（……私はあの日、全てを出し尽くした。\nなのに、貴方は……\n全てを見せていなかった――）"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Để chạm tới “đỉnh cao”, mình phải mạnh hơn... thêm bao nhiêu nữa mới—",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……“頂点”まで、\nあと……どれくらい強くなれば……私は――"
+    },
+    {
+      "name": "",
+      "text": "(Rắc)",
+      "jpname": "モノローグ",
+      "jptext": "（パキ）"
+    },
+    {
+      "name": "Verxina",
+      "text": "? Tiếng vừa rồi là—",
+      "jpname": "ヴィルシーナ",
+      "jptext": "？\n今の……――"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Á...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Cô có sao không vậy!? Trông sắc mặt cô cứ...—",
+      "jpname": "ウインバリアシオン",
+      "jptext": "大丈夫っすか！？\nなんか、顔色が……――"
+    },
+    {
+      "name": "Verxina",
+      "text": "Shion-san... tôi không sao đâu ạ. Chỉ hơi choáng vì đông người quá thôi.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "シオンさん……平気ですわ。\n少し、人酔いしてしまって。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Ra là vậy à. Đúng là hôm nay đông nghịt người thật đấy nhỉ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "そうだったんすか。\n確かに、すっごい人っすもんね。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Ai cũng kéo đến xem chiến thắng của người đó... ...nhưng mà...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "みんな、あのひとの勝利を見に……\n……けど……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Orfevre-san. Đó từng là “tuyệt đối” của Shion-san nhỉ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "オルフェーヴルさん。\nシオンさんの……“絶対”、でしたわね。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Tôi không ngờ người đó lại thua. Tự dưng thấy... tâm trạng rối bời ghê.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……負けるって、思わなくて。\nなんか……複雑っす。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "À... nh-nhưng mà, Verxina-san thì còn...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ……け、けど、\nヴィルシーナさんは……もっと……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...À, có phải vì chuyện đó không? Ý tôi là...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……あ、それでっすか？\nその……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "......",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Đúng là một sức mạnh gây chấn động thật. Nhưng không sao đâu ạ, chẳng có vấn đề gì cả.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "確かに衝撃的な強さでした。\nけれど大丈夫です、問題ございません。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Cho đến trước khi đối đầu với người đó... tôi chỉ cần trưởng thành thêm nữa là—",
+      "jpname": "ヴィルシーナ",
+      "jptext": "あの人と対決するまでに、\n……また、成長すれば……――"
+    },
+    {
+      "name": "Verxina",
+      "text": "......Cảm ơn chị. Nói chuyện với Shion-san xong, lòng tôi cũng nhẹ nhõm hơn đôi chút rồi.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "…………ありがとうございます。\nシオンさんとお話しして、\n少し気が晴れました。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Hả? Nhưng sắc mặt cô vẫn còn...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "へ？\nけど、まだ顔色が……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Vậy hẹn gặp lại ở học viện nhé. —Chị cũng đừng quá nản lòng đấy nhé.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "では、また学園で。\n――どうぞ、気落ちしすぎないで下さいね。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "À...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Không thể tâm sự được sao. Với tôi ấy...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……話せない、っすか。\nあたしには……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Tôi cũng muốn an ủi cổ vũ cho cô lắm chứ. —Giống như cách cô đã làm cho tôi vậy...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あたしだって、励ましたいのに。\n――貴方が、してくれたみたいに……。"
+    }
+  ]
+}

@@ -1,0 +1,792 @@
+{
+  "title": "Hướng tới Japan Cup",
+  "jptitle": "ジャパンCにむけて",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Chuyện xảy ra vào lúc công tác chuẩn bị hướng tới \"Japan Cup\" cuối cùng cũng bước vào giai đoạn nước rút. Buổi sáng, khi tôi đang trên đường tới học viện thì......",
+      "jpname": "モノローグ",
+      "jptext": "それは『ジャパンカップ』にむけての準備も\nいよいよ大詰めに差しかかった頃のこと。\n朝、学園へと向かっていると……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Khự, hà, hà, hà......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "っ、は、は、はぁっ……！",
+      "choice_data_list": [
+        "(A, Cheval Grand......)"
+      ],
+      "jpchoice_data_list": [
+        "（あ、シュヴァルグラン……）"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hà...... phù, phù......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "はぁっ……ふー、ふー……。",
+      "choice_data_list": [
+        "(Chạy bộ sáng sớm sao? Cơ mà――)"
+      ],
+      "jpchoice_data_list": [
+        "（早朝ランニングかな？それにしても――）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trông bộ dạng kia thì có vẻ cô ấy đang tập luyện cực kỳ khắc nghiệt. Từ sáng tinh mơ thế này, rốt cuộc cô ấy đã chạy bao nhiêu rồi chứ?",
+      "jpname": "モノローグ",
+      "jptext": "様子を見るに、相当きついトレーニングを\n行っているようだ。朝も早くから、\nいったいどれほど走ってきたのだろう？"
+    },
+    {
+      "name": "",
+      "text": "......Nếu tôi nhớ không lầm thì Cheval Grand cũng đã tuyên bố sẽ tham dự \"Japan Cup\" thì phải.",
+      "jpname": "モノローグ",
+      "jptext": "……確かシュヴァルグランも、\n『ジャパンカップ』への出走を\n表明していたはずだが。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Phù---............ ............",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ふーーー…………。\n…………。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......Vẫn chưa đủ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……まだだ。",
+      "choice_data_list": [
+        "!"
+      ],
+      "jpchoice_data_list": [
+        "！"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Vẫn, vẫn phải hơn nữa...... Phải trở nên bền bỉ hơn nữa.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "まだ、まだ、もっと……\nもっと、粘れるように、なるんだ。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Bám trụ...... bám trụ rồi...... vượt lên đánh bại tất cả, nhất định――!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "粘って……粘って……\n差し切って、必ず――！",
+      "choice_data_list": [
+        "(Cheval Grand......!)"
+      ],
+      "jpchoice_data_list": [
+        "（シュヴァルグラン……！）"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Á! Ơ, chết rồi, thời gian......! Sắp muộn giờ vào lớp mất rồi......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "っ！　あ、いけない、時間……！\n始業、間に合わなくなる……！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "P-phải nhanh lên mới được......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "い……急がなきゃ……！",
+      "choice_data_list": [
+        "............"
+      ],
+      "jpchoice_data_list": [
+        "…………"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau đó vào buổi chiều, tại phòng Trainer. Hôm nay đáng lẽ chúng tôi dự định họp bàn lần cuối về chiến thuật trong ngày diễn ra \"Japan Cup\", thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "それから午後、トレーナー室にて。今日は\n『ジャパンカップ』当日の作戦について、\n最終打ち合わせを行う予定だったのだが――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nào, chủ đề cần bàn thì có nhiều lắm, nhưng trước tiên――",
+      "jpname": "サトノクラウン",
+      "jptext": "さてと、議題は色々あるけれど、まず――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Đối thủ cần phải dè chừng nhất trong cuộc đua lần này. ......Có lẽ chúng ta nên nói về Kitasan Black trước anh nhỉ.",
+      "jpname": "サトノクラウン",
+      "jptext": "今回のレースで、最もマークすべき相手。\n……キタサンブラックについて、\n話しておくべきでしょうね。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ở Tenno Sho Mùa Thu cậu ấy đã chạy rất tốt rồi, mà quãng đường càng dài thì người sở hữu thể lực quái vật như cậu ấy lại càng trở thành đối thủ đáng sợ.",
+      "jpname": "サトノクラウン",
+      "jptext": "天皇賞（秋）でも相当いい走りだったけれど、\n距離が長ければ長いほど、怪物的な\nスタミナを持つ彼女は恐ろしい相手になるわ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Japan Cup dài hơn Tenno Sho Mùa Thu tới 400m. Ở đoạn thẳng dài của trường đua Tokyo, làm sao để giành phần thắng trong màn bào mòn thể lực cuối cùng...... chúng ta cần phải có đối sách anh ạ.",
+      "jpname": "サトノクラウン",
+      "jptext": "ジャパンカップは、秋天からプラス400m。\n東京レース場の長い直線、最後の削り合いを\nどう制するべきか……対策が必要よね。",
+      "choice_data_list": [
+        "Đúng vậy. ......Anh cũng muốn bàn chuyện đó, nhưng――",
+        "Ừ, đúng đấy. ......Anh cũng muốn nói chuyện đó, nhưng mà――"
+      ],
+      "jpchoice_data_list": [
+        "そうだな。……それも話したいが――",
+        "そうだね。……それも話したいんだけど――"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "? ......Có chuyện gì thế anh?",
+      "jpname": "サトノクラウン",
+      "jptext": "？　……どうしたの？",
+      "choice_data_list": [
+        "Trước đó anh muốn em nghe chuyện này đã"
+      ],
+      "jpchoice_data_list": [
+        "その前に1つ、聞いてほしい"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nói đoạn, tôi bày ra tập tài liệu không phải của Kitasan Black, mà là của một Mã Nương khác.",
+      "jpname": "モノローグ",
+      "jptext": "そう、告げて――キタサンブラックではなく、\n別のウマ娘の資料を広げてみせる。"
+    },
+    {
+      "name": "",
+      "text": "Hiện lên trong tâm trí tôi là dáng vẻ đã trông thấy vào sáng nay. ......Khí phách ấy. Sự chấp niệm ấy.",
+      "jpname": "モノローグ",
+      "jptext": "思い出されるのは、今朝がた見た様子。\n……その、覇気。その執念。"
+    },
+    {
+      "name": "",
+      "text": "Ánh sáng rực rỡ tỏa ra từ cơ thể cô ấy―― một ý chí mãnh liệt khao khát chiến thắng.",
+      "jpname": "モノローグ",
+      "jptext": "彼女の身から煌々と立ち上っていた――\n勝利を希求する、強い意志。",
+      "choice_data_list": [
+        "Lần này chúng ta có một đối thủ ngựa ô cần cảnh giác nhất",
+        "Lần này anh em mình có một nhân tố bí ẩn cần dè chừng nhất"
+      ],
+      "jpchoice_data_list": [
+        "俺たちには今回最も警戒すべき伏兵がいる",
+        "私たちには今回最も警戒すべき伏兵がいる"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "......Trainer. Tập tài liệu này chẳng lẽ――",
+      "jpname": "サトノクラウン",
+      "jptext": "……トレーナー。この資料って――"
+    },
+    {
+      "name": "",
+      "text": "Chỉ cần liếc qua là cô ấy đã hiểu ngay. Tôi gật đầu trước sự thông minh nhạy bén như thường lệ của Crown. Ngoài ứng cử viên sáng giá Kitasan Black ra thì――",
+      "jpname": "モノローグ",
+      "jptext": "一見しただけで理解したようだ。\n相変わらず聡い彼女に向けて、頷く。\n本命であるキタサンブラック以外にも――",
+      "choice_data_list": [
+        "Anh sẽ dựng chiến thuật kiêm luôn đối sách cho Cheval Grand"
+      ],
+      "jpchoice_data_list": [
+        "シュヴァルグラン対策も兼ねた作戦を立てる"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "......!",
+      "jpname": "サトノクラウン",
+      "jptext": "……！"
+    },
+    {
+      "name": "",
+      "text": "Satono Crown mở to mắt, lặng người đi một lúc.",
+      "jpname": "モノローグ",
+      "jptext": "大きく目を見開いたまま、\nサトノクラウンはしばし黙っていた。"
+    },
+    {
+      "name": "",
+      "text": "Tôi cứ ngỡ đó là một đề xuất quá đỗi bất ngờ với em ấy, thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "それほど意外な提案だったのか、\nとも思われたが――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "......À, xin lỗi anh. Em bất ngờ thật đấy, nhưng là theo một nghĩa khác cơ.",
+      "jpname": "サトノクラウン",
+      "jptext": "……ああ、ごめんなさい。\n驚いたけれど、違う意味でね。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Tại vì――",
+      "jpname": "サトノクラウン",
+      "jptext": "だって――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chuyện đó đáng lẽ là em định nói với anh trước cơ mà!",
+      "jpname": "サトノクラウン",
+      "jptext": "それは、私のほうから言おうと思ってたのに！",
+      "choice_data_list": [
+        "Crown......! Vậy ra em cũng......!",
+        "Crown......! Hóa ra em cũng nghĩ thế à......!"
+      ],
+      "jpchoice_data_list": [
+        "クラウン……！じゃあ君も……！",
+        "クラウン……！じゃあ貴方も……！"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vâng, trùng hợp chung ý tưởng rồi đấy. Đã vậy thì vào việc luôn thôi nào!",
+      "jpname": "サトノクラウン",
+      "jptext": "ええ、同じ考えよ。\nそうとなったら話は早いわね！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chúng ta bắt đầu ngay nhé. \"Cuộc họp đối sách Cheval Grand\"!",
+      "jpname": "サトノクラウン",
+      "jptext": "さっそく、始めていきましょうか。\n『シュヴァルグラン対策会議』！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hộc...... hộc...... hộc.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "はっ……はっ……はっ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ơ kìa, chẳng phải Cheval đây sao! Zou san!",
+      "jpname": "サトノクラウン",
+      "jptext": "あら、シュヴァルじゃない！\n早晨！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Zou...... à, ừ, ừm. Chào buổi sáng......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ジョウ……あ、え、えっと。\nおはよう……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ồ. Cậu nhớ được tiếng Quảng Đông rồi à?",
+      "jpname": "サトノクラウン",
+      "jptext": "おっ。広東語、覚えてくれたの？"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "K-không, chỉ một chút, một chút thôi...... Mấy câu mà Crown-san hay dùng ấy mà......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "いっ、いや、少し、少しだけ……。\nクラウンさんが、よく使ってるのだけ……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hì hì hì, thế cũng đủ làm tớ vui lắm rồi! Sự nghiêm túc đó của cậu tuyệt lắm đấy.",
+      "jpname": "サトノクラウン",
+      "jptext": "ふふふっ、それでも充分嬉しい！\nあなたのそういう真面目さ、素敵よ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Mà nhắc mới nhớ―― Tớ cũng vừa mới ra ngoài chạy bộ đấy.",
+      "jpname": "サトノクラウン",
+      "jptext": "で、それはそうと――\n私もランニングに出たとこだったんだけど。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Tớ chạy cùng cậu được không? Cheval.",
+      "jpname": "サトノクラウン",
+      "jptext": "私も一緒にいいかしら？　シュヴァル。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......Ừ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……うん。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hộc, hộc, phù......",
+      "jpname": "サトノクラウン",
+      "jptext": "はっ、はっ、ふーっ……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ưm, cảnh đẹp thật đấy! ......Mình cũng chạy được một quãng khá xa rồi nhỉ.",
+      "jpname": "サトノクラウン",
+      "jptext": "ん～、いい景色！\n……結構走ってきたわね。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Ừ, ừ nhỉ. Cũng sắp quay về chưa? Về học viện ấy......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "だ、だね。\nそろそろ、戻る？　学園……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ơ kìa, chỉ chạy về thẳng luôn thôi sao?",
+      "jpname": "サトノクラウン",
+      "jptext": "あら、真っ直ぐ戻るだけ？"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hở.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "へっ。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hả...... hả......?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "え……えっ……？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "......Hì hì, này Cheval.",
+      "jpname": "サトノクラウン",
+      "jptext": "……ふふっ、ねえシュヴァル。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Trước đây tớ chẳng đã nói với cậu rồi sao? Rằng \"tớ rất mong chờ\" ấy.",
+      "jpname": "サトノクラウン",
+      "jptext": "前にも私、言わなかった？\n『楽しみにしてる』って。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Cậu không cho tớ nghe sao? ......Bằng chính lời của cậu.",
+      "jpname": "サトノクラウン",
+      "jptext": "聞かせてくれないの？\n……あなたの言葉で。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......Ư, ......ừm. ............Khự.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……ぅ、……えと。\n………………っ。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "M-một...... chút, thôi. ......Cậu đi theo tớ, được chứ?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "す……少し、だけ。\n……ついてきて、くれる？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ừ, tất nhiên rồi!",
+      "jpname": "サトノクラウン",
+      "jptext": "ええ、もちろん！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chà, bãi biển đẹp thật đấy. Cậu biết chỗ hay quá ha, Cheval.",
+      "jpname": "サトノクラウン",
+      "jptext": "へえ、綺麗な浜辺ね。\nいいとこ知ってるじゃない、シュヴァル。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "K-không, tình cờ thôi! Lúc đi câu cá tình cờ tìm thấy thôi――",
+      "jpname": "シュヴァルグラン",
+      "jptext": "い、いや、偶然！\n釣りの時に偶然、見つけただけ――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Khoan, k-không phải chuyện đó! ......Ừm.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "って、そ、そうじゃなくて！\n……その。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "......Ừ.",
+      "jpname": "サトノクラウン",
+      "jptext": "……うん。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Kể tớ nghe đi?",
+      "jpname": "サトノクラウン",
+      "jptext": "聞かせて？"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hự! ......T――",
+      "jpname": "シュヴァルグラン",
+      "jptext": "っ！　……ぼ――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "T-tớ!!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ぼ、僕は！！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Tớ, cũng......! ......Tớ sẽ tham dự \"Japan Cup\" đấy.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "僕、もっ……！\n……『ジャパンカップ』に、出るよ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ừ.",
+      "jpname": "サトノクラウン",
+      "jptext": "うん。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......Các cậu, lúc nào cũng vậy. ......Xa vời vợi.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……キミたちが、ずっと。……遠かった。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Làm gì cũng giỏi giang xuất sắc, được bao người kỳ vọng ngay từ trước khi debut.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "なんでもできて優秀で、\nデビュー前からいっぱい期待されてたり。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Có người thì đường hoàng gánh vác niềm kiêu hãnh của gia tộc mình. Có người lại hướng tầm mắt ra thế giới từ rất sớm.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "生まれた家の誇りを、堂々と背負ってたり。\nうんと早いうちから、世界を見据えてたり。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Có người dù ban đầu bị bỏ lại phía sau nhưng vẫn nỗ lực tiến về phía trước, cố gắng không ngừng...... để rồi được tất cả mọi người cổ vũ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "最初は置いていかれてても、\n前向きに頑張って、頑張って……\nみんなから応援されるようになってたり。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Mọi người...... đều khác hẳn với tớ. Chẳng thể nào trở thành như chị gái, cũng chẳng thể như em gái――",
+      "jpname": "シュヴァルグラン",
+      "jptext": "みんな……僕とは大違い。\n姉のようにも、妹のようにもなれない――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Tớ cứ nghĩ mình mãi mãi chẳng thể thoát khỏi góc tối, khác một trời một vực với các cậu.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ずっと、暗いとこから抜け出せない。\n僕とは、大違いだって……思ってた。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Thế, nhưng......!!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "っ、でも……！！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Thế nhưng, cậu lúc nào cũng gọi tớ. Gọi một kẻ như tớ là...... \"đối thủ\".",
+      "jpname": "シュヴァルグラン",
+      "jptext": "でも、キミはいつも、僕を。\n僕なんかを、……『ライバルだ』って。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Crown-san...... lúc nào cũng thế cả.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "クラウンさんは、……いつも、そうだ。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Cả với Duramente-san. Cả với Kita-san nữa. Cậu đều công nhận và đón nhận bọn họ một cách trực diện.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ドゥラメンテさんのことも。\nキタさんのことも。\n真正面から認めて、受け止めて。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Cùng nhau nâng tầm bản thân, và trên hết―― cậu vẫn mỉm cười. Rồi tuyên bố rằng ngôi vị đỉnh cao thuộc về mình.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "高め合って、そのうえで――笑ってる。\nそのうえで、頂点の座は自分のものだ、って。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......Giỏi thật đấy. Thật đáng ngưỡng mộ. Ngầu quá đi mất.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……すごいよ。羨ましい。\nかっこいい。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Thậm chí tớ còn thấy...... thật \"vĩ đại\" nữa.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "『偉大だ』とさえ、思う。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "......!",
+      "jpname": "サトノクラウン",
+      "jptext": "……！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "――Thế nên!! Thế nên, tớ mới......!!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "――だからっ！！\nだから、僕はっ……！！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Crown-san, tớ muốn thắng cậu!!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "クラウンさん、キミに、勝ちたい！！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Một người khéo léo, tài giỏi! Luôn ở tâm điểm của mọi người khiến tớ ngưỡng mộ! Một người ngầu đến mức công nhận cả tớ như cậu!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "器用に走れて、すごくて！\nずっとみんなの中心で、羨ましくて！\n僕さえ認めてくれる、かっこいいキミに！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Cậu, người \"vĩ đại\" hơn bất kỳ ai trong thời đại này! Satono Crown!!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "今、この時代で、誰よりも『偉大』なキミに！\nサトノクラウンに！！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Tớ muốn thắng! ......Tớ muốn thắng cậu!!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "勝ちたい！　……勝ちたいっ！！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Nhất định tớ sẽ chiến thắng, để rồi tớ!! Sẽ trở thành điều mà tớ hằng mong ước bấy lâu――",
+      "jpname": "シュヴァルグラン",
+      "jptext": "必ず勝って、僕が！！\nずっと、ずっとなりたかった――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Trở thành một \"Mã Nương vĩ đại\"!!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "“偉大なウマ娘”に！　なるんだっ……！！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "(――Lời nói nồng nhiệt vang vọng đến mức thổi bay cả màn sương sớm của Cheval)",
+      "jpname": "サトノクラウン",
+      "jptext": "（――朝靄も吹き飛ばすほど、\n熱烈に響いた、シュヴァルの言葉は）"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "(Thật êm tai, thật dễ chịu. Nó làm lay động đôi tai―― và cả trái tim của tớ)",
+      "jpname": "サトノクラウン",
+      "jptext": "（心地よく、心地よく。\n私の耳と――心を、揺らした）"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "――Này, nói trước để cậu rõ nhé. Đừng có hiểu lầm đấy, Cheval.",
+      "jpname": "サトノクラウン",
+      "jptext": "――ねえ、一応言っておくけれど。\n勘違いはしないでね、シュヴァル。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "H-hả...... h-hiểu lầm......?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "へ、ぇっ……か、勘違い……？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Tớ chưa từng một lần nào gọi cậu là đối thủ vì lòng thương hại hay sự tử tế đâu nhé.",
+      "jpname": "サトノクラウン",
+      "jptext": "私、同情や優しさであなたをライバルって\n呼んだことは、1度もないのよ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Tớ chỉ muốn đứng trên đỉnh cao theo đúng nghĩa thực sự của nó thôi. Và vì thế, tớ chỉ muốn tất cả những người cùng chạy với mình bung hết toàn bộ sức lực mà họ có.",
+      "jpname": "サトノクラウン",
+      "jptext": "私は、本当の意味での頂点に立ちたいだけ。\nそのためにも、一緒に走る子たち全員に、\n出せる力のすべてを出し尽くしてほしいだけ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Tớ luôn thực sự tin rằng, Cheval Grand chắc chắn là một Mã Nương sẽ đuổi theo cắn chặt lấy lưng tớ. ――Lúc nào tớ cũng nghĩ như vậy đấy.",
+      "jpname": "サトノクラウン",
+      "jptext": "シュヴァルグランは絶対に、\n私の背に噛みついてくるウマ娘だって。\n――ずっと本気で、そう思っていただけ。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...! Crown-san--",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……！　クラウン、さん――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Thế nên tớ vui lắm. ......Ừ, vui thật sự luôn! Tuyệt quá rồi!",
+      "jpname": "サトノクラウン",
+      "jptext": "だから嬉しいわ。\n……ええ、本当に嬉しい！　太好啦！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Cảm ơn cậu vì đã vùng lên nhé! Cuối cùng tớ cũng được đấu với một cậu thật sự nghiêm túc rồi!",
+      "jpname": "サトノクラウン",
+      "jptext": "奮起してくれて、ありがとう！\n本気のあなたと、やっと戦える！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Dẫu vậy―― người chiến thắng vẫn sẽ là tớ thôi, Cheval.",
+      "jpname": "サトノクラウン",
+      "jptext": "それでも――勝つのは私よ、シュヴァル。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......Hì hì.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……ふふ。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Quả nhiên là, ngầu thật đấy――",
+      "jpname": "シュヴァルグラン",
+      "jptext": "やっぱり、かっこいいや――"
+    },
+    {
+      "name": "",
+      "text": "Vậy là ngày diễn ra \"Japan Cup\" cũng đã đến.",
+      "jpname": "モノローグ",
+      "jptext": "こうして迎えた、『ジャパンカップ』当日。"
+    },
+    {
+      "name": "",
+      "text": "Tại Paddock, những Mã Nương quy tụ từ khắp thế giới cùng những danh thủ Mã Nương của Nhật Bản đón đầu thử thách lần lượt bước ra――",
+      "jpname": "モノローグ",
+      "jptext": "パドックには、世界から集ったウマ娘と、\nそれを迎え撃つ日本の名ウマ娘たちが\n続々と集い――"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Xin mọi người chỉ giáo ạ!! Món nợ ở \"Tenno Sho Mùa Thu\"...... nhất định tôi sẽ đòi lại tại đây!!",
+      "jpname": "キタサンブラック",
+      "jptext": "よろしくお願いしますっ！！\n『天皇賞（秋）』のリベンジ……\nここで必ず、果たしてみせますっ！！"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Bởi vì cô gái lễ hội số một Nhật Bản chính là tôi đây mà!!",
+      "jpname": "キタサンブラック",
+      "jptext": "日本一のお祭り娘は、あたしなんですから！！"
+    },
+    {
+      "name": "",
+      "text": "(ỒOOOOOO!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ウォオオオオオッ！！）"
+    },
+    {
+      "name": "",
+      "text": "Khán đài đã sớm chìm trong bầu không khí hừng hực sức nóng. Nhưng giữa đám đông ấy, người đang tỏa ra ngọn lửa chiến ý chói lòa hơn cả chính là――",
+      "jpname": "モノローグ",
+      "jptext": "早くも熱気に包まれる会場。\nけれど、その中でも、ひときわ眩い\n闘気の焔を立ち上らせているのは――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......Xin nhờ mọi người chỉ giáo.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……よろしく、お願いします。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hôm nay, khự............",
+      "jpname": "シュヴァルグラン",
+      "jptext": "今日は、っ…………。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Tôi...... nhất định sẽ giành chiến thắng.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "僕が。……勝ちます、必ず。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chà, tự tin gớm nhỉ!",
+      "jpname": "サトノクラウン",
+      "jptext": "あら、言ってくれるじゃない！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nhưng tớ nhé―― nếu xét về độ nghiên cứu đối sách với cậu, tớ tự tin không thua bất kỳ ai ở đây đâu đấy?",
+      "jpname": "サトノクラウン",
+      "jptext": "でも私――あなたへの対策ぶりなら、\nここにいる誰よりも負けないつもりよ？",
+      "choice_data_list": [
+        "Cứ theo đúng chiến thuật. Bình tĩnh bước vào trận nhé, Crown!"
+      ],
+      "jpchoice_data_list": [
+        "作戦通りに。落ち着いていこう、クラウン！"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "! Vâng, cứ như mọi khi anh nhé! Giao hết cho em đi, Trainer!",
+      "jpname": "サトノクラウン",
+      "jptext": "！　ええ、いつも通りにね！\n任せてちょうだい、トレーナー！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Bắt đầu thôi nào. Cuộc tranh đoạt ngôi vị đỉnh cao――",
+      "jpname": "サトノクラウン",
+      "jptext": "始めましょう。\n頂点の座を奪い合う――"
+    },
+    {
+      "name": "???",
+      "text": "Đúng vậy, một buổi hòa tấu cuồng nhiệt!!",
+      "jpname": "？？？",
+      "jptext": "そう、熱きセッッッションを！！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "......Hở?",
+      "jpname": "サトノクラウン",
+      "jptext": "……へっ？"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "À! Hãy cho cả tôi, Sounds of Earth này, được góp mặt vào buổi hòa tấu đi nào!! Tại sao ư? Lý do quá đỗi hiển nhiên rồi――......",
+      "jpname": "サウンズオブアース",
+      "jptext": "ああ！　この私、サウンズオブアースも\n演奏会に加えておくれ！！\nなぜか？　その理由は明白だ――……。",
+      "color_text_info_list": [
+        "Sounds of Earth"
+      ],
+      "jpcolor_text_info_list": [
+        "サウンズオブアース"
+      ]
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Nhịp tim dâng trào đầy đam mê......! Lẽ dĩ nhiên là không tài nào kìm nén được nữa――......!",
+      "jpname": "サウンズオブアース",
+      "jptext": "高まる鼓動はパッショナート……！\n当然、抑えきれなかったから――……！"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Nào vị tiểu thư kiều diễm mà dũng mãnh đang cất tiếng hát nơi trung tâm kia ơi. Liệu nàng có vui lòng lắng nghe khúc dạ khúc của tôi tấu lên trên đường đua không nhỉ......?",
+      "jpname": "サウンズオブアース",
+      "jptext": "さあ中心で歌う、麗しくも猛きご令嬢よ。\nレースで奏でる私のセレナーデにも、\n是非、耳を傾けていただけるかな……？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "――......",
+      "jpname": "サトノクラウン",
+      "jptext": "――……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "À vâng, tất nhiên rồi ạ!",
+      "jpname": "サトノクラウン",
+      "jptext": "ええっ、もちろんよ！"
+    },
+    {
+      "name": "Kitasan & Cheval",
+      "text": "C-cái...... cái nhân vật hoành tráng gì xuất hiện thế này!?",
+      "jpname": "キタサン＆シュヴァル",
+      "jptext": "な……なんか、すごいの来たっ！？"
+    },
+    {
+      "name": "",
+      "text": "Thế là trận chiến đầy biến động mang tên \"Japan Cup\" chính thức khai màn――!",
+      "jpname": "モノローグ",
+      "jptext": "こうして、波乱の『ジャパンカップ』は\n戦いの幕を開けた――！"
+    }
+  ]
+}

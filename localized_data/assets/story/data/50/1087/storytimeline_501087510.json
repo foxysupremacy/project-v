@@ -1,0 +1,300 @@
+{
+  "title": "Truyền thuyết đô thị, thật sao ạ?",
+  "jptitle": "都市伝説、ですか？",
+  "text_block_list": [
+    {
+      "name": "Mã Nương A",
+      "text": "Này, nghe gì chưa? Truyền thuyết đô thị đang râm ran dạo gần đây ấy!",
+      "jpname": "ウマ娘A",
+      "jptext": "ねえ、聞いた？\n最近うわさの都市伝説！"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Nghe rồi nghe rồi! Mã Nương bí ẩn cứ bám theo người ta từ trong màn hình TV ấy hả!",
+      "jpname": "ウマ娘B",
+      "jptext": "聞いた聞いた！\n画面の中から追いかけてくる謎のウマ娘！"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Hễ lỡ chạm mắt với cô ấy qua màn hình một lần rồi là dù có chuyển kênh thế nào cũng vẫn thấy mãi... đúng không?",
+      "jpname": "ウマ娘B",
+      "jptext": "1度画面の中の彼女と目が合うと、\nチャンネルを変えてもずーっと見えちゃう……\nでしょ？",
+      "choice_data_list": [
+        "(...Gì thế kia?)",
+        "(...Chuyện gì vậy nhỉ?)"
+      ],
+      "jpchoice_data_list": [
+        "（……なんだそれ？）",
+        "（……なにそれ？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vừa nghiêng đầu thắc mắc trước cuộc trò chuyện vọng vào từ hành lang, tôi vừa bật TV lên để xem dự báo thời tiết —",
+      "jpname": "モノローグ",
+      "jptext": "廊下から聞こえてくる会話に首を傾げつつ、\n天気を確認するためにテレビをつけた――"
+    },
+    {
+      "name": "Phát thanh viên thời tiết",
+      "text": "Hôm nay và ngày mai, khu vực trung tâm Tokyo trời sẽ nắng ráo cả ngày! Mọi người có thể yên tâm phơi quần áo rồi nhé.",
+      "jpname": "お天気キャスター",
+      "jptext": "今日、明日の東京都心は1日中晴れでしょう！\n洗濯物も安心して干せそうです。",
+      "choice_data_list": [
+        "(Ủa, Machan à?)"
+      ],
+      "jpchoice_data_list": [
+        "（あれ、マーチャン？）"
+      ]
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Tô ramen tuyệt hảo đậm đà vị nước dùng hải sản! Ngon xứng đáng với hàng dài người xếp hàng chờ đợi!",
+      "jpname": "レポーター",
+      "jptext": "海鮮だしのきいた絶品ラーメン！\n行列の長さも納得のおいしさです！",
+      "choice_data_list": [
+        "(Ở đây cũng có nữa sao?)"
+      ],
+      "jpchoice_data_list": [
+        "（ここにも？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Đôi mắt tròn xoe nhìn chằm chằm về phía này từ góc màn hình. Danh tính thật sự của truyền thuyết đô thị kia, chẳng lẽ lại là...",
+      "jpname": "モノローグ",
+      "jptext": "画面の端からこちらを見つめてくる\n真ん丸な目。都市伝説の正体は、\nもしかしなくても……。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Gì cơ ạ, Machan bị xem như truyền thuyết đô thị luôn sao?",
+      "jpname": "アストンマーチャン",
+      "jptext": "なんと、マーちゃんが都市伝説扱いとな？"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Nghe không lọt tai chút nào nhé, Machan là một linh vật dễ thương cơ mà. Bị coi là quái dị thì thật không cam lòng đâu ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "聞き捨てなりませんね、\nマーちゃんはキュートなマスコットです。\n怪異扱いされるのは不本意なのです。",
+      "choice_data_list": [
+        "Mà ngay từ đầu tại sao em lại chui vào khung hình TV thế?"
+      ],
+      "jpchoice_data_list": [
+        "そもそもテレビに映り込む理由って？"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Nói thẳng ra thì đây là một phần trong hoạt động quảng bá đấy ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "ずばり、宣伝活動の一環ですね。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Machan rất nhạy bén, chỉ cần nơi nào thu hút nhiều ánh nhìn của mọi người là ăng-ten cảm nhận bắt sóng tít tít ngay.",
+      "jpname": "アストンマーチャン",
+      "jptext": "マーちゃんは、ヒトの目が集まるところの\n気配がピンピンッとわかるのです。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Đến đó thực hiện chiêu \"lên hình dạo\", từng chút một lọt vào tầm mắt mọi người để họ nhớ mặt...",
+      "jpname": "アストンマーチャン",
+      "jptext": "そこへ行って辻映りを行い、ちょっとずつ、\nみんなの視界に入って覚えてもらう……。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Đúng vậy, đó chính là Chiến dịch Machan Tiềm Thức!",
+      "jpname": "アストンマーチャン",
+      "jptext": "そう、サブリミナル・マーちゃん作戦です！",
+      "choice_data_list": [
+        "Ra là vậy...?"
+      ],
+      "jpchoice_data_list": [
+        "なるほど……？"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Machan cứ nghĩ như thế, nhưng mà... hừm. Tình hình này có vẻ hơi sai sai rồi nhỉ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "と、思っていたのですが……ふむ。\nこの状況、ちょっと違うかもですね。"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "\"Mã Nương trong lời đồn\" lại xuất hiện nữa rồi kìa...! Nghe bảo có bạn xem trúng liên tiếp một tuần luôn rồi đấy!",
+      "jpname": "ウマ娘A",
+      "jptext": "また『噂のウマ娘』出たんだって……！\n見ちゃった子はこれで1週間連続だとか！"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Rì rầm, thì thào thì thầm...",
+      "jpname": "アストンマーチャン",
+      "jptext": "ぽそぽそ、\nひそひそひそ……。"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Hả, thật vậy sao!? Chuyện đó... ủa, đâu mất rồi?",
+      "jpname": "ウマ娘A",
+      "jptext": "えっ、そうなの！？\nそれって……え、いない？"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Thì ra là chuyện như vậy sao! Phù, nhẹ cả người...!",
+      "jpname": "ニシノフラワー",
+      "jptext": "そういうことだったんですね！\nはぁ、安心しました……！"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Ở lớp cũng đang đồn ầm lên... Để mình báo lại cho mọi người biết nhé!",
+      "jpname": "ニシノフラワー",
+      "jptext": "クラスでも噂になってて……\nみんなにも教えておきますね！"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Vâng, nhờ cậu nhé.",
+      "jpname": "アストンマーチャン",
+      "jptext": "はい、よろしくです。",
+      "choice_data_list": [
+        "Nãy giờ em nói chuyện gì thế?",
+        "Nãy giờ em đang bàn chuyện gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "さっきから何を話しているんだ？",
+        "さっきから何を話しているの？"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Ư hihi. Ấy ấy, anh đừng vội mà.",
+      "jpname": "アストンマーチャン",
+      "jptext": "んふふふふ。\nまぁまぁ、焦らずですよ。"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Xong rồi nghe bảo hễ nhìn thấy là sẽ gặp chút chuyện may mắn nữa... Khéo đây là Zashiki-warashi thời hiện đại cũng nên!?",
+      "jpname": "ウマ娘A",
+      "jptext": "でね、見ると少しいいことがあるとか……\nこれって、現代版・座敷童じゃない！？"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Hả? Thế thì ngược lại tớ lại muốn thử đi tìm xem sao quá!",
+      "jpname": "ウマ娘B",
+      "jptext": "え？　じゃあむしろ探してみたいかも！"
+    },
+    {
+      "name": "Mã Nương C",
+      "text": "Nghe đâu rất hay xuất hiện trong mấy chương trình buổi trưa đấy. Có tin đồn còn bảo mặc đồng phục giống trường mình nữa cơ.",
+      "jpname": "ウマ娘C",
+      "jptext": "なんでも、お昼の番組に出やすいそうです。\nうちの制服っぽいって噂もありますよ。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Hừm hừm, thế này chắc là ổn rồi đấy.",
+      "jpname": "アストンマーチャン",
+      "jptext": "ふむふむ、\nこれでよさそうですね。",
+      "choice_data_list": [
+        "Cảm giác như em xử lý mấy chuyện này quen tay lắm rồi ấy nhỉ...?"
+      ],
+      "jpchoice_data_list": [
+        "なんか、対応が慣れていたような……？"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Vậy sao ạ? ...Cũng có thể lắm.",
+      "jpname": "アストンマーチャン",
+      "jptext": "そうですか？\n……そうかもしれません。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Làm linh vật thì dễ bị người ta thêu dệt đủ thứ chuyện lắm ạ. Nếu điều đó làm người hâm mộ thấy vui thì Machan cũng mừng, nhưng mà...",
+      "jpname": "アストンマーチャン",
+      "jptext": "マスコットって、いろんな想像を\nつけられやすいのです。それでファンが\n楽しんでくれるのは嬉しいですが……。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Machan muốn được nhìn nhận là xinh xắn đáng yêu cơ, nên phải chỉnh hướng lại một chút xíu ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "マーちゃんはプリティーに見られたいので、\nちょっぴり軌道修正をするのです。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "\"Nghe bảo Mã Nương bí ẩn đó không phải tin đồn xấu đâu nhỉ?\" \"Còn mang lại điều may mắn nữa cơ à?\" \"Thế thì thử tìm xem sao nào\"",
+      "jpname": "アストンマーチャン",
+      "jptext": "『謎のウマ娘は悪い噂じゃないらしいぞ？』\n『いいこともあるとか？』\n『じゃあ見てみようか』"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Đến khi mọi người đã nhớ mặt rồi thì... bất ngờ chưa! Hóa ra Mã Nương đó tên là Machan! Thế là ai cũng nhớ như in, vẹn cả đôi đường ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "顔を覚えてもらったところで……なんと！\nあのウマ娘はマーちゃんというらしい！\nばっちり覚えてもらえて、めでたしです。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "...Vậy nên từ nay về sau, Machan cũng sẽ chăm chỉ \"lên hình dạo\" thật nhiều hơn nữa ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "……ということなので、\nこれからも『辻映り』に励みたいと思います。",
+      "choice_data_list": [
+        "Di chuyển nhanh như thế khéo lại thành bài tập tốt đấy...?",
+        "Em vạch kế hoạch khéo thật đấy!",
+        "Em nghĩ ra chiến thuật tài tình thật đấy nhỉ!"
+      ],
+      "jpchoice_data_list": [
+        "素早く移動していいトレーニングかも……？",
+        "作戦を練るのがうまいな！",
+        "作戦を練るのがうまいね！"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "...Vậy nên từ nay về sau, Machan cũng sẽ chăm chỉ \"lên hình dạo\" thật nhiều hơn nữa ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "……ということなので、\nこれからも『辻映り』に励みたいと思います。",
+      "choice_data_list": [
+        "Di chuyển nhanh như thế khéo lại thành bài tập tốt đấy...?",
+        "Em vạch kế hoạch khéo thật đấy!",
+        "Em nghĩ ra chiến thuật tài tình thật đấy nhỉ!"
+      ],
+      "jpchoice_data_list": [
+        "素早く移動していいトレーニングかも……？",
+        "作戦を練るのがうまいな！",
+        "作戦を練るのがうまいね！"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Ra vậy, nhìn theo góc độ đó cũng hay nhỉ. Machan được mở mang tầm mắt rồi ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "なるほど、そういう見方もありますね。\n目からウロコのマーちゃんです。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Hihi, có Trainer-san thấu hiểu thế này thật không còn gì bằng.",
+      "jpname": "アストンマーチャン",
+      "jptext": "ふふふ、トレーナーさんが理解のある方で\nなによりでした。"
+    },
+    {
+      "name": "",
+      "text": "Dù bình thường cô ấy trông lơ lửng khó nắm bắt, nhưng qua chuyện này tôi mới thấy trong đầu cô ấy suy tính rất nhiều điều...",
+      "jpname": "モノローグ",
+      "jptext": "ふわふわと掴みどころのない彼女だが、\nその頭の中で、たくさんのことを\n考えているのだと感じた出来事だった……。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Hứ hứ. Đó là kỹ năng cần thiết của một linh vật tầm cỡ thế giới mà.",
+      "jpname": "アストンマーチャン",
+      "jptext": "ふふん。\n世界的なマスコットには必要なスキルなので。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Không kế hoạch thì xin kiếu nhé. Nhưng tính toán quá mức cũng vô nghĩa thôi. Cứ thong thả nhẹ nhàng thế này là được rồi.",
+      "jpname": "アストンマーチャン",
+      "jptext": "無計画はノーセンキュー。\nだけど計画的すぎもナンセンス。\nそんなかんじで、ゆるりといきましょ～。"
+    },
+    {
+      "name": "",
+      "text": "Dù bình thường cô ấy trông lơ lửng khó nắm bắt, nhưng qua chuyện này tôi mới thấy trong đầu cô ấy suy tính rất nhiều điều...",
+      "jpname": "モノローグ",
+      "jptext": "ふわふわと掴みどころのない彼女だが、\nその頭の中で、たくさんのことを\n考えているのだと感じた出来事だった……。"
+    }
+  ]
+}

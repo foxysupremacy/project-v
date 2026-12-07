@@ -1,0 +1,424 @@
+{
+  "title": "Ảo thuật hậu trường",
+  "jptitle": "バックステージ・マジック",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, sau buổi tập luyện cùng Satono Crown――",
+      "jpname": "モノローグ",
+      "jptext": "ある日、サトノクラウンとの\nトレーニング終わりのこと――"
+    },
+    {
+      "name": "Mã Nương trầm tính",
+      "text": "Hà...... Lại không khuấy động được không khí rồi. Màn ảo thuật của tụi mình...... rốt cuộc sai ở đâu chứ.",
+      "jpname": "大人しいウマ娘",
+      "jptext": "はぁ……また盛り上がらなかったね。\n私たちのマジック……何がいけないんだろう。"
+    },
+    {
+      "name": "Mã Nương hoạt bát",
+      "text": "Rõ ràng chuẩn bị cho buổi diễn mà đã luyện tập nhiều đến thế cơ mà. ......Hay là tụi mình không có năng khiếu nhỉ.",
+      "jpname": "ハツラツとしたウマ娘",
+      "jptext": "ショーに向けて、あんなに練習したのにさぁ。\n……才能ないのかな。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Trông có vẻ nghiêm trọng nhỉ...... Hay là mình lại hỏi thăm chút xem sao.",
+      "jpname": "サトノクラウン",
+      "jptext": "なんだか深刻そうね……。\nちょっと話を聞いてみましょうか。"
+    },
+    {
+      "name": "",
+      "text": "Có vẻ hai bạn ấy đã phiền lòng dữ lắm, nên vừa nghe Satono Crown bắt chuyện là liền tuôn ra kể hết.",
+      "jpname": "モノローグ",
+      "jptext": "2人は相当悩んでいたらしく、\nサトノクラウンが声をかけると、\n堰を切ったように話し始めた。"
+    },
+    {
+      "name": "Mã Nương trầm tính",
+      "text": "Tụi mình thích ảo thuật lắm...... Đã mang ra biểu diễn ngoài đường phố rồi, nhưng chẳng khuấy động được chút nào cả......",
+      "jpname": "大人しいウマ娘",
+      "jptext": "私たちマジックが大好きで……。\nストリートで披露したけど、\n全然盛り上がらなかったんです……。"
+    },
+    {
+      "name": "Mã Nương hoạt bát",
+      "text": "Hôm trước cũng tệ ơi là tệ luôn. ......Nè, đây là video lúc đó đấy.",
+      "jpname": "ハツラツとしたウマ娘",
+      "jptext": "この間もダメダメだったよね。\n……ほら、これがその時の動画。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ơ kìa, động tác ảo thuật chuẩn xác lắm cơ mà! Nhưng...... đúng là ít người dừng chân xem thật.",
+      "jpname": "サトノクラウン",
+      "jptext": "あら、マジックの所作は完璧じゃない！\nけど……確かに、立ち止まる人が少ないわね。",
+      "choice_data_list": [
+        "Có lẽ là chưa đủ thu hút chăng?"
+      ],
+      "jpchoice_data_list": [
+        "アピールが足りないのかも？"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vâng, cần có sự chuẩn bị khéo léo để thu hút khán giả xem ảo thuật. Nếu rà soát lại từ khâu chuẩn bị thì chắc chắn sẽ cải thiện được!",
+      "jpname": "サトノクラウン",
+      "jptext": "ええ、マジックを見てもらう工夫が必要だわ。\n準備の段階から見直せば、改善できるはずよ！"
+    },
+    {
+      "name": "Mã Nương hoạt bát",
+      "text": "!! Thật hả!? Chuẩn bị là tụi mình phải làm những gì thế!?",
+      "jpname": "ハツラツとしたウマ娘",
+      "jptext": "！！　本当に！？\n準備って、どんなことをすればいいの！？"
+    },
+    {
+      "name": "Mã Nương trầm tính",
+      "text": "Làm ơn giúp tụi mình với......! Tụi mình muốn có thật nhiều người xem màn ảo thuật này!",
+      "jpname": "大人しいウマ娘",
+      "jptext": "お願いします……！\n私たち、もっとたくさんの人に\nマジックを見てもらいたいんです！",
+      "choice_data_list": [
+        "Crown, em có giúp được hai bạn ấy không?",
+        "Crown, em có giúp được hai bạn ấy không?"
+      ],
+      "jpchoice_data_list": [
+        "クラウン、力になってあげられそうか？",
+        "クラウン、力になってあげられそう？"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Cứ giao cho em! Em sẽ hỗ trợ hết mình. Anh cũng giúp một tay nhé, Trainer!",
+      "jpname": "サトノクラウン",
+      "jptext": "交俾我啦！　全力でサポートするわ。\nあなたも手を貸してちょうだい、トレーナー！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Trước hết là quảng bá để thu hút khán giả. Tuy hơi truyền thống nhưng mình đi đặt in tờ rơi nhé.",
+      "jpname": "サトノクラウン",
+      "jptext": "まずは人を集めるための宣伝。\n定番だけど、チラシを発注しましょう。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vì sân khấu diễn ảo thuật là công viên―― nên chọn thiết kế tươi vui ấm áp sẽ hợp đấy!",
+      "jpname": "サトノクラウン",
+      "jptext": "マジックショーの舞台は公園だから――\n温かいポップなデザインがいいわ！",
+      "choice_data_list": [
+        "Địa điểm với tờ rơi có liên quan đến nhau sao?",
+        "Địa điểm với tờ rơi có liên quan đến nhau sao?"
+      ],
+      "jpchoice_data_list": [
+        "場所とチラシって関係あるのか？",
+        "場所とチラシって関係あるの？"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Tất nhiên rồi! Thiết kế thân thiện gần gũi sẽ đánh trúng tệp gia đình hay tới công viên đấy.",
+      "jpname": "サトノクラウン",
+      "jptext": "もちろん！　親しみやすいデザインで、\n公園に来るファミリー層を狙うのよ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Lại còn lọc được tiết mục phù hợp với đối tượng khán giả nữa, đúng là một mũi tên trúng hai đích!",
+      "jpname": "サトノクラウン",
+      "jptext": "ターゲットに合わせて演目も絞れるし、\n一石二鳥ってわけ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Tiếp theo là dựng sân khấu nhé. Để trình diễn cho hiệu quả thì――",
+      "jpname": "サトノクラウン",
+      "jptext": "次はステージ作りね。\n効果的に見せるには――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nè, có tấm vải đen nào ở đâu không nhỉ? Càng to càng tốt nhé.",
+      "jpname": "サトノクラウン",
+      "jptext": "ねえ、どこかに黒い布はないかしら？\nなるべく大きいのよ。",
+      "choice_data_list": [
+        "Nếu là giấy khổ lớn thì trong phòng Trainer có đấy"
+      ],
+      "jpchoice_data_list": [
+        "模造紙ならトレーナー室にあるよ"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chuẩn luôn, dùng cái đó đi!",
+      "jpname": "サトノクラウン",
+      "jptext": "啱晒、それを使いましょう！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ừm, ổn áp đấy! Đúng như mình nghĩ, phối với ánh sáng hợp rơ ghê.",
+      "jpname": "サトノクラウン",
+      "jptext": "うん、いい感じ！\n思ったとおり、照明との相性バッチリね。"
+    },
+    {
+      "name": "Mã Nương hoạt bát",
+      "text": "Ồồồ...... Thế này thì khán giả sẽ tập trung vào màn ảo thuật được rồi!",
+      "jpname": "ハツラツとしたウマ娘",
+      "jptext": "おぉぉ……これなら、\nマジックに集中してもらえそう！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ngoài ra mình cũng muốn làm thêm bảng hiệu đứng nữa. Hãy thể hiện rõ màu sắc riêng của hai cậu nhé!",
+      "jpname": "サトノクラウン",
+      "jptext": "あとは立て看板なんかも作りたいわね。\n2人のカラーを打ち出しましょ！",
+      "choice_data_list": [
+        "Tuy hơi lắt nhắt nhưng những bước chuẩn bị thế này rất quan trọng đấy"
+      ],
+      "jpchoice_data_list": [
+        "地道だけど、こういう準備が大事なんだ"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Đúng vậy. Ảo thuật bắt đầu ngay từ khâu suy nghĩ xem mình sẽ trình diễn cho ai, trình diễn thế nào và chuẩn bị cho điều đó đấy!",
+      "jpname": "サトノクラウン",
+      "jptext": "そう。誰に、どう見せるかを考えて、\n準備するところからマジックは始まってるわ！"
+    },
+    {
+      "name": "Mã Nương trầm tính",
+      "text": "Cách làm trước giờ của tụi mình đúng là chưa tới nơi tới chốn...... Tụi mình phải nghĩ cho khán giả nhiều hơn nữa mới được!",
+      "jpname": "大人しいウマ娘",
+      "jptext": "私たちのやり方じゃ、足りなかったんだ……。\nもっとお客さんのために考えなきゃ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vẫn còn nhiều việc có thể làm lắm. Ví dụ như là――",
+      "jpname": "サトノクラウン",
+      "jptext": "できることは、まだたくさんあるはずよ。\n例えば、そうね――"
+    },
+    {
+      "name": "Mã Nương hoạt bát",
+      "text": "......À, tớ nghĩ ra ý hay rồi! Cậu làm khách mời biểu diễn cùng luôn thì sao!?",
+      "jpname": "ハツラツとしたウマ娘",
+      "jptext": "……あっ、いいこと思いついた！\n君がゲスト出演するってどう！？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hả, được không vậy? Hiếm hoi lắm mới có sân khấu của riêng hai cậu mà.",
+      "jpname": "サトノクラウン",
+      "jptext": "えっ、いいのかしら？\nせっかくの2人のステージなのに。",
+      "choice_data_list": [
+        "Anh nghĩ nếu em tham gia thì không khí sẽ còn sôi động hơn nữa đấy",
+        "Anh nghĩ nếu em tham gia thì không khí sẽ còn sôi động hơn nữa đấy"
+      ],
+      "jpchoice_data_list": [
+        "君が出たら、もっと盛り上がると思う",
+        "貴方が出たら、もっと盛り上がると思う"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ơ kìa. ――Được anh nói thế thì em cũng phải hết mình thôi!",
+      "jpname": "サトノクラウン",
+      "jptext": "あら。\n――そんなふうに言われちゃ、\n張り切るしかないわね！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hãy kỳ vọng đi nhé. Em sẽ khuấy động cho cả công viên rung chuyển luôn!",
+      "jpname": "サトノクラウン",
+      "jptext": "期待してちょうだい。\n公園が揺れるくらい沸かせてあげる！",
+      "choice_data_list": [
+        "Anh mong chờ màn ảo thuật tràn đầy sức mạnh cực đỉnh đấy!",
+        "Anh muốn xem màn ảo thuật bất ngờ đến thót tim cơ",
+        "Không cần vội, mình từ từ trau chuốt thêm nhé?"
+      ],
+      "jpchoice_data_list": [
+        "パワー溢れるすごいマジックを期待してる！",
+        "胸がドキドキする驚きのマジックが観たい",
+        "焦らず、じっくり練ろうか？"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ý đó hay đấy! Em sẽ hoàn thiện một cách mỹ mãn cho anh xem!",
+      "jpname": "サトノクラウン",
+      "jptext": "それ、面白そうね！\n完璧に仕上げてみせるわ！"
+    },
+    {
+      "name": "",
+      "text": "Ngày diễn ra buổi biểu diễn ảo thuật. Nhờ hiệu quả quảng bá nên có rất đông gia đình đến xem. Sắp đến lượt Satono Crown rồi!",
+      "jpname": "モノローグ",
+      "jptext": "マジックショー当日。宣伝の効果もあって、\n家族連れがたくさん観に来ていた。\nそろそろサトノクラウンの出番だ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Mọi người ơi, thật ra tôi sở hữu sức mạnh phi thường đấy! Dù vật nặng đến đâu tôi cũng nhấc lên được!",
+      "jpname": "サトノクラウン",
+      "jptext": "みなさん、私ってとっても怪力なんです！\nどんなに重いものでも持てます！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ví dụ như quả tạ này đây, nhìn này! Như thế này luôn!",
+      "jpname": "サトノクラウン",
+      "jptext": "例えば、このダンベルもほら！\nこのとおり！"
+    },
+    {
+      "name": "Các em nhỏ",
+      "text": "Cái đó thì bình thường mà!",
+      "jpname": "子どもたち",
+      "jptext": "そんなの普通だよ～～！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vậy à, vậy à! Thế nếu thêm một chị gái trèo lên đây thì sao nào?",
+      "jpname": "サトノクラウン",
+      "jptext": "そっかそっか！　じゃあ、ここに\nお姉さんが乗ったら～～～？"
+    },
+    {
+      "name": "Mã Nương hoạt bát",
+      "text": "Oaaa!? Cả người mình cũng bị nhấc bổng lên rồi nè!",
+      "jpname": "ハツラツとしたウマ娘",
+      "jptext": "わぁああ～～！？\n私ごと持ち上がっちゃったーー！"
+    },
+    {
+      "name": "Các em nhỏ",
+      "text": "Ồồồồồồ!!!",
+      "jpname": "子どもたち",
+      "jptext": "おおぉぉぉぉーーー！！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nặng hơn nữa vẫn vô tư nhé! Thêm một chị gái nữa luôn này!",
+      "jpname": "サトノクラウン",
+      "jptext": "まだまだ重くても平気だわ！\nさらにお姉さんをもう1人追加～！"
+    },
+    {
+      "name": "",
+      "text": "Màn ảo thuật của Satono Crown cũng bùng nổ không kém, buổi diễn đã thành công rực rỡ!",
+      "jpname": "モノローグ",
+      "jptext": "サトノクラウンのマジックも盛り上がり、\nショーは大成功だった！"
+    },
+    {
+      "name": "",
+      "text": "Từ hôm sau, Satono Crown bắt đầu chuẩn bị cho màn ảo thuật sẽ trình diễn, nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "翌日から、サトノクラウンは\nお披露目するマジックの準備を始めたが――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ưm, không ổn rồi. Vẫn chưa thể mang ra diễn được. Phải chỉnh sửa tỉ mỉ đến từng chi tiết hơn nữa......!",
+      "jpname": "サトノクラウン",
+      "jptext": "うーん、駄目ね。まだ見せられないわ。\nもっと細部まで修正しないと……！"
+    },
+    {
+      "name": "Mã Nương hoạt bát",
+      "text": "Đúng là phải chuẩn bị cho đàng hoàng nhỉ! Tụi mình cùng tập đến khi nào ưng ý thì thôi!",
+      "jpname": "ハツラツとしたウマ娘",
+      "jptext": "ちゃんと準備しないと、だよね！\n納得できるまで練習しよう！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Cảm ơn hai cậu! Hãy cùng hướng tới màn trình diễn hoàn hảo nhất nào......!",
+      "jpname": "サトノクラウン",
+      "jptext": "ありがとう！\n最高の仕上がりを目指しましょう……！"
+    },
+    {
+      "name": "",
+      "text": "Satono Crown và các bạn quyết định dồn toàn lực vào khâu chuẩn bị, tạm hoãn buổi diễn ảo thuật lại một thời gian!",
+      "jpname": "モノローグ",
+      "jptext": "サトノクラウンたちは準備に専念し、\nマジックショーをしばらく見送るのだった！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ý đó hay đấy! Để em suy nghĩ thật kỹ xem!",
+      "jpname": "サトノクラウン",
+      "jptext": "いいわね、それ！\nじっくり考えてみるわ！"
+    },
+    {
+      "name": "",
+      "text": "Ngày diễn ra buổi biểu diễn ảo thuật. Nhờ hiệu quả quảng bá nên có rất đông gia đình đến xem. Sắp đến lượt Satono Crown rồi!",
+      "jpname": "モノローグ",
+      "jptext": "マジックショー当日。宣伝の効果もあって、\n家族連れがたくさん観に来ていた。\nそろそろサトノクラウンの出番だ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Mọi người ơi! Thật ra tôi không phải là một Mã Nương bình thường đâu.",
+      "jpname": "サトノクラウン",
+      "jptext": "みなさん！\n実は私、普通のウマ娘ではありません。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Không ngờ đâu, tôi chính là phù thủy có thể điều khiển cả Trái Đất đấy! Bằng chứng là――",
+      "jpname": "サトノクラウン",
+      "jptext": "なんと、地球を操れる魔法使いなんです！\nその証拠に――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Úm ba la! Chiếc bập bênh đã biến mất khỏi Trái Đất rồi!",
+      "jpname": "サトノクラウン",
+      "jptext": "そら！　地球からシーソーが消えました！"
+    },
+    {
+      "name": "Các em nhỏ",
+      "text": "Hảảả!? Sao lại thế, sao lại thế!?",
+      "jpname": "子どもたち",
+      "jptext": "えぇぇ～～！？\nなんで、なんで～～！？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hì hì, tiếp theo―― tôi sẽ làm chính mình biến mất luôn nhé!",
+      "jpname": "サトノクラウン",
+      "jptext": "ふふふっ、次は――\n私を消しちゃいましょう！"
+    },
+    {
+      "name": "Các em nhỏ",
+      "text": "Oaaa!? Chị kia biến mất tiêu rồi!",
+      "jpname": "子どもたち",
+      "jptext": "わわぁ～～！？\nお姉さんが消えちゃった！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nào, đố các em biết chị đang ở đâu đây nào?",
+      "jpname": "サトノクラウン",
+      "jptext": "さあ、私はどこにいるでしょうか～？"
+    },
+    {
+      "name": "",
+      "text": "Màn ảo thuật của Satono Crown khiến các em nhỏ phấn khích tột độ. Buổi diễn đã thành công rực rỡ!",
+      "jpname": "モノローグ",
+      "jptext": "サトノクラウンのマジックで\n子どもたちは大騒ぎ。\nショーは大成功だった！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nếu đối tượng khán giả là trẻ em, thì cân bằng độ ấn tượng cũng khó ghê......",
+      "jpname": "サトノクラウン",
+      "jptext": "子どもが見るとなると、\nインパクトのバランスが難しいわね……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Cho mình xin thêm thời gian suy nghĩ kỹ nhé. Khi nào nghĩ ra ý tưởng hay mình sẽ lên sân khấu cùng!",
+      "jpname": "サトノクラウン",
+      "jptext": "じっくり考えさせてもらえないかしら。\nいいアイディアが出たら出演させてもらうわ！"
+    },
+    {
+      "name": "",
+      "text": "Để hoàn thiện tiết mục ảo thuật mới, Satono Crown quyết định tập trung vào khâu chuẩn bị!",
+      "jpname": "モノローグ",
+      "jptext": "新しいマジックを完成させるため、\nサトノクラウンは準備に\n専念するのだった！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ra vậy, cũng đúng nhỉ. Vội vàng cũng chẳng nảy ra ý tưởng hay được.",
+      "jpname": "サトノクラウン",
+      "jptext": "なるほど、それもそうね。\n焦ってもいいアイディアは出ないわ。"
+    },
+    {
+      "name": "Mã Nương trầm tính",
+      "text": "Tụi mình hiểu rồi. Trước mắt tụi mình sẽ tự cố gắng vậy!",
+      "jpname": "大人しいウマ娘",
+      "jptext": "わかりました。\nまずは私たちだけで頑張ります！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Xin lỗi hai cậu nhé. Nhưng đến hôm diễn thật nhất định mình sẽ tới xem!",
+      "jpname": "サトノクラウン",
+      "jptext": "ごめんなさいね。\nけど、本番は必ず観に行くわ！"
+    },
+    {
+      "name": "",
+      "text": "Vì muốn dành thời gian thong thả nghĩ tiết mục ảo thuật nên cô ấy quyết định không tham gia biểu diễn trong buổi diễn này!",
+      "jpname": "モノローグ",
+      "jptext": "マジックのネタをゆっくり考えることになり、\nショーの出演は見送ることとなった！"
+    }
+  ]
+}

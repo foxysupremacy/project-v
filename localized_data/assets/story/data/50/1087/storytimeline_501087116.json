@@ -1,0 +1,688 @@
+{
+  "title": "Anh vẫn sẽ phản chiếu hình bóng em chứ?",
+  "jptitle": "また、映してくれますか",
+  "text_block_list": [
+    {
+      "name": "???",
+      "text": "--......rồi.",
+      "jpname": "？？？",
+      "jptext": "――……ら。"
+    },
+    {
+      "name": "???",
+      "text": "Thế nên, tạm biệt anh nhé.",
+      "jpname": "？？？",
+      "jptext": "だから、さようなら。"
+    },
+    {
+      "name": "",
+      "text": "Là biển xanh biếc. Dưới chân mềm mại, khắp xung quanh tràn ngập hương vị gió biển.",
+      "jpname": "モノローグ",
+      "jptext": "青い海だった。足元は柔らかく、\nあたり一面に潮の香りがする。"
+    },
+    {
+      "name": "",
+      "text": "Một ai đó không quen biết đang vẫy tay đầy lưu luyến. Khi tôi còn đang ngẩn người nhìn theo, cô ấy đã quay gót về phía bên kia--hướng về phía biển cả.",
+      "jpname": "モノローグ",
+      "jptext": "知らない誰かが、惜しむ様に手を振っている。\nぼんやり見ていると、\n彼女は向こうへ――海へ向かって踵を返した。",
+      "choice_data_list": [
+        "(Chờ tôi với)",
+        "(Đợi đã)"
+      ],
+      "jpchoice_data_list": [
+        "（待ってくれ）",
+        "（待って）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Một sự thôi thúc phải giữ cô ấy lại trào dâng trong lòng. Thế nhưng, lời chẳng thốt ra được. Đôi chân cũng không nhúc nhích, cánh tay cũng chẳng thể nhấc lên.",
+      "jpname": "モノローグ",
+      "jptext": "引き留めなければという衝動にかられる。\nしかし、言葉がでなかった。\n脚も動かず、腕も上がらなかった。"
+    },
+    {
+      "name": "???",
+      "text": "Hãy nhớ......, --......nhé.",
+      "jpname": "？？？",
+      "jptext": "覚えて……、――……ね。"
+    },
+    {
+      "name": "",
+      "text": "Tiếng sóng biển lớn dần. Giọng nói của cô ấy bị nhấn chìm mất.",
+      "jpname": "モノローグ",
+      "jptext": "波の音が大きくなる。\n彼女の声がかき消えてしまう。"
+    },
+    {
+      "name": "???",
+      "text": "xxxxxxxxx ......--",
+      "jpname": "？？？",
+      "jptext": "×××××××××\n……――"
+    },
+    {
+      "name": "",
+      "text": "Tầm nhìn nhòa đi, loang lổ một mảng trắng xóa, rồi chẳng bao lâu tất cả tan biến hết--",
+      "jpname": "モノローグ",
+      "jptext": "視界がかすむ、白くにじみ、\nやがてすべてが消えてしまって――"
+    },
+    {
+      "name": "",
+      "text": "Đó là phòng Trainer vào một buổi xế chiều.",
+      "jpname": "モノローグ",
+      "jptext": "昼下がりのトレーナー室だった。"
+    },
+    {
+      "name": "",
+      "text": "Tôi vội vàng ngồi bật dậy. Hình như tôi vừa nằm mơ. Ngay khi nhận ra điều đó, ký ức cũng tuôn chảy rơi rụng như nước.",
+      "jpname": "モノローグ",
+      "jptext": "慌てて身を起こす。どうやら夢を見て\nいたらしい。そう自覚するとともに\n記憶は水のようにこぼれ落ちていく。"
+    },
+    {
+      "name": "",
+      "text": "Hình như tôi đã cố giữ một ai đó đang rời đi.",
+      "jpname": "モノローグ",
+      "jptext": "去っていく誰かを、\n引き留めようとしていた気がする。"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng, rốt cuộc đó là ai...... càng cố nghĩ lại càng có màn sương phủ kín, khiến tôi không tài nào nhớ nổi.",
+      "jpname": "モノローグ",
+      "jptext": "が、一体誰だったのか……\n考えれば考えるほど、もやがかかって\nしまって、思い出せなくなった。",
+      "choice_data_list": [
+        "......Đổi tâm trạng một chút nào!"
+      ],
+      "jpchoice_data_list": [
+        "……気分を変えよう！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tự nhủ cứ bận tâm mãi chuyện giấc mơ cũng chẳng ích gì, tôi mở máy tính lên và truy cập vào trang blog thường nhật của mình. Thế nhưng--",
+      "jpname": "モノローグ",
+      "jptext": "夢のことにこだわっていても\nしょうがないと、パソコンを開き、\n日課のブログを立ち上げた。が――",
+      "choice_data_list": [
+        "......Không truy cập được sao......?"
+      ],
+      "jpchoice_data_list": [
+        "……アクセスできない……？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau khi kiểm tra thấy các trang web khác vẫn vào bình thường, tôi nghiêng đầu thắc mắc. Rồi chợt, tôi nảy ra một câu hỏi.",
+      "jpname": "モノローグ",
+      "jptext": "他のサイトにはアクセスできることを確認し、\n首をひねる。そうして、ふと思った。",
+      "choice_data_list": [
+        "Mà ngay từ đầu vì sao mình lại viết blog......?"
+      ],
+      "jpchoice_data_list": [
+        "そもそもなぜブログを……？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi đã mở nó lên một cách quá đỗi tự nhiên...... nhưng rốt cuộc tôi đã làm việc này để làm gì cơ chứ.",
+      "jpname": "モノローグ",
+      "jptext": "あまりに自然に立ち上げてしまったが……\nそもそも何のために\nこんなことをしたのだろう。"
+    },
+    {
+      "name": "",
+      "text": "Có cảm giác như mình đã đánh rơi mất thứ gì đó. Nhưng ngay cả thứ đó là gì, tôi cũng không sao biết nổi.",
+      "jpname": "モノローグ",
+      "jptext": "何かを取り落としているような気がする。\nが、それが何なのかもわからない。",
+      "choice_data_list": [
+        "(Có lẽ mình đang mệt rồi cũng nên)"
+      ],
+      "jpchoice_data_list": [
+        "（疲れているのかもしれない）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhìn ra ngoài, trời quang mây tạnh. Để trấn tĩnh lại tâm trạng, tôi mở cửa sổ ra. --Đúng lúc ấy.",
+      "jpname": "モノローグ",
+      "jptext": "外を見ると晴天だった。\n気分を落ち着かせようと窓を開ける。\n――と。"
+    },
+    {
+      "name": "",
+      "text": "(Vù......!)",
+      "jpname": "モノローグ",
+      "jptext": "（ブワ……！）",
+      "choice_data_list": [
+        "!!"
+      ],
+      "jpchoice_data_list": [
+        "！！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Một cơn gió mạnh thổi ùa vào. Sách vở, giấy tờ in ấn và con búp bê trên bàn liên tiếp rơi xuống đất.",
+      "jpname": "モノローグ",
+      "jptext": "突風が吹きこんだ。\n机の上の本やプリント用紙、人形が\n続けざまに落ちてしまう。"
+    },
+    {
+      "name": "",
+      "text": "Tôi vội đóng cửa sổ lại rồi nhặt nhạnh đồ đạc. Con búp bê được nhặt lên sau cùng ấy nặng hơn tôi tưởng--",
+      "jpname": "モノローグ",
+      "jptext": "あわてて窓を閉め、物を拾い集める。\n最後に拾い上げた人形は、存外重く――"
+    },
+    {
+      "name": "???",
+      "text": "Đó là điều an tâm, an toàn nhất đấy ạ.",
+      "jpname": "？？？",
+      "jptext": "それが1番、安心安全なことなのです。"
+    },
+    {
+      "name": "",
+      "text": "Bỗng dưng, tôi có cảm giác như vừa nghe thấy một giọng nói.",
+      "jpname": "モノローグ",
+      "jptext": "ふと、声が聞こえた気がした。",
+      "choice_data_list": [
+        "......?"
+      ],
+      "jpchoice_data_list": [
+        "……？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Một khung cảnh nào đó dần dần hiện lên trong tâm trí. Có âm thanh vang vọng. Tôi dốc hết sức lắng tai nghe như thể đang lần theo một sợi chỉ mong manh.",
+      "jpname": "モノローグ",
+      "jptext": "脳裏にじわじわと何かの情景が浮かんでくる。\n音がする。\n糸を手繰るように必死に耳を澄ました。"
+    },
+    {
+      "name": "",
+      "text": "Chẳng mấy chốc--âm thanh ấy hóa thành những tiếng reo hò rõ mồn một.",
+      "jpname": "モノローグ",
+      "jptext": "それはやがて――鮮明な、歓声となった。"
+    },
+    {
+      "name": "",
+      "text": "Trên thảm cỏ, một Mã Nương đang lao vút đi. Em dốc hết sức hất tung mặt đất, guồng chân liên tục, tốc độ cứ tăng dần sau mỗi cái chớp mắt.",
+      "jpname": "モノローグ",
+      "jptext": "ターフの上を、駆け抜けるウマ娘。\n懸命に土をかき上げ、何度も回転し\n瞬きのたびにスピードが上がる。"
+    },
+    {
+      "name": "???",
+      "text": "Taaaaaaaahhh!!",
+      "jpname": "？？？",
+      "jptext": "たぁああああああああああっ！！"
+    },
+    {
+      "name": "",
+      "text": "Và rồi, em lao qua vạch đích một cách rực rỡ hơn bất kỳ ai--",
+      "jpname": "モノローグ",
+      "jptext": "そうして誰よりも鮮烈に\nゴールへ駆け込んだ彼女は――"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Aston Machan, chính là ở đây!",
+      "jpname": "実況",
+      "jptext": "アストンマーチャン、ここにあり！"
+    },
+    {
+      "name": "",
+      "text": "Tôi bật dậy theo phản xạ.",
+      "jpname": "モノローグ",
+      "jptext": "思わず立ち上がる。",
+      "choice_data_list": [
+        "Là Aston Machan"
+      ],
+      "jpchoice_data_list": [
+        "アストンマーチャンだ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sao tôi lại có thể quên đi mất cơ chứ. Cô gái tôi thấy trong mơ chính là Aston Machan. Còn trang blog kia là công việc hằng ngày tôi làm vì Aston Machan.",
+      "jpname": "モノローグ",
+      "jptext": "なぜ忘れていたのだろう。夢の中で見た\n彼女はアストンマーチャンだった。\nブログはアストンマーチャンのための日課だ。"
+    },
+    {
+      "name": "",
+      "text": "Một dự cảm chẳng lành ập đến không tài nào kìm lại được. Tôi thử gọi điện cho em nhưng đầu dây bên kia không kết nối được--",
+      "jpname": "モノローグ",
+      "jptext": "どうしようもなく、嫌な予感がした。\n連絡を取ってみるが通話は繋がらず――"
+    },
+    {
+      "name": "",
+      "text": "Không thể ngồi yên thêm được nữa, tôi chạy đi tìm gặp Aston Machan. Thế nhưng--",
+      "jpname": "モノローグ",
+      "jptext": "いてもたってもいられなくなって、\nアストンマーチャンに会いに行った。\nが――"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Mã Nương giống con búp bê này á? Ừm, hình như từng thấy qua ở đâu rồi thì phải......",
+      "jpname": "ウマ娘A",
+      "jptext": "この人形に似たウマ娘？\nうーん、見たことある気もするけど……。"
+    },
+    {
+      "name": "Người dân phố mua sắm A",
+      "text": "Hình như giống với cô bé hôm nọ từng chơi đùa cùng mấy chú mèo...... À không, chắc là người khác rồi nhỉ.",
+      "jpname": "商店街の人A",
+      "jptext": "この間、猫と遊んでた子に似てる気が……。\nいや、違う子かなぁ。"
+    },
+    {
+      "name": "Người dân phố mua sắm B",
+      "text": "Không, tôi không thấy đâu cả.",
+      "jpname": "商店街の人B",
+      "jptext": "いやぁ、見てないねぇ。"
+    },
+    {
+      "name": "",
+      "text": "Aston Machan không có ở bất cứ đâu cả.",
+      "jpname": "モノローグ",
+      "jptext": "アストンマーチャンはどこにもいなかった。"
+    },
+    {
+      "name": "",
+      "text": "Những nơi em yêu thích, những phong cảnh em hay ngắm, tôi liều mạng gom nhặt lại từng mảnh ký ức. Còn nơi nào khác mà em có thể tới--",
+      "jpname": "モノローグ",
+      "jptext": "お気に入りの場所、好きそうな景色、\n必死に記憶をかき集める。\n他に行きそうな場所は――",
+      "choice_data_list": [
+        "(......Là biển)"
+      ],
+      "jpchoice_data_list": [
+        "（……海だ）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi không hiểu vì sao mình lại nghĩ vậy. Nhưng trong lòng lại có một sự chắc chắn kỳ lạ.",
+      "jpname": "モノローグ",
+      "jptext": "どうしてそう思ったのかはわからない。\nが、妙な確信があった。"
+    },
+    {
+      "name": "",
+      "text": "Em đang đứng lẻ loi một mình bên bờ biển đêm.",
+      "jpname": "モノローグ",
+      "jptext": "彼女は、夜の海に1人ぽつんと立っていた。",
+      "choice_data_list": [
+        "Aston Machan!"
+      ],
+      "jpchoice_data_list": [
+        "アストンマーチャン！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Không rõ em định làm gì...... nhưng trước hết tôi vội vã chạy lại gần.",
+      "jpname": "モノローグ",
+      "jptext": "何をしようとしていたのか……\nとにかく急いで駆け寄る。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "......Tại sao anh lại ở đây.",
+      "jpname": "アストンマーチャン",
+      "jptext": "……どうして、ここに。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "......Không, mà thôi, cũng chẳng sao nữa rồi. Machan chỉ đi được tới đây thôi ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "……いえ、でも、関係ないです。\nマーちゃんはここまでなのです。",
+      "choice_data_list": [
+        "......Ý em là sao?"
+      ],
+      "jpchoice_data_list": [
+        "……どういうこと？"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Từ đầu em cũng đã thấy có gì đó kỳ lạ rồi.",
+      "jpname": "アストンマーチャン",
+      "jptext": "おかしいと思ってはいたのです。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Không thể làm bạn với mùa xuân còn tệ hơn mọi khi. Rồi tiếng sóng biển cũng cứ gần dần, gần dần hơn nữa......",
+      "jpname": "アストンマーチャン",
+      "jptext": "春と、いつも以上に仲良くなれなくて。\n波の音も、近くて、近くて……。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Là do em đang được gọi tên đấy ạ. Cứ thế bước đi, rồi em đã đến đây tự lúc nào.",
+      "jpname": "アストンマーチャン",
+      "jptext": "呼ばれていたのです。\n歩いたら、着いてしまったのです。"
+    },
+    {
+      "name": "",
+      "text": "Aston Machan lặng lẽ nhìn ra mặt biển.",
+      "jpname": "モノローグ",
+      "jptext": "アストンマーチャンは、静かに海を見た。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Tuy có hơi sớm một chút...... nhưng đành chịu thôi ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "少し早いですが\n……でも、しょうがないのです。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Bất cứ ai cũng đều từ thượng nguồn chảy về hạ lưu. Vì đó vốn là quy luật hiển nhiên rồi ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "誰もが、上流から、下流へ。\nこれは、当たり前のことなのですから。"
+    },
+    {
+      "name": "",
+      "text": "Tôi không hiểu em đang nói điều gì. Nhưng chắc chắn em đã đưa ra một quyết định vô cùng hệ trọng mất rồi.",
+      "jpname": "モノローグ",
+      "jptext": "何を言っているのかわからない。\nが、きっととても重大な決断を\nしてしまっている。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Thế nên, tạm biệt anh nhé.",
+      "jpname": "アストンマーチャン",
+      "jptext": "だから、さようなら。"
+    },
+    {
+      "name": "",
+      "text": "Aston Machan quay gót bước đi. --Phải giữ em lại. Trong đầu tôi khi ấy chỉ có duy nhất một ý niệm đó.",
+      "jpname": "モノローグ",
+      "jptext": "アストンマーチャンは踵を返す。\n――引き止めなければ。その一心だった。",
+      "choice_data_list": [
+        "Thế còn màn phục thù ở Sprinters S thì sao?"
+      ],
+      "jpchoice_data_list": [
+        "『スプリンターズS』でのリベンジは？"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "............Hả?",
+      "jpname": "アストンマーチャン",
+      "jptext": "…………え？"
+    },
+    {
+      "name": "",
+      "text": "Ở Takamatsunomiya Kinen, tại Lễ Tri Ân người hâm mộ, em đã thề rồi cơ mà. Rằng ở nơi ấy, em sẽ khắc sâu vào ký ức mọi người hơn bất kỳ ai.",
+      "jpname": "モノローグ",
+      "jptext": "『高松宮記念』、ファン感謝祭で誓った\nはずだ。そこで誰より記憶に残って見せると。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "......Tuy hơi tiếc thật đấy, nhưng đành chịu thôi ạ. Machan đã cố gắng hết sức rồi.",
+      "jpname": "アストンマーチャン",
+      "jptext": "……惜しいですが、しょうがないです。\nマーちゃん、十分がんばれました。",
+      "choice_data_list": [
+        "Còn ước mơ trở thành linh vật chính thức của URA thì sao"
+      ],
+      "jpchoice_data_list": [
+        "URA公式マスコットになる夢は"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Chuyện đó, tuy có hơi cam tâm không đành thật đấy, nhưng em cũng đã thu xếp ổn thỏa trong lòng rồi ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "それは、悔しいですけど、\nでも、もう、整理したところなのです。",
+      "choice_data_list": [
+        "Thế còn ước mơ làm đại siêu linh vật thì sao!"
+      ],
+      "jpchoice_data_list": [
+        "ウルトラスーパーマスコットの夢は！"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "............",
+      "jpname": "アストンマーチャン",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "......Bởi vì Machan tin tưởng mà.",
+      "jpname": "アストンマーチャン",
+      "jptext": "……マーちゃん、信じてますから。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Chỉ cần có anh, Aston Machan sẽ không bao giờ biến mất.",
+      "jpname": "アストンマーチャン",
+      "jptext": "あなたがいれば、\nアストンマーチャンは消えないということ。"
+    },
+    {
+      "name": "",
+      "text": "Đúng là trước đây em cũng từng nói một câu tương tự như thế.",
+      "jpname": "モノローグ",
+      "jptext": "確か、以前もそのようなことを言っていた。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Nói cách khác, chỉ cần có anh thì Machan sẽ không biến mất đâu ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "つまり、あなたがいれば\nマーちゃんは、消えないのです。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Thế nên, không sao đâu ạ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "だから、大丈夫なのです。"
+    },
+    {
+      "name": "",
+      "text": "Đó là một nụ cười như trút được gánh nặng. Tôi thậm chí có cảm giác chính sự an tâm ấy đang đẩy lưng em bước tiếp.",
+      "jpname": "モノローグ",
+      "jptext": "安心したような笑顔だった。\n安心が、後押ししてしまったようにも思えた。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Chuyện của Machan, xin anh hãy kể lại cho mọi người nhé. Trainer-san.",
+      "jpname": "アストンマーチャン",
+      "jptext": "マーちゃんのこと、みんなに伝えてください。\nトレーナーさん。",
+      "choice_data_list": [
+        "Anh không muốn",
+        "Không đời nào"
+      ],
+      "jpchoice_data_list": [
+        "嫌だ",
+        "嫌"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Lời đã bật ra khỏi miệng còn nhanh hơn cả suy nghĩ.",
+      "jpname": "モノローグ",
+      "jptext": "考えるより先に口に出ていた。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "......Không muốn.",
+      "jpname": "アストンマーチャン",
+      "jptext": "……いや。",
+      "choice_data_list": [
+        "Không có em thì anh không chịu đâu",
+        "Phải có cả em nữa, anh mới chịu"
+      ],
+      "jpchoice_data_list": [
+        "君もいなきゃ嫌だ",
+        "貴方もいなきゃ嫌だ"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "......!",
+      "jpname": "アストンマーチャン",
+      "jptext": "……！",
+      "choice_data_list": [
+        "Aston Machan bây giờ mới bắt đầu từ đây mà",
+        "Aston Machan chỉ mới bắt đầu từ đây thôi đấy"
+      ],
+      "jpchoice_data_list": [
+        "アストンマーチャンは、ここからなんだ",
+        "アストンマーチャンは、ここからなんだよ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Không phải bất kỳ ai khác--không phải Vodka, cũng chẳng phải Daiwa Scarlet.",
+      "jpname": "モノローグ",
+      "jptext": "他の誰でもない――\nウオッカでも、ダイワスカーレットでもない。"
+    },
+    {
+      "name": "",
+      "text": "Aston Machan sẽ sải bước trên thảm cỏ. Khán đài sẽ xôn xao đầy kỳ vọng, lồng ngực sẽ rộn ràng chờ mong.",
+      "jpname": "モノローグ",
+      "jptext": "アストンマーチャンが、ターフを駆ける。\n観客席は期待にざわめき、胸躍らせる。"
+    },
+    {
+      "name": "",
+      "text": "Hết lần này đến lần khác tung đất chạy đi, lướt qua mặt cỏ chỉ trong chớp mắt--",
+      "jpname": "モノローグ",
+      "jptext": "何度も土を蹴り上げ、\n瞬きする間にターフを駆け抜けて――"
+    },
+    {
+      "name": "",
+      "text": "Hết lần này đến lần khác, em sẽ cho mọi người thấy giấc mơ đẹp.",
+      "jpname": "モノローグ",
+      "jptext": "何度でも、何度でも、夢を見せてくれる。"
+    },
+    {
+      "name": "",
+      "text": "Em sẽ mãi mãi, mãi mãi tiếp tục tỏa sáng.",
+      "jpname": "モノローグ",
+      "jptext": "ずっとずっと、輝き続けてくれる。",
+      "choice_data_list": [
+        "Lẽ ra phải là như thế đấy"
+      ],
+      "jpchoice_data_list": [
+        "そのはずなんだよ"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "......",
+      "jpname": "アストンマーチャン",
+      "jptext": "……。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "............ Bắt đầu, từ đây.",
+      "jpname": "アストンマーチャン",
+      "jptext": "…………。\nここ、から。"
+    },
+    {
+      "name": "",
+      "text": "Aston Machan im lặng. Trông em như chẳng biết phải làm thế nào cho phải. Sự tĩnh lặng cứ thế kéo dài một lúc lâu--",
+      "jpname": "モノローグ",
+      "jptext": "アストンマーチャンは押し黙った。\nどうすればいいのかわからないようだった。\nそのまましばらく沈黙が続き――"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "......Ra thế.",
+      "jpname": "アストンマーチャン",
+      "jptext": "……そっか。"
+    },
+    {
+      "name": "",
+      "text": "Em chậm rãi nhìn thẳng vào mắt tôi.",
+      "jpname": "モノローグ",
+      "jptext": "おもむろに、目をのぞき込んできた。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Trong mắt anh vẫn còn phản chiếu sao.",
+      "jpname": "アストンマーチャン",
+      "jptext": "まだ、映っているのですね。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Trong mắt anh vẫn còn phản chiếu hình bóng ấy sao. Một Machan đang tỏa sáng lấp lánh ấy.",
+      "jpname": "アストンマーチャン",
+      "jptext": "あなたにはまだ、映っているのですね。\nキラキラした、マーちゃんが。",
+      "choice_data_list": [
+        "......Tất nhiên rồi em"
+      ],
+      "jpchoice_data_list": [
+        "……もちろんだよ"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Và vẫn còn chưa đủ nữa nhỉ.",
+      "jpname": "アストンマーチャン",
+      "jptext": "そしてまだ、足りていないと。",
+      "choice_data_list": [
+        "Ừ",
+        "Phải đấy"
+      ],
+      "jpchoice_data_list": [
+        "ああ",
+        "うん"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "............",
+      "jpname": "アストンマーチャン",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Thế ạ. Ra là thế nhỉ. Chuyện đó thì--",
+      "jpname": "アストンマーチャン",
+      "jptext": "そうですか。\nそうなのですね。\nそれは――"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "......Thật là khó xử quá đi mất.",
+      "jpname": "アストンマーチャン",
+      "jptext": "……困りましたね。"
+    },
+    {
+      "name": "",
+      "text": "Nói rồi, Aston Machan quay lưng lại với biển cả.",
+      "jpname": "モノローグ",
+      "jptext": "そうしてアストンマーチャンは、\n海に背を向けた。",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Machan sẽ làm ngơ vậy. Em sẽ coi như mình chưa từng nghe thấy tiếng gọi ấy.",
+      "jpname": "アストンマーチャン",
+      "jptext": "マーちゃんは無視をします。\n呼ぶ声を聴かなかったことにします。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Đành chịu thôi ạ. Tại Trainer-san là một người kỳ lạ quá mà.",
+      "jpname": "アストンマーチャン",
+      "jptext": "しょうがないです。\nトレーナーさんが変なヒトなので。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Đi ra cửa sông, rồi ngược dòng từ hạ lưu lên thượng lưu.",
+      "jpname": "アストンマーチャン",
+      "jptext": "河口へ行き、下流から、上流へ。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "......Nước có thể ập tới, có thể thua trước dòng chảy rồi bị đẩy ngược trở lại biển khơi cũng nên.",
+      "jpname": "アストンマーチャン",
+      "jptext": "……水が押し寄せ、流れに負けて、\n海へ押し戻されてしまうかもしれません。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Đáy thuyền có thể thủng một lỗ, cánh buồm cũng có thể gãy gục. Nhưng mà--dù vậy.",
+      "jpname": "アストンマーチャン",
+      "jptext": "船底に穴が開き、帆も折れてしまうかも\nしれません。でも――それでも。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Huyền thoại của Machan vẫn chưa kết thúc.",
+      "jpname": "アストンマーチャン",
+      "jptext": "マーちゃんの伝説は、まだ終わらない。"
+    },
+    {
+      "name": "Aston Machan",
+      "text": "Hai chúng ta hãy cùng nhau quyết định như thế đi nhé.",
+      "jpname": "アストンマーチャン",
+      "jptext": "わたしたちで、そういうことに\nしてしまいましょうか。"
+    }
+  ]
+}

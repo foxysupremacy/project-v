@@ -1,0 +1,648 @@
+{
+  "title": "Valentine",
+  "jptitle": "バレンタイン",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Sắp tới lễ Valentine rồi. Các Mã Nương trong học viện cũng có vẻ tất bật rộn ràng hẳn lên--",
+      "jpname": "モノローグ",
+      "jptext": "もうすぐバレンタイン。\n学園内のウマ娘たちも、\n何やら慌ただしくしており――",
+      "choice_data_list": [
+        "(À, lớp học của Flight ở đâu nhỉ......)"
+      ],
+      "jpchoice_data_list": [
+        "（ええと、フライトの教室は……）"
+      ]
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "A! Trainer-san cũng tới nhờ Flight-san tư vấn ạ? Nếu vậy thì xin mời anh xếp hàng ở đằng kia nhé!",
+      "jpname": "ウマ娘A",
+      "jptext": "あ！　トレーナーさんも、\nフライトさんにご相談ですか？\nであれば、あちらの列にお並びください！",
+      "choice_data_list": [
+        "Hả? --Ối trời ơi!?"
+      ],
+      "jpchoice_data_list": [
+        "え？――うわっ！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhìn về phía được chỉ dẫn...... trước cửa lớp học của North Flight đang có một hàng dài dằng dặc!",
+      "jpname": "モノローグ",
+      "jptext": "促された先を見てみると……\nノースフライトの教室の前に、\n長蛇の列ができていた！"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "--Đấy, đại loại là vậy đó. Trời ơi rầu muốn chết luôn.",
+      "jpname": "トーセンジョーダン",
+      "jptext": "――って感じでさー。\nもー困っちゃって。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Hừm hừm...... Vậy để mình tóm tắt lại nhé.",
+      "jpname": "ノースフライト",
+      "jptext": "ふむふむ……\nでは、整理しますね。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Bạn sắp đi thưởng thức tiệc trà chiều ở khách sạn cùng Gold City-chan đúng không.",
+      "jpname": "ノースフライト",
+      "jptext": "ゴールドシチーちゃんと、ホテルの\nアフタヌーンティーに行かれるのですね。",
+      "color_text_info_list": [
+        "Gold City"
+      ],
+      "jpcolor_text_info_list": [
+        "ゴールドシチー"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Và bạn muốn mặc một bộ đồ khác với Jordan-chan ngày thường một chút để tạo bất ngờ cho City-chan...... đúng chứ.",
+      "jpname": "ノースフライト",
+      "jptext": "そこでいつものジョーダンちゃんとは、\nちょっと違った格好で、\nシチーちゃんを驚かせたい……と。",
+      "color_text_info_list": [
+        "Jordan",
+        "City"
+      ],
+      "jpcolor_text_info_list": [
+        "ジョーダン",
+        "シチー"
+      ]
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Chuẩn cơm mẹ nấu luôn.",
+      "jpname": "トーセンジョーダン",
+      "jptext": "いえすぅ。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Chứ bình thường tui toàn mặc đồ xuề xòa không à. Mấy khoản lên đồ chỉn chu đành phải trông cậy vào Flight-sama thôi chứ biết sao giờ.",
+      "jpname": "トーセンジョーダン",
+      "jptext": "あたし、ダル着ばっかでさ～。\nちゃんと系はフライト様頼るしか、みたいな。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "......Chứ tui hổng muốn bị City nghĩ kiểu 'cả quy tắc ăn mặc tối thiểu cũng không biết hả?' đâu à nha.",
+      "jpname": "トーセンジョーダン",
+      "jptext": "……シチーに、てぃーぴーおー？\nもわかんないの？　とか思われたくないしー。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Fufu, mình hiểu rồi. Mình sẽ huy động toàn bộ kiến thức của bản thân!",
+      "jpname": "ノースフライト",
+      "jptext": "ふふ、了解です。\nわたしの知識、総動員します！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Từ giờ đến đúng ngày Valentine, chúng mình sẽ nghĩ ra một bộ phối đồ khiến City-chan cũng phải trầm trồ nhé!",
+      "jpname": "ノースフライト",
+      "jptext": "バレンタイン当日までに、\nシチーちゃんも驚くコーデを考えましょう！"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Đa tạaaaaa nhiềuuuuu!!",
+      "jpname": "トーセンジョーダン",
+      "jptext": "あざーーーーーーーす！！"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Á, sướng nhất Jordan luôn! Tôi cũng muốn được tư vấn sớm quá đi!",
+      "jpname": "ウマ娘A",
+      "jptext": "ああっ、ジョーダンいいなー！\n私も早く相談したーい！",
+      "choice_data_list": [
+        "C-chuyện gì đang diễn ra thế này?",
+        "C-chuyện gì đang diễn ra thế này?"
+      ],
+      "jpchoice_data_list": [
+        "な、何をやってるんだ？",
+        "な、何をやってるの？"
+      ]
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Thì sắp tới Valentine rồi còn gì anh? Nào là hẹn hò, đi chơi...... chẳng biết mặc gì cho ổn luôn ấy chứ!",
+      "jpname": "ウマ娘A",
+      "jptext": "もうすぐバレンタインでしょう？\nデートとか、お出かけとか……\n何着たらいいか迷うじゃないですか！"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Nhưng cứ nhờ Flight-san tư vấn là sẽ được gợi ý bộ trang phục hợp cực kỳ! Mọi người đang đồn nhau là Valentine kiểu gì cũng thành công mỹ mãn đấy!",
+      "jpname": "ウマ娘A",
+      "jptext": "でもフライトさんに相談すると、\nぴったりなファッションを提案してくれて！\nバレンタインが大成功するって評判なんです！",
+      "choice_data_list": [
+        "Ra là vậy......"
+      ],
+      "jpchoice_data_list": [
+        "なるほど……"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Vậy là bạn muốn tặng sô-cô-la ở đài quan sát đúng không.",
+      "jpname": "ノースフライト",
+      "jptext": "それでは、あなたは……\n展望台でチョコを渡したいんですね。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Nhớ không lầm thì năm nào đúng ngày đó chỗ ấy cũng trang trí lộng lẫy lắm, lại còn dựng thêm khu chụp ảnh nữa đúng không nhỉ.",
+      "jpname": "ノースフライト",
+      "jptext": "確か毎年当日は、華やかな装飾が足されて、\nフォトスポットも併設されてますよね。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Để mình kiểm tra ý tưởng trưng bày năm nay xem sao nhé. Tính cả chuyện đăng lên Umastagram nữa, mình muốn chọn gam màu chuẩn nhất--",
+      "jpname": "ノースフライト",
+      "jptext": "今年の展示コンセプトを確認しましょうか。\nウマスタに載せることも考えて、\nベストなカラーを選びたいです――"
+    },
+    {
+      "name": "",
+      "text": "Để dẫn lối cho các Mã Nương đang trăn trở, có vẻ North Flight sẽ còn bận rộn một thời gian. ......Tôi sẽ đi chuẩn bị chút bánh kẹo bồi dưỡng cho em ấy vậy.",
+      "jpname": "モノローグ",
+      "jptext": "悩めるウマ娘たちを導くため、\nノースフライトはしばらく忙しそうだ。\n……お疲れ様のお菓子でも用意しておこう。",
+      "choice_data_list": [
+        "(Cố lên nhé, tất cả mọi người...... và cả Flight nữa!)"
+      ],
+      "jpchoice_data_list": [
+        "（頑張れ、みんなも……フライトも！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Và rồi ngày Valentine chính thức cũng tới--",
+      "jpname": "モノローグ",
+      "jptext": "そして迎えた、バレンタイン当日――"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Thế nên trước khi đi ăn trà chiều, tui muốn ghé qua đây một chút. Hãng này đồ xinh xỉu luôn đúng không?",
+      "jpname": "トーセンジョーダン",
+      "jptext": "でさ、アフヌン前にここ寄りたくて。\nめっちゃかわいいっしょ、このブランド？"
+    },
+    {
+      "name": "Gold City",
+      "text": "Ủa, xinh thật nè. Lần đầu tớ biết đấy.",
+      "jpname": "ゴールドシチー",
+      "jptext": "え、かわ。\n初めて知ったわ。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Đúng hông!? Nghe bảo chỉ có cửa hàng tuyển chọn này mới bán độc quyền thôi đó!",
+      "jpname": "トーセンジョーダン",
+      "jptext": "っしょ！？　このセレショでしか、\n取り扱いないっぽくてー！"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Mình cùng chọn đồ rồi qua làm bữa trà chiều thật hoành tráng ha? Sao nè?",
+      "jpname": "トーセンジョーダン",
+      "jptext": "いっしょに服選んでさ、\n鬼盛りでアフヌンしね？　ど？"
+    },
+    {
+      "name": "Gold City",
+      "text": "Ừ, chốt luôn. Cũng có gu ra trò đấy chứ, Jordan.",
+      "jpname": "ゴールドシチー",
+      "jptext": "ん、そうしよっか。\nやるじゃん、ジョーダン。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "!!!!",
+      "jpname": "トーセンジョーダン",
+      "jptext": "！！！！"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "......Flight ơi, đa tạ ngàn lần luôn!!",
+      "jpname": "トーセンジョーダン",
+      "jptext": "……フライト、マジあざ！！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Fufu. Còn những người khác thì sao rồi nhỉ?",
+      "jpname": "ノースフライト",
+      "jptext": "ふふっ。\nさて、他の方はどうでしょうか？"
+    },
+    {
+      "name": "",
+      "text": "Sau giờ tan học, khi tôi ghé qua xem tình hình North Flight thế nào......",
+      "jpname": "モノローグ",
+      "jptext": "放課後、\nノースフライトの様子を見に行くと……。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Ừm ừm, mọi người ai cũng suôn sẻ cả rồi. May quá đi mất......",
+      "jpname": "ノースフライト",
+      "jptext": "うんうん、みんなうまくいったね。\nよかった……。",
+      "choice_data_list": [
+        "Em trông chừng mọi người xong rồi à?"
+      ],
+      "jpchoice_data_list": [
+        "見守りは終わった？"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "A, Trainer-san.",
+      "jpname": "ノースフライト",
+      "jptext": "あ、トレーナーさんっ。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Vâng ạ. Em đã kịp chứng kiến trọn vẹn nụ cười của tất cả mọi người rồi!",
+      "jpname": "ノースフライト",
+      "jptext": "はいっ。みなさんの笑顔を、\n見届けることができました！",
+      "choice_data_list": [
+        "Vậy thì, cái này"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ、これ"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Hả?",
+      "jpname": "ノースフライト",
+      "jptext": "へ？",
+      "choice_data_list": [
+        "Valentine vất vả rồi nhé, Flight"
+      ],
+      "jpchoice_data_list": [
+        "バレンタインお疲れ様、フライト"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thứ tôi đưa cho North Flight là hộp sô-cô-la Valentine tôi đã mua chuẩn bị từ trước.",
+      "jpname": "モノローグ",
+      "jptext": "ノースフライトに渡したのは、\n事前に購入しておいた\nバレンタインのチョコレートだった。"
+    },
+    {
+      "name": "North Flight",
+      "text": "......--",
+      "jpname": "ノースフライト",
+      "jptext": "……――",
+      "choice_data_list": [
+        "Anh đã cố chọn thứ thật hợp với em đấy!",
+        "Anh đã cố chọn thứ thật hợp với em đấy!"
+      ],
+      "jpchoice_data_list": [
+        "君に似合うものを選んだつもり！",
+        "貴方に似合うものを選んだつもり！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi đã cẩn thận lựa chọn món sô-cô-la chất lượng cao, đồng thời cân nhắc kỹ cả hình thức lẫn ý tưởng sản phẩm để chọn ra món tuyệt nhất.",
+      "jpname": "モノローグ",
+      "jptext": "クオリティの高いチョコレートかつ、\nビジュアルや商品コンセプトのこだわりも\nしっかり吟味して、1番のものを選んだ。"
+    },
+    {
+      "name": "",
+      "text": "Đang vừa nói vừa kể lể hàng loạt điều như thế...... bỗng nhiên tôi nhận ra biểu hiện của North Flight có gì đó lạ lắm.",
+      "jpname": "モノローグ",
+      "jptext": "というようなことを、つらつら\n話していると……ふと、ノースフライトの\n様子がおかしいことに気づく。"
+    },
+    {
+      "name": "North Flight",
+      "text": "......Á.",
+      "jpname": "ノースフライト",
+      "jptext": "……あ。"
+    },
+    {
+      "name": "North Flight",
+      "text": "A, á...... Aaaah......!",
+      "jpname": "ノースフライト",
+      "jptext": "あっ、あっ……\nああ～……！"
+    },
+    {
+      "name": "North Flight",
+      "text": "T-toang, toang mất rồi......! ......--",
+      "jpname": "ノースフライト",
+      "jptext": "や、やっちゃった……！\n……――",
+      "choice_data_list": [
+        "F-Flight......!?"
+      ],
+      "jpchoice_data_list": [
+        "ふ、フライト……！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thấy North Flight đứng hình bất động, tôi tạm thời đưa em ấy ra chỗ vắng người. Thế rồi, em ấy bắt đầu thỏ thẻ kể lại.",
+      "jpname": "モノローグ",
+      "jptext": "フリーズしてしまったノースフライトを、\nひとまず人目のないところへ連れていく。\nすると、彼女はポツポツ語り出した。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Thật ra năm nay, em cũng...... định đón Valentine một lần đấy ạ.",
+      "jpname": "ノースフライト",
+      "jptext": "今年は、わたしも……\nバレンタイン、しようと思ってたんです。",
+      "choice_data_list": [
+        "Đón Valentine á?"
+      ],
+      "jpchoice_data_list": [
+        "バレンタインをする？"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Vâng.",
+      "jpname": "ノースフライト",
+      "jptext": "はい。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Mọi người vào dịp này trông ai cũng tỏa sáng rực rỡ lắm anh ạ.",
+      "jpname": "ノースフライト",
+      "jptext": "この時期のみんなって、\nとっても輝いているんですよ。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Dù đôi lúc cũng bối rối lo âu, nhưng sức mạnh của tình cảm thích một ai đó thật mãnh liệt...... và thẳng thắn biết bao. Nụ cười sau khi trao đi món quà nữa chứ!",
+      "jpname": "ノースフライト",
+      "jptext": "思い悩むこともあるけれど、\n好きのパワーは強くて……真っすぐで。\n渡したあとの笑顔といったら！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Vì thế em cũng...... muốn thử trải qua ngày Valentine theo cách của riêng mình, nên đã suy nghĩ đủ thứ hết cả.",
+      "jpname": "ノースフライト",
+      "jptext": "だからわたしも……わたしなりの\nバレンタインを過ごしてみたくて、\nいろいろ考えていたんです。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Nào là nên mặc bộ gì đây...... hay tự làm sô-cô-la hoặc đi mua nhỉ...... đủ mọi thứ luôn ạ!",
+      "jpname": "ノースフライト",
+      "jptext": "なにを着ようかな……とか、\nチョコを作るか、買おうかしら……とか！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Thế nhưng...... năm nay mải dõi theo mọi người quá, ngoảnh đi ngoảnh lại đã hết ngày mất rồi.",
+      "jpname": "ノースフライト",
+      "jptext": "でも……今年もみんなを見守っていたら、\nいつの間にか終わっていましたね。",
+      "choice_data_list": [
+        "Ra là thế......",
+        "Ra là thế......"
+      ],
+      "jpchoice_data_list": [
+        "そうだったんだな……",
+        "そうだったんだね……"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "......Nhưng mà!",
+      "jpname": "ノースフライト",
+      "jptext": "……でも！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Được nhận sô-cô-la từ Trainer-san thế này, đây đã trở thành một ngày Valentine đặc biệt lắm rồi ạ!",
+      "jpname": "ノースフライト",
+      "jptext": "トレーナーさんからチョコをいただけて、\n特別なバレンタインになりました！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Em thật sự cảm ơn anh rất nhiều! Cả sự quan tâm của anh, cả sô-cô-la nữa...... em vui lắm luôn!",
+      "jpname": "ノースフライト",
+      "jptext": "本当に、ありがとうございます！\nお気遣いも、チョコも……\nとってもうれしいです！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Đây cũng là một ngày Valentine đúng chất của em anh nhỉ--",
+      "jpname": "ノースフライト",
+      "jptext": "これもわたしらしい、\nバレンタインですよね――"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Ồ, tìm thấy Flight rồi.",
+      "jpname": "トーセンジョーダン",
+      "jptext": "お、\nフライトめっけ。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Lát nữa rảnh không? Ra căng-tin mở tiệc Valentine với tụi này đi?",
+      "jpname": "トーセンジョーダン",
+      "jptext": "このあと暇？\nカフェテリアでバレパせん？"
+    },
+    {
+      "name": "North Flight",
+      "text": "Hả......",
+      "jpname": "ノースフライト",
+      "jptext": "へ……。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "À thì, mấy đứa từng được Flight giúp đỡ tụi này bảo nhau là hay mình cảm ơn cậu ấy một bữa đi cho hoành tráng.",
+      "jpname": "トーセンジョーダン",
+      "jptext": "や、なんかフライトにお世話になった\nみんなでさー、お礼したくね？\nって話になって。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Tụi này quất nguyên đống sô-cô-la các kiểu rồi nè! Bao vui hết nấc luôn. Sao nào?",
+      "jpname": "トーセンジョーダン",
+      "jptext": "チョコとか爆買いしたから！\n絶対アゲよ。ど？"
+    },
+    {
+      "name": "North Flight",
+      "text": "Trainer-san......!",
+      "jpname": "ノースフライト",
+      "jptext": "トレーナーさん……！",
+      "choice_data_list": [
+        "Xem ra sắp thành một ngày Valentine còn đặc biệt hơn nữa rồi nhỉ",
+        "Xem ra sắp thành một ngày Valentine còn đặc biệt hơn nữa rồi nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "もっと特別なバレンタインになりそうだな",
+        "もっと特別なバレンタインになりそうだね"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Vâng ạ!",
+      "jpname": "ノースフライト",
+      "jptext": "はい！"
+    },
+    {
+      "name": "",
+      "text": "Thế là, có vẻ North Flight đã tận hưởng trọn vẹn một ngày Valentine theo đúng cách của riêng mình cho tới phút cuối.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、ノースフライトは\n彼女なりのバレンタインを、\n最後まで楽しく過ごしたようだ。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Thế nên em cũng...... muốn thử đón Valentine một lần đấy ạ.",
+      "jpname": "ノースフライト",
+      "jptext": "だからわたしも……バレンタイン、\nしてみたかったんです。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Cùng với Trainer-san.",
+      "jpname": "ノースフライト",
+      "jptext": "トレーナーさんと。",
+      "choice_data_list": [
+        "......Với anh á?",
+        "......Với anh á?"
+      ],
+      "jpchoice_data_list": [
+        "……俺と？",
+        "……私と？"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Vâng.",
+      "jpname": "ノースフライト",
+      "jptext": "はい。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Em nghĩ lúc em có thể tỏa sáng rực rỡ nhất...... chính là khoảnh khắc trao món quà cho anh.",
+      "jpname": "ノースフライト",
+      "jptext": "わたしが1番輝けるのは……\nあなたに渡すとき、かなって。"
+    },
+    {
+      "name": "North Flight",
+      "text": "......Bởi vì anh là người luôn ở bên cạnh cổ vũ...... và công nhận em mà.",
+      "jpname": "ノースフライト",
+      "jptext": "……いつもそばで、わたしを応援して……\n肯定してくれる方ですから。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Nên phối bộ trang phục thế nào đây...... đi chơi ở đâu bây giờ nhỉ...... làm loại bánh kẹo gì cho ngon ta?",
+      "jpname": "ノースフライト",
+      "jptext": "どんなファッションにしようかな……\nどこへお出かけしようかな……\nどんなお菓子を作ろうかな？"
+    },
+    {
+      "name": "North Flight",
+      "text": "Bộ đồ nào sẽ khiến Trainer-san vui? Nơi nào Trainer-san thích...... loại sô-cô-la nào hợp với Trainer-san nhất--",
+      "jpname": "ノースフライト",
+      "jptext": "トレーナーさんが喜んでくれるコーデは？\nトレーナーさんの好きそうな場所……\nトレーナーさんに似合う、チョコレート――"
+    },
+    {
+      "name": "North Flight",
+      "text": "Em đã nghĩ đủ thứ chuyện như thế vậy mà......",
+      "jpname": "ノースフライト",
+      "jptext": "いろいろ、\n考えていたのに……。"
+    },
+    {
+      "name": "North Flight",
+      "text": "......Ấy thế mà, rốt cuộc lại được Trainer-san tặng trước mất rồi.",
+      "jpname": "ノースフライト",
+      "jptext": "……なのに、\nトレーナーさんからもらってしまいました。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Em vui lắm! Thật sự từ tận đáy lòng...... em hạnh phúc lắm!",
+      "jpname": "ノースフライト",
+      "jptext": "うれしいです！\n本当に、心から……とっても！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Trước hết là, em cảm ơn anh rất nhiều ạ!!",
+      "jpname": "ノースフライト",
+      "jptext": "まずは、\nありがとうございます！！",
+      "choice_data_list": [
+        "Ơ, hình như...... em đang giận à?"
+      ],
+      "jpchoice_data_list": [
+        "な、なんか……怒ってる？"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Em chẳng giận chút nào hết! Em đang thấy bối rối lắm đây ạ!",
+      "jpname": "ノースフライト",
+      "jptext": "まったく怒ってません！\n困ってます！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Bởi vì tấm lòng này...... đáng lẽ là em muốn tự tay trao cho Trainer-san cơ mà.",
+      "jpname": "ノースフライト",
+      "jptext": "だってこの気持ちは……わたしが、\nトレーナーさんにあげたかったのに。",
+      "choice_data_list": [
+        "Vậy thì, bây giờ mình làm luôn đi!"
+      ],
+      "jpchoice_data_list": [
+        "だったら、今からやろう！"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Ngay bây giờ...... sao ạ?",
+      "jpname": "ノースフライト",
+      "jptext": "今から……ですか？",
+      "choice_data_list": [
+        "Nếu không phải hôm nay thì em sẽ không chịu đúng không?",
+        "Nếu không phải hôm nay thì em sẽ không chịu đúng không?"
+      ],
+      "jpchoice_data_list": [
+        "今日じゃないと、嫌だろう？",
+        "今日じゃないと、嫌でしょう？"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "!",
+      "jpname": "ノースフライト",
+      "jptext": "！"
+    },
+    {
+      "name": "",
+      "text": "Em ấy luôn nghĩ cách tôn vinh chất liệu lên vị trí số một. Nếu không phải ngay trong ngày Valentine, hẳn em ấy sẽ không thể hài lòng trọn vẹn được.",
+      "jpname": "モノローグ",
+      "jptext": "彼女は素材を1番に活かす方法を考える。\nバレンタイン当日でなければ、\n完璧には満足できないはずだ。",
+      "choice_data_list": [
+        "Chuẩn bị nhanh kịp đúng không em?",
+        "Chuẩn bị nhanh kịp đúng không em?"
+      ],
+      "jpchoice_data_list": [
+        "急いで準備、できるな？",
+        "急いで準備、できるね？"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Vâng ạ!!",
+      "jpname": "ノースフライト",
+      "jptext": "はいっ！！"
+    },
+    {
+      "name": "North Flight",
+      "text": "--Bộ phối đồ Valentine tâm đắc nhất, em sẽ chuẩn bị ngay đây! Cả phần của anh nữa ạ.",
+      "jpname": "ノースフライト",
+      "jptext": "――とっておきのバレンタインコーデ、\nすぐに組んできます！　あなたの分も。"
+    },
+    {
+      "name": "",
+      "text": "Thế là, trong lúc North Flight tất bật chuẩn bị, tôi vội vàng nộp đơn xin ra ngoài buổi tối--",
+      "jpname": "モノローグ",
+      "jptext": "というわけで、ノースフライトが\n準備を進める間、\n急いで夜間外出届を提出し――"
+    },
+    {
+      "name": "North Flight",
+      "text": "Trainer-san! Mình ghé thử cửa hàng đằng kia xem sao nhé anh?",
+      "jpname": "ノースフライト",
+      "jptext": "トレーナーさん！\nあそこのショップ、覗いてみませんか？"
+    },
+    {
+      "name": "North Flight",
+      "text": "......Fufu, hợp với anh cực kỳ luôn♪ Bộ đồ Valentine của anh đấy ạ!",
+      "jpname": "ノースフライト",
+      "jptext": "……ふふっ、とってもお似合いですよ♪\nあなたのバレンタインコーデ！",
+      "choice_data_list": [
+        "Em cũng vậy đấy, Flight",
+        "Em cũng vậy đấy, Flight"
+      ],
+      "jpchoice_data_list": [
+        "君もな、フライト",
+        "貴方もね、フライト"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi cùng North Flight khoác lên mình bộ phối đồ Valentine tâm huyết...... rồi cả hai cùng nhau ra ngoài dạo chơi.",
+      "jpname": "モノローグ",
+      "jptext": "ノースフライトと、\n渾身のバレンタインコーデを身に纏い……\n2人でお出かけしたのだった。"
+    }
+  ]
+}

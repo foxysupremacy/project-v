@@ -1,0 +1,656 @@
+{
+  "title": "Quyết tâm năm mới",
+  "jptitle": "新年の抱負",
+  "text_block_list": [
+    {
+      "name": "Verxina",
+      "text": "Chúc mừng năm mới, Trainer-san.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "あけましておめでとうございます、\nトレーナーさん。",
+      "choice_data_list": [
+        "Ch-chúc mừng năm mới...!"
+      ],
+      "jpchoice_data_list": [
+        "お、おめでとう……！"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Năm nay cũng rất mong được ngài giúp đỡ nhiều hơn nhé.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "今年もどうぞ、\nよろしくお願いいたしますわ。",
+      "choice_data_list": [
+        "Xin nhờ... cả vào cô nhé...!"
+      ],
+      "jpchoice_data_list": [
+        "お願い、します……！"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Thật là. Sao trông ngài lại căng thẳng thế ạ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "もう。\nどうして緊張してらっしゃるんですか。",
+      "choice_data_list": [
+        "(Thì tại hôm nay là ngày...!)"
+      ],
+      "jpchoice_data_list": [
+        "（そりゃあ、だって今日は……！）"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Trainer-san! Chào mừng tới chơi, với cả chúc mừng năm mới nhé♪",
+      "jpname": "ヴィブロス",
+      "jptext": "トレーナーさん！\nいらっしゃ～い、あーんど、あけおめっ♪"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Chúc mừng... năm mới ạ...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "おめでとう、ございます……。"
+    },
+    {
+      "name": "",
+      "text": "Bước sang năm mới, hôm nay tôi được mời tới dự tiệc tân niên của gia đình Verxina. Nghĩa là ở đó dĩ nhiên có ---",
+      "jpname": "モノローグ",
+      "jptext": "新たな年を迎え、今日はヴィルシーナの\nご家族の新年会にお呼ばれしていた。\nすなわち、そこにはもちろん――"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Trainer-san! Chúc mừng năm mới!",
+      "jpname": "姉妹の父親",
+      "jptext": "トレーナーさん！\nあけましておめでとうございます！"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Chúc mừng năm mới nhaaa♪ Năm nay cũng nhờ cậu nhiều đấy!",
+      "jpname": "姉妹の母親",
+      "jptext": "あけましておめでとうございまーす♪\n今年もよろしくお願いしますね！",
+      "choice_data_list": [
+        "X-xin nhờ hai bác giúp đỡ ạ...!"
+      ],
+      "jpchoice_data_list": [
+        "よよ、よろしくお願いいたします……！"
+      ]
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Hahaha! Nào, đừng câu nệ thế chứ!",
+      "jpname": "姉妹の父親",
+      "jptext": "ワハハ！\nまあ、そう固くならずに！"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Verxina cũng đã lên Cấp Classic rồi, từ giờ mới là lúc vào trận thật sự! Nào, mời dùng chút cơm lấy may đi chứ!",
+      "jpname": "姉妹の父親",
+      "jptext": "ヴィルシーナもクラシック級にあがりまして、\nここからが本番です！\nぜひ景気づけに、食事でもどうぞ！",
+      "choice_data_list": [
+        "À... cháu cảm ơn bác ạ!"
+      ],
+      "jpchoice_data_list": [
+        "あ……ありがとうございます！"
+      ]
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Mà không ngờ con gái nhà mình! Lại sắp được chạy ở giải Classic đấy!",
+      "jpname": "姉妹の父親",
+      "jptext": "しかし、まさかうちの子が！\nクラシックレースに出走するとはなぁ！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Nói trước là... vẫn chưa chốt chắc chắn đâu đấy nhé bố?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "一応……\nまだ確定したわけじゃないからね？"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Chẳng phải con đã quyết tâm sẽ tham gia rồi sao! Thế thì con chắc chắn là đứa đã nói là làm!",
+      "jpname": "姉妹の父親",
+      "jptext": "出る！　って決めてるんだろう？\nなら、君は必ずやり抜く子だ！"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Giống hệt bố nó, nói được làm được, ngầu lắm cơ♪",
+      "jpname": "姉妹の母親",
+      "jptext": "パパに似て、\n有言実行でかっこいいもんね♪"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Hahaha! Mà con bé cũng xinh đẹp và giàu nghị lực giống hệt mẹ nó nữa mà!",
+      "jpname": "姉妹の父親",
+      "jptext": "ワハハ！　ママに似て、\n美しくて心根の強い子でもあるからな！",
+      "choice_data_list": [
+        "(Ồ, đúng như lời đồn, gia đình này hòa thuận thật đấy...!)"
+      ],
+      "jpchoice_data_list": [
+        "（おお、噂に違わぬ仲のよさ……！）"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Khoan... th-thôi đi mà bố mẹ. Có Trainer-san đang nhìn kìa...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ちょ……や、やめなって。\nトレーナーさんが見てる……。"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Có sao đâu! Để cậu ấy thấy nhà mình hòa thuận cỡ nào! Cả nhà! \"Papa Hug\" nào!",
+      "jpname": "姉妹の父親",
+      "jptext": "いいじゃないか！\n私たちの仲のよさを知ってもらおう！\nみんな！　“パパハグ”だ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hoan hô! Lâu rồi mới ôm đấy! Mọi người tụ lại đây nào♡",
+      "jpname": "ヴィブロス",
+      "jptext": "やった～！\n久々！　みんな、集まれー♡"
+    },
+    {
+      "name": "",
+      "text": "Khi người bố dang rộng vòng tay to lớn, dẫn đầu là Vivlos và người mẹ, cả gia đình liền nhào vào ôm chầm lấy nhau...",
+      "jpname": "モノローグ",
+      "jptext": "父親がその大きな腕を広げると、\nヴィブロスと母親を筆頭に、\n家族が収まるように飛びついていく……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Hì hì, ôm chặt nào...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ふふ、\nぎゅー……。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ôm chặt nào♡ Này, cả Cheva-chi nữa!",
+      "jpname": "ヴィブロス",
+      "jptext": "ぎゅー♡\nほら、シュヴァちも！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Em-em-em thôi--- á!! ...Ưư... nóng chết đi được...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ぼぼぼ、僕はいい――わぁっ！\n……うぅ……暑いって……。",
+      "choice_data_list": [
+        "(Đúng là một gia đình gắn bó thật sự...)"
+      ],
+      "jpchoice_data_list": [
+        "（本当に仲良し家族だなぁ……）"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Th-thôi được rồi mà!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……っ、も、もういいってば！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Định mở tiệc tân niên cơ mà! Bắt đầu thôi chứ...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "新年会、するんだろ！\n始めようよ……。"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Phải đấy nhỉ! ---Trước khi vào tiệc, này Trainer-san!!",
+      "jpname": "姉妹の父親",
+      "jptext": "それもそうだな！\n――その前に、トレーナーさん！！",
+      "choice_data_list": [
+        "V-vâng ạ!!"
+      ],
+      "jpchoice_data_list": [
+        "は、はい！！"
+      ]
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Như tôi vừa nói ban nãy... năm nay là một năm vô cùng quan trọng đối với Verxina!",
+      "jpname": "姉妹の父親",
+      "jptext": "さっきも言いましたが……今年は、\nヴィルシーナにとって大事な年です！"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Tôi cũng rất mê các cuộc đua Mã Nương, nên tôi hiểu phần nào thử thách mà con bé dự định dấn thân vào lớn lao đến mức nào.",
+      "jpname": "姉妹の父親",
+      "jptext": "私もウマ娘レースが大好きでしてね、\nこの子がどれほどの挑戦をするつもりなのか、\n理解しているつもりです。"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Chắc chắn sẽ có lúc con bé hoang mang dao động! Khi đó, trăm sự nhờ cậu dẫn lối cho cháu nó! Mong cậu chiếu cố cho!",
+      "jpname": "姉妹の父親",
+      "jptext": "いろいろ惑うこともありましょう！\nその時はぜひ、導いてやってください！\n何卒、よろしくお願いいたします！",
+      "choice_data_list": [
+        "Vâng... cháu xin hứa!"
+      ],
+      "jpchoice_data_list": [
+        "はい……っ！"
+      ]
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Verxina nữa, có chuyện gì là phải nói ngay đấy nhé. Bố mẹ sẽ chạy tới ngay lập tức!",
+      "jpname": "姉妹の父親",
+      "jptext": "ヴィルシーナも、\n何かあったらすぐに言うんだぞ。\nパパたち、すぐに駆けつけるからな！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Cảm ơn bố mẹ. Nhưng hai người cũng bận rộn lắm mà.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ありがとう。\nけれど、ふたりとも忙しいじゃない。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Con không sao đâu ạ! ...Có cả Trainer-san đi cùng con nữa cơ mà.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "私なら大丈夫よ！\n……トレーナーさんも一緒だもの。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Cả nhà chỉ cần dõi theo con thôi. Hãy nhìn dáng vẻ con tiến lên ngôi vị nữ hoàng nhé!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "みんなはただ、見ていてくれればいいわ。\n女王へと駆け上がる、私の姿を！"
+    },
+    {
+      "name": "",
+      "text": "Thế rồi, bữa tiệc tân niên bắt đầu trong bầu không khí rộn ràng. Nhờ sự quan tâm phóng khoáng, cởi mở của người bố, sự căng thẳng của tôi cũng dần tan biến ---",
+      "jpname": "モノローグ",
+      "jptext": "こうして、新年会は明るい雰囲気で始まった。\n大らかで気さくな父親の気遣いもあり、\n緊張も徐々にほぐれてきた頃――"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Được rồi! Vậy sắp tới giờ làm \"cái đó\" rồi nhỉ!",
+      "jpname": "姉妹の父親",
+      "jptext": "よし！\nじゃあそろそろアレをやるか！"
+    },
+    {
+      "name": "Mọi người",
+      "text": "---Tập luyện thôi! ---Ăn món ozoni chứ nhỉ? ---Chụp ảnh nào?",
+      "jpname": "みんな",
+      "jptext": "――トレーニングだ！\n――お雑煮？\n――写真～？",
+      "choice_data_list": [
+        "...Hửm?"
+      ],
+      "jpchoice_data_list": [
+        "……ん？"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Ôi, bị nói trùng nhau mất rồi.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "あら、\n被っちゃったわね。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Mấy việc này đều là thông lệ ngày Tết nhà tôi cả. Cuối cùng thì cũng làm hết thôi, cơ mà...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "どれも、お正月の習慣なんです。\n最終的には、全部やるんですけれど……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Phải rồi, Trainer-san, hay là chọn giúp tôi được không ạ?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "そうだ、\nトレーナーさん、決めていただけませんか？",
+      "choice_data_list": [
+        "Tôi chọn à?",
+        "Tôi chọn sao?"
+      ],
+      "jpchoice_data_list": [
+        "俺が？",
+        "私が？"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Vâng. Hiếm khi có dịp, xin mời cùng tham gia nhé.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ええ。\nせっかくですし、ご参加ください。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Cùng bố tôi tập luyện, cùng mọi người nấu món ozoni, hay chụp ảnh kỷ niệm --- bắt đầu từ việc nào trước đây?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "父のトレーニングに付き合うのと、\nお雑煮をみんなで作るのと、\n記念写真を撮るのと――どれから、します？",
+      "choice_data_list": [
+        "Tập luyện cùng bố",
+        "Nấu món ozoni",
+        "Chụp ảnh kỷ niệm"
+      ],
+      "jpchoice_data_list": [
+        "父親とトレーニング",
+        "お雑煮づくり",
+        "記念写真を撮る"
+      ]
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Hahahaha! Không hổ là Trainer-san, mới đầu năm đã hừng hực khí thế rồi!",
+      "jpname": "姉妹の父親",
+      "jptext": "ワハハハ！　さすがトレーナーさん、\nお正月から気合い充分ですな！"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Nếu vậy thì tôi đây cũng xin phép rèn giũa cậu thật nghiêm khắc đấy nhé!",
+      "jpname": "姉妹の父親",
+      "jptext": "であれば私も！\nビシバシ鍛えさせていただきますよ！",
+      "choice_data_list": [
+        "Vâng, xin nhờ bác chỉ giáo ạ!"
+      ],
+      "jpchoice_data_list": [
+        "はい、よろしくお願いいたします！"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "...Liệu có ổn không đây.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……大丈夫かしら。"
+    },
+    {
+      "name": "",
+      "text": "Tôi nhanh chóng hiểu ra ý nghĩa tiếng thở dài đầy lo lắng của Verxina.",
+      "jpname": "モノローグ",
+      "jptext": "ヴィルシーナの不安げな呟きの意味は、\nすぐに理解できた。"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Nào, Trainer-san! Thêm một hiệp nữa nào!",
+      "jpname": "姉妹の父親",
+      "jptext": "さ、トレーナーさん！\nもう一本いきましょう！",
+      "choice_data_list": [
+        "Hộc... khò..."
+      ],
+      "jpchoice_data_list": [
+        "ぜえっ……はぁっ……"
+      ]
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Nào nào nào! Hô vang lên, dồn cả sức lực lẫn tinh thần vào! Nhanh! Một! Hai! Một! Hai!",
+      "jpname": "姉妹の父親",
+      "jptext": "さあさあさあ！\n声も元気もどっちも出して！　ほら！\nいち！　に！　いち！　に！",
+      "choice_data_list": [
+        "Một... hai! Mộ... ha...!"
+      ],
+      "jpchoice_data_list": [
+        "いち……に！いひ…………ひ……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Không phải tôi xem nhẹ bài tập của một vận động viên chuyên nghiệp. Thế nhưng cường độ khắc nghiệt ấy vượt xa sức tưởng tượng của tôi.",
+      "jpname": "モノローグ",
+      "jptext": "現役アスリートのトレーニングを、\n甘く見ていたわけではない。しかし\nそのストイックさは想像以上だった。",
+      "choice_data_list": [
+        "(Nhưng --- tuyệt đối không thể bỏ cuộc...!)"
+      ],
+      "jpchoice_data_list": [
+        "（でも――絶対、諦めない……！）"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Ổn... ổn không đấy ạ, Trainer-san? Bài tập của bố ngay cả bọn em cũng thấy nặng lắm mà.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "だ……大丈夫なの、トレーナーさん？\n父さんのトレーニング、\n僕たちにとってもハードなのに。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Chị cũng lo lắm chứ... nhưng nhìn kìa.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "私も心配だったけれど……\n見て。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Trainer-san tuy bị tụt lại phía sau, nhưng vẫn liều mạng bám trụ đến cùng.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "トレーナーさん、遅れてるけれど、\n必死に食らいついてる。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Cố lên nào, Trainer-san! Đừng bỏ cuộc!!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……ファイトですわ、トレーナーさん！\n頑張って！！",
+      "choice_data_list": [
+        "...Ưôôôô...!!"
+      ],
+      "jpchoice_data_list": [
+        "……っうおおおお……！！"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Hì hì...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ふふ……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Cảm ơn nhiều ạ. Vậy thì chúng ta cùng làm nhé.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ありがとうございます。\nでは、一緒にお願いしますね。"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "---Này, bên nhà Trainer-san thì món ozoni nấu theo vị thế nào vậy?",
+      "jpname": "姉妹の母親",
+      "jptext": "――ねえ、トレーナーさんのところは\nお雑煮はどんな味つけなんですか？"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Nhà bác thì cho thật nhiều nguyên liệu mà cả nhà thích ấyyy. Còn gia vị thì hơi thiên ngọt một chút nha♪",
+      "jpname": "姉妹の母親",
+      "jptext": "うちはね、具材はみんなの好きなものを\nたっぷり使うようにしてて～。\n味つけはちょっぴり甘めかな♪",
+      "choice_data_list": [
+        "Bên nhà cháu thì thế này ạ---",
+        "Ở nhà cháu thì thế này ạ---"
+      ],
+      "jpchoice_data_list": [
+        "俺のところはですね――",
+        "私のところはですね――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vừa rôm rả trò chuyện, cả nhà vừa cùng nhau hoàn thành nồi canh ozoni... và rồi ---",
+      "jpname": "モノローグ",
+      "jptext": "わいわいと話をしながら、\nみんなでお雑煮を作り上げていく……\nそして――"
+    },
+    {
+      "name": "Verxina",
+      "text": "---Ừm... Năm nay nấu cũng ngon tuyệt!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "――うん……\n今年もおいしくできたわね！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Thế nào, Trainer-san? Món ozoni nhà tôi ăn ổn chứ?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "いかがかしら、トレーナーさん？\nうちのお雑煮は。",
+      "choice_data_list": [
+        "Cảm giác... ấm lòng thật đấy",
+        "Cảm giác... thấy nhẹ nhõm ấm áp ghê"
+      ],
+      "jpchoice_data_list": [
+        "なんだか……すごくほっとするな",
+        "なんだか……すごくほっとするね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Khác đôi chút với ấn tượng lộng lẫy hào nhoáng thường thấy, hương vị mộc mạc đậm chất gia đình... đó là sự ấm áp gợi lên tình cảm gắn bó của cả nhà.",
+      "jpname": "モノローグ",
+      "jptext": "煌びやかな印象とはやや異なる、\n素朴で家庭的な味わい……それは、\n家族仲のよさを思わせる温かさだった。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Mà này, thế là Trainer-san cũng thành người nhà bọn em luôn rồi nhỉ♪",
+      "jpname": "ヴィブロス",
+      "jptext": "てゆーか、トレーナーさんも\nうちの子になっちゃったね♪",
+      "choice_data_list": [
+        "Hả!?"
+      ],
+      "jpchoice_data_list": [
+        "え！？"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Vi-Vivlos? Em nói linh tinh gì thế hả.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ヴィ、ヴィブロス？\nなにを言うのよ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Thì ăn ozoni nhà mình rồi... chẳng phải có nghĩa là vậy sao ạ?",
+      "jpname": "ヴィブロス",
+      "jptext": "うちのお雑煮食べたってことは～……\nそーゆーことじゃないの？"
+    },
+    {
+      "name": "Verxina",
+      "text": "...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Nào, bánh mochi sắp chảy mềm ra rồi đấy. Đừng nói chuyện vớ vẩn nữa, ăn mau lên nào!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ほら、お餅が伸びちゃうわよ。\n変なこと言ってないで、食べる食べる！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Vâng ạ. Giờ giấc cũng vừa đẹp rồi đấy...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "そうですね。\n時間もよい頃合いですし……。",
+      "choice_data_list": [
+        "Nhân tiện, chụp ảnh kỷ niệm là sao thế?"
+      ],
+      "jpchoice_data_list": [
+        "ところで、記念写真って？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Chuyện là, năm nào nhà em cũng chụp một tấm ảnh vào dịp đầu năm mới ạ!",
+      "jpname": "ヴィブロス",
+      "jptext": "あのね、毎年、\n新年に写真を撮るの！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Sau này xem lại thấy khác hẳn ngày xưa, vui lắm luôn á♪",
+      "jpname": "ヴィブロス",
+      "jptext": "あとで見返すと、\nけっこー違ってて面白いんだよ～♪",
+      "choice_data_list": [
+        "(Ồ... đúng là một truyền thống tuyệt vời nhỉ)"
+      ],
+      "jpchoice_data_list": [
+        "（へえ……素敵な習慣だなぁ）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế nên tôi định đứng quan sát buổi chụp ảnh của gia đình cô ấy, nào ngờ ---",
+      "jpname": "モノローグ",
+      "jptext": "そんなわけで、ご家族の撮影を\n見学することになったのだが――",
+      "choice_data_list": [
+        "---Hả, cả cháu cũng vào chụp chung ạ!?",
+        "---Hả, cháu cũng chụp chung luôn sao ạ!?"
+      ],
+      "jpchoice_data_list": [
+        "――え、俺も入るんですか！？",
+        "――え、私も入るんですか！？"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Kìa bố. Trainer-san đang bối rối rồi kìa.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ほら、パパ。\nトレーナーさん、戸惑ってるわよ。"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Hahaha! Có sao đâu! Chụp làm kỷ niệm mà, kỷ niệm!",
+      "jpname": "姉妹の父親",
+      "jptext": "ワハハ！　いいじゃないか！\n記念だ、記念！"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Đây cũng là cái duyên cả đấy! Nào, mời cậu vào đứng giữa đi!",
+      "jpname": "姉妹の父親",
+      "jptext": "これも何かの縁ですよ！\nさ、どうぞ真ん中に！",
+      "choice_data_list": [
+        "Hả!? Không, đứng giữa thì...!"
+      ],
+      "jpchoice_data_list": [
+        "え！？いや真ん中は……！"
+      ]
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Thế chắc cậu ấy thích đứng ở rìa hơn nhỉ? Mời đứng cạnh Verxina-chan nhé♪",
+      "jpname": "姉妹の母親",
+      "jptext": "じゃあ端っこがいいのかしら？\nヴィルシーナちゃんの隣へどうぞ♪",
+      "choice_data_list": [
+        "Hả! À, ch-chuyện đó...!?"
+      ],
+      "jpchoice_data_list": [
+        "え！あ、そ、その……！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Tách...!)",
+      "jpname": "モノローグ",
+      "jptext": "（パシャっ……！）"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Ừm ừm! Năm nay lại có một bức ảnh đẹp rồi!",
+      "jpname": "姉妹の父親",
+      "jptext": "うんうん！\n今年もいい写真になったな！",
+      "choice_data_list": [
+        "Ch-chụp mất tiêu rồi..."
+      ],
+      "jpchoice_data_list": [
+        "と、撮っちゃった……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhìn tấm ảnh vừa chụp, bản thân tôi trông lúng túng giữa gia đình rạng rỡ ấy quả thực... quả thực nhìn lạc quẻ hẳn ra...",
+      "jpname": "モノローグ",
+      "jptext": "できた写真を見ると、華やかな一家の中で\nどぎまぎしている自分は実に……\n実に、浮いて見える……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "À, Trainer-san...---",
+      "jpname": "ヴィルシーナ",
+      "jptext": "あの、トレーナーさん……――",
+      "choice_data_list": [
+        "...Tôi phải trở nên ngầu hơn mới được nhỉ",
+        "...Tôi phải trông phong độ hơn mới được"
+      ],
+      "jpchoice_data_list": [
+        "……もっとかっこよくならないとだな",
+        "……もっとかっこよくならないとだね"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Vậy thì sang năm... xin mời phục thù nhé.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "では、来年……\nリベンジして下さいませ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Được thấy dáng vẻ còn tuyệt vời hơn cả hiện tại, tôi mong chờ lắm đấy.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……今以上だなんて、楽しみですわ。"
+    }
+  ]
+}

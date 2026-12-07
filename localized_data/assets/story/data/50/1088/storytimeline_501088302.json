@@ -1,0 +1,848 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, trên đường đi mua sắm cùng Satono Crown trở về――",
+      "jpname": "モノローグ",
+      "jptext": "ある日、サトノクラウンと買い物した\n帰り道のこと――"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, đại hội bốc thăm trúng thưởng mừng năm mới đang diễn ra đây! Giải đặc biệt chính là \"Vé du lịch suối nước nóng\"!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Vé du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải nhất là \"Bít tết thịt băm cà rốt thượng hạng\", giải nhì là \"Núi cà rốt\", giải ba là \"1 củ cà rốt\"!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, trò chơi bốc thăm vui nhộn đây! Mời mọi người vào chơi nào!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chà, nghe thú vị đấy nhỉ. Trainer có tự tin với mấy trò này không?",
+      "jpname": "サトノクラウン",
+      "jptext": "へえ、面白そうね。\nトレーナーってこういうの、自信ある？",
+      "choice_data_list": [
+        "Chắc là không tự tin lắm đâu"
+      ],
+      "jpchoice_data_list": [
+        "そんなにないかなぁ"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Á haha, giọng điệu nghe đúng kiểu không có tí tự tin nào luôn! Chắc anh từng có kỷ niệm đau thương gì rồi hả.",
+      "jpname": "サトノクラウン",
+      "jptext": "あはは、本当に自信なさそうな言い方！\n苦い思い出でもあるのかしら。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Mấy trò này đều do vận may nhất thời thôi, anh cứ thoải mái tinh thần là được!",
+      "jpname": "サトノクラウン",
+      "jptext": "こういうのって時の運だと思うから、\n気軽に捉えればいいのよ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "À, nhắc mới nhớ, lúc nãy đi mua đồ ấy! Chẳng phải mình có nhận được phiếu bốc thăm sao?",
+      "jpname": "サトノクラウン",
+      "jptext": "あ、そういえばさっきの買い物で！\n福引券もらわなかったかしら？",
+      "choice_data_list": [
+        "Nhắc mới nhớ, đúng là có 1 tờ thật",
+        "À đúng rồi, có 1 tờ thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "そういえば、1枚あったな",
+        "そういえば、1枚あったね"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vừa khéo quá! Hai anh em mình cùng quay thử không?",
+      "jpname": "サトノクラウン",
+      "jptext": "ちょうどいいわ！\n2人で回してみない？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Cứ vô tư không căng thẳng khi quay, biết đâu lại ra kết quả bất ngờ thì sao anh nhỉ?",
+      "jpname": "サトノクラウン",
+      "jptext": "構えずにやったほうが、\n案外いい結果に繋がるかもしれないでしょ？",
+      "choice_data_list": [
+        "Ừ, thử xem sao nào!",
+        "Được đấy, mình thử xem sao!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、やってみようか！",
+        "うん、やってみようか！"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Phải vậy chứ! Xin lỗi cho tụi em quay 1 lượt nhé!",
+      "jpname": "サトノクラウン",
+      "jptext": "咁先係㗎嘛！\nすみませ～ん、1回お願いします！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nào, không biết sẽ trúng gì đây ta?",
+      "jpname": "サトノクラウン",
+      "jptext": "さあ、何が当たるかしら？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Đại. Cát. Đại. Lợi!!",
+      "jpname": "サトノクラウン",
+      "jptext": "大・吉・大・利！！"
+    },
+    {
+      "name": "",
+      "text": "Tôi phối hợp ăn ý cùng Satono Crown, xoay tay quay của lồng bốc thăm!",
+      "jpname": "モノローグ",
+      "jptext": "サトノクラウンと息を合わせて、\n抽選器のレバーを回した！"
+    },
+    {
+      "name": "",
+      "text": "Và kết quả là――",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Trời ơi! Xin chúc mừng nhaaaaaa!! Giải đặc biệt \"Vé du lịch suối nước nóng\" đã có chủ rồi đâyyyyy!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "......! Trúng thật luôn rồi kìa......! Hay lắm!",
+      "jpname": "サトノクラウン",
+      "jptext": "……！\n本当に引いちゃったわ……！\n好嘢！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Bảo không tự tin mà vận may của anh cũng ghê gớm quá chứ!",
+      "jpname": "サトノクラウン",
+      "jptext": "自信ないなんて言って、かなり強運じゃない！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chúc mừng anh! Tấm vé du lịch này anh cầm lấy đi!",
+      "jpname": "サトノクラウン",
+      "jptext": "おめでとう！\nこの旅行券はあなたがもらって！",
+      "choice_data_list": [
+        "Là vận may của em mà. Em giữ lấy đi!",
+        "Đó là may mắn của em đấy. Em nhận đi!"
+      ],
+      "jpchoice_data_list": [
+        "君の運だ。君がもらって！",
+        "貴方の運だよ。貴方がもらって！"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Không, phải là anh chứ...... ấy, á haha! Cứ thế này thì nhường qua nhường lại không hồi kết mất!",
+      "jpname": "サトノクラウン",
+      "jptext": "いいえ、そっちが……って、あははっ！\nこれずっと終わらないやつね！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "......Đã đến nước này thì! Ai xứng đáng nhận vé du lịch hơn, mình hãy phân định bằng tranh biện đi!",
+      "jpname": "サトノクラウン",
+      "jptext": "……こうなったら！\nどちらが旅行券に相応しいか、\nディベートで決めましょう！",
+      "choice_data_list": [
+        "!? Đ-được thôi......!"
+      ],
+      "jpchoice_data_list": [
+        "！？わ、わかった……！"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vậy em xin phép trình bày luận điểm trước nhé. Lý do anh nên là người nhận vé du lịch suối nước nóng. Đó là――",
+      "jpname": "サトノクラウン",
+      "jptext": "じゃあ、まずは私の主張からね。\nあなたが温泉旅行券をもらうべき理由。\nそれは――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Bởi vì nếu không có anh, em đã chẳng chơi bốc thăm đâu!",
+      "jpname": "サトノクラウン",
+      "jptext": "あなたがいなければ、\n私は福引をしなかったからよ！",
+      "choice_data_list": [
+        "Hả, thật thế sao!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ、そうだったの！？"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nếu đi một mình thì mua đồ xong là em về thẳng luôn rồi. But! Hôm nay có anh ở bên cạnh.",
+      "jpname": "サトノクラウン",
+      "jptext": "私だけなら買い物を済ませて帰ってたわ。\nBut!　今日は隣にあなたがいた。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Bình thường em chẳng mặn mà gì với trò bốc thăm đâu. Nhưng tự dưng em lại nảy ra ý nghĩ nếu quay cùng anh thì chắc sẽ vui lắm.",
+      "jpname": "サトノクラウン",
+      "jptext": "普段なら、そこまで福引に惹かれない。\nけど、あなたと回したら楽しそう、って\n思いついちゃったのよ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Tức là! Người tạo ra cái cớ để xoay lồng bốc thăm là anh, nên anh phải là người nhận nó!",
+      "jpname": "サトノクラウン",
+      "jptext": "つまり！　福引を回すキッカケを作った\nあなたがもらうべきだわ！",
+      "choice_data_list": [
+        "Anh cũng vì có em ở bên nên mới quay đấy chứ!",
+        "Anh cũng chỉ muốn quay vì có em đi cùng thôi mà!"
+      ],
+      "jpchoice_data_list": [
+        "俺も君がいたから引いたんだよ！",
+        "私も貴方がいたから引いたんだよ！"
+      ]
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "À ừm......",
+      "jpname": "商店街の人",
+      "jptext": "あの～……。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Trong đó có tới 2 vé lận đấy. Hai người chia đều cho vui vẻ nhé?",
+      "jpname": "商店街の人",
+      "jptext": "それ、2枚入ってるから。\n仲良く分けて、ね？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hả, thật vậy sao ạ!?",
+      "jpname": "サトノクラウン",
+      "jptext": "えっ、そうなんですか！？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Thật luôn kìa...... á hahahaha......",
+      "jpname": "サトノクラウン",
+      "jptext": "本当だわ……あははははは……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Này anh, về cặp vé du lịch lúc nãy ấy...... hay là hai anh em mình cùng đi dùng chung luôn được không anh?",
+      "jpname": "サトノクラウン",
+      "jptext": "ねえ、さっきの旅行券だけど……\n一緒に使う、っていうのはどうかしら？",
+      "choice_data_list": [
+        "Ơ, như thế có được không?",
+        "Ơ, được thật sao?"
+      ],
+      "jpchoice_data_list": [
+        "え、いいのか？",
+        "え、いいの？"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Đương nhiên rồi! Đi cùng nhau vui hơn đi một mình nhiều chứ!",
+      "jpname": "サトノクラウン",
+      "jptext": "當然啦！\n1人で行くより、そのほうが楽しいわ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vậy là chốt kèo đi nhé! Còn ngày giờ thì...... ngay bây giờ chắc không được rồi nhỉ.",
+      "jpname": "サトノクラウン",
+      "jptext": "それじゃあ、行くことは決まり！\nあとは日程だけど……すぐには無理よね。",
+      "choice_data_list": [
+        "Đợi đạt được thành tích rồi thư thả hẳn đi nhé",
+        "Chờ có kết quả tốt rồi thong thả đi cũng được"
+      ],
+      "jpchoice_data_list": [
+        "結果を出して落ち着いたら、だな",
+        "結果を出して落ち着いたら、だね"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vâng. Trước mắt cứ tập trung vào Twinkle Series đã!",
+      "jpname": "サトノクラウン",
+      "jptext": "そうね。\nまずはトゥインクル・シリーズに集中よ！",
+      "color_text_info_list": [
+        "Twinkle Series"
+      ],
+      "jpcolor_text_info_list": [
+        "トゥインクル・シリーズ"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Sau khi chạy hết mình tới cuối năm nay, chúng ta sẽ tận hưởng chuyến đi thật đã đời!",
+      "jpname": "サトノクラウン",
+      "jptext": "今年を最後まで走り抜いたあとで、\n思いきり楽しんでやりましょう！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vậy nên thời gian tới mong anh tiếp tục chỉ giáo nhé!",
+      "jpname": "サトノクラウン",
+      "jptext": "というわけで、引き続きよろしくね！"
+    },
+    {
+      "name": "",
+      "text": "Trong lòng háo hức chờ đợi chuyến du lịch suối nước nóng một ngày không xa, hai chúng tôi lại cùng nhau sải bước hướng về mục tiêu phía trước!",
+      "jpname": "モノローグ",
+      "jptext": "いつか来る温泉旅行を楽しみにしつつ、\n目標に向けてまた2人で走り出すのだった！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Xin chúc mừng, giải nhất đây! Phần thưởng là \"Bít tết thịt băm cà rốt thượng hạng\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Giải nhất......! Tuyệt! Làm được rồi đấy, Trainer!",
+      "jpname": "サトノクラウン",
+      "jptext": "1等……！　好！\nやったわね、トレーナー！",
+      "choice_data_list": [
+        "Ừ, may quá!",
+        "Ừ, tốt quá rồi!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、よかった！",
+        "うん、よかった！"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Anh nhìn xem, miếng bít tết thịt băm với cà rốt dày thịt ngon lành chưa kìa! Không ngờ ở khu phố mua sắm lại có món cực phẩm thế này!",
+      "jpname": "サトノクラウン",
+      "jptext": "見て、この肉厚なにんじんとハンバーグ！\n商店街にこんな逸品があったなんて！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Đúng thế đấy! Món tự hào ở đây mà chẳng hiểu sao lại ít người biết đến quá.",
+      "jpname": "商店街の人",
+      "jptext": "そうなんだよ！　ここの自慢なのに、\nイマイチ知名度がなくってね。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Tôi đang tìm cách quảng bá để bán cho chạy, nhưng mà tôi lại dở mấy khoản đó lắm......",
+      "jpname": "商店街の人",
+      "jptext": "なんとか売り出そうとしてるんだけどさ。\nそういうの苦手で……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ra là vậy...... Nếu thế thì, bác có thể để cháu giúp một tay được không ạ?",
+      "jpname": "サトノクラウン",
+      "jptext": "原來如此……そういうことなら、\n私にお手伝いさせてもらえませんか？"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Ồ! Được thế thì còn gì bằng! Nhưng cô bé này, cháu làm thật được chứ?",
+      "jpname": "商店街の人",
+      "jptext": "おお！　それは願ったり叶ったりだよ！\nけど嬢ちゃん、ホントにいいのかい？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Xin cứ giao cho cháu ạ!",
+      "jpname": "サトノクラウン",
+      "jptext": "お任せください！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chỗ này dùng video quảng bá kiểu cơ bản có vẻ hợp lý nhất đấy. Trước hết phải gọi diễn viên phù hợp nhất tới đã――",
+      "jpname": "サトノクラウン",
+      "jptext": "ここはベーシックに動画がよさそうね。\nまずは最適なキャストを呼んで――"
+    },
+    {
+      "name": "",
+      "text": "Vậy là theo sáng kiến của Satono Crown, buổi quay video quảng bá chính thức bắt đầu.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、サトノクラウンの発案で、\n宣伝用の動画撮影が始まった。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Như em đã nhắn qua LANE rồi đấy, chị cứ ăn tự nhiên đừng bận tâm đến máy quay nhé.",
+      "jpname": "サトノクラウン",
+      "jptext": "LANEでお伝えしたとおり、\nカメラは気にせず好きに食べてくださいね。"
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "Hức uuu. T-tôi không tự tin lắm đâu nhưng tôi sẽ cố gắng hết sức ạ.",
+      "jpname": "メイショウドトウ",
+      "jptext": "はぅぅ～。じ、自信はありませんが\n精一杯やってみますぅ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Trainer phụ trách quay phim nhé!",
+      "jpname": "サトノクラウン",
+      "jptext": "トレーナーは撮影をお願いね！",
+      "choice_data_list": [
+        "Ừ, cứ giao cho anh!",
+        "Được thôi, để anh lo!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、任せてくれ！",
+        "うん、任せて！"
+      ]
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "Oa a. N-nước thịt ứa ra nhiều quá......! Nước sốt cũng óng ánh...... chói mắt quá đi mất. Một người như tôi liệu có xứng đáng được ăn món này không vậy......!",
+      "jpname": "メイショウドトウ",
+      "jptext": "はわぁ～。す、すごい肉汁……！\nソースも輝いて……眩しいですぅ。\n私なんかが食べていいのでしょうか……！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Tất nhiên là được chứ ạ! Chị dùng ngay lúc còn nóng đi ạ.",
+      "jpname": "サトノクラウン",
+      "jptext": "もちろんですよ！\n温かいうちに、召し上がってください。"
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "!? Thịt và cà rốt mềm tơi tan chảy......! Đ-đậm đà lan tỏa khắp khoang miệng luôn!!",
+      "jpname": "メイショウドトウ",
+      "jptext": "！？　お肉とにんじんがホロホロ……！\nく、口の中でジュワーっと広がって！！"
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "K-k-k-không dừng lại đượccc! Ngon quá đi mấtttttt!!",
+      "jpname": "メイショウドトウ",
+      "jptext": "ととと、止まりませ～ん！\nおいしすぎますぅ～～～！！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Món bít tết thịt băm cà rốt thượng hạng này có bán tại khu phố mua sắm đấy! Mọi người mau tới ngay kẻo lỡ nhé♪",
+      "jpname": "サトノクラウン",
+      "jptext": "この特上にんじんハンバーグは\n商店街で食べられます！　みんな急げ～♪"
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "À, ừm...... tôi chỉ ăn như bình thường thôi, như vậy có ổn không ạ?",
+      "jpname": "メイショウドトウ",
+      "jptext": "あ、あの……普通に食べただけなのですが、\n大丈夫でしたか？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Perfect! Đúng y như những gì em hình dung luôn ạ!",
+      "jpname": "サトノクラウン",
+      "jptext": "Perfect!\nイメージどおりでしたよ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Quả nhiên Doto-san đúng là thiên tài trong việc tìm ra điểm tốt đẹp của mọi thứ đấy! Nhờ chị mà cái ngon của món bít tết thịt băm đã được truyền tải trọn vẹn rồi.",
+      "jpname": "サトノクラウン",
+      "jptext": "やっぱりドトウさんって、\nいいところを見つける天才ですね！\nおかげでハンバーグのよさを伝えられました。"
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "K-k-không dám đâu! Tôi đâu có giỏi giang đến thế đâu ạ......!",
+      "jpname": "メイショウドトウ",
+      "jptext": "そそ、そんな！\nめっそうもありませ～～ん……！"
+    },
+    {
+      "name": "Meisho Doto",
+      "text": "......Nhưng mà...... giúp ích được cho em là tôi vui rồi. Hì hì......",
+      "jpname": "メイショウドトウ",
+      "jptext": "……でも……力になれてよかったですぅ。\nえへへ……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nhờ cả vào chị đấy! Đăng lên mạng xã hội lan truyền một phát là ai cũng đói bụng mà kéo tới khu phố mua sắm ngay thôi!",
+      "jpname": "サトノクラウン",
+      "jptext": "全靠妳咋！　SNSで拡散すれば、\nみんなお腹を空かせて商店街に行きますよ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Kìa, đã được re-uma-t rần rần rồi kìa! Đúng như dự tính luôn!",
+      "jpname": "サトノクラウン",
+      "jptext": "ほら、さっそくリウマートされてるわ！\n狙いどおりね！",
+      "choice_data_list": [
+        "Chiến dịch thành công mỹ mãn rồi!",
+        "Kế hoạch thành công rồi nhé!"
+      ],
+      "jpchoice_data_list": [
+        "作戦成功だな！",
+        "作戦成功だね！"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nhờ có sự phối hợp của hai chúng ta cả đấy.",
+      "jpname": "サトノクラウン",
+      "jptext": "2人の協力あってこそよ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nào, phần bít tết thịt băm còn lại mọi người cùng thưởng thức thôi nào!",
+      "jpname": "サトノクラウン",
+      "jptext": "さ、残りのハンバーグも\nみんなでいただきましょう！"
+    },
+    {
+      "name": "",
+      "text": "Satono Crown có vẻ vô cùng mãn nguyện vì đã đạt được thành quả mỹ mãn.",
+      "jpname": "モノローグ",
+      "jptext": "サトノクラウンは上々の成果を上げられて、\nご満悦な様子だった！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải nhì đâyyyyy!! Phần thưởng là \"Núi cà rốt\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Oa, nhiều quá đi mất......!",
+      "jpname": "サトノクラウン",
+      "jptext": "わぁ、こんなにたくさん……！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ừm, nhìn ngon thật đấy nhưng nhiều thế này hai anh em mình ăn sao hết được.",
+      "jpname": "サトノクラウン",
+      "jptext": "うーん、おいしそうだけど\nこれだけの量を2人で食べるのは難しそうね。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "......Đúng rồi! Chỗ đó thì được đấy!",
+      "jpname": "サトノクラウン",
+      "jptext": "……そうだわ！　あそこなら！"
+    },
+    {
+      "name": "",
+      "text": "Nơi chúng tôi tìm đến là căn bếp của một nhà hàng. Nghe nói đây là quán cao cấp mà Satono Crown và Satono Diamond thường xuyên lui tới.",
+      "jpname": "モノローグ",
+      "jptext": "やってきたのは、レストランの厨房だった。\nサトノクラウンやサトノダイヤモンドが\n常連の高級店らしい。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chỗ cà rốt này thế nào ạ? Tôi thấy cả màu sắc lẫn độ bóng đều thuộc hàng thượng hạng đấy.",
+      "jpname": "サトノクラウン",
+      "jptext": "このにんじん、どうでしょう？\n色、艶どちらも一級品だと思うのですが。"
+    },
+    {
+      "name": "Bếp trưởng",
+      "text": "Chà, quả không hổ danh tiểu thư có con mắt tinh tường. Xin đa tạ và cho phép tôi sử dụng nguyên liệu này.",
+      "jpname": "シェフ",
+      "jptext": "いや、さすがにいい目をお持ちだ。\nありがたく使わせていただきましょう。"
+    },
+    {
+      "name": "Bếp trưởng",
+      "text": "Tiểu thư có yêu cầu món gì không ạ? Xin cứ tự nhiên căn dặn.",
+      "jpname": "シェフ",
+      "jptext": "メニューのご希望はございますか？\nなんなりとお申し付けくださいませ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Xin hãy làm theo kiểu món khai vị nhé. Để mọi người có thể vừa ăn vừa trò chuyện vui vẻ cùng nhau!",
+      "jpname": "サトノクラウン",
+      "jptext": "オードブル形式でお願いします。\nみんなで楽しく食べられるように！"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Thoát ly khỏi \"Default\" của cà rốt. Vũ trụ lan tỏa trong khoang miệng...... đúng là \"COMF\" nhỉ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "にんじんの“デフォールト”から離脱。\n口の中に広がる宇宙……“COMF”だね。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Đây là hương vị của vũ trụ sao. ......Ta muốn ăn thêm nữa.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "これが宇宙の味、なのか。\n……もっと欲しいな。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hì hì, nhìn mọi người ăn ngon lành quá nhỉ. Lát nữa phải cảm ơn bếp trưởng đàng hoàng mới được.",
+      "jpname": "サトノクラウン",
+      "jptext": "ふふっ、みんなおいしそうにしているわね。\nシェフに改めてお礼を言わなくっちゃ。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Cảm ơn vì đã mời tôi tới nhé. Tôi đang tận hưởng bữa tiệc rất vui vẻ đây.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "お招きいただき、ありがとうございます。\nパーティー、楽しませてもらっていますよ。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đặc biệt là tôi rất thích món salad. Vị táo và chanh rất đậm đà...... thật hoài niệm. Đúng là hương vị quê hương thân thuộc.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "特にサラダが気に入りました。\nりんごとレモンが効いて……懐かしい。\n親しんだ故郷の味です。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Em rất vui vì chị thích ạ. Xin chị cứ dùng thoải mái theo ý thích nhé!",
+      "jpname": "サトノクラウン",
+      "jptext": "気に入っていただけてよかったです。\nお好きなだけ、召し上がってくださいね！"
+    },
+    {
+      "name": "",
+      "text": "Nhờ có Satono Crown mà chúng tôi đã được thưởng thức một bữa tiệc cà rốt thật tưng bừng rộn rã!",
+      "jpname": "モノローグ",
+      "jptext": "サトノクラウンのおかげで、\n賑やかににんじん料理を堪能できた！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải ba đây! Phần thưởng là \"1 củ cà rốt\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Chà, to ghê! Đem nướng lên chắc chắn sẽ bở bùi ngon lắm đây.",
+      "jpname": "サトノクラウン",
+      "jptext": "まあ、大きい！\n焼いたらホクホクしておいしそうね。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nhưng mà sắp đến giờ ăn tối rồi...... Trainer, mình chia đôi――",
+      "jpname": "サトノクラウン",
+      "jptext": "だけど夕食前だし……。\nトレーナー、半分ずつ――"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ơ kìa, chẳng phải Cheval đây sao! Cậu đi mua đồ à?",
+      "jpname": "サトノクラウン",
+      "jptext": "あら、シュヴァルじゃない！\nどうしたの、買い物？",
+      "color_text_info_list": [
+        "Cheval"
+      ],
+      "jpcolor_text_info_list": [
+        "シュヴァル"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Ừ, ừm...... Một chút, thôi......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "う、うん……。\nちょっと、ね……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "A...... cà rốt kìa.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "あ……にんじん。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hửm? Củ cà rốt này sao thế?",
+      "jpname": "サトノクラウン",
+      "jptext": "うん？　このにんじんがどうかしたの？"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "K-không có gì...... Tự dưng đập vào mắt thôi mà......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "べ、別に……。\nたまたま、目に入ったから……。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hừm? Nhắc mới nhớ, cũng đến giờ cơm tối rồi nhỉ......?",
+      "jpname": "サトノクラウン",
+      "jptext": "ふーん？\nそういえば、もう夕飯時よね……？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "......Cà rốt nướng bở tơi thơm phức.",
+      "jpname": "サトノクラウン",
+      "jptext": "……ホクホク焼きにんじん。"
+    },
+    {
+      "name": "",
+      "text": "(Ọt......)",
+      "jpname": "モノローグ",
+      "jptext": "（ぐぅ～～～……）"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "!! Á, cái đó, ừm......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "！！　あっ、これは、その……！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hì hì, Trainer. Chia cho Cheval cùng ăn cũng được anh nhỉ?",
+      "jpname": "サトノクラウン",
+      "jptext": "ふふっ、トレーナー。\nシュヴァルにもいいわよね？",
+      "choice_data_list": [
+        "Ừ, tất nhiên rồi",
+        "Được chứ, đương nhiên rồi"
+      ],
+      "jpchoice_data_list": [
+        "ああ、もちろん",
+        "うん、もちろん"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Thật ra tụi tớ đang bàn xem xử lý củ cà rốt này thế nào đây. Sợ trước bữa tối mà ăn hết thì hơi nhiều quá.",
+      "jpname": "サトノクラウン",
+      "jptext": "実は、このにんじんをどうしようか\n話してたところなのよ。\n夕食前に、多すぎないかって。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nếu chia làm 3 phần thì vừa đẹp luôn, nên cậu giúp tụi tớ ăn bớt với nhé!",
+      "jpname": "サトノクラウン",
+      "jptext": "3等分にしたらちょうどいい量だから、\n手伝ってほしいのよね！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "K-không cần đâu mà......! Cậu cứ để dành rồi hai người ăn đi.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "い、いいって……！\nとっておいて、2人で食べなよ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Tớ muốn nếm thử ngay bây giờ cơ. Coi như giúp tớ một tay đi, nhé?",
+      "jpname": "サトノクラウン",
+      "jptext": "今すぐ味わってみたいのよ。\n私を助けると思って、ね？"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "T-thế à?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "そ、そうなの？"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......Nếu vậy thì...... chắc tớ ăn một miếng vậy.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……なら……食べようかな。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hì hì, cảm ơn cậu! Ba chúng ta cùng ăn cho ngon nhé!",
+      "jpname": "サトノクラウン",
+      "jptext": "ふふっ、ありがと！\n3人でおいしく食べましょう！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Tiếc quá, trượt mất rồi! Giải khuyến khích là \"Khăn giấy\" nhé.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Giải khuyến khích...... Đúng là xui thật đấy. Nhưng may mà không phải đợt bốc thăm quan trọng nào.",
+      "jpname": "サトノクラウン",
+      "jptext": "残念賞……ツイてないわね。\nでも、大事な抽選じゃなくてよかったわ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Gói khăn giấy này, nếu anh không chê thì cầm lấy đi. Em lúc nào cũng mang theo bên mình rồi!",
+      "jpname": "サトノクラウン",
+      "jptext": "このティッシュ、よかったらどうぞ。\n私はいつも持ち歩いてるから！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ái!?",
+      "jpname": "サトノクラウン",
+      "jptext": "哇っ！？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ui da...... Hình như có bụi bay vào mắt rồi. Ưm, kiểu này khó mà mở mắt ra nổi mất......",
+      "jpname": "サトノクラウン",
+      "jptext": "いたっ……目にゴミが入ったみたい。\nう～ん、ちょっと開けられそうにないわ……。",
+      "choice_data_list": [
+        "Đây, dùng khăn giấy lúc nãy đi"
+      ],
+      "jpchoice_data_list": [
+        "これ、さっきのティッシュ"
+      ]
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ưm...... đa tạ anh. Dễ chịu hẳn ra rồi!",
+      "jpname": "サトノクラウン",
+      "jptext": "ん……多謝。スッキリしたわ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Cơ mà...... vừa mới nhận được giải thưởng xong đã đem ra xài sạch luôn thế này.",
+      "jpname": "サトノクラウン",
+      "jptext": "それにしても……もらってすぐに\n賞品を消費してしまうなんて。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Đúng kiểu họa vô đơn chí luôn nhỉ......",
+      "jpname": "サトノクラウン",
+      "jptext": "踏んだり蹴ったり、って感じね……。"
+    },
+    {
+      "name": "",
+      "text": "Satono Crown nói rồi khẽ thở dài, rũ vai thất vọng.",
+      "jpname": "モノローグ",
+      "jptext": "サトノクラウンはそう言ってため息をつき、\n肩を落としたのだった。"
+    }
+  ]
+}

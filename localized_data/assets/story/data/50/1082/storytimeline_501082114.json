@@ -1,0 +1,576 @@
+{
+  "title": "Tri ân “Đối thủ”",
+  "jptitle": "“ライバル”オマージュ",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "North Flight đã hoàn thành Trận ra mắt một cách suôn sẻ. Chưa vội đặt ra mục tiêu lớn nào, chúng tôi quyết định trước mắt sẽ thận trọng rèn giũa thể chất cho em ấy――",
+      "jpname": "モノローグ",
+      "jptext": "無事にデビューを終えたノースフライト。\n大きな目標レースを定めず、まずは\n慎重に体を作っていく方針と決まり――"
+    },
+    {
+      "name": "North Flight",
+      "text": "Phù...... Phù......――",
+      "jpname": "ノースフライト",
+      "jptext": "ふうっ……ふぅっ……――"
+    },
+    {
+      "name": "North Flight",
+      "text": "Phù......",
+      "jpname": "ノースフライト",
+      "jptext": "ふぅ……。",
+      "choice_data_list": [
+        "Được rồi, nghỉ chút đã!"
+      ],
+      "jpchoice_data_list": [
+        "よし、一旦休憩！"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Vâng!",
+      "jpname": "ノースフライト",
+      "jptext": "はい！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Lần tới mình tăng thêm trọng lượng nhé? Chắc thêm một chút nữa thì em vẫn làm được đấy ạ!",
+      "jpname": "ノースフライト",
+      "jptext": "次は重量を増やしませんか？\nもうちょっとなら、いけるかもしれません！"
+    },
+    {
+      "name": "",
+      "text": "Em ấy cũng đang trưởng thành từng ngày...... Thế nhưng xét đến thể chất của em ấy, tôi muốn tránh cách tập thăm dò giới hạn. Tôi hiểu quyết tâm của em ấy, nhưng lúc này――",
+      "jpname": "モノローグ",
+      "jptext": "彼女も日々成長している……しかし、\n限界を探るやり方は体質を考えると避けたい。\n彼女のやる気もわかるが、ここは――",
+      "choice_data_list": [
+        "Đợi quen thêm chút nữa rồi hẳn tăng nhé"
+      ],
+      "jpchoice_data_list": [
+        "もう少し慣れてからにしよう"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "......Vâng, đúng thật nhỉ! Em rõ rồi ạ!",
+      "jpname": "ノースフライト",
+      "jptext": "……はい、そうですよね！\n了解です！"
+    },
+    {
+      "name": "Winning Ticket",
+      "text": "Ồ ồ ồ ồ ồ!!",
+      "jpname": "ウイニングチケット",
+      "jptext": "おおおおお～～っっ！",
+      "choice_data_list": [
+        "!?"
+      ],
+      "jpchoice_data_list": [
+        "！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Bị tiếng hét lớn thu hút, tôi quay sang nhìn thì thấy Winning Ticket và Yukino Bijin đang ở đó. Cả hai đều là Mã Nương cùng thế hệ với North Flight.",
+      "jpname": "モノローグ",
+      "jptext": "大声に釣られて見てみると、\nウイニングチケットとユキノビジンがいた。\n2人ともノースフライトと同世代のウマ娘だ。",
+      "color_text_info_list": [
+        "Winning Ticket",
+        "Yukino Bijin"
+      ],
+      "jpcolor_text_info_list": [
+        "ウイニングチケット",
+        "ユキノビジン"
+      ]
+    },
+    {
+      "name": "Winning Ticket",
+      "text": "Đỉnh quá, đỉnh quá đi Yuki-chaaan!! Phá kỷ lục cá nhân luôn rồi nhá!!",
+      "jpname": "ウイニングチケット",
+      "jptext": "すごいっ、すごいよユキちゃーん！！\n自己ベスト更新だねっっ！",
+      "color_text_info_list": [
+        "Yuki"
+      ],
+      "jpcolor_text_info_list": [
+        "ユキ"
+      ]
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Hehe, thanh tạ nặng ghê luôn á...... nhưng mà em nâng được rồi, mừng quá!",
+      "jpname": "ユキノビジン",
+      "jptext": "へへっ、だいぶ重いバーベルでしたけど……\n挙げられてよかったです！"
+    },
+    {
+      "name": "Winning Ticket",
+      "text": "Ừm ừm!! Mạnh lên hẳn luôn rồi đấy, thật sự đấy......!!",
+      "jpname": "ウイニングチケット",
+      "jptext": "うんうんっ！\n強くなったねぇ、本当に……！！"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Đ-Đâu có đâu có! Em mới chỉ hoàn thành được một mục tiêu thôi mà......!",
+      "jpname": "ユキノビジン",
+      "jptext": "そ、そンなそンな！\nまだ1つ、目標こなせただけですし……！"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Trước khi lên Cấp Classic, em phải mạnh lên thật nhiều nữa cơ!",
+      "jpname": "ユキノビジン",
+      "jptext": "クラシック級になるまでに、\nもっともっと強ぐならなくっちゃあ！"
+    },
+    {
+      "name": "Winning Ticket",
+      "text": "Đ-Đúng thế nhỉ! Không phải lúc ngồi cảm động đâu!",
+      "jpname": "ウイニングチケット",
+      "jptext": "そ、そうだよねっ！\n感激してる場合じゃないっ！"
+    },
+    {
+      "name": "Winning Ticket",
+      "text": "Yuki-chan theo tuyến Triple Tiara, còn mình theo tuyến Tam Miện Classic! Giấc mơ đang chờ tụi mình ở phía trước mà!",
+      "jpname": "ウイニングチケット",
+      "jptext": "ユキちゃんはトリプルティアラ路線、\nアタシはクラシック三冠路線！\n夢が待ってるんだ！",
+      "color_text_info_list": [
+        "Triple Tiara",
+        "Tam Miện Classic"
+      ],
+      "jpcolor_text_info_list": [
+        "トリプルティアラ",
+        "クラシック三冠"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Có hai tuyến đua chính mà các cô gái Cấp Classic thử sức. Đó là tuyến Triple Tiara và tuyến Tam Miện Classic.",
+      "jpname": "モノローグ",
+      "jptext": "クラシック級の子が挑む主要路線は2つ。\nトリプルティアラ路線と、\nクラシック三冠路線だ。"
+    },
+    {
+      "name": "",
+      "text": "Tuyến Tiara gồm \"Oka Sho\", \"Oaks\", \"Shuka Sho\", còn tuyến Tam Miện Classic gồm \"Satsuki Sho\", \"Nippon Derby\" và \"Kikuka Sho\".",
+      "jpname": "モノローグ",
+      "jptext": "ティアラ路線は『桜花賞』『オークス』\n『秋華賞』、クラシック三冠路線は『皐月賞』\n『日本ダービー』『菊花賞』で構成される。",
+      "color_text_info_list": [
+        "Oka Sho",
+        "Oaks",
+        "Shuka Sho",
+        "Satsuki Sho",
+        "Nippon Derby",
+        "Kikuka Sho"
+      ],
+      "jpcolor_text_info_list": [
+        "桜花賞",
+        "オークス",
+        "秋華賞",
+        "皐月賞",
+        "日本ダービー",
+        "菊花賞"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vì đây là những giải đua cả đời chỉ được góp mặt một lần duy nhất, nên các Mã Nương, người trong giới và người hâm mộ đều gửi gắm biết bao tình cảm sâu đậm vào đó.",
+      "jpname": "モノローグ",
+      "jptext": "生涯に1度しか出走できないレースのため、\nウマ娘や関係者、ファンの思い入れも深い、\nとても重要なレースたちだ。"
+    },
+    {
+      "name": "Winning Ticket",
+      "text": "Con đường tuy khác nhau, nhưng quyết tâm muốn chiến thắng thì giống hệt! Mình cũng không thể chịu thua được!",
+      "jpname": "ウイニングチケット",
+      "jptext": "道は違うけど、勝ちたい気持ちは一緒！\nアタシも負けてられないやっ！"
+    },
+    {
+      "name": "Winning Ticket",
+      "text": "Được rồiiiiii, quyết định vậy đi!! Mình sẽ squat 100 cái!!",
+      "jpname": "ウイニングチケット",
+      "jptext": "よーーーーしっっ、決めた！！\n100回スクワットするぞーー！"
+    },
+    {
+      "name": "Winning Ticket",
+      "text": "Vác cả Yuki-chan trên lưng luôn!! Với nhiệt huyết của hai đứa mình, hiệu quả sẽ nhân đôi đó!!",
+      "jpname": "ウイニングチケット",
+      "jptext": "ユキちゃんを背負って！！\n2人のアツさで、効果も2倍だぁーっ！"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Á á á!?",
+      "jpname": "ユキノビジン",
+      "jptext": "じゃじゃっ！？"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Ch-Chờ em chút đã! Nếu thế thì...... để em đi ăn thêm mì wanko soba cho nặng cân lên chút đã nha!",
+      "jpname": "ユキノビジン",
+      "jptext": "ま、待ってください！　そンなら……\nわんこそばで、もうちょい太ってきますンで！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Hihi.",
+      "jpname": "ノースフライト",
+      "jptext": "ふふっ。",
+      "choice_data_list": [
+        "Hai cô bé tràn đầy sức sống ghê nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "元気な子たちだね"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Vâng ạ! Nhưng không chỉ có thế đâu...... Trông cả hai đều trưởng thành hơn trước hẳn rồi.",
+      "jpname": "ノースフライト",
+      "jptext": "ですね！　でも、それだけじゃなくて……\n2人とも、前よりも成長してるみたいです。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Ra mắt cùng thời điểm, rồi cùng nhau tạo ảnh hưởng tích cực......",
+      "jpname": "ノースフライト",
+      "jptext": "同じ時期にデビューして、\nいい影響を与え合って……。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Mối quan hệ đẹp quá đi mất. Thật sự rất......",
+      "jpname": "ノースフライト",
+      "jptext": "ステキな関係性だなぁ。\nとっても……。",
+      "choice_data_list": [
+        "(......Flight?)"
+      ],
+      "jpchoice_data_list": [
+        "（……フライト？）"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "......Nào! Em đi chuẩn bị cho phần tiếp theo đây ạ!",
+      "jpname": "ノースフライト",
+      "jptext": "……さて！\n次の準備をしておきます！"
+    },
+    {
+      "name": "",
+      "text": "Nơi North Flight bước tới là khu dụng cụ chủ yếu dành cho các học viên chưa ra mắt. Em ấy hiện vẫn đang sử dụng những dụng cụ đó.",
+      "jpname": "モノローグ",
+      "jptext": "ノースフライトが向かった先にあるのは、\n主にデビュー前の子たちが使う器具だ。\n彼女はまだその器具を使用している。",
+      "choice_data_list": [
+        "(Làm sao mà không bận tâm cho được chứ......)"
+      ],
+      "jpchoice_data_list": [
+        "（気にしてないわけないか……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Giữa lúc xung quanh ai nấy đều tiến bộ vượt bậc...... khác với hồi chưa ra mắt, em ấy có nảy sinh tâm lý sốt ruột cũng chẳng có gì lạ.",
+      "jpname": "モノローグ",
+      "jptext": "周囲の成長が著しい今……\nデビュー前とは違い、\n焦りが出てきても不思議ではない。"
+    },
+    {
+      "name": "",
+      "text": "Một người có thể cạnh tranh ở cùng đẳng cấp, cùng thúc đẩy nhau tiến bộ. Giá mà lúc này em ấy cũng có một người như vậy thì――",
+      "jpname": "モノローグ",
+      "jptext": "同じレベルで切磋琢磨し、成長を促し合える。\nそんな存在が、彼女にも今いたら――",
+      "choice_data_list": [
+        "(Thử hỏi ý kiến người đó xem sao――)"
+      ],
+      "jpchoice_data_list": [
+        "（あの人に相談してみようかな――）"
+      ]
+    },
+    {
+      "name": "\"Chị Gái\"",
+      "text": "\"Chuyện đó...... chẳng phải Trainer-san là được rồi sao?\"",
+      "jpname": "『お姉ちゃん』",
+      "jptext": "『それって……\nトレーナーさんでは、いけませんか？』",
+      "choice_data_list": [
+        "Là tôi...... sao ạ?",
+        "Ý chị là tôi...... sao ạ?"
+      ],
+      "jpchoice_data_list": [
+        "俺……ですか？",
+        "私……ですか？"
+      ]
+    },
+    {
+      "name": "\"Chị Gái\"",
+      "text": "\"Đâu nhất thiết phải giới hạn là Mã Nương đâu nhỉ? Dù không thể so kè cùng mức tạ hay đường chạy, cậu vẫn có thể cạnh tranh với con bé trên cùng một lập trường mà.\"",
+      "jpname": "『お姉ちゃん』",
+      "jptext": "『ウマ娘に限定することもないでしょう？\n同じ負荷で競い合うことはできなくとも、\n同じ立場で、あの子と競い合えるはずです』"
+    },
+    {
+      "name": "\"Chị Gái\"",
+      "text": "\"......Nghe sao mà hoài niệm ghê. Ngày xưa chị cũng từng nghĩ tới chuyện tương tự đấy.\"",
+      "jpname": "『お姉ちゃん』",
+      "jptext": "『……なんだか懐かしいな。\n私も昔、似たようなことを考えましたから』"
+    },
+    {
+      "name": "\"Chị Gái\"",
+      "text": "\"Rằng giá như có thể ở bên cạnh khích lệ Fuu-chan khi con bé cố gắng một mình......\"",
+      "jpname": "『お姉ちゃん』",
+      "jptext": "『1人で頑張るフーちゃんを、\n隣で励ませたらって……』",
+      "choice_data_list": [
+        "Chị đã làm gì thế ạ?"
+      ],
+      "jpchoice_data_list": [
+        "あなたは、何をしたんですか？"
+      ]
+    },
+    {
+      "name": "\"Chị Gái\"",
+      "text": "\"Chuyện rất đơn giản thôi. Cơ mà...... nếu đối thủ là con bé của hiện tại thì độ khó chắc sẽ tăng vọt đấy nhé.\"",
+      "jpname": "『お姉ちゃん』",
+      "jptext": "『とても簡単なことですよ。もっとも……\n今の彼女が相手なら、\n難度は跳ね上がりそうですが』"
+    },
+    {
+      "name": "North Flight",
+      "text": "Chào buổi sáng, Trainer-san――",
+      "jpname": "ノースフライト",
+      "jptext": "おはようございます、トレーナーさん――"
+    },
+    {
+      "name": "North Flight",
+      "text": "Ấy, khoan đã...... Anh có sao không thế? Trông mắt anh có quầng thâm kìa......?",
+      "jpname": "ノースフライト",
+      "jptext": "って、あの……大丈夫ですか？\nなんだかクマができているような……？",
+      "choice_data_list": [
+        "A-Anh không sao......"
+      ],
+      "jpchoice_data_list": [
+        "だ、大丈夫……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Hôm qua, sau khi nói chuyện với \"Chị Gái\" của North Flight...... vì khâu chuẩn bị tốn khá nhiều thời gian, tôi đã thức trắng đêm tới tận sáng.",
+      "jpname": "モノローグ",
+      "jptext": "昨日、ノースフライトの『お姉ちゃん』と\n話したあと……準備に時間がかかり、\n徹夜で朝を迎えてしまった。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Anh đừng gắng sức quá nhé. Mà...... chuyện anh muốn nói là gì ạ?",
+      "jpname": "ノースフライト",
+      "jptext": "あまりご無理はなさらないでくださいね。\nそれで……お話って？",
+      "choice_data_list": [
+        "Câu hỏi số 1!"
+      ],
+      "jpchoice_data_list": [
+        "第1問！"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "......Hả? Ơ, khoan đã.",
+      "jpname": "ノースフライト",
+      "jptext": "……っ？\nえ、あの。",
+      "choice_data_list": [
+        "1 furlong dài bao nhiêu mét?"
+      ],
+      "jpchoice_data_list": [
+        "1ハロンは何m？"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Khoảng 200m...... Theo hệ foot quốc tế thì chính xác là 201,168m ạ.",
+      "jpname": "ノースフライト",
+      "jptext": "約200m……国際フィートでは、\n正確には201.168mですね。",
+      "choice_data_list": [
+        "Chính xác! Câu hỏi số 2, hãy nêu đặc điểm của cỏ châu Âu"
+      ],
+      "jpchoice_data_list": [
+        "正解！第2問、洋芝の特徴を答えよ"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "......Chủ yếu được sử dụng ở các trường đua châu Âu. Vì độ giữ nước cao và độ đàn hồi thấp nên nhìn chung dễ trở thành mặt sân đòi hỏi sức mạnh ạ.",
+      "jpname": "ノースフライト",
+      "jptext": "……主に欧州のレース場で使用されています。\n保水量が高く、反発力が低いため、\n一般的にパワーの必要なバ場になりやすい。",
+      "choice_data_list": [
+        "Chính xác! Câu hỏi số 3――"
+      ],
+      "jpchoice_data_list": [
+        "正解！第3問――"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "K-Khoan đã nào!",
+      "jpname": "ノースフライト",
+      "jptext": "ま、待ってください！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Ờm...... Có chuyện gì thế ạ? Tự dưng lại......",
+      "jpname": "ノースフライト",
+      "jptext": "ええと……どうしたんですか？\n突然……。",
+      "choice_data_list": [
+        "Vì anh muốn so tài với em",
+        "Vì anh muốn đấu với em"
+      ],
+      "jpchoice_data_list": [
+        "君と勝負がしたくて",
+        "貴方と勝負がしたくて"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "So tài...... ư?",
+      "jpname": "ノースフライト",
+      "jptext": "勝負……？"
+    },
+    {
+      "name": "\"Chị Gái\"",
+      "text": "\"Chị với Fuu-chan ngày xưa hay đố nhau những câu hỏi về chạy đua lắm. Tại con bé thích vận dụng đầu óc lắm mà.\"",
+      "jpname": "『お姉ちゃん』",
+      "jptext": "『フーちゃんとはよく、走りに関する\nクイズを出し合っていたんです。\nあの子は頭を使うことが大好きでしたから』"
+    },
+    {
+      "name": "\"Chị Gái\"",
+      "text": "\"Kiểu như mang tới 3 món đồ cần thiết cho cuộc đua...... toàn những câu đơn giản thôi, nhưng chị mong trong quãng thời gian con bé chưa chạy được, ít nhất nó cũng học thêm được chút gì đó.\"",
+      "jpname": "『お姉ちゃん』",
+      "jptext": "『レースに必要なものを3つ、持ってきて……\nなど、簡単なものですが、あの子が\n走れない期間中に、少しでも学びになればと』"
+    },
+    {
+      "name": "\"Chị Gái\"",
+      "text": "\"Rồi dần dà con bé cũng chơi đố vui cùng cả các đàn em...... vừa tận hưởng niềm vui vừa trưởng thành lên đấy.\"",
+      "jpname": "『お姉ちゃん』",
+      "jptext": "『そのうちあの子、後輩ともクイズで\n遊ぶようになって……楽しみながら、\n成長していってくれたんですよ』"
+    },
+    {
+      "name": "",
+      "text": "Tôi không thể so tài với North Flight bằng đôi chân. Nhưng nếu là cách dùng trí óc...... chỉ cần bản thân tôi nỗ lực, tôi có thể cạnh tranh công bằng với em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "ノースフライトと、走りで競い合うことは\nできない。けれど、頭を使ったやり方なら……\n自分の努力次第で、対等に切磋琢磨できる。",
+      "choice_data_list": [
+        "Thế này thì anh có thể làm đối thủ của em rồi!",
+        "Như vậy anh có thể trở thành đối thủ của em rồi!"
+      ],
+      "jpchoice_data_list": [
+        "これなら君のライバルになれる！",
+        "これなら貴方のライバルになれる！"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "!",
+      "jpname": "ノースフライト",
+      "jptext": "！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Trainer-san......",
+      "jpname": "ノースフライト",
+      "jptext": "トレーナーさん……。"
+    },
+    {
+      "name": "North Flight",
+      "text": "......Em giật hết cả mình. Cứ như bị kiểm tra đột xuất vậy đó!",
+      "jpname": "ノースフライト",
+      "jptext": "……ビックリしました。\n抜き打ちテストみたいで！",
+      "choice_data_list": [
+        "Đúng là hơi thiếu chất đố vui nhỉ......"
+      ],
+      "jpchoice_data_list": [
+        "確かに、クイズっぽくないか……"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "......Hihi.",
+      "jpname": "ノースフライト",
+      "jptext": "……ふふ。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Vậy thì, thế này có được không ạ?",
+      "jpname": "ノースフライト",
+      "jptext": "では、こういうのはいかがでしょう？"
+    },
+    {
+      "name": "North Flight",
+      "text": "Về khoản đố vui thì có vẻ em là đàn chị rồi...... nên em cũng sẽ ra đề cho anh!",
+      "jpname": "ノースフライト",
+      "jptext": "クイズに関しては、わたしのほうが\nお姉さんのようなので……\nわたしからも問題を出します！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Đã là đối thủ thì...... phải so tài qua lại chứ anh nhỉ?",
+      "jpname": "ノースフライト",
+      "jptext": "ライバルなら、\n勝負し合わないと……ですよね？",
+      "choice_data_list": [
+        "!! Rất sẵn lòng!"
+      ],
+      "jpchoice_data_list": [
+        "！！ぜひ！"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Vâng, cứ để em lo♪",
+      "jpname": "ノースフライト",
+      "jptext": "はい、任せてください♪"
+    },
+    {
+      "name": "North Flight",
+      "text": "Cảm ơn anh. Trainer-san......――",
+      "jpname": "ノースフライト",
+      "jptext": "ありがとう。\nトレーナーさん……――",
+      "choice_data_list": [
+        "Flight, lúc nào cũng sẵn sàng!"
+      ],
+      "jpchoice_data_list": [
+        "フライト、いつでもどうぞ！"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Rõ rồi ạ! Vậy thì...... câu này thế nào đây?",
+      "jpname": "ノースフライト",
+      "jptext": "了解です！\nそれでは……こんなのはどうでしょう？"
+    },
+    {
+      "name": "North Flight",
+      "text": "Ở giải \"Mile Championship\" năm ngoái, người chiến thắng là Daitaku Helios-san...... vậy thành tích thời gian là――",
+      "jpname": "ノースフライト",
+      "jptext": "去年の『マイルチャンピオンシップ』、\n勝者はダイタクヘリオスさんですが……\nタイムは――",
+      "choice_data_list": [
+        "1 phút 34 giây 8!"
+      ],
+      "jpchoice_data_list": [
+        "1分34秒8！"
+      ],
+      "color_text_info_list": [
+        "Mile Championship",
+        "Daitaku Helios"
+      ],
+      "jpcolor_text_info_list": [
+        "マイルチャンピオンシップ",
+        "ダイタクヘリオス"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Ồ! Dễ quá với anh rồi ạ?",
+      "jpname": "ノースフライト",
+      "jptext": "おお！\n簡単すぎましたか？",
+      "choice_data_list": [
+        "Vì anh tích góp kiến thức về cự ly dặm kỹ lắm đấy",
+        "Tại anh tích góp kiến thức về cự ly dặm kỹ lắm mà"
+      ],
+      "jpchoice_data_list": [
+        "マイルの知識はため込んでるからな",
+        "マイルの知識はため込んでるからね"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Hihi. Vậy em sẽ tung chiêu tủ ra thử thách anh đây!",
+      "jpname": "ノースフライト",
+      "jptext": "ふふっ。\nでは、とっておきで挑みます！"
+    },
+    {
+      "name": "",
+      "text": "Thế là sau đó, tôi và North Flight cứ tiếp tục ra câu đố cho nhau...... cùng nhau trau dồi thêm biết bao kiến thức.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、その後もノースフライトと\nクイズを出し合い……お互い、\n学びを深めたのだった。"
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "title": "Trại hè (năm 2) bắt đầu!",
+  "jptitle": "夏合宿（2年目）スタート！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Ngày mai, trại hè huấn luyện nhằm nâng cao thực lực sẽ chính thức bắt đầu. Hành lý đã chuẩn bị xong xuôi, nhưng ngoài ra tôi vẫn thức đến tận khuya để lên kế hoạch thật kỹ lưỡng.",
+      "jpname": "モノローグ",
+      "jptext": "明日から実力向上のための夏合宿が始まる。\n支度はすでに整っているが、それとは別に\n夜遅くまで念入りに準備を進めていた。",
+      "choice_data_list": [
+        "(Để Verxina trở nên mạnh mẽ hơn nữa!)"
+      ],
+      "jpchoice_data_list": [
+        "（ヴィルシーナがもっと強くなるために！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau trận \"Oaks\", Verxina càng nung nấu quyết tâm mãnh liệt rằng bản thân nhất định phải trưởng thành vượt qua cả Gentildonna.",
+      "jpname": "モノローグ",
+      "jptext": "『オークス』後、ヴィルシーナは\nジェンティルドンナよりも成長しなければと、\n想いを強くしていた。"
+    },
+    {
+      "name": "",
+      "text": "...Đến mức có chút tự dồn ép bản thân quá đà. Để hỗ trợ cô ấy ---",
+      "jpname": "モノローグ",
+      "jptext": "……少し、思い込みすぎているほどに。\nそんな彼女をサポートするために――",
+      "choice_data_list": [
+        "Tôi cũng phải chau chuốt giáo án kỹ hơn trước nữa!"
+      ],
+      "jpchoice_data_list": [
+        "メニューも今以上に作り込まないと！"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "(...Quả nhiên mọi người đều về nghỉ hết rồi nhỉ. Dù sao ngày mai cũng bắt đầu trại hè rồi...)",
+      "jpname": "ヴィルシーナ",
+      "jptext": "（……さすがにみんな、\n帰ってしまったようね。\n明日から合宿だもの……）"
+    },
+    {
+      "name": "Verxina",
+      "text": "(Nhưng tôi thì... không thể cứ nghỉ ngơi thế này được. Bởi vì...---)",
+      "jpname": "ヴィルシーナ",
+      "jptext": "（けれど私は……休んでなどいられない。\nだって……――）"
+    },
+    {
+      "name": "Verxina",
+      "text": "(...Hả! Khoan đã, kia là...---)",
+      "jpname": "ヴィルシーナ",
+      "jptext": "（……っ！\n待って、あれは……――）"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...Hự, ...hự...!",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……っふ、……ふっ……！"
+    },
+    {
+      "name": "Nhân viên bảo dưỡng",
+      "text": "À, ừm... Gentil-san. Bên kia tôi đã kéo bừa san mặt đường xong rồi nên...",
+      "jpname": "整備スタッフ",
+      "jptext": "あ、あの……ジェンティルさん。\n向こうのハロー掛け、済んでますので……。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ồ? Cảm ơn nhé. Hôm nay anh nghỉ được rồi đấy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "あら？　ありがとう。\nもう上がってよろしくてよ。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Lần nào cũng làm phiền anh vất vả rồi. Chắc việc san phẳng dấu vết sau khi tôi chạy mệt lắm nhỉ?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "毎回、苦労をおかけしますわね。\n私の走った跡をならすのは、大変でしょう？"
+    },
+    {
+      "name": "Nhân viên bảo dưỡng",
+      "text": "Kh-không đâu... là công việc của tôi mà. Hơn nữa... tôi thấy rất vui.",
+      "jpname": "整備スタッフ",
+      "jptext": "い、いえ……仕事ですから。\nそれに……楽しいんです。"
+    },
+    {
+      "name": "Nhân viên bảo dưỡng",
+      "text": "Dấu chân của cô ngày một hằn sâu hơn... Nhìn thấy sự trưởng thành ấy từ bên ngoài... khiến tôi thấy phấn khích lắm.",
+      "jpname": "整備スタッフ",
+      "jptext": "貴方の蹄跡は、日ごとに深く刻まれる……\nその成長は、はたから見ていて……\nワクワクします。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Xin cảm ơn anh rất nhiều.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "どうもありがとうございます。"
+    },
+    {
+      "name": "Nhân viên bảo dưỡng",
+      "text": "...Suốt nhiều năm dõi theo các Mã Nương... dù là người mạnh mẽ đến đâu, tôi cũng thấy họ nỗ lực không ngừng nghỉ.",
+      "jpname": "整備スタッフ",
+      "jptext": "……長年、ウマ娘たちを見守ってきて……\nどれだけ強い子でも、怠らずに\n努力していくさまを見てきました。"
+    },
+    {
+      "name": "Nhân viên bảo dưỡng",
+      "text": "Thế nhưng sự khổ luyện của cô thì... vượt trội hoàn toàn. ...Tại sao cô có thể cố gắng đến mức ấy vậy?",
+      "jpname": "整備スタッフ",
+      "jptext": "その中でも貴方の研鑽は……\n群を抜いている。\n……なぜそこまで、頑張れるんですか？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...Này. Tôi thật sự không tài nào hiểu nổi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……ねえ。\n私、どうしても理解できませんの。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Việc \"cố gắng\" ấy, nhất thiết phải có động cơ hay sao?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "“頑張る”ことに、\n動機はあるべきなのかしら？"
+    },
+    {
+      "name": "Nhân viên bảo dưỡng",
+      "text": "Hả...",
+      "jpname": "整備スタッフ",
+      "jptext": "え……。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Mạnh nhất. Đó chính là nghĩa vụ duy nhất mà kẻ mạnh phải thực hiện.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "最強。それこそが、\n強者がすべき唯一の務め。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Tôi tự đặt bản thân mình vào \"vị trí đó\". Thế nên tôi nỗ lực vì sức mạnh.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "私は、私を“そこ”に置く。\nだから力のため、努める。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Tôi nhìn thấy rõ khung cảnh trên đỉnh cao mà mình phải đặt chân tới. Và cứ thế dốc toàn lực hướng về nơi ấy thôi... Nói một cách đơn giản thì ---",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "至るべき頂の景色が、私には見えている。\nただひたすらに、そこを目指すだけ……。\nありていに言えば――"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Tôi chỉ đang trở thành phiên bản mà bản thân muốn hướng tới mà thôi. ---Tôi vẫn còn phải tập tiếp, xin phép nhé.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "なりたい私に、なるだけですわ。\n――続きがありますので、これで。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...---",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……――"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Kể cả tôi cũng...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……私、だって……っ。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Oáp...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "ふわぁ……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Á, không được, không được! Khó khăn lắm mới dậy sớm được thế này mà.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……ぁば、ダメダメ！\nせっかく早起きしたんすから。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Hộc... hộc...!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "はぁっ……はぁっ……！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Hộc... hộc...! Hộc...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "はぁっ……はぁっ……！\nはぁっ……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Không ổn, mới chừng này đã thấm mệt thì... người đó còn dư sức hơn thế nhiều...!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……ダメ、この程度で疲れていては……\nあのひとは、もっと余裕があったわ……！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Thêm một hiệp nữa!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "もう1本！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Verxina-san... cô tập suốt từ nãy đến giờ luôn đấy à...?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "ヴィルシーナさん……\nずっとやってたんすか……？"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Cô ấy cố gắng ghê thật đấy. Cố gắng, vô cùng tận...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……すごく、頑張ってるんだ。\nすごく、すごく……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "---Tôi sẽ chứng minh cho thấy chẳng có điều gì là hoàn toàn bất khả thi cả.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "――絶対に無理、なんてありえないことを、\n証明して差し上げますわ。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Ừ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……うん。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Chính tôi ngày xưa cũng từng nghĩ như thế.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あたしだって、\nそう思ってた。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "\"Làm được! Chắc chắn làm được, mình đã nỗ lực nhiều đến thế cơ mà! Kể cả mình... nếu là mình thì...!!\"",
+      "jpname": "ウインバリアシオン",
+      "jptext": "『できる！　できるできる、\nいっぱい努力してきたんだ！\nあたしだって……あたしなら……！！！！』"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "\"Vượt lên rồi, vượt lên rồi! Orfevre!! ---Không một ai đuổi kịp nổi cô ấy!! Orfevre chính thức đoạt Tam Miện!!\"",
+      "jpname": "実況",
+      "jptext": "『抜けた抜けた！　オルフェーヴル！！\n――これを追う者はなし！！\nオルフェーヴル、三冠達成！！！！』"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Mong là cô sẽ không phải nếm trải cảm giác như thế kia đâu---",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……あんな思い、\n貴方はしないでくれよ――"
+    },
+    {
+      "name": "",
+      "text": "Đang lúc tất bật chuẩn bị thì đã tới giờ khởi hành. Trên xe, tôi cùng Verxina đang rà soát lại tiến độ tập luyện ở trại hè, thế nhưng ---",
+      "jpname": "モノローグ",
+      "jptext": "どたばたしている間に出発時刻になっていた。\n車内で、ヴィルシーナと合宿の\n進め方についてすり合わせていたのだが――"
+    },
+    {
+      "name": "Verxina",
+      "text": ".........",
+      "jpname": "ヴィルシーナ",
+      "jptext": "…………。",
+      "choice_data_list": [
+        "Verxina? Cô ổn chứ?",
+        "Verxina? Cô có sao không?"
+      ],
+      "jpchoice_data_list": [
+        "ヴィルシーナ？大丈夫か？",
+        "ヴィルシーナ？大丈夫？"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "...Á, vâng, xin thất lễ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……っ、ええ、失礼。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Đây là cột mốc hướng tới ngày cuối cùng đúng không ạ. Vâng, tôi đã nắm rõ rồi. Không có vấn đề gì đâu.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "最終日に向けてのマイルストーンですわね。\nはい、確認しております。問題ございません。",
+      "choice_data_list": [
+        "...Ừ, cảm ơn cô",
+        "...Phải, cảm ơn cô nhé"
+      ],
+      "jpchoice_data_list": [
+        "……ああ、ありがとう",
+        "……うん、ありがとう"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sự lơ đãng chỉ thoáng qua trong chớp mắt, Verxina vẫn giữ phong thái điềm tĩnh thường ngày. Nhưng nhìn kỹ lại, dường như trên gương mặt cô vẫn lộ vẻ mệt mỏi...",
+      "jpname": "モノローグ",
+      "jptext": "心ここにあらずだったのは一瞬で、\nヴィルシーナはいつも通り堂々としている。\nしかし、よく見れば疲労が見える気も……。",
+      "choice_data_list": [
+        "Phần còn lại đợi đến nơi rồi bàn tiếp nhé"
+      ],
+      "jpchoice_data_list": [
+        "残りは、着いてからすり合わせようか"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Tôi hiểu rồi.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "わかりました。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Vậy tôi tranh thủ xem tài liệu một lát nhé. Nếu có việc gì, xin cứ gọi tôi bất cứ lúc nào.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "では、勉強しておりますわね。\nなにかあれば、遠慮せずお声がけ下さい。",
+      "choice_data_list": [
+        "(Tôi vốn muốn cô ấy nghỉ ngơi cơ mà...)"
+      ],
+      "jpchoice_data_list": [
+        "（休んでほしかったんだけどな……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Và rồi, khi vừa đặt chân tới khu trại hè ---",
+      "jpname": "モノローグ",
+      "jptext": "そして、合宿所につくと――"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Này! Nghe nói Gentil-senpai sắp đấu đối kháng với đàn chị Cấp Senior đấy!",
+      "jpname": "ウマ娘A",
+      "jptext": "ねえ！　ジェンティル先輩、\nシニア級の先輩とマッチレースするって！",
+      "color_text_info_list": [
+        "Cấp Senior"
+      ],
+      "jpcolor_text_info_list": [
+        "シニア級"
+      ]
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Thật á! Ngay bây giờ luôn hả!? Ra xem thôi!",
+      "jpname": "ウマ娘B",
+      "jptext": "うそ！　今から！？\n見に行こ！"
+    },
+    {
+      "name": "Verxina",
+      "text": "...---Trainer-san.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……――トレーナーさん。",
+      "choice_data_list": [
+        "Ừ, đi thôi!",
+        "Đi nào!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、行こう！",
+        "うん、行こう！"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Thật đáng tiếc, hóa ra trình độ của chị cũng chỉ tới mức này thôi sao. ---Haaaaaaa!!",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "残念、その程度でいらっしゃったとは。\n――はああああああ！！"
+    },
+    {
+      "name": "Mã Nương đàn chị",
+      "text": "Khưưư...!! Chuyện vô lý... áaaaa!!",
+      "jpname": "先輩ウマ娘",
+      "jptext": "ぐうう……っっ！！\nそんな、バカな……っぁあああ！！"
+    },
+    {
+      "name": "Verxina",
+      "text": "...!!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……！！",
+      "choice_data_list": [
+        "(Sức mạnh khủng khiếp thật...!)"
+      ],
+      "jpchoice_data_list": [
+        "（なんて、強さだ……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Gentildonna dễ dàng bỏ xa Mã Nương đàn chị trên đoạn thẳng cuối... và giành chiến thắng với khoảng cách áp đảo!",
+      "jpname": "モノローグ",
+      "jptext": "ジェンティルドンナは、先輩ウマ娘を\n直線で突き放すと……圧倒的な着差で、\n勝利してしまった！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...Thế nhé. Xin cảm ơn chị rất nhiều.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……さて。\nどうも、ありがとうございました。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nhờ có chị mà tôi lại có thêm tự tin rồi đấy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "おかげさまで、\nさらなる自信に繋がりましたわ。"
+    },
+    {
+      "name": "Mã Nương đàn chị",
+      "text": "Khưư... khốn, khốn kiếp, khốn kiếp...!",
+      "jpname": "先輩ウマ娘",
+      "jptext": "くうう……っ、クソ、クソ、クソ……！"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "K-kinh thật đấy... Đàn chị kia từng chạy ở chuỗi Tam Miện Classic đúng không?",
+      "jpname": "ウマ娘A",
+      "jptext": "す、すごい……。あの先輩、\nクラシック三冠レース走ってたよね？"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Vậy mà ngay lúc mới giữa năm Cấp Classic, cô ấy đã bứt xa rồi thắng áp đảo như thế... Quả nhiên là --- đẳng cấp khác biệt hoàn toàn nhỉ...",
+      "jpname": "ウマ娘B",
+      "jptext": "なのに、クラシック級のこの時期に、\n突き放して勝っちゃうなんて……。\nやっぱり――レベルが違うんだね……。"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Hàaa... May mà mình không cùng lứa với cô ấy.",
+      "jpname": "ウマ娘B",
+      "jptext": "は～……\n同世代じゃなくてよかったぁ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Thật vậy.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……。\n本当に。",
+      "choice_data_list": [
+        "...!!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Đã sở hữu thể chất trời phú, lại còn không ngừng mài giũa nó một cách triệt để... Thật sự đáng ghét quá đi mất.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "恵まれたフィジカルに加えて、\nそれを徹底的に研ぎ澄ます努力も怠らない……\n本当に、嫌になる。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Thế nhưng...---",
+      "jpname": "ヴィルシーナ",
+      "jptext": "けれど……――"
+    },
+    {
+      "name": "",
+      "text": "Nhìn nét mặt đanh lại đầy căng thẳng của Verxina... tôi hiểu rõ ngay cô ấy đang nghĩ gì trong đầu.",
+      "jpname": "モノローグ",
+      "jptext": "ヴィルシーナの険しい表情……\nそれを見れば、彼女が何を考えているのか、\n明白だった。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Trainer-san. Về cột mốc mục tiêu mà chúng ta vừa xác nhận lúc nãy...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "トレーナーさん。\n先ほど確認したマイルストーンですが……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Hãy nâng mức mục tiêu lên thêm một bậc nữa nhé. Tôi muốn mình được thúc ép một cách triệt để nhất.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "更に一段階、目標のレベルを上げましょう。\n徹底的に、追い込んでほしいんです。",
+      "choice_data_list": [
+        "Tôi không thể để cô tập quá sức được đâu",
+        "Tôi không thể bắt cô gồng mình quá sức đâu"
+      ],
+      "jpchoice_data_list": [
+        "無理はさせられないぞ",
+        "無理はさせられないよ"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Không đâu.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "いいえ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Lần này, xin phép cho tôi được làm theo ý mình.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "今回は、\n私の意志を押し通させていただきます。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Dù có hơi quá sức một chút cũng phải làm. ...Mùa hè này chắc chắn sẽ mang tính quyết định.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "多少の無理はするべきですわ。\n……この夏が、間違いなく重要になる。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Trận đua cuối cùng của nhánh Tiara vốn là giấc mơ của tôi... Tôi nhất định muốn giành chiến thắng!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "夢だったティアラ路線、最後のレース……\n絶対に、勝利したいんです！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Xin hãy tin tưởng ở tôi. ...Tôi tuyệt đối sẽ không chùn bước, và cũng sẽ không gục ngã đâu!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "私を信じて下さい。\n……絶対に挫けないし、壊れませんから！",
+      "choice_data_list": [
+        "...Tôi hiểu rồi, để tôi suy nghĩ thêm!"
+      ],
+      "jpchoice_data_list": [
+        "……わかった、考えてみる！"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Vâng. Rất mong được hỗ trợ ạ!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "はい。\nよろしくお願いします！"
+    },
+    {
+      "name": "",
+      "text": "Và thế là, kỳ trại hè đầy nhiệt huyết đã bắt đầu!",
+      "jpname": "モノローグ",
+      "jptext": "こうして、\n熱い夏合宿が始まった！"
+    }
+  ]
+}

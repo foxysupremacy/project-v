@@ -1,0 +1,418 @@
+{
+  "title": "Nỗi băn khoăn 3: Đi một mình khó vào tiệm quá!",
+  "jptitle": "お悩み③：1人じゃお店に入りにくい！",
+  "text_block_list": [
+    {
+      "name": "North Flight",
+      "text": "Vậy thì tạm thời chúng ta tách ra đi riêng nhé. Đến giờ thì quay lại đây gặp nhau ạ.",
+      "jpname": "ノースフライト",
+      "jptext": "それでは一旦、別行動ということで。\n時間になったら、またここで合流しましょう。"
+    },
+    {
+      "name": "",
+      "text": "Lúc hai người ghé thăm trung tâm bách hóa, vì cửa hàng mỗi người muốn xem nằm cách xa nhau nên chúng tôi quyết định tạm chia ra đi riêng.",
+      "jpname": "モノローグ",
+      "jptext": "2人で百貨店を訪れた際、\n互いに見たい店が離れていたので、\n一時的に別行動をとることにした。",
+      "choice_data_list": [
+        "Ừ!",
+        "Ừm!"
+      ],
+      "jpchoice_data_list": [
+        "ああ！",
+        "うん！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi đi dạo một mình trong trung tâm bách hóa được một lúc. Thế rồi... ở gần khu ẩm thực, tôi bắt gặp một Mã Nương quen mặt.",
+      "jpname": "モノローグ",
+      "jptext": "しばらく1人で百貨店内を歩いていく。\nすると――飲食店フロア近くで、\n見知ったウマ娘を見つけた。"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "L, làm sao bây giờ ta...... Ưm......",
+      "jpname": "ユキノビジン",
+      "jptext": "ど、どうすっかなぁ……うぅぅン……。",
+      "choice_data_list": [
+        "(Yukino Bijin......?)"
+      ],
+      "jpchoice_data_list": [
+        "（ユキノビジン……？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thấy gương mặt em ấy lộ vẻ bất an nên tôi thấy lo, bèn thử cất tiếng gọi.",
+      "jpname": "モノローグ",
+      "jptext": "不安そうな顔をしているのが気になり、\n声をかけてみることにした。",
+      "choice_data_list": [
+        "Có chuyện gì thế em?",
+        "Em có chuyện gì sao?"
+      ],
+      "jpchoice_data_list": [
+        "どうかしたのか？",
+        "どうかした？"
+      ]
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "! Trainer-san của Flight-san......!",
+      "jpname": "ユキノビジン",
+      "jptext": "！\nフライトさんの、トレーナーさん……！"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Thật ra thì...... chuyện này hơi ngại chút ạ, nhưng em đang để ý nhà hàng kia. Cơ mà...",
+      "jpname": "ユキノビジン",
+      "jptext": "実はその……こっぱずかしい話なンですが、\nあのレストランが気になってて。でも――"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "......Nhìn sang trọng quá nên em ngại chẳng dám vào. Em nghe City-san bảo đó là quán ngon nên cũng tò mò lắm, nhưng mà......",
+      "jpname": "ユキノビジン",
+      "jptext": "……オシャレすぎて入りづらくって。\nいいお店だってシチーさんに聞いて、\n気になってたンですけど～……。"
+    },
+    {
+      "name": "",
+      "text": "Tôi đưa mắt nhìn về phía cửa tiệm. Đúng là một quán mang vẻ người lớn. Quả thật một học sinh bước vào đó một mình cũng cần khá nhiều can đảm.",
+      "jpname": "モノローグ",
+      "jptext": "店に目を向けてみた。\n大人っぽいお店だ。確かに\n学生1人で入るのは勇気がいるかもしれない。"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Hay là thôi vậy nhỉ...... Với em lúc này thì có lẽ chẳng thể nào...",
+      "jpname": "ユキノビジン",
+      "jptext": "やっぱり、やめとこうかなぁ……\n今のあたしじゃあ、どうにも――"
+    },
+    {
+      "name": "",
+      "text": "Yukino Bijin định quay bước rời đi. Nhìn dáng vẻ đó của em ấy, tôi chợt nhớ ra một chuyện.",
+      "jpname": "モノローグ",
+      "jptext": "去ろうとするユキノビジン。\nそんな彼女を見て、あることを思い出した。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Em nghĩ rằng việc giúp chính người đó tự hành động được sẽ khiến tương lai của họ tươi sáng hơn đấy♪",
+      "jpname": "ノースフライト",
+      "jptext": "その方ご自身が行動できるようにしたほうが、\n未来は明るくなると思うんです♪"
+    },
+    {
+      "name": "",
+      "text": "...Bỏ cuộc lúc này vẫn còn quá sớm. Chắc chắn phải có cách nào đó để chính Yukino Bijin tự mình hành động được.",
+      "jpname": "モノローグ",
+      "jptext": "――諦めるのはまだ早い。\nユキノビジン自身が行動できる方法が\n何かあるはずだ。",
+      "choice_data_list": [
+        "Điều gì khiến em bận tâm nhất vậy?",
+        "Em đang bận lòng nhất chuyện gì thế?"
+      ],
+      "jpchoice_data_list": [
+        "何が1番、気になってるんだ？",
+        "何が1番、気になってるの？"
+      ]
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "...Hở?",
+      "jpname": "ユキノビジン",
+      "jptext": "――へ？",
+      "choice_data_list": [
+        "Lý do khiến em thấy lo lắng ấy. Anh muốn được nghe điều đó.",
+        "Điều khiến em cảm thấy bất an ấy. Hãy kể cho anh nghe đi."
+      ],
+      "jpchoice_data_list": [
+        "君が不安な理由。それを聞かせてほしい",
+        "貴方が不安な理由。それを聞かせてほしい"
+      ]
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "......Dạ? Ừm, để xem nào...",
+      "jpname": "ユキノビジン",
+      "jptext": "――……え？\nええっと、そうですね――"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Mấy quán sang chảnh thế này làm em bị khớp sao ấy, thành ra mãi chẳng lấy nổi dũng khí bước vào một mình......",
+      "jpname": "ユキノビジン",
+      "jptext": "オシャレなお店って緊張しちまうっていうか、\n1人で入る勇気がなかなか出なくって……。"
+    },
+    {
+      "name": "",
+      "text": "Tôi suy nghĩ một lát. Nếu không đủ can đảm vào một mình... vậy thì...",
+      "jpname": "モノローグ",
+      "jptext": "少しの間、考えた。\n1人で入る勇気が出ない……ならば――",
+      "choice_data_list": [
+        "...Phải rồi!"
+      ],
+      "jpchoice_data_list": [
+        "――そうだ！"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Để anh đợi lâu rồi ạ... Ồ? Yukino-chan cũng ở đây sao.",
+      "jpname": "ノースフライト",
+      "jptext": "お待たせしました――あら？\nユキノちゃん、いらしてたんですねっ。"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "......À, vâng ạ! Em có mặt!",
+      "jpname": "ユキノビジン",
+      "jptext": "……あ、はいっ！　いますっ！"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "À không... ừm, dạ, Flight-san ơi, em có chuyện này muốn nói......! Ừm...",
+      "jpname": "ユキノビジン",
+      "jptext": "というか――あの、その、フライトさんっ、\nちょっとお話がありまして……！　えっと――"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Chị đi cùng em vào nhà hàng đằng kia được không ạ......!?",
+      "jpname": "ユキノビジン",
+      "jptext": "あたしと一緒に、そちらのレストランに\n行ってくれませンかっ……！？"
+    },
+    {
+      "name": "North Flight",
+      "text": "Ôi! Lời mời tuyệt quá đi♪ Nhất định rồi, cho chị đi cùng với nhé.",
+      "jpname": "ノースフライト",
+      "jptext": "あら！　ステキなお誘いですね♪\nぜひ、ごいっしょさせてください。"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "......!!!",
+      "jpname": "ユキノビジン",
+      "jptext": "……っ！！！",
+      "choice_data_list": [
+        "......Thành công rồi nhé!!",
+        "......Làm được rồi đấy!!"
+      ],
+      "jpchoice_data_list": [
+        "……やったな！！",
+        "……やったね！！"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "...? Sao cả hai người lại giơ nắm đấm ăn mừng thế ạ?",
+      "jpname": "ノースフライト",
+      "jptext": "――？　2人でガッツポーズなんて、\nどうされたんですか？"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Thật ra, Trainer-san đây đã cho em một lời khuyên đấy ạ.",
+      "jpname": "ユキノビジン",
+      "jptext": "実は、こちらのトレーナーさんが\nアドバイスをくれたンです。"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Anh ấy bảo là 'Nếu vào một mình thấy bất an thì sao em không thử rủ ai đó mình tin tưởng đi cùng xem?'.",
+      "jpname": "ユキノビジン",
+      "jptext": "『1人で入るのが不安なら信頼している\n誰かを誘ってみたら？』って。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Vậy thì...... vì thế nên em mới rủ chị sao?",
+      "jpname": "ノースフライト",
+      "jptext": "では――……\nそれで、わたしを？"
+    },
+    {
+      "name": "North Flight",
+      "text": "Chị vui lắm luôn đó, Yukino-chan! Và cả Trainer-san đã gợi ý nữa ạ!",
+      "jpname": "ノースフライト",
+      "jptext": "とってもうれしいです、ユキノちゃん！\nアドバイスをしてくれたトレーナーさんも！",
+      "choice_data_list": [
+        "Anh nghĩ ra được lời khuyên đó là nhờ có em đấy",
+        "Anh đưa ra được lời khuyên ấy cũng là nhờ em đó"
+      ],
+      "jpchoice_data_list": [
+        "アドバイスできたのは、君のおかげだよ",
+        "アドバイスできたのは、貴方のおかげだよ"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Ơ?",
+      "jpname": "ノースフライト",
+      "jptext": "え？"
+    },
+    {
+      "name": "",
+      "text": "Tôi giải thích mọi chuyện. Rằng khi ở bên em, tôi đã học được một điều. Đó là...",
+      "jpname": "モノローグ",
+      "jptext": "事情を説明した。君と過ごして、\n学んだことがあると。それは――"
+    },
+    {
+      "name": "",
+      "text": "Tôi kể rõ đầu đuôi. Rằng quãng thời gian đồng hành cùng em đã dạy cho tôi một điều. Đó là...",
+      "jpname": "モノローグ",
+      "jptext": "事情を説明した。貴方と過ごして、\n学んだことがあると。それは――"
+    },
+    {
+      "name": "",
+      "text": "Với những người đang băn khoăn, không chỉ 'chỉ ra cách giải quyết', mà còn phải 'giúp chính bản thân họ tự giải quyết được'.",
+      "jpname": "モノローグ",
+      "jptext": "悩んでいる人に、\n『解決する方法を教えること』\n『本人が解決できるようにしてあげること』。"
+    },
+    {
+      "name": "North Flight",
+      "text": "......Không ngờ anh lại nghĩ về em như thế......",
+      "jpname": "ノースフライト",
+      "jptext": "……――\nそんなふうに思ってくれていたなんて……。"
+    },
+    {
+      "name": "North Flight",
+      "text": "...À phải rồi, nếu được thì cả ba chúng ta cùng vào quán luôn nhé? Trainer-san cũng đi cùng đi ạ!",
+      "jpname": "ノースフライト",
+      "jptext": "――そうだ、よかったらお店、\n3人で行きませんか？　トレーナーさんも！",
+      "choice_data_list": [
+        "Ừ, nếu cả hai thấy ổn!",
+        "Được chứ, nếu hai em không ngại!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、2人がよければ！",
+        "うん、2人がよければ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế là cả ba cùng bước vào nhà hàng kiểu dining bar để dùng bữa.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、3人でダイニングバーに入り、\n食事をすることにした。",
+      "choice_data_list": [
+        "Có ba người thì yên tâm rồi nhỉ",
+        "Đi ba người thế này an tâm hẳn nhé",
+        "Chọn món nào trong thực đơn đây ta?",
+        "Với hai em thì sau này đi đâu cũng chẳng ngại nữa nhỉ",
+        "Hai em sau này chắc chắn sẽ đi được nhiều nơi lắm đấy"
+      ],
+      "jpchoice_data_list": [
+        "3人なら安心だな",
+        "3人なら安心だね",
+        "どのメニューにしようかな？",
+        "君たちなら今後も色んな場所へ行けるね",
+        "貴方たちなら今後も色んな場所へ行けるね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế là cả ba cùng bước vào nhà hàng kiểu dining bar để dùng bữa.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、3人でダイニングバーに入り、\n食事をすることにした。",
+      "choice_data_list": [
+        "Có ba người thì yên tâm rồi nhỉ",
+        "Đi ba người thế này an tâm hẳn nhé",
+        "Chọn món nào trong thực đơn đây ta?",
+        "Với hai em thì sau này đi đâu cũng chẳng ngại nữa nhỉ",
+        "Hai em sau này chắc chắn sẽ đi được nhiều nơi lắm đấy"
+      ],
+      "jpchoice_data_list": [
+        "3人なら安心だな",
+        "3人なら安心だね",
+        "どのメニューにしようかな？",
+        "君たちなら今後も色んな場所へ行けるね",
+        "貴方たちなら今後も色んな場所へ行けるね"
+      ]
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Vâng ạ! May quá vì em đã lấy hết can đảm để mở lời rủ......!",
+      "jpname": "ユキノビジン",
+      "jptext": "はいっ！　勇気出して\n誘えてよかったですっ……！"
+    },
+    {
+      "name": "North Flight",
+      "text": "Ừ. Phải cảm ơn Trainer-san vì đã tạo cơ hội cho chúng ta đấy nhỉ♪",
+      "jpname": "ノースフライト",
+      "jptext": "ええ。きっかけを作ってくださった\nトレーナーさんに感謝ですね♪"
+    },
+    {
+      "name": "",
+      "text": "Tôi mỉm cười đáp lại hai em. Sau đó, cả ba cùng nhau trò chuyện rôm rả và tận hưởng bữa ăn.",
+      "jpname": "モノローグ",
+      "jptext": "2人に笑みを返した。\nそれからしばらく、3人でわいわいと\n食事を楽しんだのだった。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Những trải nghiệm như hôm nay, giá mà sau này lại có dịp lặp lại thì vui biết mấy♪",
+      "jpname": "ノースフライト",
+      "jptext": "今日みたいな体験、\nまたできるとうれしいです♪"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Quán sang quá nên em nhìn chẳng hiểu gì hết...... Em hỏi món gợi ý của Flight-san được không ạ?",
+      "jpname": "ユキノビジン",
+      "jptext": "オシャレすぎて、何がなンだか……\nフライトさんのオススメ聞いてもいいですか？",
+      "choice_data_list": [
+        "À, anh cũng muốn nghe nữa!",
+        "À, cho anh nghe ké với nào!"
+      ],
+      "jpchoice_data_list": [
+        "あ、俺も聞きたい！",
+        "あ、私も聞きたい！"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Vâng ạ. Tuy đây là lần đầu đến quán này, nhưng bầu không khí thì em đã nắm bắt được rồi, cứ để em lo nhé!",
+      "jpname": "ノースフライト",
+      "jptext": "わかりました。こちらのお店は初めてですが、\n雰囲気はつかめましたので、任せてください！"
+    },
+    {
+      "name": "",
+      "text": "Nhờ North Flight gọi món cực kỳ khéo léo mà cả ba đã có một bữa ăn ngon miệng trọn vẹn.",
+      "jpname": "モノローグ",
+      "jptext": "ノースフライトが見事に注文してくれて、\n無事においしい食事を堪能することが\nできたのだった。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Những trải nghiệm như hôm nay, giá mà sau này lại có dịp lặp lại thì vui biết mấy♪",
+      "jpname": "ノースフライト",
+      "jptext": "今日みたいな体験、\nまたできるとうれしいです♪"
+    },
+    {
+      "name": "North Flight",
+      "text": "Vâng. Sau này chị cũng muốn cùng Yukino-chan đi thật nhiều nơi nữa!",
+      "jpname": "ノースフライト",
+      "jptext": "はいっ。わたし、これからも\nユキノちゃんといろんな場所へ行きたいです！"
+    },
+    {
+      "name": "Yukino Bijin",
+      "text": "Oa...... Thật luôn sao ạ!? Nhất định rồi ạ! Em có nhiều chỗ muốn đi lắm luôn!",
+      "jpname": "ユキノビジン",
+      "jptext": "わぁ……いいンですかっ！？　ぜひ！\n行きたいところ、いっぱいあります！"
+    },
+    {
+      "name": "",
+      "text": "Nhân dịp này, tình cảm giữa hai em ấy dường như càng thêm gắn bó.",
+      "jpname": "モノローグ",
+      "jptext": "この機会に、\n2人の仲はさらに深まったようだった。"
+    },
+    {
+      "name": "North Flight",
+      "text": "Những trải nghiệm như hôm nay, giá mà sau này lại có dịp lặp lại thì vui biết mấy♪",
+      "jpname": "ノースフライト",
+      "jptext": "今日みたいな体験、\nまたできるとうれしいです♪"
+    },
+    {
+      "name": "North Flight",
+      "text": "Cảm giác như những gì em nhìn thấy và những gì Trainer-san nhìn thấy đang dần xích lại gần nhau hơn vậy......",
+      "jpname": "ノースフライト",
+      "jptext": "わたしの見ているものとトレーナーさんの\n見ているものが、近づいていくみたいな……。",
+      "choice_data_list": [
+        "Mong là từ nay về sau chúng ta vẫn sẽ tiếp tục học hỏi lẫn nhau như thế",
+        "Hy vọng sau này hai anh em mình sẽ luôn học hỏi lẫn nhau nhé"
+      ],
+      "jpchoice_data_list": [
+        "これからもお互い学び合っていけるといいな",
+        "これからもお互い学び合っていけるといいね"
+      ]
+    },
+    {
+      "name": "North Flight",
+      "text": "Vâng ạ! Em muốn cả hai cùng tỏa sáng, cùng mở rộng thêm nhiều khả năng mới. Tiến mãi về phía trước...",
+      "jpname": "ノースフライト",
+      "jptext": "はいっ！　お互いに輝き合って、可能性を\n広げていきたいです。どこまでも、先へ――"
+    }
+  ]
+}

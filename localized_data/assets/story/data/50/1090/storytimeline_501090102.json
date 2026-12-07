@@ -1,0 +1,638 @@
+{
+  "title": "Viếng đền đầu năm",
+  "jptitle": "初詣",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Năm mới đã đến. Với quyết tâm làm lại từ đầu, Verxina vẫn miệt mài tập luyện hướng tới \"Osaka Hai\".",
+      "jpname": "モノローグ",
+      "jptext": "新年を迎えた。\n心機一転、『大阪杯』を目指して、\nヴィルシーナはトレーニングを重ねていた。",
+      "choice_data_list": [
+        "Dịp Tết này, cô không về nhà thật sự ổn chứ?",
+        "Dịp Tết này, cô không về nhà có sao không đấy?"
+      ],
+      "jpchoice_data_list": [
+        "お正月、本当に家に帰らなくて大丈夫か？",
+        "お正月、本当に家に帰らなくて大丈夫？"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Vâng.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ええ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Tôi phải bù lại khoảng thời gian trước đây mình đã không thể tập trung hết sức.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "集中できていなかった分を、\n取り戻さないといけませんから。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Nào, trước tiên là chạy rèn thể lực nhé. Chúng ta bắt đầu ngay thôi!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "さあ、まずは走り込みですわね。\n早速、始めましょう！",
+      "choice_data_list": [
+        "Ừ, cùng cố gắng nào!",
+        "Ừ, chúng ta cùng cố gắng nhé!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、頑張ろうな！",
+        "うん、頑張ろうね！"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "À... Verxina-san.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ……ヴィルシーナさん。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Trông cô khỏe khoắn rồi nhỉ. May quá...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……元気そう、っすね。\nよかった……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Tôi cũng phải cố gắng mới được...!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あたしも、\n頑張らないと……！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Nói thế thôi. Trước đó còn phải trị dứt chấn thương đã... haha.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……とか言って。\nその前に、ケガ治さないと……はは。"
+    },
+    {
+      "name": "",
+      "text": "(Rung...)",
+      "jpname": "モノローグ",
+      "jptext": "（ブルッ）"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Thông báo tin tức à?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……ニュースの通知？"
+    },
+    {
+      "name": "Win Variation",
+      "text": "! Cái này...!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "！\nこれ……！"
+    },
+    {
+      "name": "",
+      "text": "Đúng lúc quay lại học viện... tôi buộc phải báo cho cô ấy biết một tin tức tôi vừa nắm được trước đó. Đó là ---",
+      "jpname": "モノローグ",
+      "jptext": "学園へ戻るタイミングで……先んじて\nキャッチアップしていたニュースを、\n彼女へ伝えなければならなかった。それは――"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Orfevre-san sẽ xuất trận tại \"Osaka Hai\".",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……『大阪杯』に、\nオルフェーヴルさんが出走してくる。",
+      "choice_data_list": [
+        "Phải",
+        "Ừ"
+      ],
+      "jpchoice_data_list": [
+        "ああ",
+        "うん"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Orfevre, người đã tạm nghỉ ngơi hồi phục thể lực sau \"Japan Cup\". Giờ đây cô ấy --- một lần nữa lại xuất trận.",
+      "jpname": "モノローグ",
+      "jptext": "『ジャパンカップ』の後、疲労回復のため\nしばし休養していたオルフェーヴル。\nその彼女が――再び、動き出す。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Ra là vậy.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……そうですか。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Chính Orfe-san ấy sao...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "あの、オルフェさんが……。"
+    },
+    {
+      "name": "",
+      "text": "Sau câu đó, cô ấy bỗng im lặng. Thế nhưng nét mặt thoáng chút dao động ấy... dần dần lại trở nên kiên định đầy quyết tâm.",
+      "jpname": "モノローグ",
+      "jptext": "それきり、彼女は黙ってしまった。\n揺らぐその表情が、しかし……\n次第に、決意で定まっていく。",
+      "choice_data_list": [
+        "...Cô cho tôi xin trọn ngày hôm nay được không?",
+        "...Cho tôi xin thời gian hết hôm nay nhé?"
+      ],
+      "jpchoice_data_list": [
+        "……今日いっぱい、時間をくれないか？",
+        "……今日いっぱい、時間をくれない？"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Hả...?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "え……？",
+      "choice_data_list": [
+        "Tôi sẽ thử xem xét xem còn giáo án nào tốt hơn nữa không!"
+      ],
+      "jpchoice_data_list": [
+        "もっといいメニューがないか検討してみる！"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Xin nhờ cả vào ngài nhé. Trong lúc đó, tôi sẽ nghỉ ngơi thật tốt.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "お願いします。\nその間、しっかりと休んでおきますね。"
+    },
+    {
+      "name": "Verxina",
+      "text": "---Phù...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "――ふぅ……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "À, ừm... Verxina-san...!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ、あの……\nヴィルシーナさん……！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "---Orfe-san ấy... khi trực tiếp đối mặt, cô ấy hoàn toàn khác hẳn đấy.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "――オルフェさんは……\nやっぱり対峙すると、全然違うんすよ。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Sức ép rồi sự ngang tàng ấy đáng sợ hơn nhiều so với khi chỉ đứng ngoài quan sát...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "外から見てるのより、\n迫力とか横暴さとかがヤバくて……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Vậy nên... cô mới lo lắng mà bắt chuyện với tôi phải không.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "それで……心配して、\n声をかけてくださったのですね。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Thì đấy, mãi mới thấy cô lấy lại phong độ tốt như thế. Nếu lại đụng phải một kẻ như vậy thì... tôi lo lắm.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……ほら、せっかく\nいい感じになってきたのに。\nまたあんなのに、ぶつかったら……って。"
+    },
+    {
+      "name": "Verxina",
+      "text": "À...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "あ……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Hồi đó... tôi nghe nói Shion-san đã rất quan tâm giúp đỡ cho tôi. Cảm ơn cô rất nhiều.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "その節は……シオンさんが、\n配慮してくださったと聞いています。\nありがとうございました。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Nhưng không sao đâu ạ. ...Tôi quen đối đầu với quái vật rồi.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "けれど、問題ありませんわ。\n……怪物には、慣れておりますから。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Không! Con nhỏ đó khác đẳng cấp hoàn toàn với mấy quái vật thông thường ---",
+      "jpname": "ウインバリアシオン",
+      "jptext": "や！\nあいつは、そのへんの怪物とは段違いで――"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Người mà tôi nhắc tới cũng sở hữu sức mạnh vô song đấy chứ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……私の言っている方も、\n比類なき力をお持ちですけれど。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "À, ý tôi không phải thế, con nhỏ đó đã ở tầm cỡ thiên tai rồi cơ ---",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ、じゃなくて、\nあいつはもはや天変地異のレベル――"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Mà thôi, chuyện đó sao cũng được! Ý tôi là...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……って、それはどーでもいいんすよ！\nていうか……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Trông cô có vẻ... ổn hơn tôi tưởng nhỉ?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……なんか、\n思ってたより……大丈夫そう、っすか？"
+    },
+    {
+      "name": "Verxina",
+      "text": "...---",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……――"
+    },
+    {
+      "name": "Verxina",
+      "text": "Shion-san. Tôi thật sự vô cùng biết ơn cô.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "シオンさん。\n私、貴方に本当に感謝しているんです。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Nhờ có quãng thời gian ấy... mà tôi đã có thể đối diện với cảm xúc thật của chính mình.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "あの時間があったから……\n自分の気持ちと、向き合うことができました。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Thế nên, tôi muốn... một lần nữa lập lời hứa với cô.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……ですから、\n私……もう一度、約束したいんです。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Lời hứa...?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "約束……？"
+    },
+    {
+      "name": "Verxina",
+      "text": "Nếu như tại \"Osaka Hai\"... tôi có thể đánh bại \"kẻ bất khả chiến bại\" trong mắt cô.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "もし私が、『大阪杯』で……\n貴方にとっての“絶対”を倒せたら。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Nếu tôi chứng minh được rằng ngay cả từ xuất phát điểm này vẫn có thể đứng lên đỉnh cao. ---Liệu điều đó có trở thành sức mạnh cho cô không?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ここからでも、頂点に立てることを示せば。\n――貴方の力に、なれるでしょう？"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Ý, ý cô là... đánh bại cô ta---",
+      "jpname": "ウインバリアシオン",
+      "jptext": "そ、それって……あいつを――"
+    },
+    {
+      "name": "Verxina",
+      "text": "Nhất định cô hãy đến xem \"Osaka Hai\" nhé.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ぜひ、\n『大阪杯』へいらして下さい。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Tôi sẽ chiến thắng. ---Vì cả cô nữa.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "私、勝ちますわ。\n――貴方のためにも。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Lần trước tôi cũng tự hỏi rồi.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……。\n前も、思ったんすけど。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Tại sao... cô lại sẵn sàng làm đến mức ấy vì tôi chứ...?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "なんで……そこまで、してくれるんすか？\nあたしのために……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Vì các em gái của cô thì... tôi còn hiểu được. ...À thật ra tôi cũng chẳng thấm thía lắm đâu. Vì tôi chỉ chạy cho bản thân mình thôi.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "妹たちのため、は……わかりますよ。\n……や、実はそんなピンときてないけど。\nあたしは……自分のためだから。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Kể cả một kẻ chẳng liên quan gì như tôi... tại sao cô lại định gánh vác luôn cả phần tôi chứ?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "全然関係ないあたしのことまで……\nなんで、背負ってくれようとするんすか？"
+    },
+    {
+      "name": "Verxina",
+      "text": "Tôi cũng không tốt bụng đến mức đó đâu. Tôi chẳng có ý định gánh vác tất cả mọi thứ gì cả.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "私、そこまでお人よしではなくってよ。\n全てを背負う気など、ありませんわ。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Vậy thì... tại sao?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "じゃあ……どうして？"
+    },
+    {
+      "name": "Verxina",
+      "text": "Chuyện đó là tại...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "それは……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Nói rõ ra đi nào!!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "言ってくださいっす！！"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Ừm. Nói ra điều này với người lớn tuổi hơn thì thật thất lễ, nhưng mà...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……その。\n年上の方に、とても失礼なのですが……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "---Tôi cảm thấy cô hơi giống em gái mình.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "――妹に、似てる気がして。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "............ ...À, r-ra là thế à...",
+      "jpname": "ウインバリアシオン",
+      "jptext": "………………。\n…………あ、そ、そっすか……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": ".........",
+      "jpname": "ウインバリアシオン",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Win Variation",
+      "text": ".........",
+      "jpname": "ウインバリアシオン",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...Khoan đã, em gái cái nỗi gì cơ chứ!!!!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……いや、妹って！！！！"
+    },
+    {
+      "name": "",
+      "text": "Sau khi chia tay Verxina, đang lúc xem xét lại giáo án thì... tôi nhận được tin nhắn từ cô ấy.",
+      "jpname": "モノローグ",
+      "jptext": "ヴィルシーナと別れ、メニューを\n再考していると……彼女から連絡があった。"
+    },
+    {
+      "name": "",
+      "text": "Xem ra cô ấy đang phân vân không biết nên xả hơi bằng cách nào. Trong số vài gợi ý được đưa ra, thứ tôi đề xuất là ---",
+      "jpname": "モノローグ",
+      "jptext": "どうやら息抜きの方法に迷っているらしい。\nいくつか挙げられた選択肢の中から、\n提案したのは――",
+      "choice_data_list": [
+        "Thư giãn bằng yoga cùng Vivlos",
+        "Đi lễ cầu nguyện để mạnh mẽ hơn cùng Cheval",
+        "Hội chợ đặc sản đầu năm do Tarumae gợi ý"
+      ],
+      "jpchoice_data_list": [
+        "ヴィブロスとヨガで癒される",
+        "シュヴァルと強くなれるようお詣り",
+        "タルマエおすすめのお正月物産展"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nghĩ tới chặng đường sắp tới, tôi muốn quan sát xem Verxina thường lấy lại tinh thần như thế nào. Vì vậy, tôi đã xin phép được đi cùng xem một chút.",
+      "jpname": "モノローグ",
+      "jptext": "今後のことも考え、ヴィルシーナが\nどうリフレッシュするのか見ておきたい。\nそこで少し、見学させてもらうことにした。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hừm...! Ưưưưưư---!!",
+      "jpname": "ヴィブロス",
+      "jptext": "ふぬ……！\nぬぬぬぬぬぅ～～～～！！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Phùuu... Cơ thể như sắp xoắn đứt ra luôn rồi á...",
+      "jpname": "ヴィブロス",
+      "jptext": "ふへぇ……。\n体、ねじきれちゃいそうだよ～。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Nhưng giỏi lắm đấy chứ! Trước đây còn có động tác không làm được mà. Đúng là người em dẻo thật đấy.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "でも、すごいじゃない！\n前はできないポーズもあったのに。\n貴方、やっぱり体が柔らかいのね。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hì hì, hình như thế ạ♪ Cô giáo cũng khen em luôn đấy!",
+      "jpname": "ヴィブロス",
+      "jptext": "えへへ～、そうみたい♪\n先生にも褒められちゃった！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Phải đấy, thật sự rất giỏi! Ngoan lắm, ngoan lắm!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "そうね、本当にすごいわ！\nえらい、えらい！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Thế nên --- tư thế siêu cấp nâng cao này, em cũng làm được nhỉ?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "だから――\n超上級者ポーズも、できるわよね？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vâng vâng, làm đư--- Hả?",
+      "jpname": "ヴィブロス",
+      "jptext": "うんうんっ、でき――え？"
+    },
+    {
+      "name": "Verxina",
+      "text": "Tốt! Nào cùng cố lên nhé♡",
+      "jpname": "ヴィルシーナ",
+      "jptext": "よし！\n頑張りましょうね♡"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Áaaaa---!! Trainer-san, cứu em vớiii!! Đứt người mất thôi---!",
+      "jpname": "ヴィブロス",
+      "jptext": "きゃああ～～っ！\nトレーナーさん、助けてっっ！\nとれちゃう～～！",
+      "choice_data_list": [
+        "Verxina à..."
+      ],
+      "jpchoice_data_list": [
+        "ヴィルシーナ……"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Nào, không được bỏ cuộc. Làm được mà, cố lên! ...Hì hì♪",
+      "jpname": "ヴィルシーナ",
+      "jptext": "はい、ダメよ。\nできるできる、頑張って！　……ふふ♪"
+    },
+    {
+      "name": "",
+      "text": "Đã cất công đi thì tôi cũng muốn cầu chúc cho sự trưởng thành của cô ấy. Thế là tôi nhắn tin bảo tôi cũng sẽ đi cùng, rồi vội vã tới đền thờ ---",
+      "jpname": "モノローグ",
+      "jptext": "どうせならば彼女の成長を祈りたい。\n自分もついていくと連絡して、\n急いで神社へ向かった――"
+    },
+    {
+      "name": "",
+      "text": "(Bốp! Bốp!)",
+      "jpname": "モノローグ",
+      "jptext": "（パンッパンッ！）",
+      "choice_data_list": [
+        "(Cầu mong Verxina sẽ trở nên mạnh mẽ hơn...)"
+      ],
+      "jpchoice_data_list": [
+        "（ヴィルシーナが強くなれますように……）"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Cảm ơn Trainer-san rất nhiều vì đã đi cùng chúng tôi ạ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ありがとうございます、トレーナーさん。\nついてきてくださって。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Cả Cheval nữa. ...Cảm ơn em.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "シュヴァルも。\n……ありがとう。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Có gì đâu. Tại em cũng chưa đi viếng đền thôi. Mà quan trọng hơn...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……別に。まだ、行ってなかったから。\nそれより……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Chị cả... chị có cầu nguyện cho chính bản thân mình chưa đấy?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "姉さん……\nちゃんと自分のことも、お願いした？"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Á!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……あ！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Hà.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……はぁ。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Em biết ngay mà, nên em... đã cầu nguyện thay cho cả phần của chị cả rồi đấy.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……そう思って、\n僕が……姉さんの分も、祈っておいたから。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...! Cheval... cảm ơn em.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……！\nシュヴァル……ありがとう。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Ừm.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……ん。"
+    },
+    {
+      "name": "",
+      "text": "Hokko Tarumae là bạn cùng phòng của Verxina. Tôi có hứng thú với hội chợ đặc sản mà cô ấy giới thiệu nên quyết định đi cùng một lát.",
+      "jpname": "モノローグ",
+      "jptext": "ヴィルシーナの同室であるホッコータルマエ。\n彼女が勧める物産展に興味があり、\n少しの時間同行することにした。",
+      "color_text_info_list": [
+        "Hokko Tarumae"
+      ],
+      "jpcolor_text_info_list": [
+        "ホッコータルマエ"
+      ]
+    },
+    {
+      "name": "Hokko Tarumae",
+      "text": "Hãy nhìn xem ạ! Đây là gian hàng đồ ngọt đấy!",
+      "jpname": "ホッコータルマエ",
+      "jptext": "ご覧ください！\nここはスイーツブースです！"
+    },
+    {
+      "name": "Hokko Tarumae",
+      "text": "Hokkaido vốn nổi tiếng về chăn nuôi bò sữa, nên mấy loại sô-cô-la sữa ở đây ngon tuyệt cú mèo luôn ạ!",
+      "jpname": "ホッコータルマエ",
+      "jptext": "北海道は酪農も盛んですから、\nミルク系のチョコなんて最高ですよ！",
+      "choice_data_list": [
+        "Ừ, trông ngon thật đấy",
+        "Phải, trông hấp dẫn quá nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "ああ、美味しそうだな",
+        "うん、美味しそうだね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Có vẻ đây là hội chợ đặc sản Hokkaido, bày bán vô số món ngon khiến người ta hoa cả mắt. Verxina cũng thích thú ngó nghiêng xung quanh, nhưng ---",
+      "jpname": "モノローグ",
+      "jptext": "北海道の物産展だったようで、\n数々の名産品に見とれる。ヴィルシーナも、\n楽しそうにキョロキョロ見ているが――",
+      "choice_data_list": [
+        "Đừng bảo là cô đang nghĩ tới hai em gái đấy nhé?"
+      ],
+      "jpchoice_data_list": [
+        "もしかして妹たちのこと、考えてる？"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "! À... vâng. Tôi định mua chút quà mang về cho tụi nhỏ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "！　え……ええ。\nお土産を買っていこうかと。"
+    },
+    {
+      "name": "Hokko Tarumae",
+      "text": "Th-ế-thì! Món đồ ngọt đáng chú ý nhất chính là ---",
+      "jpname": "ホッコータルマエ",
+      "jptext": "で・し・た・ら！\n一番の目玉スイーツは――"
+    },
+    {
+      "name": "Verxina",
+      "text": "Quả haskap ở Tomakomai đúng không. Tất nhiên là tôi sẽ lấy rồi.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "苫小牧のハスカップ、よね。\nもちろん、いただいていくわ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Từ hồi được cậu giới thiệu là tôi nghiện món này luôn đấy. Nghe bảo còn đẹp da nữa nhỉ?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "貴方に勧められてから、\nすっかりハマってしまったの。\n美容にもいいでしょう？"
+    },
+    {
+      "name": "Verxina",
+      "text": "Cậu chọn giúp tôi 3 phần thật ngon nhé?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "3つ、よいものを見繕ってくれる？"
+    },
+    {
+      "name": "Hokko Tarumae",
+      "text": "Tuyệt quá! Tất nhiên rồi ạ! Cảm ơn quý khách đã ủng hộ nhaaa♪",
+      "jpname": "ホッコータルマエ",
+      "jptext": "やったー！　もちろんですとも！\nお買い上げ、ありがとうございまーす♪"
+    }
+  ]
+}

@@ -1,0 +1,654 @@
+{
+  "title": "Verxina xuất hiện!",
+  "jptitle": "ヴィルシーナ登場！",
+  "text_block_list": [
+    {
+      "name": "Verxina lúc nhỏ",
+      "text": "\"---Haaaaa...!!\"",
+      "jpname": "幼いヴィルシーナ",
+      "jptext": "『――はあああああ……っ！！』"
+    },
+    {
+      "name": "Các em gái",
+      "text": "\"Waaaa...!\"",
+      "jpname": "妹たち",
+      "jptext": "『わああ……！』"
+    },
+    {
+      "name": "Vivlos lúc nhỏ",
+      "text": "\"Chị cả nhanh quá đi! Ngầu quá trờiii♡\"",
+      "jpname": "幼いヴィブロス",
+      "jptext": "『おねえちゃん、はやーい！\nかっこいい～♡』"
+    },
+    {
+      "name": "Cheval lúc nhỏ",
+      "text": "\"Một ngày nào đó em cũng muốn được như chị cả... Chị cả thật sự... giỏi quá...!\"",
+      "jpname": "幼いシュヴァル",
+      "jptext": "『ぼくもいつかは、ねえさんみたいに……。\nねえさん、本当に……すごい……！』"
+    },
+    {
+      "name": "Verxina",
+      "text": "---Phải, đúng là như thế.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "――ええ、そうよ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Tôi là một người \"ngầu\" và \"tuyệt vời\" --- là hình mẫu xứng đáng để bất kỳ ai cũng phải noi theo.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "私は“かっこよくて”“すごい”――\n誰もが目指すに足る存在なの。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Bởi vì --- tôi là chị cả mà!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "だって――\nお姉ちゃんなんだから！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Cheval, Vivlos. Hãy đợi chị nhé. Chị nhất định sẽ cho hai em thấy.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "シュヴァル、ヴィブロス。待っていてね。\n貴方たちに、必ず見せるわ。",
+      "color_text_info_list": [
+        "Cheval",
+        "Vivlos"
+      ],
+      "jpcolor_text_info_list": [
+        "シュヴァル",
+        "ヴィブロス"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Dáng vẻ của người chị gái --- đứng trên đỉnh cao!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "頂点に立つ――\n姉の姿を！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Hộc... hộc... hộc...!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "はっ……はっ……はっ……！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Trainer-san, thành tích thế nào rồi?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "トレーナーさん、タイムは？",
+      "choice_data_list": [
+        "À, cô vẫn giữ nhịp rất tốt đấy!",
+        "Ừ, cô vẫn giữ nhịp tốt lắm!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、しっかりペースを保ててる！",
+        "うん、しっかりペースを保ててる！"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Hì hì, hoàn hảo rồi nhỉ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ふふ、完璧ですわね。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Vậy, tôi sẽ tăng tốc thêm một lần nữa. Hãy thử xem tôi có giữ được nhịp tim quanh mức 85% không nhé.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "では、ペースを上げてもう一度。\n心拍数85％ほどでもキープできるか、\n試してみましょう。",
+      "choice_data_list": [
+        "Cô thấy ổn chứ?",
+        "Cô làm được chứ?"
+      ],
+      "jpchoice_data_list": [
+        "いけそうか？",
+        "いけそう？"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Tất nhiên rồi. Ngài nghĩ tôi là ai chứ?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "もちろんです。\n私を誰と心得ていらして？"
+    },
+    {
+      "name": "Verxina",
+      "text": "Lần tới tôi cũng sẽ kiểm soát thật chuẩn xác. Nghỉ một chút rồi chúng ta bắt đầu lại nhé.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "次もきっちりコントロールしきってみせます。\n少し休んだら再開しましょう。"
+    },
+    {
+      "name": "",
+      "text": "Verxina --- kiêu hãnh, rực rỡ và tài năng không chê vào đâu được. Cô ấy chính là Mã Nương do tôi phụ trách.",
+      "jpname": "モノローグ",
+      "jptext": "ヴィルシーナ――\n誇り高く華やかで、才気も申し分ない。\n彼女が、自分の担当ウマ娘だ。",
+      "color_text_info_list": [
+        "Verxina"
+      ],
+      "jpcolor_text_info_list": [
+        "ヴィルシーナ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Hiện tại, cô ấy đang tập luyện đầy kỷ luật để hướng tới trận ra mắt. Động lực thúc đẩy cô ấy cố gắng chính là ---",
+      "jpname": "モノローグ",
+      "jptext": "今はデビューに向け、ストイックに\nトレーニングに励んでいる。\n彼女が頑張るためのモチベーションは――"
+    },
+    {
+      "name": "???",
+      "text": "Chị cả ơiii!!",
+      "jpname": "？？？",
+      "jptext": "お姉ちゃーんっ！！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Chị vất vả rồi♡ Hôm nay chị chạy siêu nhanh luôn á. Đúng là chị cả có khác!",
+      "jpname": "ヴィブロス",
+      "jptext": "おつかれさま♡\nちょー速かったね～。さっすがお姉ちゃん！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Nhỉ, Cheva-chi♪",
+      "jpname": "ヴィブロス",
+      "jptext": "ね、シュヴァち♪",
+      "color_text_info_list": [
+        "Cheva-chi"
+      ],
+      "jpcolor_text_info_list": [
+        "シュヴァち"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Đ-đừng có lôi em vào chứ...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ぼ、僕に振らないでよ……。"
+    },
+    {
+      "name": "",
+      "text": "Verxina là chị cả trong gia đình có ba chị em gái. Hai người kia là các em gái của cô ấy... em thứ Cheval Grand, và em út Vivlos.",
+      "jpname": "モノローグ",
+      "jptext": "ヴィルシーナは三姉妹の長女である。\n彼女たちが、その妹……\n次女シュヴァルグラン、末っ子ヴィブロス。",
+      "color_text_info_list": [
+        "Cheval Grand"
+      ],
+      "jpcolor_text_info_list": [
+        "シュヴァルグラン"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Và --- chính họ là \"động lực\" của Verxina.",
+      "jpname": "モノローグ",
+      "jptext": "そして――彼女たちこそが、\nヴィルシーナの、“動機”だ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Ôi chà. Hai em cùng đứng xem chị tập à?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "あら。\n二人で一緒に見ていたの？",
+      "choice_data_list": [
+        "(Không khí quanh cô ấy bỗng chốc dịu hẳn xuống...)"
+      ],
+      "jpchoice_data_list": [
+        "（雰囲気が、一気に柔らかくなった……）"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vâng ạ! Cheva-chi bảo muốn đi xem đấy♪",
+      "jpname": "ヴィブロス",
+      "jptext": "うん！\nシュヴァちが行きたいって♪"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "! Kh-không phải đâu! Là do Vivlos kéo em đi...!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "！\nち、ちが！　ヴィブロスが無理やり……！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Hì hì. Chị vui lắm.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ふふ。\n嬉しいわ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Có hai em dõi theo thì chị càng có thể cố gắng hơn nữa. Hãy mong chờ nhé.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "二人が見てくれたら、もっと頑張れるもの。\n期待していてね。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Chị nhất định sẽ đứng trên đỉnh cao cho các em thấy!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "必ず、\n頂点に立ってみせるから！"
+    },
+    {
+      "name": "",
+      "text": "Đứng trên đỉnh cao... mục tiêu lớn lao mà Verxina đặt ra. Đó là điều cô ấy hướng tới để dẫn dắt các em gái mình.",
+      "jpname": "モノローグ",
+      "jptext": "頂点に立つ……ヴィルシーナの掲げる、\n大きな目標。それは妹たちを導くため、\n彼女が目指すものだ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tất nhiên rồi ạ! Em siêu háo hức luôn á♡",
+      "jpname": "ヴィブロス",
+      "jptext": "もっちろん！\nちょー楽しみだよ～♡"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Thế khi nào chị ra mắt vậy? Ngày mai? Hay ngày kia??",
+      "jpname": "ヴィブロス",
+      "jptext": "それでそれで！\nいつデビューするの？　明日？　あさって？？"
+    },
+    {
+      "name": "Verxina",
+      "text": "Thật là... Không đâu, còn lâu nữa cơ. Thực lực của chị vẫn chưa đủ chút nào cả.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "もう……いいえ、まだ先よ。\n全然、実力が足りていないもの。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hảa, chạy thế mà chưa đủ á!? Chắc chắn là chị nói dối!",
+      "jpname": "ヴィブロス",
+      "jptext": "えーっ、あれで！？\n絶対うそ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Này, Trainer-san! Chị cả hoàn toàn có thể ra mắt ngay được rồi đúng không ạ?",
+      "jpname": "ヴィブロス",
+      "jptext": "ねえ、トレーナーさん！\nお姉ちゃん、すぐデビューできるでしょ～？",
+      "choice_data_list": [
+        "Tất nhiên rồi! Chỉ là---"
+      ],
+      "jpchoice_data_list": [
+        "もちろん！ただ――"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Là tự tôi... không cho phép bản thân mình.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "私が、\n許せないの。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Bởi vì... tôi vẫn chưa thắng được \"người đó\" dù chỉ một lần.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "だって……\n“あの方”に、まだ一度も勝てていない。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "---Ồ. Hôm nay trông cô lại càng hiên ngang hơn nữa đấy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "――あら。\n本日は一段と凜々しいこと。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Chắc là vừa có chuyện gì khiến cô lên dây cót tinh thần lắm nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "気の引き締まることでも、\nあったのかしら。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Xin chào. Chẳng phải trước tiên nên chào hỏi nhau một tiếng sao ạ?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……こんにちは。\nまずは、挨拶が先ではございませんこと？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Tôi thử biến tấu một chút thôi mà. Cô thử nghĩ xem ---",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "少しアレンジしてみましたのよ。\n考えてもごらんなさいな――"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Lời chào \"Chúc một ngày tốt lành\" ấy, tôi nói với cô đến phát ngán rồi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "“ごきげんよう”なんて。\nもう、貴方には言い飽きたもの。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nhưng xem ra cô không có tâm trạng đùa giỡn nhỉ. Vậy thì cứ như mọi khi cũng được.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "けれど戯れは不要のようですわね。\nでは、いつも通りで構いませんわ。"
+    },
+    {
+      "name": "",
+      "text": "Cô ấy là Gentildonna. Một Mã Nương có lẽ sẽ ra mắt cùng lứa với Verxina. Và ---",
+      "jpname": "モノローグ",
+      "jptext": "彼女はジェンティルドンナ。\n恐らくヴィルシーナと同期で\nデビューするであろうウマ娘だ。そして――",
+      "color_text_info_list": [
+        "Gentildonna"
+      ],
+      "jpcolor_text_info_list": [
+        "ジェンティルドンナ"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Cứ như mọi khi --- hãy để tôi được chiêm ngưỡng gương mặt cay cú của cô nhé.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "いつも通り――貴方の悔しがるお顔を、\n拝見いたしましょう。"
+    },
+    {
+      "name": "",
+      "text": "---Cho đến nay, cô ấy là đối thủ mà Verxina đã nhiều lần thách đấu trong các trận đấu đối kháng... và cũng từng ấy lần, Verxina phải nhận thất bại.",
+      "jpname": "モノローグ",
+      "jptext": "――これまで、ヴィルシーナが\nマッチレースなどで何度も対決を挑み……\n何度も、敗れ続けている相手だ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Không đâu, hôm nay... Nhất định hôm nay, cục diện sẽ khác.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……いいえ、今日は……\n今日こそは、違った展開になりますわ。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "\"---Haaaaaaaaaaaa!!\"",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "『――はああああああああああああ！！』"
+    },
+    {
+      "name": "Verxina",
+      "text": "\"Không thể nào...!! Tôi mà lại thua sao..., chuyện đó...!!\"",
+      "jpname": "ヴィルシーナ",
+      "jptext": "『嘘よ……っ！！！！\n私が、負けるなんて……っ、\nそんな……っ！！！！』"
+    },
+    {
+      "name": "Verxina",
+      "text": "Từ cái ngày đầu tiên thua cô... vận mệnh của tôi đã đổi thay.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "はじめて貴方に負けたあの日……\n私の運命は変わった。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Nếu không thể chiến thắng cô, thì còn nói gì đến đỉnh cao nữa chứ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "貴方に勝利できなくて、\nなにが頂点でしょう。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Xin mời cô chuẩn bị tinh thần đi. Bởi vì nếu bất ngờ để thua, nỗi đau hẳn sẽ kinh khủng lắm đấy!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "どうぞ、心のご準備を。\n不意打ちで負けると、\nとんでもない痛みが走るでしょうから！"
+    },
+    {
+      "name": "Cả hai",
+      "text": "Haaaaaaaaa!!",
+      "jpname": "2人",
+      "jptext": "はぁあああああああ！！"
+    },
+    {
+      "name": "",
+      "text": "Dù chưa ra mắt, Gentildonna cũng thể hiện thực lực vượt trội không kém gì Verxina. Trận đua giữa hai người họ tràn ngập khí thế ---",
+      "jpname": "モノローグ",
+      "jptext": "ジェンティルドンナもヴィルシーナ同様、\nデビュー前ながら高い実力を示している。\nそんなふたりのレースは気迫に満ち溢れ――",
+      "choice_data_list": [
+        "Cố lên, Verxina---!!"
+      ],
+      "jpchoice_data_list": [
+        "頑張れ、ヴィルシーナーー！！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tuy nhiên, cuộc đua khởi đầu với lợi thế nghiêng về Verxina lại dần dần... dù chỉ từng chút một, khoảng cách bắt đầu nới rộng ra ---",
+      "jpname": "モノローグ",
+      "jptext": "しかし、最初はヴィルシーナが優勢で\n始まったレースも、徐々に……\n本当に少しずつだが、差が開いていき――"
+    },
+    {
+      "name": "Verxina",
+      "text": "Kh...!! Ưưưư...!!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "くっ…………！！！！\nうううう……！！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Chỉ còn một bước nữa thôi! Một bước nữa thôi mà...! Aaaaa...!!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "あと、もう一歩！　もう一歩、なのに……っ！\nあああああ……！！！！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Xin hãy đợi đã, Gentil-san...!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "待って下さい、\nジェンティルさん……！",
+      "color_text_info_list": [
+        "Gentil"
+      ],
+      "jpcolor_text_info_list": [
+        "ジェンティル"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Liệu tôi có thể hỏi lịch trình tiếp theo của cô không? Lần tới, tôi nhất định sẽ đánh bại cô...!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "次のご予定を伺ってもよろしいかしら。\n今度こそ貴方に、勝利してみせますわ……！"
+    },
+    {
+      "name": "",
+      "text": "Verxina lại một lần nữa để thua. Thế nhưng, không bỏ cuộc mới chính là con người cô ấy. Cứ như thế, họ đã tái đấu hết lần này đến lần khác.",
+      "jpname": "モノローグ",
+      "jptext": "ヴィルシーナは、またしても負けてしまった。\nしかし、ここで諦めないのが彼女だ。\nそうやって、何度も対決を繰り返してきた。",
+      "choice_data_list": [
+        "(Hôm nay cô ấy đã bám sát hơn trước rất nhiều, lần tới nhất định---)"
+      ],
+      "jpchoice_data_list": [
+        "（今日は前よりも迫っていた、次こそ――）"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "---Tôi xin phép từ chối.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "――お断りいたしますわ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Hả...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "えっ……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Xin thất lễ, nhưng tôi có thể hỏi lý do được không?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……失礼ですが、\n理由をお伺いしても？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Lịch ra mắt của tôi cuối cùng cũng đã được ấn định rồi. Tôi cũng đường hoàng bước vào Twinkle Series. Nghĩa là ---",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "デビュー日程がようやく決まりましたの。\n私も晴れて、トゥインクル・シリーズへ。\nつまり――",
+      "color_text_info_list": [
+        "Twinkle Series"
+      ],
+      "jpcolor_text_info_list": [
+        "トゥインクル・シリーズ"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Tôi không còn thời gian để chơi đùa cùng cô nữa đâu. Xin phép nhé?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "もう遊んで差し上げる時間はございませんの。\nごめんあそばせ？"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Kh.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……っ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "---Trainer-san... Ngài nghĩ tôi nên làm thế nào mới phải?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "――トレーナーさんは……\n私はどうするべきだと、お考えですか？"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Nếu cứ chịu thua Gentil-san như thế này, tôi làm sao có thể đứng trên đỉnh cao được.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……ジェンティルさんに負けたままでは、\n頂点に立てるわけがない。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Vậy nên, tôi đã nghĩ rằng ít nhất cho tới khi có đủ sức mạnh tương xứng... thế nhưng...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ならば、相応しい力を身につけるまでは……\nそう思っていましたが……。"
+    },
+    {
+      "name": "",
+      "text": "Verxina đang băn khoăn. Thế nhưng sự giằng xé ấy dường như không nằm ở việc nên đi hướng nào, mà là ở việc đưa ra quyết định.",
+      "jpname": "モノローグ",
+      "jptext": "ヴィルシーナは悩んでいる。\nしかしその葛藤は、進むべき方向というより、\nむしろ決断することにあるように感じる。",
+      "choice_data_list": [
+        "Chính cô cũng hiểu rõ câu trả lời rồi mà nhỉ",
+        "Chính cô cũng tự biết câu trả lời rồi mà"
+      ],
+      "jpchoice_data_list": [
+        "自分でもわかっていそうだな",
+        "自分でもわかっていそうだね"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "...Vâng.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……ええ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Đã đến nước này rồi, tôi không thể chần chừ nữa, bản thân tôi cũng nên ấn định ngày ra mắt thôi.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "こうなった以上、悠長なことは考えず、\n私もデビューを決めてしまうべきです。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Bởi vì trong lúc cô ấy tích lũy kinh nghiệm thực chiến, khoảng cách giữa chúng tôi sẽ càng bị kéo giãn thêm nữa. ...Thế nhưng.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "彼女が経験を積んでいく間に、\n差はより一層開いてしまうでしょうから。\n……ですが。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Hình ảnh tôi thể hiện trước mặt các em gái, lúc nào cũng phải thật hoàn hảo.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "妹たちに見せる私は、\nいつでも完璧でありたい。"
+    },
+    {
+      "name": "Verxina",
+      "text": "...Chỉ có mỗi lòng tự trọng cao ngất thì cũng chẳng giải quyết được gì nhỉ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……プライドだけ立派でも、\n仕方ないですよね。",
+      "choice_data_list": [
+        "Nhưng đó là lòng tự trọng quý giá của cô mà, đúng không?",
+        "Nhưng đó chẳng phải là lòng tự trọng rất quan trọng với cô sao?"
+      ],
+      "jpchoice_data_list": [
+        "けど、大事なプライドだろう？",
+        "けど、大事なプライドでしょう？"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Hả...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "え……。",
+      "choice_data_list": [
+        "Vì đó chính là động lực quan trọng của cô mà",
+        "Bởi vì đó là động lực quý giá của cô mà"
+      ],
+      "jpchoice_data_list": [
+        "それが君の大事な動機なんだから",
+        "それが貴方の大事な動機なんだから"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Vâng. Đó là khởi điểm vô cùng quan trọng đối với tôi.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "はい。\nとても大事な、私の原点ですわ。",
+      "choice_data_list": [
+        "Được rồi, chúng ta hãy quyết định ngày ra mắt nhé"
+      ],
+      "jpchoice_data_list": [
+        "よし、デビュー日を決めよう"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "！",
+      "choice_data_list": [
+        "Khi nhìn thấy đích đến rõ ràng, cô cũng dễ rèn luyện sức mạnh hơn"
+      ],
+      "jpchoice_data_list": [
+        "ゴールが見えれば力もつけやすい"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "...Ra là vậy.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……なるほど。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Ngài phán đoán rằng làm như thế ngược lại sẽ giúp tôi mạnh mẽ hơn phải không.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "むしろその方が、\n強くなれると判断されたのですね。",
+      "choice_data_list": [
+        "Hãy vừa trưởng thành vừa tiến về phía trước nhé!"
+      ],
+      "jpchoice_data_list": [
+        "成長しながら、前に進んでいこう！"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "...",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Tôi hiểu rồi. Tôi sẽ tiến lên cho ngài thấy.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "わかりました。\n進んでみせましょう。"
+    },
+    {
+      "name": "Verxina",
+      "text": "---Để trở thành một người chị gái mà bản thân có thể tự hào!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "――姉として、\n誇れる自分になるために！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Xin nhờ ngài giúp đỡ trong thời gian tới, Trainer-san.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "どうぞよろしくお願いいたします。\nトレーナーさん。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Không cần phải nương tay đâu ạ. Xin hãy rèn giũa để tôi... mạnh hơn cả người ấy!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "遠慮は不要ですわ。\n私を……あの方よりも、強くして下さい！"
+    },
+    {
+      "name": "Verxina",
+      "text": "---Tôi tuyệt đối sẽ không bao giờ gục ngã đâu!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "――絶対に、\n挫けてなんてあげませんから！"
+    },
+    {
+      "name": "",
+      "text": "Thế là, chuỗi ngày tập luyện cùng Verxina hướng tới Twinkle Series đã chính thức bắt đầu!",
+      "jpname": "モノローグ",
+      "jptext": "こうして、ヴィルシーナと\nトゥインクル・シリーズに向けて\nトレーニングの日々が始まった！"
+    }
+  ]
+}
