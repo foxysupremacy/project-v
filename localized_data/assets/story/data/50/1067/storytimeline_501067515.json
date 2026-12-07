@@ -1,0 +1,326 @@
+{
+  "title": "Là người nhà Satono, và là một Mã Nương",
+  "jptitle": "サトノ家として、ウマ娘として",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Chiều một ngày nghỉ, khi đang đi ngang qua gần cổng trường thì――",
+      "jpname": "モノローグ",
+      "jptext": "休みの日の夕方、校門の近くを\n通りかかると――"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Nghe bảo Satono-chan vẫn chưa về nữa hả?",
+      "jpname": "メジロライアン",
+      "jptext": "サトノちゃん、まだ帰ってないんだって？"
+    },
+    {
+      "name": "Mejiro Bright",
+      "text": "Có vẻ là thế ạ. Hay là chúng ta đứng đây chờ thêm một chút nữa nhé ạ.",
+      "jpname": "メジロブライト",
+      "jptext": "みたいですわね～。\nもう少し、ここでお待ちしましょうか～。",
+      "choice_data_list": [
+        "Satono Diamond có chuyện gì sao?",
+        "Satono Diamond xảy ra chuyện gì à?"
+      ],
+      "jpchoice_data_list": [
+        "サトノダイヤモンドがどうかした？",
+        "サトノダイヤモンドがどうかしたの？"
+      ]
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Anh là...... Trainer-san của Satono-chan, đúng không ạ?",
+      "jpname": "メジロライアン",
+      "jptext": "あなたは……\nサトノちゃんのトレーナーさん、ですよね？"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Thật ra sáng nay, Palmer có thấy Satono-chan ra ngoài. Hình như em ấy tới công ty thì phải ạ.",
+      "jpname": "メジロライアン",
+      "jptext": "実は今朝、サトノちゃんが出かけるのを\nパーマーが見たらしいんです。\nどうも会社に行ったらしくて。",
+      "choice_data_list": [
+        "Công ty sao!?"
+      ],
+      "jpchoice_data_list": [
+        "会社！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vừa ngạc nhiên trước lời nói bất ngờ ấy, tôi vừa nghe Mejiro Ryan kể rõ ngọn ngành. Hình như em ấy đã đến một trong các văn phòng của nhà Satono.",
+      "jpname": "モノローグ",
+      "jptext": "思わぬ言葉に驚きつつ、メジロライアンから\n詳しく話を聞いた。どうやらサトノ家の\nオフィスの1つに出かけたらしい。"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Em ấy bảo chiều tối sẽ về, thế mà mãi vẫn chưa thấy đâu nên tụi em hơi lo lắng......",
+      "jpname": "メジロライアン",
+      "jptext": "夕方には戻るって言ってたそうなんですけど、\n帰ってないのでちょっと心配で……。",
+      "choice_data_list": [
+        "Cảm ơn hai cô đã báo cho tôi biết nhé"
+      ],
+      "jpchoice_data_list": [
+        "話してくれてありがとう"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi bảo cứ để phần còn lại cho tôi lo, rồi quyết định gọi điện cho Satono Diamond.",
+      "jpname": "モノローグ",
+      "jptext": "あとは任せてほしいと告げ、\nサトノダイヤモンドに電話をすることにした。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "\"Ôi, Trainer-san đó sao ạ?\"",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "『あら、トレーナーさん？』",
+      "choice_data_list": [
+        "Nghe bảo em vẫn đang ở công ty à?"
+      ],
+      "jpchoice_data_list": [
+        "まだ会社にいるんだって？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi giải thích rằng mình đã nghe kể lại mọi chuyện, và nhóm Mejiro Ryan đang rất lo lắng cho em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "事情を聞いたこと、メジロライアンたちが\n心配していることを説明した。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "\"Ôi chao, hóa ra em đã làm mọi người lo lắng rồi ạ. Nhưng không sao nữa đâu anh. Công việc của em cũng gần xong cả rồi ạ\"",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "『まあ、ご心配をおかけしておりましたのね。\nですがもう大丈夫です。用事はほとんど\n終わりましたので』",
+      "choice_data_list": [
+        "Anh lo nên qua đón em đây"
+      ],
+      "jpchoice_data_list": [
+        "心配だから迎えに行くよ"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "\"Thật thế sao ạ? Vậy để em nhắn trước với bên ngoài cho phép anh vào trong văn phòng nhé\"",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "『よろしいのですか？　ではオフィス内に\n入れるよう、話を通しておきますね』"
+    },
+    {
+      "name": "",
+      "text": "Tôi bước vào tòa nhà được chỉ dẫn, rồi lên tới tầng nơi Satono Diamond đang ở.",
+      "jpname": "モノローグ",
+      "jptext": "教えてもらったビルに入り、\nサトノダイヤモンドのいる階へやって来た。"
+    },
+    {
+      "name": "",
+      "text": "Không biết em ấy đang ở đâu nhỉ. Tôi đảo mắt nhìn quanh thì――",
+      "jpname": "モノローグ",
+      "jptext": "彼女はどこにいるのだろう。\n辺りを見回すと――"
+    },
+    {
+      "name": "Nhân viên Tập đoàn Satono",
+      "text": "――Vậy, về chuyện giải đua từ thiện thì chúng ta xử lý thế nào thưa tiểu thư?",
+      "jpname": "サトノグループの社員",
+      "jptext": "――では、チャリティーレースの件は\nどういたしましょう？"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Trước tiên cần phải chốt lịch trình và địa điểm tổ chức đã.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "まずは日程と開催地を決定しなければ\nなりませんね。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Từ giờ đến buổi họp tuần sau, tôi và mẹ sẽ khoanh vùng một vài phương án trước.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "来週のミーティングまでに、\n私とお母さまで目星をつけておきます。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Để có thể thu hút thật nhiều người tham gia nhất, chúng ta hãy cùng dốc hết sức mình nhé♪",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "なるべく多くの方を集められるよう、\n共に尽力いたしましょう♪"
+    },
+    {
+      "name": "",
+      "text": "Người trông có vẻ là nhân viên công ty khẽ cúi chào rồi rời khỏi đó.",
+      "jpname": "モノローグ",
+      "jptext": "社員らしき人物は、やがて礼をして\nその場を去っていった。",
+      "choice_data_list": [
+        "Giải đua từ thiện à?"
+      ],
+      "jpchoice_data_list": [
+        "チャリティーレース？"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Trainer-san, anh đến nơi rồi đấy ạ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "トレーナーさん、到着してらしたのですね！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Hiện tại, trong khuôn khổ hoạt động thiện nguyện của tập đoàn nhà em, mọi người đang lên kế hoạch tổ chức một giải đua từ thiện ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "現在、我がグループの慈善事業の一環として\nチャリティーレースを計画しておりまして。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Em vừa là thành viên của nhà Satono, lại vừa là một Mã Nương, nên em nghĩ không biết mình có giúp ích được gì không và đang góp chút sức mọn vào đây ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "私はサトノ家の一員でありウマ娘ですから、\n何か手伝えることはないかと思い、\n微力ながら力添えしているのです。"
+    },
+    {
+      "name": "",
+      "text": "Vẻ mặt em ấy lúc kể lại chuyện này đĩnh đạc hơn thường ngày bội phần, nhìn là biết em ấy tham gia với tinh thần trách nhiệm rất cao.",
+      "jpname": "モノローグ",
+      "jptext": "そう語る彼女の表情はいつも以上に凛々しく、\n責任感を持って参加していることがわかる。",
+      "choice_data_list": [
+        "Quả không hổ danh là người nhà Satono nhỉ",
+        "Đúng là xứng danh thành viên nhà Satono thật đấy",
+        "Giải đua từ thiện đó em cũng tham gia chứ?",
+        "Em cũng sẽ tham dự giải đua từ thiện chứ?"
+      ],
+      "jpchoice_data_list": [
+        "さすがサトノ家の一員だな",
+        "さすがサトノ家の一員だね",
+        "チャリティーレースには君も参加を？",
+        "チャリティーレースには貴方も参加を？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vẻ mặt em ấy lúc kể lại chuyện này đĩnh đạc hơn thường ngày bội phần, nhìn là biết em ấy tham gia với tinh thần trách nhiệm rất cao.",
+      "jpname": "モノローグ",
+      "jptext": "そう語る彼女の表情はいつも以上に凛々しく、\n責任感を持って参加していることがわかる。",
+      "choice_data_list": [
+        "Quả không hổ danh là người nhà Satono nhỉ",
+        "Đúng là xứng danh thành viên nhà Satono thật đấy",
+        "Giải đua từ thiện đó em cũng tham gia chứ?",
+        "Em cũng sẽ tham dự giải đua từ thiện chứ?"
+      ],
+      "jpchoice_data_list": [
+        "さすがサトノ家の一員だな",
+        "さすがサトノ家の一員だね",
+        "チャリティーレースには君も参加を？",
+        "チャリティーレースには貴方も参加を？"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Hì hì, em cảm ơn anh nhiều ạ♪",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "ふふ、ありがとうございます♪"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Mai này em sẽ là người đứng đầu dẫn dắt gia tộc Satono. Em muốn nhân lúc này mở mang thêm tầm nhìn và tri thức cho bản thân ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "いずれはサトノ家の先頭に立つ身。\n今のうちに知見を広げていきたいと\n思っております。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Hơn nữa, khi được làm việc với tư cách là một người nhà Satono thế này, lòng em lại dâng trào quyết tâm muốn cố gắng hơn nữa ạ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "それに、こうしてサトノ家の者として\n働いていると、もっと頑張りたいという\n気持ちが湧いてきますから！"
+    },
+    {
+      "name": "",
+      "text": "Trong nụ cười của em ấy khi nói ra điều đó, ánh lên niềm tự hào của người đại diện cho gia tộc Satono.",
+      "jpname": "モノローグ",
+      "jptext": "そう語る彼女の笑顔には、サトノ家を\n代表する者としての誇りが浮かんでいた。"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "À, hai người về rồi đấy ạ! Satono-chan, mới đi làm việc về mà nét mặt vẫn tỉnh táo rạng rỡ ghê nha.",
+      "jpname": "メジロライアン",
+      "jptext": "あ、おかえりなさい！　サトノちゃん、\n仕事終わりなのにシャキっとした顔してるね。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vì em là người mang trọng trách gánh vác nhà Satono mà ạ. Chừng này thôi thì em phải xoay xở ngon lành chứ♪",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "サトノ家を背負って立つ者ですので。\nこのくらいのこと、こなせなくては♪"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "A ha ha, đúng y như lời Palmer kể luôn! Mấy chỗ đó giống hệt McQueen ấy.",
+      "jpname": "メジロライアン",
+      "jptext": "あはは、パーマーから聞いた通りだ！\nそういうところ、マックイーンとよく似てる。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Ôi, thật vậy sao ạ!? Ryan-san, chuyện đó em rất muốn được nghe chị kể thêm đấy ạ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "まあ、本当ですか！？　ライアンさん、\nそのお話、もっとお伺いしたいですっ！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vâng, em cũng dự định như thế ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "ええ、そのつもりです。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Như em vừa nói lúc nãy, em vừa là người nhà Satono, đồng thời cũng là một vận động viên thi đấu mà.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "先述の通り、私はサトノ家の一員であり\n競技者でもありますから。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Hiện tại em vẫn còn non kinh nghiệm, nhưng mai sau em muốn cống hiến cho cả nhà Satono lẫn giới đua tranh nữa ạ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "今は若輩の身ですが、いずれはサトノ家にも\nレース業界にも、どちらにも貢献したいと\n思っているのです！"
+    },
+    {
+      "name": "",
+      "text": "Từ đôi mắt không chỉ hướng về hiện tại mà còn dõi theo cả tương lai xa kia của em ấy, dường như có thể thoáng thấy dáng vẻ rực rỡ trong ngày mai.",
+      "jpname": "モノローグ",
+      "jptext": "今だけでなくその先も見据えている\n彼女の瞳からは、輝かしい将来の姿が\n垣間見えるようだった。"
+    },
+    {
+      "name": "Mejiro Bright",
+      "text": "Ôi, mừng hai người đã về ạ. Công việc hôm nay thế nào rồi ạ?",
+      "jpname": "メジロブライト",
+      "jptext": "あら、おかえりなさいませ～。\nお仕事はいかがでしたか？"
+    },
+    {
+      "name": "",
+      "text": "Satono Diamond bèn kể cho hai người ra đón mình nghe về giải đua từ thiện.",
+      "jpname": "モノローグ",
+      "jptext": "サトノダイヤモンドは、出迎えてくれた\n2人にチャリティーレースの話をした。"
+    },
+    {
+      "name": "Mejiro Bright",
+      "text": "Chà, nghe thật thú vị quá đi ạ! Giải đua đó, tôi cũng muốn thử tham gia một phen xem sao ạ.",
+      "jpname": "メジロブライト",
+      "jptext": "まあ、とっても面白いお話ですわね～！\nそのレース、わたくしも出てみたいですわ～。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Rất hoan nghênh luôn ạ! Em luôn nhiệt liệt chào đón mọi người nhà Mejiro!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "ぜひぜひ！　メジロ家のみなさん大歓迎です！"
+    },
+    {
+      "name": "Mejiro Bright",
+      "text": "Hì hì hì♪ Đã mất công tham gia rồi thì tôi xin phép nhắm tới chức vô địch luôn nhé ạ.",
+      "jpname": "メジロブライト",
+      "jptext": "ふふふ♪　せっかくですから、\n優勝を狙わせていただきますわね～。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vâng, đã là thi đấu thì phải như thế mới được chứ ạ! Em cũng sẽ dốc toàn lực ra tiếp chiêu chị đấy♪",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "ええ、競う以上、そうでなくては！\n私も本気でお相手いたしますっ♪"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Cả hai đúng là giống nhau thật đấy nhỉ? A ha ha, chẳng biết rồi sẽ ra sao nữa đây......",
+      "jpname": "メジロライアン",
+      "jptext": "似た者同士、なんですかね？\nあはは、どうなることやら……。"
+    }
+  ]
+}

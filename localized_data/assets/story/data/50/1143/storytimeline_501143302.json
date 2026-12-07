@@ -1,0 +1,556 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Trên đường trở về sau một ngày cùng em ấy đi mua sắm ở khu phố mua sắm.",
+      "jpname": "モノローグ",
+      "jptext": "彼女とともに、商店街へ買い物に\n出かけたある日の帰り道。"
+    },
+    {
+      "name": "Người dân khu phố mua sắm",
+      "text": "Nào nào, Lễ hội Bốc thăm Trúng thưởng Đầu xuân đang diễn ra tưng bừng đây! Giải Đặc biệt chính là \"Vé du lịch suối nước nóng\" đấy!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Vé du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người dân khu phố mua sắm",
+      "text": "Giải Nhất là \"Hamburger Cà Rốt Thượng Hạng\", Giải Nhì là \"Núi Cà Rốt\", Giải Ba là \"1 Củ Cà Rốt\"!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người dân khu phố mua sắm",
+      "text": "Nào nào, bốc thăm trúng thưởng vui ơi là vui đây! Ai cũng mời tham gia nhé!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi chao, náo nhiệt vui mắt quá anh nhỉ. Bốc thăm trúng thưởng ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まぁ、素敵な賑わいですね。\n福引、ですか。"
+    },
+    {
+      "name": "Người dân khu phố mua sắm",
+      "text": "Cô bé Mã Nương đằng kia nữa, nhất định tham gia nhé! Quay một lượt rồi hẳn về nha!",
+      "jpname": "商店街の人",
+      "jptext": "そちらのウマ娘さんも、ぜひ！\n福引して帰ってね～！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi chao...... hi hi. Nhân tiện có dịp thế này, em qua tham gia một chút có được không ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まぁ……ふふっ。せっかくですし、\n加わってきてもよろしいですか？"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Thật ra lúc nãy khi mua đồ, em vừa được tặng 1 tấm phiếu đấy ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "実は、先ほどのお買い物で、\n1枚いただいていて。",
+      "choice_data_list": [
+        "Tất nhiên rồi, em đi nhé"
+      ],
+      "jpchoice_data_list": [
+        "もちろん、いってらっしゃい"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Em cảm ơn anh. Không biết có trúng được món gì không đây......♪",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ありがとうございます。\nなにか当たるかしら……♪"
+    },
+    {
+      "name": "",
+      "text": "Victoire Pisa hào hứng xoay cần quay của lồng bốc thăm!",
+      "jpname": "モノローグ",
+      "jptext": "ヴィクトワールピサが勇んで\n抽選器のレバーを回した！"
+    },
+    {
+      "name": "",
+      "text": "Và kết quả là——",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người dân khu phố mua sắm",
+      "text": "Không thể tin được! Xin chúc mừng!! Giải Đặc biệt \"Vé du lịch suối nước nóng\" đã có chủ nhân rồi!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hả......!?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ええ……っ！？"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Không ngờ lại trúng ngay \"Vé du lịch suối nước nóng\" cơ chứ......!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まさか『温泉旅行券』が\n当たってしまうなんて……！",
+      "choice_data_list": [
+        "Chúc mừng em, tuyệt quá rồi!",
+        "Chúc mừng em nhé, may quá rồi!"
+      ],
+      "jpchoice_data_list": [
+        "おめでとう、よかったな！",
+        "おめでとう、よかったね！"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hi hi, vâng ạ! Em cảm ơn anh nhiều♪",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ふふっ、はい！\nありがとうございます♪"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Được đi suối nước nóng...... em vui lắm luôn ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "温泉なんて……嬉しいです。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "À phải rồi, nếu tiện thì Trainer-san cũng đi cùng em nhé?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "そうだわ、\nよろしければトレーナーさんも\nまいりませんか？",
+      "choice_data_list": [
+        "Anh á? Ờ thì...... có ổn không đấy?",
+        "Anh sao? Ừm...... liệu có được không em?"
+      ],
+      "jpchoice_data_list": [
+        "俺？ええと……いいのか？",
+        "私？ええと……いいの？"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Vâng, nhất định rồi ạ. Vì hình như đây là cặp vé dành cho 2 người mà.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ええ、ぜひ。\nどうやらペアチケットのようですから。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ở khu phố suối nước nóng bảng lảng hơi sương, cùng ngắm chung một khung cảnh, thưởng thức chung những món ăn, ngâm mình trong làn nước ấm......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "湯煙のたゆたう温泉街で、\n同じ景色を見て、同じものを食べて、\nお湯につかって……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Cùng nhau thư thái được chữa lành bởi những điều giống nhau......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "一緒にのんびりと\n同じもので癒やされる……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Một ngày như thế thật sự rất tuyệt vời. Anh thấy sao ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "そんな一日、とっても素敵です。\nいかがでしょうか？"
+    },
+    {
+      "name": "",
+      "text": "Dù thoạt nghĩ không biết có nên từ chối hay không...... nhưng em ấy đã ngỏ lời đến mức này, từ chối thẳng thừng thì cũng không đành.",
+      "jpname": "モノローグ",
+      "jptext": "断るべきだろうか、とは思いつつ……\nここまで言ってくれるのなら、\n無下にするのもなんだろう。",
+      "choice_data_list": [
+        "Ừ...... anh hiểu rồi. Chúng ta cùng đi nhé",
+        "Ừm...... anh hiểu rồi. Chúng ta cùng đi nhé"
+      ],
+      "jpchoice_data_list": [
+        "ああ……わかった。一緒に行こう",
+        "うん……わかった。一緒に行こう"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi chao♪ Em cảm ơn anh rất nhiều......!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まぁ♪\nありがとうございます……！"
+    },
+    {
+      "name": "",
+      "text": "Thế là, khi lịch trình ở Twinkle Series tạm lắng xuống, tôi đã quyết định sẽ cùng em ấy đi du lịch suối nước nóng.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、トゥインクル・シリーズが\n落ち着いた頃合いで、\n彼女とともに温泉旅行へ行くことになった。"
+    },
+    {
+      "name": "Người dân khu phố mua sắm",
+      "text": "Xin chúc mừng, Giải Nhất đây! Phần thưởng là \"Hamburger Cà Rốt Thượng Hạng\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi chao......♪ Hi hi, trúng được rồi này. Mà công nhận, mùi thơm hấp dẫn quá đi......♪",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まぁ……♪　ふふっ、やりました。\nそれにしても、いい香り……♪"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "——À đúng rồi.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "――そうだわ。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "À này, Trainer-san. Nếu anh không ngại thì chúng ta cùng ăn chung nhé?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "あの、トレーナーさん。\nよろしければ一緒に食べませんか？",
+      "choice_data_list": [
+        "Có ổn không đấy?",
+        "Có được không vậy em?"
+      ],
+      "jpchoice_data_list": [
+        "いいのか？",
+        "いいの？"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Vâng, tất nhiên rồi ạ. Hai người cùng ăn bao giờ cũng thấy ngon hơn nhiều mà.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ええ、もちろん。ふたりで\n食べたほうがよりおいしいものです。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hơn nữa—— em vừa nghĩ ra một ý tưởng nho nhỏ rất hay đấy ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "それに――\n少しいいことを思いついたのです。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Xin mời dùng món khai vị ướp giấm ạ. Kính mời quý khách thưởng thức vị chua dịu kích thích vị giác.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "こちら、オードブルのマリネでございます。\n食欲のそそられる酸味をお楽しみください。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Tiếp sau đây là món súp kem potage. Vị ngọt thanh và độ béo ngậy hòa quyện vô cùng ăn ý với nước sốt demi-glace của hamburger đấy ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "このあとは、ポタージュ。\n柔らかな甘みとコクがハンバーグの\nデミグラスソースとよく合います。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Và cuối cùng, sau bao chờ đợi...... xin trân trọng dọn lên món Hamburger đây ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "そして、満を持して……\nハンバーグでございます。",
+      "choice_data_list": [
+        "C-Cảm ơn em!?"
+      ],
+      "jpchoice_data_list": [
+        "あ、ありがとう！？"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hi hi...... em nói vui vậy thôi. Tất cả đều là những món làm đơn giản ấy mà.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ふふっ、……なんて。\nどれも簡単に用意したものばかりですが。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Đã mất công chuẩn bị nên em muốn cùng anh tận hưởng vòng kết nối ẩm thực luôn ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "せっかくですから、\nお料理の輪を楽しみたくって。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Vả lại...... mỗi khi nhận được đồ ăn ngon, thỉnh thoảng mẹ em cũng hay bày biện như thế này lắm.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "それに……よい食べ物をいただいたとき、\n母もたまにこうしてくれていたのです。"
+    },
+    {
+      "name": "Mẹ của Pisa",
+      "text": "Món khai vị carpaccio, còn súp là súp consomme.",
+      "jpname": "ピサの母親",
+      "jptext": "前菜のカルパッチョ、\nスープはコンソメスープ。"
+    },
+    {
+      "name": "Mẹ của Pisa",
+      "text": "Và xin mời thưởng thức món chính là gà bít tết đây ạ!",
+      "jpname": "ピサの母親",
+      "jptext": "そして、メインディッシュの\nチキンステーキでございます！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Em cũng mong muốn anh được biết đến niềm vui giống như lúc ấy......♪",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "あのときの楽しさを、\nあなたにも知っていただきたいな、と……♪",
+      "choice_data_list": [
+        "Pisa......"
+      ],
+      "jpchoice_data_list": [
+        "ピサ……"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hi hi. Nào, có rất nhiều món ngon luôn đấy ạ, chúng ta mau thưởng thức ngay thôi anh......♪",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ふふっ。\nさぁ、お料理はたくさんありますもの、\nさっそくいただきましょうか……♪"
+    },
+    {
+      "name": "",
+      "text": "Món hamburger tôi ăn ngày hôm ấy hòa quyện tuyệt vời cùng món ướp giấm và súp kem potage, mang một hương vị vô cùng dịu dàng.",
+      "jpname": "モノローグ",
+      "jptext": "その日食べたハンバーグは、\nマリネやポタージュとよくマッチした、\nとても優しい味のハンバーグだった。"
+    },
+    {
+      "name": "Người dân khu phố mua sắm",
+      "text": "Giải Nhì đây!! Phần thưởng là \"Núi Cà Rốt\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi chao, vui quá đi mất......!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まぁ、嬉しい……！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Mà công nhận...... ấn tượng thật đấy anh nhỉ. Hi hi, nhiều đến mức này cơ mà.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "それにしても……すごいですね。\nふふっ、こんなにたくさん。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Trông thì ngon ơi là ngon đấy, nhưng một mình em chắc ăn không hết nổi mất rồi.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "とってもおいしそうだけれど、\nひとりでは食べられそうにないですね。",
+      "choice_data_list": [
+        "Nếu chia cho bạn bè thì mọi người sẽ vui lắm đấy?",
+        "Nếu em chia cho bạn bè thì chắc mọi người sẽ thích lắm đấy?"
+      ],
+      "jpchoice_data_list": [
+        "友人たちにわけたら喜ぶんじゃないか？",
+        "友人たちにわけたら喜ぶんじゃない？"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "......Vâng, đúng thế ạ. Em sẽ mang về ký túc xá chia bớt cho mọi người vậy.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "……そうですね。寮に持ち帰って、\nおすそわけしてみます。"
+    },
+    {
+      "name": "Rulership",
+      "text": "——Cái gì cơ, có cả đống cà rốt sao?",
+      "jpname": "ルーラーシップ",
+      "jptext": "――なんだって、大量のにんじんがある？"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Vâng ạ. Mình quay trúng ở quầy bốc thăm, nếu cậu không phiền thì——",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ええ。\n福引で当てまして、よろしければ――"
+    },
+    {
+      "name": "Rulership",
+      "text": "Khoan, khoan đã nào! Lẽ nào đây là ý trời sắp đặt......?",
+      "jpname": "ルーラーシップ",
+      "jptext": "いや、待て、待て！\n神の思し召しか……？"
+    },
+    {
+      "name": "Rulership",
+      "text": "Thật ra thì—— trong phòng tôi lúc này đang có hẳn 5kg khoai tây đấy.",
+      "jpname": "ルーラーシップ",
+      "jptext": "実は――今部屋に、\n5kgのじゃがいもがある。"
+    },
+    {
+      "name": "Rulership",
+      "text": "Hỏi tại sao ư—— là giải thưởng trúng trò chơi đấy. Ai mà ngờ lại trúng thật cơ chứ.",
+      "jpname": "ルーラーシップ",
+      "jptext": "なぜって――ゲームの懸賞だ。まさか、\n本当に当たるだなんて思わないだろう。"
+    },
+    {
+      "name": "Rose Kingdom",
+      "text": "Ra vậy. Thế nên mới thành buổi nấu cả nồi cà ri khổng lồ này đây.",
+      "jpname": "ローズキングダム",
+      "jptext": "なるほど。\nそれで、大量のカレー作り、か。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Xin lỗi vì đã gọi mọi người tới nhé. Chỉ có hai đứa mình thì e là không tài nào xử lý hết được.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "お呼び立てしてすみません。\nふたりではとても捌けそうになくって。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Tôi đã tính toán sẵn công thức gấp 10 lần lượng thông thường rồi. Riêng lượng nước và viên gia vị cà ri xin hãy tuân thủ tuyệt đối nhé.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "通常量の10倍のレシピを計算いたしました。\n水、ルーは特に、厳守でお願いいたします。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hi hi, mong là mọi người sẽ thích món này thật nhiều......♪",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ふふっ、\nみなさん喜んでくださるといいですね……♪"
+    },
+    {
+      "name": "",
+      "text": "Tối hôm ấy, trên bàn ăn của nhà ăn ký túc xá Miho lẫn Ritto đều bày đầy món cà ri tự tay các học viên nấu.",
+      "jpname": "モノローグ",
+      "jptext": "その夜、美浦寮と栗東寮の食堂には、\n生徒の手作りカレーが並んだのだった。"
+    },
+    {
+      "name": "Người dân khu phố mua sắm",
+      "text": "Giải Ba đây! Phần thưởng là \"1 Củ Cà Rốt\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi chao, 1 củ cà rốt......!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まぁ、にんじん1本……！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hi hi, trông dễ thương ghê anh nhỉ. Màu vỏ cũng tươi tắn nữa——...... À phải rồi.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ふふっ、かわいらしいですね。\n皮の色も鮮やかで――……そうだわ。",
+      "choice_data_list": [
+        "?"
+      ],
+      "jpchoice_data_list": [
+        "？"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Có một việc mà em muốn thử làm một chút ấy mà.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "少し、やってみたいことがあったんです。"
+    },
+    {
+      "name": "",
+      "text": "(Soạt soạt, soạt soạt......)",
+      "jpname": "モノローグ",
+      "jptext": "（シャリシャリ、シャリシャリ……）"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "......Sắp xong rồi, cố thêm chút nữa——",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "……もう少し、もう少し――"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "......Á, làm được rồi!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "……っ、できました！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Em gọt được vỏ cả 1 củ cà rốt liền một mạch không bị đứt khúc luôn này......♪",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "途切れることなくにんじん1本、\n皮がむけました……♪"
+    },
+    {
+      "name": "",
+      "text": "Dù sao đi nữa, món kinpira được làm sau đó từ cả củ lẫn phần vỏ cà rốt đều rất ngon.",
+      "jpname": "モノローグ",
+      "jptext": "なにはともあれ、\nその後皮も一緒に使って作った\nきんぴらは、とてもおいしかった。"
+    },
+    {
+      "name": "Người dân khu phố mua sắm",
+      "text": "Tiếc quá, trật mất rồi! Quà tham gia là \"Khăn giấy\" nhé.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi chao......! Trật mất rồi ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まぁ……！　はずれ、ですか。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Tuy có hơi tiếc một chút nhưng...... ——hộp khăn giấy này cũng đẹp lắm anh nhỉ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "残念ですが……\n――これも、素敵なティッシュですね。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Có nó thì lỡ ai rơi nước mắt cũng không lo thiếu đồ lau rồi. Em sẽ trân trọng giữ lại dùng ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "零れた涙をふくのに、困らなさそう。\n大切にいただいておきます。"
+    },
+    {
+      "name": "",
+      "text": "Nói đoạn, Victoire Pisa cẩn thận cất hộp khăn giấy vừa bốc trúng vào túi.",
+      "jpname": "モノローグ",
+      "jptext": "と、当たったティッシュを丁寧にしまう、\nヴィクトワールピサだった。"
+    }
+  ]
+}

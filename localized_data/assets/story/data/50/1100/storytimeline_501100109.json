@@ -1,0 +1,542 @@
+{
+  "title": "Giáng sinh",
+  "jptitle": "クリスマス",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Giáng sinh. Mỗi người lại có một cách đón ngày lễ này khác nhau.",
+      "jpname": "モノローグ",
+      "jptext": "――クリスマス。\nその過ごし方は人それぞれだ。"
+    },
+    {
+      "name": "",
+      "text": "Có người mở tiệc tưng bừng. Có người lặng lẽ quây quần ấm cúng. Và......",
+      "jpname": "モノローグ",
+      "jptext": "華やかなパーティーを開く人。\nしっとりと祝う人。そして――"
+    },
+    {
+      "name": "",
+      "text": "(Xèo xèo xèo!)",
+      "jpname": "モノローグ",
+      "jptext": "（ジュウウウウ！）"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Ôi chao, chưa được nướng thịt ngay đâu nhé. Đầu tiên là phải nâng ly chúc mừng trước đã nào.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "おやおや、お肉はまだ焼いちゃだめよぉ。\nまず最初は乾杯だからねぇ。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Mọi người đã cầm ly hết cả chưa? Nào, chúng ta cùng hô nhé, một, hai......!",
+      "jpname": "ワンダーアキュート",
+      "jptext": "みんな、グラスは持ったかい？\nそれじゃあいくよ、せーの……！"
+    },
+    {
+      "name": "Các học viên boxing",
+      "text": "Cạn ly!",
+      "jpname": "ボクシング練習生たち",
+      "jptext": "乾杯ー！"
+    },
+    {
+      "name": "",
+      "text": "Nhà của Wonder Acute vốn là một phòng tập boxing. Chúng tôi mượn tạm bãi đỗ xe của cửa hàng tiện lợi bên cạnh để......",
+      "jpname": "モノローグ",
+      "jptext": "ワンダーアキュートの実家である、\nボクシングジム。\nその隣のコンビニ駐車場を借りて――"
+    },
+    {
+      "name": "",
+      "text": "tổ chức tiệc thịt nướng Giáng sinh cùng các học viên.",
+      "jpname": "モノローグ",
+      "jptext": "練習生と共にクリスマス焼き肉パーティーを\n開くことになった。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Có ai hết nước uống chưa nào? Cạn ly rồi thì để tôi rót thêm cho nhé.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "飲み物がなくなった子はいないかい？\n空になったら、注いであげようねぇ。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Nghe này nhé? Thịt mà còn sống là không được ăn đâu đấy. Với lại......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "いいかい？　お肉は生のまんま食べたら\nいけないよ。それから……。"
+    },
+    {
+      "name": "Học viên boxing 1",
+      "text": "Tiểu thư à, đừng chỉ lo chăm sóc bọn tôi mãi thế, cô cũng vui chơi cùng đi chứ.",
+      "jpname": "ボクシング練習生1",
+      "jptext": "お嬢さん、世話ばかり焼いてないで\n楽しんでくださいよ。"
+    },
+    {
+      "name": "Học viên boxing 2",
+      "text": "Đúng đấy, bữa tiệc Giáng sinh này cũng là dịp để ăn mừng thành tích của tiểu thư mà.",
+      "jpname": "ボクシング練習生2",
+      "jptext": "そうそう、このクリパはお嬢さんの活躍を\n祝う会でもあるんですから。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "......Nghe mọi người nói thế thì cũng ngại thật đấy.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "……と言われてもねぇ。"
+    },
+    {
+      "name": "Học viên boxing 1",
+      "text": "Ấy chà, Trainer-san! Cảm ơn anh vì lúc nào cũng chỉ dạy cho tiểu thư sắc bén hết sảy nhé!",
+      "jpname": "ボクシング練習生1",
+      "jptext": "いやートレーナーさん！　いつもお嬢さんに\nキレッキレの指導、ありがとうございます！"
+    },
+    {
+      "name": "Học viên boxing 2",
+      "text": "Tác phong chỉ đạo ở trường đua của anh cũng ngầu lắm đấy ạ. Cứ như nắm rõ cách khơi dậy tinh thần cho tiểu thư vậy.",
+      "jpname": "ボクシング練習生2",
+      "jptext": "レース場でのセコンドっぷりも、\nすごいっすよねぇ。お嬢さんの奮い立たせ方、\nわかってるっていうか。",
+      "choice_data_list": [
+        "Không, có gì đâu......",
+        "Đâu có, quá lời rồi......"
+      ],
+      "jpchoice_data_list": [
+        "いや、そんなことは……",
+        "いえ、そんなことは……"
+      ]
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Trainer-san vẫn chưa nhận ra đâu nhé. Rằng bản thân anh đã làm tốt đến nhường nào ấy.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "トレーナーさんはわかっていないのよ。\n自分がどれほど上手にやれてるか。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Em thật lòng cảm ơn anh nhiều lắm.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "ほんとうにありがとうねぇ。"
+    },
+    {
+      "name": "",
+      "text": "Đang trò chuyện như thế thì từ phòng tập bên cạnh vọng sang tiếng đấm đệm khô khốc.",
+      "jpname": "モノローグ",
+      "jptext": "そんな話をしていると――隣のジムから\n渇いたミットの音が聞こえてきた。"
+    },
+    {
+      "name": "",
+      "text": "(Bốp bốp, bốp!)",
+      "jpname": "モノローグ",
+      "jptext": "（パンパン、パンッ！）"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Ơ kìa, vẫn còn người nhịn ăn để tập luyện sao?",
+      "jpname": "ワンダーアキュート",
+      "jptext": "おや、食べないで練習している子も\nいるのかい？"
+    },
+    {
+      "name": "Học viên boxing 1",
+      "text": "Vâng, mấy đứa sắp thượng đài đều đang trong giai đoạn ép cân cả.",
+      "jpname": "ボクシング練習生1",
+      "jptext": "ええ、本番間近のやつらは減量中ですから。"
+    },
+    {
+      "name": "Học viên boxing 1",
+      "text": "Ai nấy đều cố gắng lắm ạ. Tất cả đều bảo quyết không chịu thua tiểu thư đâu.",
+      "jpname": "ボクシング練習生1",
+      "jptext": "みんな頑張ってますよ。\nお嬢さんに負けるもんかって。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Thế à, thế à. Giỏi quá đi mất, đáng khen thật đấy.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "そうかいそうかい。\nえらいねぇ、立派だねぇ。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Không ăn được thì ít ra cũng uống chút nước chứ. Ừm, cái ly, cái ly glass...... glass đâu rồi nhỉ......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "食べるのはだめでも、せめて飲み物ぐらいは。\nえーと、グラス、グラス……グラスはと……。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "......Grass-chan!?",
+      "jpname": "ワンダーアキュート",
+      "jptext": "……グラスちゃん！？"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Xin chào, Acute-senpai.",
+      "jpname": "グラスワンダー",
+      "jptext": "こんにちは、アキュート先輩。"
+    },
+    {
+      "name": "",
+      "text": "......Thật bất ngờ. Mã Nương này là Grass Wonder.",
+      "jpname": "モノローグ",
+      "jptext": "……驚いた。\nこのウマ娘はグラスワンダー。"
+    },
+    {
+      "name": "",
+      "text": "Một cô gái từ Mỹ trở về, mang vẻ đẹp Yamato Nadeshiko...... hay đúng hơn là một Mã Nương mang tinh thần thượng võ trong tim. Sao em ấy lại ở nơi này......?",
+      "jpname": "モノローグ",
+      "jptext": "アメリカ帰りの帰国子女で、大和撫子……\nというか、心に武を宿すウマ娘だ。\nどうして、こんなところに……？"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "À, bị mùi thịt nướng thơm lừng thu hút tới đây hả? Nếu vậy thì......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "あ～、お肉の香りに惹かれたんかねぇ。\nそれなら～……。"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Không ạ, tôi không cần đồ ăn đâu. Thay vào đó......",
+      "jpname": "グラスワンダー",
+      "jptext": "いえ、食べ物はいりません。\nその代わりに――"
+    },
+    {
+      "name": "",
+      "text": "(Bốp bốp, bốp!)",
+      "jpname": "モノローグ",
+      "jptext": "（パンパン、パンッ！）"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Tôi xin phép thưởng thức âm thanh này nhé. Hay quá...... tiếng vọng khô khốc của đấu chí. Đây mới đích thực là phong nhã......",
+      "jpname": "グラスワンダー",
+      "jptext": "この音を頂戴します。いいですね……\n渇いた闘志の音。これこそが風流……。"
+    },
+    {
+      "name": "",
+      "text": "Bảo tiếng đấm đệm là phong nhã...... cảm quan đó tôi không hiểu rõ lắm. Nhưng có lẽ Grass Wonder có mỹ học riêng của em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "ミット音が風流……という感覚はよく\nわからない。だがグラスワンダーには\n独自の美学があるのだろう。"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Nhưng mà, sự khác biệt trong những âm thanh này...... Trong số các học viên boxing cũng có nhiều kiểu người lắm phải không ạ?",
+      "jpname": "グラスワンダー",
+      "jptext": "でも、この音の差は……。\nボクシング練習生にも\nいろいろな方がいるのでしょうか？"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Âm vang hoàn toàn khác nhau. Từ những tiếng đấm tràn đầy sức trẻ cho đến những tiếng đấm đầy điêu luyện.",
+      "jpname": "グラスワンダー",
+      "jptext": "響きが違います。\n若々しい音から、熟達した音まで。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Đúng đấy. Từ những bạn trẻ chuẩn bị ra mắt cho đến những người kỳ cựu, đủ cả đấy.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "そうねぇ。これからデビューする子から\nベテランまで、さまざまよぉ。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Những người sắp giải nghệ thì sức lực cũng không còn được bao nhiêu nữa......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "引退間際の人は、そんなには\nぱわーもねぇ……。"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Vậy sao ạ. Nếu ví von thì......",
+      "jpname": "グラスワンダー",
+      "jptext": "そうですか。言うならば――"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Chồi non mới nhú mang vẻ dũng mãnh cũng thật đáng quý. Mà......",
+      "jpname": "グラスワンダー",
+      "jptext": "萌え出づる若芽の猛々しさもよし。\nまた――"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Chiếc lá úa chống chọi lại quy luật rơi rụng, mơ về ngày lại được sum suê xanh tốt một lần nữa cũng thật đáng trân trọng, đúng không ạ?",
+      "jpname": "グラスワンダー",
+      "jptext": "落ちるのに抗い、青々と茂る日を\n再び夢見る枯れ葉もよし、ですね。",
+      "choice_data_list": [
+        "Mơ...... một lần nữa ư?"
+      ],
+      "jpchoice_data_list": [
+        "再び……夢見る？"
+      ]
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "......Vâng. Dù âm thanh có yếu ớt đi chăng nữa, ở đó vẫn chẳng hề có chút sắc thái bỏ cuộc nào.",
+      "jpname": "グラスワンダー",
+      "jptext": "……はい。たとえ音は弱くとも、\nそこに諦めの色は感じません。"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Chỉ có ý chí tiến bước hướng tới chiến thắng mà thôi. Tôi cảm nhận được điều đó...... thật mãnh liệt...... vô cùng mãnh liệt......",
+      "jpname": "グラスワンダー",
+      "jptext": "ただ勝利を目指して進む意志。\nそれを感じるのです……強く……強く……。"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Nơi đây thật sự là một chốn tuyệt vời. Đứng tại đây khiến tâm thân như được gột rửa thanh khiết vậy......",
+      "jpname": "グラスワンダー",
+      "jptext": "ここは――いい場所ですね。立っていると\n清冽に身が洗われるような……。"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Ở đây có...... vần thơ Waka của những chiến binh.",
+      "jpname": "グラスワンダー",
+      "jptext": "ここには――戦う者たちの和歌がある。"
+    },
+    {
+      "name": "Học viên boxing 1",
+      "text": "Ồ......! Cô hiểu được điều đó sao, Grass Wonder-san!",
+      "jpname": "ボクシング練習生1",
+      "jptext": "おお……！　なんかわかってくれてますね、\nグラスワンダーさん！"
+    },
+    {
+      "name": "Học viên boxing 2",
+      "text": "Nào nào, mời cô làm một ly nước ép cho thật đã khát! Xin cứ tự nhiên thoải mái nhé!",
+      "jpname": "ボクシング練習生2",
+      "jptext": "ささ、どうぞジュースでもググっと一杯！\nどうか、くつろいでいってください！"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Ôi chà, mọi người chu đáo quá, thật ngại quá đi mất♪",
+      "jpname": "グラスワンダー",
+      "jptext": "あら～、お気遣い、どうもすみません♪"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Nhưng tôi nhập hội cùng mọi người có tiện không ạ, Acute-senpai?",
+      "jpname": "グラスワンダー",
+      "jptext": "でも私、混ざってしまっていいんでしょうか、\nアキュート先輩？"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Được chứ, được chứ...... Cô bé ngoan như Grass-chan thì tất nhiên luôn được chào đón nhiệt tình rồi.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "ええ、ええ……グラスちゃんみたいな\nいい子なら、もちろん大歓迎よぉ。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Lần sau cứ ghé chơi bất cứ lúc nào nhé. Coi như đây cũng là cái duyên vậy.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "また、いつでも来てちょうだいね。\nこれもご縁と思って。"
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Vâng, xin cảm ơn ạ. Tôi rất thích nơi này, thật sự rất thích.",
+      "jpname": "グラスワンダー",
+      "jptext": "はい、ありがとうございます。\n私、ここが気にいりました、とても。"
+    },
+    {
+      "name": "",
+      "text": "Vần thơ Waka của những chiến binh. Không chỉ đơn thuần chống chọi, mà còn mơ về ngày tỏa sáng trở lại......",
+      "jpname": "モノローグ",
+      "jptext": "――戦う者たちの和歌。ただ抗うだけでなく、\nまた返り咲く日を夢見て……。"
+    },
+    {
+      "name": "",
+      "text": "Lời nói ấy...... nghe cứ như một món quà Giáng sinh đầy sâu sắc vậy.",
+      "jpname": "モノローグ",
+      "jptext": "その言葉は……味わい深い\nクリスマスプレゼントにも思えた。",
+      "choice_data_list": [
+        "Acute......"
+      ],
+      "jpchoice_data_list": [
+        "アキュート……"
+      ]
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Có chuyện gì thế hả, Trainer-san?",
+      "jpname": "ワンダーアキュート",
+      "jptext": "なにかねぇ、トレーナーさん？",
+      "choice_data_list": [
+        "......Cố lên nhé em, vẫn còn dài lắm",
+        "......Cùng cố gắng nhé em, vẫn còn tiếp tục mà"
+      ],
+      "jpchoice_data_list": [
+        "……頑張ろうな、まだまだ",
+        "……頑張ろうね、まだまだ"
+      ]
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "......Vâng. Đúng đấy, đúng thật đấy anh ạ.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "……ええ。\nそうねぇ、そうだねぇ。"
+    },
+    {
+      "name": "",
+      "text": "(Leng keng, leng keng......)",
+      "jpname": "モノローグ",
+      "jptext": "（シャンシャンシャン……）"
+    },
+    {
+      "name": "",
+      "text": "Phúc âm đêm Giáng sinh. Điều đó không chỉ dành riêng cho những đôi lứa yêu nhau.",
+      "jpname": "モノローグ",
+      "jptext": "クリスマスの福音。\nそれは――恋人たちだけのものではない。"
+    },
+    {
+      "name": "",
+      "text": "Mà còn vang vọng công bằng vì tất cả những ai không chịu từ bỏ ngày mai......",
+      "jpname": "モノローグ",
+      "jptext": "明日をあきらめない者たちのために、\n平等に鳴り響く……。"
+    },
+    {
+      "name": "",
+      "text": "Mà còn vang vọng công bằng vì tất cả những ai không chịu từ bỏ ngày mai......",
+      "jpname": "モノローグ",
+      "jptext": "明日をあきらめない者たちのために、\n平等に鳴り響く……。"
+    },
+    {
+      "name": "",
+      "text": "Và rồi, đêm hôm ấy. Khi hai chúng tôi cùng dạo bước giữa ánh đèn Giáng sinh lung linh......",
+      "jpname": "モノローグ",
+      "jptext": "そして、その夜。一緒にクリスマス・\nイルミネーションの中を歩いていると……。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Ưm...... Chốn phồn hoa hiện đại thế này sao em thấy chẳng yên lòng chút nào......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "むむむ……どうも\nはいからな場所は落ち着かないねぇ……。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Cứ thấy hoa cả mắt sao ấy...... Ô kìa, đằng kia là......?",
+      "jpname": "ワンダーアキュート",
+      "jptext": "目がチカチカするというか……。\nおや、あれは……？"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Trainer-san, cỡ kia thì đẹp mà cũng không chói mắt lắm anh nhỉ.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "トレーナーさん、あれくらいなら、\n綺麗でもそんなにチカチカはしないねぇ。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Kìa anh, đồ chạm bạc thủ công kìa. Đẹp ghê......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "ほれ、銀細工。ほれほれ……。",
+      "choice_data_list": [
+        "À, đúng thật đấy",
+        "À, đúng thật nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "あ、本当だな",
+        "あ、本当だね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhìn theo hướng em ấy chỉ...... dưới mái hiên có bày bán những món đồ bạc thủ công xinh xắn. Nào là hình vòng hoa Giáng sinh, hình chiếc tất đủ cả.",
+      "jpname": "モノローグ",
+      "jptext": "見ると……軒先で\nかわいい銀細工が売られていた。\nクリスマスリース型や靴下型など。"
+    },
+    {
+      "name": "",
+      "text": "Món nào giá cũng phải chăng mà lại rất dễ thương. Trong số đó, tôi chọn lấy một món mà Wonder Acute có vẻ sẽ thích......",
+      "jpname": "モノローグ",
+      "jptext": "どれもお手頃で、しかもかわいい。\nその中から、ワンダーアキュートが\n好きそうなのを選び――"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Ôi trời ơi...... Trainer-san......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "あんれまぁ……トレーナーさん……。",
+      "choice_data_list": [
+        "Happy Holiday, Acute!"
+      ],
+      "jpchoice_data_list": [
+        "ハッピーホリデー、アキュート！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Món quà Giáng sinh bất chợt. Khi tôi xin lỗi vì món quà quá đỗi nhỏ bé......",
+      "jpname": "モノローグ",
+      "jptext": "即席のクリスマスプレゼント。\nささやかで申し訳ないと謝ると……。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Anh nói gì thế chứ. Với em ấy à......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "なにを言うのよ。あたしはねぇ……。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Chính tấm lòng đó mới làm em vui nhất đấy. Tấm lòng anh gửi gắm qua món quà cơ.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "その気持ちが嬉しいのよ。\n贈ってくれる気持ちがねぇ。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Cảm ơn anh nhé, đây sẽ là kỷ vật quý giá cho ngày hôm nay đấy. Chắc chắn mỗi lần nhìn thấy nó, em sẽ lại nhớ về hôm nay......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "ありがとう、これは大切な今日の記念よ～。\nきっと見るたびに今日のことを……。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "À...... thích thật đấy. Có được một món đồ lưu giữ kỷ niệm thế này......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "ああ……いいねぇ。\n思い出の品ができるというのは……。"
+    },
+    {
+      "name": "",
+      "text": "Kỷ vật cho ngày trọng đại...... Món đồ lưu giữ kỷ niệm...... Nghe vậy, tôi chợt nảy ra một ý.",
+      "jpname": "モノローグ",
+      "jptext": "大切な日の記念……。思い出の品……。\nそれを聞いて、ふと思いついた。",
+      "choice_data_list": [
+        "Mỗi lần em thắng một cuộc đua lớn, anh tặng em một món nhé?"
+      ],
+      "jpchoice_data_list": [
+        "大きなレースを勝つたびに贈ろうか？"
+      ]
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Ơ, tặng là tặng đồ chạm bạc này ấy hả anh?",
+      "jpname": "ワンダーアキュート",
+      "jptext": "え、贈るって銀細工をかい？",
+      "choice_data_list": [
+        "Ừ, vì nó sẽ trở thành kỷ niệm của hai ta mà",
+        "Phải rồi, để lưu giữ kỷ niệm cho hai ta nhé"
+      ],
+      "jpchoice_data_list": [
+        "ああ、思い出になるから",
+        "うん、思い出になるから"
+      ]
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Trainer-san......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "トレーナーさん……。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Anh đúng là người dịu dàng quá đi thôi. Vâng...... vâng, nếu không khiến anh phải bận tâm quá sức thì......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "あなたはなんて優しい子なの～。\nええ……ええ、もし無理でないのなら……。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Nếu được nhận những món đồ tuyệt vời như thế, em lại càng phải cố gắng hơn nữa để sưu tập thật nhiều mới được.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "そんな素晴らしいものをもらえるなら、\nよりがんばって、たくさん集めないとねぇ。"
+    },
+    {
+      "name": "",
+      "text": "Chỉ với một lời hứa nhỏ mà Wonder Acute đã vui mừng khôn xiết.",
+      "jpname": "モノローグ",
+      "jptext": "小さな約束にワンダーアキュートは\n大喜びしてくれた。"
+    },
+    {
+      "name": "",
+      "text": "Từ nay về sau, mỗi lần Wonder Acute giành chiến thắng, bộ sưu tập đồ bạc chắc hẳn sẽ lại nhiều thêm.",
+      "jpname": "モノローグ",
+      "jptext": "この先、ワンダーアキュートが勝つたびに\n銀細工は増えていくだろう。"
+    },
+    {
+      "name": "",
+      "text": "Cả hai chúng tôi cùng hẹn ước rằng rồi một ngày sẽ tạo nên một bộ sưu tập kỷ niệm thật tuyệt vời.",
+      "jpname": "モノローグ",
+      "jptext": "やがては素敵な思い出の一大コレクションを\n目指そうと、2人で誓ったのだった。"
+    }
+  ]
+}

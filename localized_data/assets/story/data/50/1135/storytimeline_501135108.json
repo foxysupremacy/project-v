@@ -1,0 +1,602 @@
+{
+  "title": "Lễ Tri Ân người hâm mộ",
+  "jptitle": "ファン感謝祭",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Đại lễ Tri Ân người hâm mộ mùa xuân. Vào ngày này, rất đông người dân từ bên ngoài học viện cũng kéo tới tham dự. Đúng như tên gọi, đây là ngày hội dành cho người hâm mộ.",
+      "jpname": "モノローグ",
+      "jptext": "春のファン大感謝祭。この日は学園外からも、\n多くの人々が集まってくる。その名の通り、\nファンのための祭りなのだ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Lễ hội vui quá nhỉ! Sao nào, Trainer. Anh cũng chuẩn bị tinh thần để tận hưởng chưa?",
+      "jpname": "ステイゴールド",
+      "jptext": "いいねぇ、祭り！\nどうだ、トレーナー。\nあんたも楽しむ準備はできてるか？",
+      "choice_data_list": [
+        "Sẵn sàng hết cỡ rồi!"
+      ],
+      "jpchoice_data_list": [
+        "バッチリ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dù tại lễ tri ân chúng tôi đóng vai trò tiếp đãi khách, nhưng trước bầu không khí náo nhiệt của ngày hội, lòng cũng không khỏi háo hức rạo rực.",
+      "jpname": "モノローグ",
+      "jptext": "感謝祭ではもてなす側ではあるが、\n祭りの熱気にワクワクしてしまうのは、\n仕方ない。",
+      "choice_data_list": [
+        "Ở những nơi em từng đi qua, em có hay tham gia lễ hội không?"
+      ],
+      "jpchoice_data_list": [
+        "旅先で祭りに参加したことある？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Tất nhiên rồi. Tùy chỗ có những lễ hội không thể tham dự được, nhưng miễn là được phép thì tôi đều tận hưởng hết mình.",
+      "jpname": "ステイゴールド",
+      "jptext": "もちろんだ。場所によっては参加できない\nものもあったが、そうでない限り、\n思いっきり楽しませてもらった。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Lễ hội ấy mà, là thứ được tạo nên khi mảnh đất đó, con người sống tại đó, cùng bao nhiêu ký ức đan kết lại với nhau.",
+      "jpname": "ステイゴールド",
+      "jptext": "祭りってのは、その土地、そこで暮らす人々、\n色んな記憶が繋がれながら、\nでき上がってるもんだ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Lễ hội này chắc chắn cũng chẳng phải ngoại lệ.",
+      "jpname": "ステイゴールド",
+      "jptext": "この祭りも、きっと例外じゃない。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Đã vậy thì phải khuấy động cho tưng bừng lên chứ! Cả người đi chơi lẫn người tiếp đón, đó chính là phép lịch sự tối thiểu đối với lễ hội đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "――となれば、盛り上げないとなぁ！\n楽しむ側も、楽しませる側も、\nそれが祭りへの礼儀ってやつだ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ồ, mọi người lặn lội tới tận đây thật à! Lâu quá rồi không gặp. Lời chào là...... ừm, Selam? Hay Seraam nhỉ?",
+      "jpname": "ステイゴールド",
+      "jptext": "お、なんだ来てくれたのか！\n久しぶりだな～。挨拶はー……\nんーセラム？　セラーム？　だっけか？"
+    },
+    {
+      "name": "Vị khách ngoại quốc A",
+      "text": "Selam! Không sao đâu! Xin chào! Tiếng Nhật, tôi nhớ được một chút rồi đấy!",
+      "jpname": "異国からの客人A",
+      "jptext": "Selam!\nダイジョウブ！　コンニチハ！\nコトバ、スコシ、オボエタヨッ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ồ. Giỏi ra trò đấy chứ. Hử? Hình như cao lớn hơn trước rồi phải không? Thời gian trôi nhanh thật đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "おおっ。大したもんだな。\nん？　身長も伸びたんじゃないか？\n月日を感じるな。"
+    },
+    {
+      "name": "Vị khách ngoại quốc A",
+      "text": "Evet! Tôi đã lớn hơn rồi đấy! Trước kia tôi còn thấp hơn bạn nữa cơ mà......",
+      "jpname": "異国からの客人A",
+      "jptext": "Evet!　ワタシ、オオキクナリマシタ！\nマエハ、アナタヨリ、チイサカッタネ～。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Hahaha! Đúng rồi, đúng rồi.",
+      "jpname": "ステイゴールド",
+      "jptext": "はっはっはっ！\nそうだった、そうだった。"
+    },
+    {
+      "name": "Vị khách ngoại quốc B",
+      "text": "A! Stay Gold kìa! Gặp được bạn mừng quá đi! Bạn vẫn khỏe chứ!?",
+      "jpname": "異国からの客人B",
+      "jptext": "あー！　ステイゴールドー！\n会えてウレしいヨ！　元気だったカ！？"
+    },
+    {
+      "name": "Vị khách ngoại quốc C",
+      "text": "Cuối cùng cũng tìm thấy rồi! Lâu quá không gặp nhé, Stay Gold!",
+      "jpname": "異国からの客人C",
+      "jptext": "ヤット、見つけマシタ！\nお久しぶりデスネ、ステイゴールド！"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ối chà! Haha, chuyện gì thế này. Quay bên nào cũng toàn là những gương mặt quen thuộc cả thế này!",
+      "jpname": "ステイゴールド",
+      "jptext": "おっと！　ハハッ、なんだなんだ。\nあっちもこっちも、\n懐かしい顔ばかりじゃないか！"
+    },
+    {
+      "name": "",
+      "text": "Những người lần lượt tiến tới bắt chuyện xem ra đều đến từ nước ngoài...... chính là những người em ấy từng gặp gỡ trên các chuyến hành trình.",
+      "jpname": "モノローグ",
+      "jptext": "次々に話しかけてくるのは、\nどうやら異国――\n旅先で出会った人々のようだ。"
+    },
+    {
+      "name": "",
+      "text": "Hầu hết mọi người đều nói bằng tiếng Nhật, nhưng cũng có người nói bằng thứ ngôn ngữ mà tôi hoàn toàn không nghe hiểu nổi.",
+      "jpname": "モノローグ",
+      "jptext": "ほとんどの人が日本語で話しているが、\n中にはまったく聞き取れない\n言葉で話す人もいる。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Dùng máy dịch mà tới tận đây cơ à? Hồi mới gặp còn rụt rè e dè trước một Mã Nương xa lạ, thế mà giờ tự tin lên hẳn rồi nhỉ?",
+      "jpname": "ステイゴールド",
+      "jptext": "翻訳機でここまで？　初めて会ったときは、\n見知らぬウマ娘相手にビクビクしていたのに、\n随分と自信がついたんだな？"
+    },
+    {
+      "name": "Vị khách nói tiếng nước ngoài",
+      "text": "......, ......!",
+      "jpname": "異国の言葉で話す客",
+      "jptext": "――、\n――――！"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Xem nào, cái gì đây......? 'Vì thấy cô đường hoàng tự tin quá nên tôi thấy ngưỡng mộ. Tôi đã học tập theo cô đấy'?",
+      "jpname": "ステイゴールド",
+      "jptext": "えーっと、なになに……？\n『あなたがあまりにも堂々としていたので、\n羨ましくなりました。見習いました』？"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Haha, thế thì tốt quá rồi. So với việc thu mình rụt rè thì kiểu này chắc chắn sẽ nhìn thấy được nhiều điều thú vị hơn đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "ハハッ、そりゃあいい。\n縮こまってるよりは、\n面白いものが見られると思うぞ。"
+    },
+    {
+      "name": "Vị khách ngoại quốc A",
+      "text": "Mọi người là bạn của Stay Gold hết à? Xin chào tất cả nhé!",
+      "jpname": "異国からの客人A",
+      "jptext": "ミンナ、ステイゴールド、ノ、オトモダチ？\nコンニチハー！"
+    },
+    {
+      "name": "",
+      "text": "......Một khung cảnh thật kỳ diệu. Tất cả đều là những con người sử dụng những thứ tiếng khác nhau. Vậy mà lúc này đây, họ lại đang cùng dùng chung một ngôn ngữ hoặc máy dịch để trò chuyện giao lưu.",
+      "jpname": "モノローグ",
+      "jptext": "……不思議な光景だ。みんな、\n使う言葉の違う人たちだ。それが今は、\n同じ言葉や翻訳機を使い、交流している。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ra vậy. Mọi người xem video trên mạng rồi biết tôi đang ở đây...... hiểu rồi. Vậy nên mới cất công lặn lội tới tận đây sao.",
+      "jpname": "ステイゴールド",
+      "jptext": "そうか。みんなネット動画で見て、\n私がここにいると……なるほどなぁ。\nそれで、わざわざ来てくれたってわけか。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Nếu vậy thì hay là tiếp tục hành trình thêm một chút nữa không? Đây cũng coi như một tiết mục của lễ hội đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "だったら、もう少し旅を続けてみないか？\nこれも祭りの出し物ってやつだ。",
+      "choice_data_list": [
+        "Tiết mục? Nhưng muốn mượn địa điểm thì phải xin phép......"
+      ],
+      "jpchoice_data_list": [
+        "出し物？でも場所を借りるなら、許可が――"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Không cần đâu, cứ yên tâm.",
+      "jpname": "ステイゴールド",
+      "jptext": "必要ないから大丈夫だ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Mọi người ơi, tập trung lại đây nào!!",
+      "jpname": "ステイゴールド",
+      "jptext": "――みんな、集まってくれ！！"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Tất cả những người bạn tôi từng gặp trên các chuyến đi! Và cả những người lần đầu gặp mặt tại đây, hành trình tới Học Viện Tracen của mọi người thế nào rồi!?",
+      "jpname": "ステイゴールド",
+      "jptext": "旅で出会ったみんな！\nここで初めて会う人々、\nトレセン学園までの旅はどうだった！？",
+      "color_text_info_list": [
+        "Học Viện Tracen"
+      ],
+      "jpcolor_text_info_list": [
+        "トレセン学園"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Gặp gỡ là một trải nghiệm vô cùng quý giá. Dù là lần đầu tiên hay ngày tái ngộ, khoảnh khắc ấy luôn mang lại một niềm xúc động nho nhỏ.",
+      "jpname": "ステイゴールド",
+      "jptext": "出会いってのは、貴重な体験だ。\n初めても再会も、そこには\nちょっとした感動があるもんだ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Mọi người có muốn một lần nữa nếm trải niềm xúc động đó ngay tại đây không!?",
+      "jpname": "ステイゴールド",
+      "jptext": "その感動を、\nここでもう一度、味わってみないか！？"
+    },
+    {
+      "name": "",
+      "text": "Sân khấu đang trong lúc chuẩn bị khai mạc nên hiện giờ vẫn chưa có ai. Đứng trên đó, Stay Gold cất tiếng hô vang.",
+      "jpname": "モノローグ",
+      "jptext": "開演準備中で、今はまだ誰もいない舞台。\nその上に立ち、ステイゴールドは叫ぶ。"
+    },
+    {
+      "name": "Fan Mã Nương A",
+      "text": "Gì thế, gì thế? Sắp có chuyện gì vậy? Trong tờ chương trình đâu có ghi gì đâu...... Chẳng lẽ là sự kiện bất ngờ à!?",
+      "jpname": "ウマ娘のファンA",
+      "jptext": "なになに？　何が始まるの？\nパンフには何も書かれてないけど……\nもしかして、サプライズイベントとか！？"
+    },
+    {
+      "name": "Fan của Stego",
+      "text": "Ơ, kia chẳng phải Stay Gold sao! Cứ tưởng hôm nay không gặp được rồi chứ...... Đúng là tới đây không uổng công mà!",
+      "jpname": "ステゴのファン",
+      "jptext": "って、あれステイゴールドじゃん！\n会えないかもって思ってたけど……\n来てよかった～！"
+    },
+    {
+      "name": "",
+      "text": "Giọng nói của Stay Gold thu hút ánh nhìn của đông đảo mọi người. Ai nấy đều tỏ ra phấn khích trước dáng vẻ và lời nói của em.",
+      "jpname": "モノローグ",
+      "jptext": "ステイゴールドの声が多くの人々の\n視線を集める。みんなそれぞれに、\n彼女の姿や言葉に興奮しているようだった。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Hãy tìm tôi đi! Một trò trốn tìm sử dụng toàn bộ khuôn viên học viện!",
+      "jpname": "ステイゴールド",
+      "jptext": "私を探してくれ！\n学園内すべてを使った、かくれんぼだ！",
+      "choice_data_list": [
+        "Hảảả!?"
+      ],
+      "jpchoice_data_list": [
+        "ええ！？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Thời gian giới hạn là 1 tiếng. Nếu tìm được thì...... để xem nào. Một món gì đó......",
+      "jpname": "ステイゴールド",
+      "jptext": "制限時間は1時間。\n見つけたら……そうだな。\n何か――"
+    },
+    {
+      "name": "Fan của Stego",
+      "text": "Chữ ký! Tôi muốn xin chữ ký của Stay Gold-san!!",
+      "jpname": "ステゴのファン",
+      "jptext": "サイン！　ステイゴールドさんの\nサインが欲しいです！！"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Hử? Chỉ thế thôi là được à? Vậy thì chốt thế nhé! Mọi người đếm ngược 10 giây giùm tôi nào! Tôi đi đây!",
+      "jpname": "ステイゴールド",
+      "jptext": "ん？　そんなのでいいのか？\nじゃあ、そうしよう！\nみんな、10秒数えてくれ！　行くぞ！"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Nào! Cuộc hành trình nho nhỏ bắt đầu!",
+      "jpname": "ステイゴールド",
+      "jptext": "――さぁ！\n小さな旅の始まりだ！"
+    },
+    {
+      "name": "Mọi người hào hứng",
+      "text": "Mười! Chín! Tám! Bảy!",
+      "jpname": "わくわくした人々",
+      "jptext": "じゅー！　きゅー！　はーち！　なーな！"
+    },
+    {
+      "name": "",
+      "text": "Trong lúc tôi còn đang ngỡ ngàng thì mọi chuyện đã tiến triển vù vù, và một trò chơi trốn tìm với số lượng người tham gia khổng lồ đã chính thức nổ ra.",
+      "jpname": "モノローグ",
+      "jptext": "驚いている間に話はどんどん進み、\nとんでもない人数のかくれんぼが\n始まってしまった。"
+    },
+    {
+      "name": "Fenomeno",
+      "text": "Cái gì......! Stego-senpai mất tích rồi sao!? Bản quan sẽ lập tức tiến hành tìm kiếm!!",
+      "jpname": "フェノーメノ",
+      "jptext": "なんと……！\nステゴ先輩が行方不明！？\nすぐに捜索するであります！！"
+    },
+    {
+      "name": "Vị khách ngoại quốc A",
+      "text": "Mất tích......? Không phải! Là trốn...... Ơ, chờ tôi với mọi người ơi!!",
+      "jpname": "異国からの客人A",
+      "jptext": "ユクエ……？\nイエ！　カクレ……チョ、\nマッテクダサーイ！！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hử? Nhắc mới nhớ lúc nãy...... Ối, làm gì có chuyện cho không biếu không thế chứ? ......Thử đánh cược một ván xem sao không?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ん？　そういやさっき……\nおっと、ただでもらえるもんはないだろ？\n……いっちょ、勝負してみないか？"
+    },
+    {
+      "name": "Fan Mã Nương A",
+      "text": "Ơ, ơ...... đánh cược gì cơ, đây là gian hàng trò chơi lễ hội nào à!?",
+      "jpname": "ウマ娘のファンA",
+      "jptext": "えっ、えっ……\n勝負って、そういう出店かなんかですか！？"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Tung tích của kẻ đó? ......Thật vô lễ. Ngươi lấy quyền gì mà dám hỏi trẫm.",
+      "jpname": "オルフェーヴル",
+      "jptext": "奴の行方？\n……無礼であろう。\n何の権利があって、余に問うか。"
+    },
+    {
+      "name": "Fan của Stego",
+      "text": "X-Xin lỗi ngài......! Ài, tôi cứ tưởng ngài biết chứ...... Kh-Không có gì ạ! Xin phép cáo lui!",
+      "jpname": "ステゴのファン",
+      "jptext": "す、すみません……！　あの、\n貴方なら知っているかと思っ……\nい、いえ！　失礼します！"
+    },
+    {
+      "name": "",
+      "text": "Rất đông người chạy đôn chạy đáo khắp nơi hỏi thăm tung tích, nhưng chẳng một ai xác định được vị trí của Stay Gold.",
+      "jpname": "モノローグ",
+      "jptext": "走り回り、大勢が聞き込みをするが、\n誰もステイゴールドの居場所を特定できない。"
+    },
+    {
+      "name": "Người tham gia lễ tri ân",
+      "text": "Hả!? Nếu tìm thấy Stay Gold-san thì sẽ được tặng tấm bảng chữ ký lưu niệm của cả Dream Journey-san, Golshi-san...... và mọi người luôn sao!?",
+      "jpname": "感謝祭の参加者",
+      "jptext": "え！？　ステイゴールドさんを見つけたら、\nドリームジャーニーさんや、ゴルシさん……\nみんなの寄せ書きがもらえるの！？",
+      "color_text_info_list": [
+        "Dream Journey"
+      ],
+      "jpcolor_text_info_list": [
+        "ドリームジャーニー"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chẳng rõ có phải tin đồn lan ra từ việc hỏi thăm hay không, mà đến lúc sực nhận ra thì phần lớn khách tới dự lễ tri ân đều đã nhập cuộc trò chơi trốn tìm mất rồi.",
+      "jpname": "モノローグ",
+      "jptext": "聞き込みから広がったのか、\n気がつくと、感謝祭に来ていた多くの客が、\nかくれんぼに参加していた。",
+      "choice_data_list": [
+        "Phần thưởng bị đổi thành cái gì khác rồi kìa......"
+      ],
+      "jpchoice_data_list": [
+        "賞品が変わってるけど……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dù sao đi nữa, bầu không khí cũng náo nhiệt kinh khủng. Không ngờ chỉ một trò chơi trốn tìm bình thường lại có thể khuấy động đến nhường này......",
+      "jpname": "モノローグ",
+      "jptext": "なんにせよ、ものすごい賑わいだ。\nかくれんぼという他愛のない遊びで、\nまさか、ここまで盛り上がるなんて――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ồ. Quả nhiên người đầu tiên tìm thấy tôi vẫn là anh nhỉ. Sao anh lại biết tôi ở chỗ này thế?",
+      "jpname": "ステイゴールド",
+      "jptext": "お。やっぱり、あんたが最初に見つけたな。\nどうして、ここだとわかったんだ？",
+      "choice_data_list": [
+        "Chắc là linh cảm thôi nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "なんとなくかな"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chẳng phải kiểu giấu cây vào trong rừng, nhưng dẫu là chơi trốn tìm đi nữa, tôi vẫn chẳng tài nào hình dung nổi cảnh em ấy lén lút núp mình vào một góc khuất.",
+      "jpname": "モノローグ",
+      "jptext": "木を隠すなら森の中――ではないが、\nかくれんぼとはいえ、どうにも彼女に\nこっそり身を隠すというイメージがなかった。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Haha. Chà, chuẩn rồi đấy. Ở chỗ này vừa nghe thấy tiếng mọi người gọi tìm tôi từ đằng xa, lại vừa cảm nhận được bầu không khí náo nhiệt của các cuộc thi đấu.",
+      "jpname": "ステイゴールド",
+      "jptext": "ハハッ。ま、正解だ。\nここだと、遠くから私を探す声も聞こえるし、\n競技の賑わいも感じられる。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Chỗ nào cũng tưng bừng nhộn nhịp cả, tuyệt vời thật đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "どこも盛り上がってるようで、最高だ。",
+      "choice_data_list": [
+        "Nghe bảo các fan cũng đang giao lưu kết bạn với nhau rôm rả lắm đấy"
+      ],
+      "jpchoice_data_list": [
+        "ファン同士も交流しているらしいよ"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ừ. Người sống gần lẫn người từ phương xa, tất cả cùng tụ họp một lượt về đây, tuy nhỏ bé thôi, nhưng ngay lúc này đều đang chung bước trên cùng một chuyến hành trình.",
+      "jpname": "ステイゴールド",
+      "jptext": "ああ。近くに住む人も遠い場所で暮らす人も、\n一斉にここに集まって、\n小さくとも、今、同じ旅をしている。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Học Viện Tracen có lẽ chính là nơi thu hút những cuộc gặp gỡ như thế đấy nhỉ.",
+      "jpname": "ステイゴールド",
+      "jptext": "トレセン学園ってのは、\nそういう出会いを、\n引き寄せる場所なのかもしれないな。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Chắc chắn sẽ trở thành một kỷ niệm thật đẹp.",
+      "jpname": "ステイゴールド",
+      "jptext": "きっと、いい思い出になる。"
+    },
+    {
+      "name": "",
+      "text": "Stay Gold nheo mắt đầy thích thú khi dõi theo khung cảnh lễ hội rộn ràng phía dưới.",
+      "jpname": "モノローグ",
+      "jptext": "ステイゴールドは、\n賑わう祭りを見つめながら、\n楽しそうに目を細めた。"
+    },
+    {
+      "name": "",
+      "text": "......Nơi thu hút những cuộc gặp gỡ. Có lẽ đúng là vậy thật. Thế nhưng, đồng thời tôi cũng nghĩ......",
+      "jpname": "モノローグ",
+      "jptext": "――出会いを引き寄せる場所。\nそうかもしれない。\nけれど、同時に思うのは……。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Hử? Nhìn mặt người ta rồi cười tủm tỉm thế...... có chuyện gì à?",
+      "jpname": "ステイゴールド",
+      "jptext": "ん？　人の顔を見て、ニコニコと……\nどうしたんだ？",
+      "choice_data_list": [
+        "Điểm đến đầu tiên trong hành trình của họ chính là em đấy",
+        "Em chính là đích đến đầu tiên cho chuyến đi của họ mà"
+      ],
+      "jpchoice_data_list": [
+        "彼らの最初の旅の目的地は君だった",
+        "彼らの最初の旅の目的地は貴方だった"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......",
+      "jpname": "ステイゴールド",
+      "jptext": "――――"
+    },
+    {
+      "name": "",
+      "text": "Ít nhất thì với những người đến từ phương trời xa xôi kia, đích đến đầu tiên của họ không phải Học Viện Tracen, mà chính là Stay Gold.",
+      "jpname": "モノローグ",
+      "jptext": "少なくとも、遠い異国から来た人々の\n最初の目的地は、トレセン学園ではなく、\nステイゴールドだったのだと思う。",
+      "choice_data_list": [
+        "Nếu không có Stego thì......"
+      ],
+      "jpchoice_data_list": [
+        "ステゴがいなかったら……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Có lẽ họ đã chẳng bao giờ có cơ hội gặp gỡ nhau như thế này.",
+      "jpname": "モノローグ",
+      "jptext": "きっと、彼らは出会うことも\nなかったかもしれない。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Tôi là đích đến của hành trình, sao.",
+      "jpname": "ステイゴールド",
+      "jptext": "…………。\n……私が、旅の目的地、か。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Chuyện đó đúng là...... tôi chưa từng nghĩ tới bao giờ. Cảm giác thật kỳ lạ làm sao.",
+      "jpname": "ステイゴールド",
+      "jptext": "そりゃあまた……予想していなかったな。\nなんとも、奇妙な気持ちだ。"
+    },
+    {
+      "name": "",
+      "text": "Một người luôn rong ruổi trên những chuyến đi như em hẳn chưa từng ngờ rằng mình lại trở thành đích đến cho hành trình của người khác. Em thoáng vẻ ngỡ ngàng rồi khẽ mỉm cười.",
+      "jpname": "モノローグ",
+      "jptext": "旅を続ける彼女が、誰かの旅の目的地になる\nなど、考えもしなかったのだろう。彼女は\nどこか不思議そうな顔で、小さく笑った。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Ối. Cũng sắp hết 1 tiếng rồi nhỉ. Người tìm thấy chỉ có mỗi Trainer thôi à.",
+      "jpname": "ステイゴールド",
+      "jptext": "……っと。そろそろ、1時間経つな。\n見つけられたのは、トレーナーだけか。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Cơ mà, nói thế thôi. Chứ kết thúc kiểu không ai tìm được rồi thôi...... thì chán phèo.",
+      "jpname": "ステイゴールド",
+      "jptext": "とはいえ、だ。\n見つけられなかった、おしまい……じゃ、\nつまらない。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Từ giờ ta chuyển sang chơi đuổi bắt chút không? Người chạy trốn là tôi với anh. Bắt được một trong hai người là thắng.",
+      "jpname": "ステイゴールド",
+      "jptext": "ここからは、追いかけっこでもしないか？\n逃げるのは、あんたと私。\nどちらか片方を捕まえたら、勝ち。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Anh có tự tin chạy thoát nổi không đấy?",
+      "jpname": "ステイゴールド",
+      "jptext": "……逃げ切る自信はあるか？",
+      "choice_data_list": [
+        "Đâu phải chỉ có chạy mới là cách trốn thoát đâu nhỉ!"
+      ],
+      "jpchoice_data_list": [
+        "走りだけが逃げる方法じゃないからね！"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ồ. Hay đấy, phải thế mới ra dáng chứ!",
+      "jpname": "ステイゴールド",
+      "jptext": "お。いいねぇ、そうこなくっちゃな！"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Vậy thì để tôi thông báo trò chơi tiếp theo lên loa phát thanh luôn nhé.",
+      "jpname": "ステイゴールド",
+      "jptext": "それじゃ、次のゲームを放送でお知らせと\nいくか。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Hãy để mọi người đuổi theo đích đến tiếp theo...... tức là vạch đích này đây!",
+      "jpname": "ステイゴールド",
+      "jptext": "みんなには、次の目的地――\nゴールを、追いかけてもらうとしよう！"
+    },
+    {
+      "name": "",
+      "text": "Một người luôn rong ruổi trên những chuyến đi như em hẳn chưa từng ngờ rằng mình lại trở thành đích đến cho hành trình của người khác. Và rồi......",
+      "jpname": "モノローグ",
+      "jptext": "旅を続ける彼女が、誰かの旅の目的地になる\nなど、考えもしなかったのだろう。\nそして――"
+    },
+    {
+      "name": "Fan của Stego",
+      "text": "Tìm thấy rồi! Không ngờ lại trốn ở chỗ thế này......!",
+      "jpname": "ステゴのファン",
+      "jptext": "いたぁー！\nこんなところにいるなんて、\n予想してなかった……！"
+    },
+    {
+      "name": "Vị khách ngoại quốc A",
+      "text": "Tìm thấy rồi! Mọi người ơi, tìm thấy rồi nè!! Bên này bên này!",
+      "jpname": "異国からの客人A",
+      "jptext": "ミツケタ！　ミンナ、ミツケタヨー！！\nコッチコッチ！"
+    },
+    {
+      "name": "Vị khách nói tiếng nước ngoài",
+      "text": "......! ......, ......!",
+      "jpname": "異国の言葉で話す客",
+      "jptext": "――！\n――、――！"
+    },
+    {
+      "name": "Fan Mã Nương A",
+      "text": "À, xem nào, nói gì đây......? 'Nhờ mọi người hợp sức cùng nhau nên mới tìm ra được'? Ừ ừ, chuẩn luôn đấy! Yay!",
+      "jpname": "ウマ娘のファンA",
+      "jptext": "えっと、なになに……？\n『みんなで協力したから、見つけられた』？\nうんうん、ほんとそれ～！　いえーい！"
+    },
+    {
+      "name": "",
+      "text": "Đúng như Stay Gold đã nói, đây chắc chắn sẽ trở thành một kỷ niệm đẹp chẳng thể nào quên.",
+      "jpname": "モノローグ",
+      "jptext": "ステイゴールドが言っていたように、\n忘れられない、いい思い出になるだろう。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ối chà, bị tóm rồi nhỉ. Haha. Thua luôn, thế này thì tất cả mọi người đều là người chiến thắng rồi.",
+      "jpname": "ステイゴールド",
+      "jptext": "おっと、見つかったな。\nハハッ。参ったな、これじゃ全員が勝者だ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Cơ mà sao mọi người giỏi thế, giữa đám đông chen chúc thế này mà vẫn tìm ra được tôi à? Tự nói ra cũng hơi ngại, nhưng tôi đâu phải kiểu người nổi bật lắm đâu?",
+      "jpname": "ステイゴールド",
+      "jptext": "しかし、よくこの混雑の中から\n見つけられたな？　自分で言うのもなんだが、\n目立つ方ではないだろ？"
+    },
+    {
+      "name": "Fan của Stego",
+      "text": "À...... thật ra là tụi tôi tình cờ thấy Trainer-san đang chạy đi đâu đó...... nên thử bám theo thì mới......",
+      "jpname": "ステゴのファン",
+      "jptext": "あ……実は、トレーナーさんが走って\nいくのを見かけて……\n追いかけたら、その。",
+      "choice_data_list": [
+        "Tiêu rồi......! Stego, anh xin lỗi!"
+      ],
+      "jpchoice_data_list": [
+        "しまった……！ステゴ、ごめん！"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Phụt. Áhahaha! Hóa ra chính anh lại biến thành lá cờ chỉ đường dẫn tới đích đến mất rồi.",
+      "jpname": "ステイゴールド",
+      "jptext": "……ぷっ。あっははは！\nどうやら、あんたが目的地への旗に\nなってたみたいだな。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Được rồi, đã đến nước này thì mở đại hội ký tặng luôn! Anh cũng phải phụ một tay đấy nhé. Chuẩn bị tinh thần chưa?",
+      "jpname": "ステイゴールド",
+      "jptext": "よし、こうなったらサイン祭りだ！\nあんたにも手伝ってもらうからな。\n覚悟はできてるか？"
+    },
+    {
+      "name": "",
+      "text": "Tiếng reo hò vang dậy, những con người vốn dĩ xa lạ nay đập tay chúc mừng nhau rộn rã. Stay Gold đứng ngắm nhìn khung cảnh ấy, trên môi khẽ nở một nụ cười dịu dàng.",
+      "jpname": "モノローグ",
+      "jptext": "歓声が上がり、他人だったはずの人たちが\nハイタッチを交わす。ステイゴールドは\nそれを見つめ、静かに微笑んでいたのだった。"
+    }
+  ]
+}

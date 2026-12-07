@@ -1,0 +1,780 @@
+{
+  "title": "Định mệnh huyết thống",
+  "jptitle": "チノサダメ",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày trong buổi tập luyện. Trong lúc tôi đang chờ Rhein Kraft tới —",
+      "jpname": "モノローグ",
+      "jptext": "ある日のトレーニング時間。\nラインクラフトが来るのを待っていると――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Trainer-san ơi! Em chào anh buổi trưa ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "トレーナーさんっ！\nこんにちはー！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Xin phép làm phiền ạ. ......Chào anh, Trainer-san.",
+      "jpname": "エアメサイア",
+      "jptext": "失礼いたします。\n……こんにちは、トレーナーさん。",
+      "choice_data_list": [
+        "Ơ, em là...... Air Messiah phải không?",
+        "Ơ, em là...... Air Messiah đúng chứ?"
+      ],
+      "jpchoice_data_list": [
+        "あれ、君は……エアメサイア？",
+        "あれ、貴方は……エアメサイア？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng ạ. Em xin lỗi vì đã ghé qua đột ngột thế này.",
+      "jpname": "エアメサイア",
+      "jptext": "はい。\n唐突にお伺いしてしまい、すみません。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "À, không đâu không đâu, là em! Chính em đã rủ cậu ấy rằng 'Để tớ nói chuyện với Trainer-san ngay nhé' đấy ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "あっ、いえいえ、わたし！\nわたしが『すぐトレーナーさんに\n話してみよう』って誘ったんです！",
+      "choice_data_list": [
+        "Nói chuyện gì thế?"
+      ],
+      "jpchoice_data_list": [
+        "話って？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em muốn được chạy song hành cùng Rhein Kraft-san ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "ラインクラフトさんと、\n併走させていただきたいのです。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ở cự ly 1600m và...... nếu được thì cách vài ngày sau, chạy thử cả cự ly 2000m nữa ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "1600mと……可能でしたら日を空けて、\n2000mでも。",
+      "choice_data_list": [
+        "......Đó là cự ly của 'Oka Sho' và 'Shuka Sho' nhỉ?",
+        "......Đúng là cự ly của 'Oka Sho' và 'Shuka Sho' đấy nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "……『桜花賞』と『秋華賞』の距離だな？",
+        "……『桜花賞』と『秋華賞』の距離だね？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng.",
+      "jpname": "エアメサイア",
+      "jptext": "ええ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Thực lòng thì em cũng rất muốn được nói là chạy thử ở cự ly 2400m của 'Oaks' nữa, nhưng mà —",
+      "jpname": "エアメサイア",
+      "jptext": "本当は『オークス』の2400mでもぜひ、\nと申し上げたいところですが――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chúng em vẫn chỉ đang ở Cấp Junior thôi ạ. Thử sức với cự ly Classic ngay lúc này e rằng hơi quá vội vàng một chút.",
+      "jpname": "エアメサイア",
+      "jptext": "私たちはまだジュニア級の身ですから。\nクラシックディスタンスへの挑戦は\n少々、性急に過ぎるかと。",
+      "choice_data_list": [
+        "Quả thật đúng là như vậy"
+      ],
+      "jpchoice_data_list": [
+        "それは確かに"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Một phán đoán bình tĩnh, đúng như phong thái điềm đạm và thông tuệ của em ấy. Air Messiah khẽ gật đầu. ......Thế nhưng —",
+      "jpname": "モノローグ",
+      "jptext": "理知的で落ち着いた雰囲気通りの、\n冷静な判断。エアメサイアは静かに\n頷いた。……しかし――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Anh thấy sao ạ? Tất nhiên, em sẽ dốc hết sức mình để đây không trở thành khoảng thời gian lãng phí đối với hai người.",
+      "jpname": "エアメサイア",
+      "jptext": "いかがでしょう？　無論、貴方がたにとって\n無駄な時間にはならないよう、\n尽力いたしますので。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "— Là một ứng cử viên sáng giá hiện tại của 'Oka Sho', em rất mong được so tài cùng cậu ấy một phen.",
+      "jpname": "エアメサイア",
+      "jptext": "――現時点での『桜花賞』有力候補さんに\nぜひ、お手合わせ願いたいのです。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Với tư cách là những người cùng hướng tới đỉnh cao Tiara.",
+      "jpname": "エアメサイア",
+      "jptext": "同じ、ティアラの頂を望む者として。"
+    },
+    {
+      "name": "",
+      "text": "Giọng điệu của em ấy vẫn hoàn toàn ôn hòa. ......Thế nhưng tận sâu trong ánh mắt ấy, tôi thấy rõ một ngọn lửa đang bùng cháy.",
+      "jpname": "モノローグ",
+      "jptext": "口調はあくまでも穏やかだ。\n……が、その目の奥には、確かな焔が見えた。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "À thưa, Trainer-san! Anh thấy sao ạ!?",
+      "jpname": "ラインクラフト",
+      "jptext": "あの、トレーナーさん！\nどうでしょう！？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Em thì rất, rất muốn được chạy cùng Messiah-san luôn ạ......!",
+      "jpname": "ラインクラフト",
+      "jptext": "わたしは、メサイアさんと\nすっごく、走ってみたいんですが……！",
+      "choice_data_list": [
+        "......Ừm. Đây cũng là cơ hội tốt, cùng làm thôi nào!"
+      ],
+      "jpchoice_data_list": [
+        "……うん。いい機会だし、やろう！"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Woa! Tuyệt quá!! Trainer-san cũng đồng ý rồi đấy, Messiah-san!",
+      "jpname": "ラインクラフト",
+      "jptext": "わ！　やったー！！\nトレーナーさんもいいって、メサイアさん！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Xin chân thành cảm ơn anh ạ. Vậy xin được nhờ cậy cả hai nhé.",
+      "jpname": "エアメサイア",
+      "jptext": "感謝申し上げます。\nどうぞ、よろしくお願いいたしますね。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Phùu...... được rồi! Vậy trước hết là cự ly 1600m nhé.",
+      "jpname": "ラインクラフト",
+      "jptext": "ふーっ……よし！\nそれじゃ、まずは1600mからですねっ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Nào, cố lên nào! So tài với Messiah-san ở đúng cự ly 'Oka Sho'! Phải dốc hết sức mới được......!!",
+      "jpname": "ラインクラフト",
+      "jptext": "よし、よーしっ。\n『桜花賞』の距離でメサイアさんと勝負！\n頑張るぞー……！！"
+    },
+    {
+      "name": "",
+      "text": "Xem ra Rhein Kraft đang rất hăng hái. Có thể nói là em ấy đang vô cùng sốt sắng —",
+      "jpname": "モノローグ",
+      "jptext": "ラインクラフトは相当張り切っているようだ。\nかなり前のめりになっているというか――",
+      "choice_data_list": [
+        "Có vẻ em mong chờ lắm nhỉ",
+        "Xem ra em háo hức lắm rồi đấy nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "ずいぶん楽しみにしてるんだな",
+        "ずいぶん楽しみにしてるんだね"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vâng, cực kỳ cực kỳ luôn ạ!!",
+      "jpname": "ラインクラフト",
+      "jptext": "はい、それはもう！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......Thật ra hồi mới được xếp cùng lớp với Messiah-san và bắt chuyện lần đầu, em còn hơi rưng rưng nước mắt nữa cơ ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "……わたし、メサイアさんと同じクラスに\nなれて、最初に話しかけた時、\nちょっと涙ぐんじゃったんですよ。",
+      "choice_data_list": [
+        "Rưng rưng nước mắt á!?"
+      ],
+      "jpchoice_data_list": [
+        "涙！？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "T, tại vì! Trainer-san cũng biết chuyện đó mà đúng không ạ!?",
+      "jpname": "ラインクラフト",
+      "jptext": "だ、だって！\nトレーナーさんもご存じですよねっ！？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "— Chuyện về mẹ của Messiah-san ấy ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "――メサイアさんのお母さんのこと！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Không chỉ tham dự toàn bộ các trận của Triple Tiara đâu! Mà thành tích còn là —",
+      "jpname": "ラインクラフト",
+      "jptext": "トリプルティアラのすべてに出走！\nってだけじゃなく、戦績も――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "'Oka Sho' hạng 3, 'Oaks' hạng 2, 'Shuka Sho' hạng 3!",
+      "jpname": "ラインクラフト",
+      "jptext": "『桜花賞』3着、\n『オークス』2着、\n『秋華賞』3着！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Một bảng thành tích cực kỳ phi thường! Đó là đại tiền bối Mã Nương Tiara mà em vô cùng kính trọng......!",
+      "jpname": "ラインクラフト",
+      "jptext": "すっっっごい戦績です！\n尊敬する、ティアラウマ娘の大先輩……！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Được học cùng lớp với con gái của tiền bối ấy! Hơn nữa — lại còn được làm bạn đồng trang lứa, cùng cạnh tranh với cậu ấy thế này.",
+      "jpname": "ラインクラフト",
+      "jptext": "その娘さんと同じクラスなんて！\nしかも――同期になれて、\nこうして競い合えるなんて。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Nếu bảo là không thấy háo hức thì chắc chắn là nói dối đấy ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "ワクワクしないってほうが、ウソです！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Nghe cậu nói vậy, tớ cũng thấy vinh hạnh lắm.",
+      "jpname": "エアメサイア",
+      "jptext": "……そう仰っていただけて、私も光栄です。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Messiah-san......! Cậu chuẩn bị xong cả chưa?",
+      "jpname": "ラインクラフト",
+      "jptext": "メサイアさん……！\n準備、もう大丈夫？"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ừ, để cậu phải đợi lâu rồi. — Vậy thì, chúng ta bắt đầu thôi nhé.",
+      "jpname": "エアメサイア",
+      "jptext": "ええ、お待たせしました。\n――それでは、始めましょうか。"
+    },
+    {
+      "name": "",
+      "text": "Thế là Rhein Kraft và Air Messiah cùng bước vào vạch xuất phát trên đường đua —",
+      "jpname": "モノローグ",
+      "jptext": "こうして、ラインクラフトと\nエアメサイアはコースに並び立ち――",
+      "choice_data_list": [
+        "Chuẩn bị, ......chạy!!"
+      ],
+      "jpchoice_data_list": [
+        "用意、……スタート！！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Đầu tiên là cự ly của 'Oka Sho'...... Buổi chạy song hành trên đường cỏ 1600m chính thức bắt đầu.",
+      "jpname": "モノローグ",
+      "jptext": "まずは『桜花賞』の距離……\n芝1600mでの併走が始まった。"
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "Ồ! Cái gì đây cái gì đây, đang làm trò gì thú vị thế không biết! Hể, Rhein Kraft với Air Messiah sao......!",
+      "jpname": "記者A",
+      "jptext": "おっ！　なんだなんだ、\n面白そうなことやってるじゃないか！\nへえ、ラインクラフトにエアメサイアか……！"
+    },
+    {
+      "name": "Phóng viên B",
+      "text": "Hình như đang chạy song hành luyện tập đấy. Trước tiên là Rhein Kraft với lối chạy Tiên phong đang dẫn trước...... ừm, giữ nhịp tốt đấy chứ.",
+      "jpname": "記者B",
+      "jptext": "併走やってるみたいですね。\nまずは先行型のラインクラフトが前めに……\nうん、いいペースを作れてるぞ。"
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "Nhưng mà Air Messiah lại giỏi kiểu chạy nước rút từ phía sau đấy nhé. Không biết về cuối sẽ ra sao đây......!",
+      "jpname": "記者A",
+      "jptext": "けどエアメサイアは、後ろからのレースが\n得意な子ですからね。終盤どうなるか……！"
+    },
+    {
+      "name": "Kraft & Messiah",
+      "text": "Haaaaaaaaaah! Yaaaaaaaaah!",
+      "jpname": "クラフト＆メサイア",
+      "jptext": "はあああああああああっ！\nやあああああああああっ！"
+    },
+    {
+      "name": "",
+      "text": "Đúng như lời các phóng viên vừa bàn tán — bước vào chặng cuối. Rhein Kraft đẩy cao tốc độ. Air Messiah cũng bắt đầu tăng tốc tung đòn.",
+      "jpname": "モノローグ",
+      "jptext": "記者たちも話していた通り――終盤。\nラインクラフトがペースを上げる。\nエアメサイアも仕掛ける。"
+    },
+    {
+      "name": "",
+      "text": "Thời điểm chọn rất chắc chắn. Độ sắc bén của cú bứt tốc cũng không hề tệ. Thế nhưng —",
+      "jpname": "モノローグ",
+      "jptext": "堅実なタイミング。切れ味だって悪くない。\nが、しかし――",
+      "choice_data_list": [
+        "(Tốt lắm Kraft, cứ giữ thế nhé!)",
+        "(Làm tốt lắm Kraft, cứ thế tiến lên!)"
+      ],
+      "jpchoice_data_list": [
+        "（いいぞクラフト、そのまま！）",
+        "（いいよクラフト、そのまま！）"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Hự, khừ —!",
+      "jpname": "エアメサイア",
+      "jptext": "……っ、く――！"
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "Àa...... Air Messiah vẫn thiếu một chút xíu không kịp rồi...... sao. Rhein Kraft giữ vững vị trí xuất sắc thật đấy. Ở 'Hanshin JF' em ấy cũng đã chạy rất ấn tượng rồi.",
+      "jpname": "記者A",
+      "jptext": "あ～。エアメサイア、惜しくも届かず……か。\nラインクラフト、見事に押しきったな。\n『阪神JF』でも相当いい走りをしてたが。"
+    },
+    {
+      "name": "Phóng viên B",
+      "text": "Còn về phía Air Messiah thì...... ừm. Không, không hề tệ chút nào! Hoàn toàn không tệ đâu nhé.",
+      "jpname": "記者B",
+      "jptext": "エアメサイアのほうは……うーん。\nいや、悪くない！　全然悪くないんですけど。"
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "Ờ thì...... đúng là thế. Cái vẻ 'suýt chút nữa' đó, sao nhỉ —",
+      "jpname": "記者A",
+      "jptext": "まあ……なあ。\nあの『惜しさ』、なんつーか――"
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "— Lại khiến người ta nhớ tới thành tích của mẹ em ấy quá đi mất.",
+      "jpname": "記者A",
+      "jptext": "――母親の戦績、思い出しちまうよなぁ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "............Hự.",
+      "jpname": "エアメサイア",
+      "jptext": "…………っ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ha phùu......! Messiah-san, cậu vất vả rồi!",
+      "jpname": "ラインクラフト",
+      "jptext": "はふ～……！\nメサイアさん、お疲れさま！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "! ......Cậu cũng vất vả rồi nhé, Kraft-san.",
+      "jpname": "エアメサイア",
+      "jptext": "！\n……お疲れさまでした、クラフトさん。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "E he he, cảm ơn cậu hôm nay đã chạy cùng tớ nhé. Lần tới ở cự ly 2000m cũng nhờ cậu chỉ giáo nha!",
+      "jpname": "ラインクラフト",
+      "jptext": "えへへ、今日は走ってくれてありがとうっ。\n次の2000mでも、よろしくね！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "— Ừ.",
+      "jpname": "エアメサイア",
+      "jptext": "――ええ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vậy thì, Trainer-san! Hẹn gặp anh ngày mai nhé ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "それじゃ、トレーナーさん！\nまた明日でーすっ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Phùu, ưưưm......!! Hôm nay mình cũng đã cố gắng hết sức rồi nhỉ.",
+      "jpname": "ラインクラフト",
+      "jptext": "ふぅっ、んん～……！！\n今日もいっぱい頑張ったなぁ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "(......Ngày mai lại chạy song hành cùng Messiah-san, lần này là cự ly 2000m! Phải cố gắng hơn nữa —)",
+      "jpname": "ラインクラフト",
+      "jptext": "（……明日はメサイアさんとの併走、\n今度は2000m！　頑張らなきゃ――）"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ơ, hửm? Ủa...... ủa!?",
+      "jpname": "ラインクラフト",
+      "jptext": "って、ん？\nあれ……あれっ！？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Chết rồi! Mình bỏ quên bình nước ngoài đường đua mất rồi......!",
+      "jpname": "ラインクラフト",
+      "jptext": "いけない！\nボトル、コースに忘れてきてる……！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Phù, đây rồi đây rồi! May quá đi mất......",
+      "jpname": "ラインクラフト",
+      "jptext": "はぁ、あったあった！　よかったぁー……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hửm?",
+      "jpname": "ラインクラフト",
+      "jptext": "んっ？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "(Ủa. Đằng kia hình như vẫn còn ai đó —)",
+      "jpname": "ラインクラフト",
+      "jptext": "（あれ。向こうのほうに、まだ誰か――）"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hàa, hàa, hự......! Em xin...... cảm ơn rất nhiều...... ạ!",
+      "jpname": "エアメサイア",
+      "jptext": "はぁ、はぁ、っ……！\nありがとう、っ、ございました……！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Được rồi. Điều hòa lại nhịp thở một chút đi. — Này, Shakur.",
+      "jpname": "エアグルーヴ",
+      "jptext": "いい。少し息を整えていろ。\n――おい、シャカール。",
+      "color_text_info_list": [
+        "Shakur"
+      ],
+      "jpcolor_text_info_list": [
+        "シャカール"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Thời gian thế nào rồi? Có thấy thay đổi gì không?",
+      "jpname": "エアグルーヴ",
+      "jptext": "タイムはどうだ？\n変化は見られたか？"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Chẳng khác mấy đâu. Không tệ. Nhưng cũng chẳng khá lên được chút nào nổi bật cả.",
+      "jpname": "エアシャカール",
+      "jptext": "大差ねェよ。\n悪かねェ。が、取り立ててよくもなってねェ。"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Mà nói thẳng ra thì chiến thuật chạy quá mức sách giáo khoa rồi đấy. Đương nhiên làm quái gì có biến chuyển lớn nào xảy ra được. Chỉ toàn chạy một cách máy móc bài bản thế thôi mà.",
+      "jpname": "エアシャカール",
+      "jptext": "つーか、作戦パターンが教科書過ぎンだよ。\nそりゃデケェ変化も起こらねェだろ。\nただただ堅実に走ってンだからな。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Dù vậy. Dù chỉ là chênh lệch rất nhỏ thôi, có chút tiến bộ nào không ạ?",
+      "jpname": "エアメサイア",
+      "jptext": "……それでも。\n微々たる差でも、変化はありますか？"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Hảa?",
+      "jpname": "エアシャカール",
+      "jptext": "アァ？"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "......Tôi không nói là không có. Nhưng chỉ ở mức phải dùng cái đồng hồ bấm giờ tôi độ lại độ chính xác đến từng li từng tí mới đo nổi — cỡ mili giây thôi đấy.",
+      "jpname": "エアシャカール",
+      "jptext": "……ねェ、とは言わねェ。だがオレが\nガリッガリに精度弄り回したタイマーで\nやっと測れる程度――ミリ秒ぐれェだ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Không sao đâu ạ. Chỉ cần có tiến bộ lên là được rồi.",
+      "jpname": "エアメサイア",
+      "jptext": "構いません。\nそれでも、向上しているのならば。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nếu là từng mili giây, em sẵn sàng tích lũy đến 1000 lần. Để rồi từng chút một thay đổi nó. Một cách chắc chắn, vững vàng, ......giống như mẹ em vậy.",
+      "jpname": "エアメサイア",
+      "jptext": "ミリ秒ならば、1000回でも積み重ねます。\nそうして、変えていってみせます。\n堅実に、着実に、……母のように。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Bởi chỉ có làm như thế mới giải tỏa được nỗi tiếc nuối còn dang dở. Mới có thể lật ngược được điều không thể đổi thay.",
+      "jpname": "エアメサイア",
+      "jptext": "そうすることでしか、晴らせない無念がある。\n覆せないものがある。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chính vì em giống mẹ như đúc. ......Nên bằng phương pháp chỉ riêng em mới làm được.",
+      "jpname": "エアメサイア",
+      "jptext": "母によく似た、私だからこそ。\n……私にしかできないやり方で。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em sẽ nắm lấy chiến thắng. Và em sẽ chứng minh.",
+      "jpname": "エアメサイア",
+      "jptext": "勝利を掴みます。そして証明します。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Sự cao quý của những gì mẹ em đã truyền lại cho em.",
+      "jpname": "エアメサイア",
+      "jptext": "母が引き継いでくださったものの、尊さを。"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "............Chậc.",
+      "jpname": "エアシャカール",
+      "jptext": "………………チッ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "À...... em xin lỗi, Shakur-san. À, trời cũng đã khuya lắm rồi...... Air Groove-senpai cũng không cần phải ở lại cùng em đâu ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "あ……すみません、シャカールさん。\nその、もう夜も遅いですし……\nエアグルーヴ先輩も、お付き合いは結構です。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Phần còn lại để tự em một mình —",
+      "jpname": "エアメサイア",
+      "jptext": "あとは、私1人で――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Không sao. Không cần phải khách sáo. Nếu cô vẫn còn ý chí tiếp tục, thì tôi sẽ theo cùng đến cuối.",
+      "jpname": "エアグルーヴ",
+      "jptext": "いい。遠慮は無用だ。\n続ける意志があるのならば、付き合うさ。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Thế nào? Tiếng tặc lưỡi ban nãy coi như là 'tôi cũng đồng ý' được chứ, Shakur?",
+      "jpname": "エアグルーヴ",
+      "jptext": "で？　先ほどのは『同意見だ』の舌打ちで\n構わんな、シャカール？"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Ồn ào quá đấy. Tập thì tập, nào chạy nước rút ngay đi!",
+      "jpname": "エアシャカール",
+      "jptext": "るせェ。やるならやンぞ、オラ駆け足！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "! Vâng ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "！　はいっ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......Hự. Messiah, san —",
+      "jpname": "ラインクラフト",
+      "jptext": "……っ。\nメサイア、さん――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "(Messiah-san...... đang mang theo tâm nguyện của mẹ cậu ấy để chạy. Mình cứ ngỡ là bản thân đã hiểu rõ rồi, nhưng mà —)",
+      "jpname": "ラインクラフト",
+      "jptext": "（メサイアさんは……\nお母さんの想いを継いで、走ってる。\n知ってるつもりだったけど――）"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "(Có lẽ dù biết...... mình vẫn chưa hề thấu hiểu hết được. Sự nghiêm túc của Messiah-san...... và cả sức nặng trong tâm nguyện ấy —!)",
+      "jpname": "ラインクラフト",
+      "jptext": "（知ってても……わかってなかった、のかも。\nメサイアさんの真剣さ……想いの強さ――！）"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hự. ......Cái này, cảm giác này......",
+      "jpname": "ラインクラフト",
+      "jptext": "っ。……これ、この感覚……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Giống hệt như sau giải 'Hanshin JF' vậy. Lúc mình chứng kiến sự quyết tâm rèn luyện đến cùng của Heart-san......!",
+      "jpname": "ラインクラフト",
+      "jptext": "『阪神JF』の後と、同じだ。\nハートさんの追い込みぶりを見た時の……！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Trong lòng cứ...... xốn xang bồn chồn không yên —!",
+      "jpname": "ラインクラフト",
+      "jptext": "すごく……ざわざわする――っ！"
+    },
+    {
+      "name": "",
+      "text": "......Và rồi, ngày hôm sau. Trong buổi chạy song hành cự ly 2000m giữa Rhein Kraft và Air Messiah —",
+      "jpname": "モノローグ",
+      "jptext": "……そして、翌日。\n迎えたラインクラフトとエアメサイア、\n2000mでの併走にて――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "— Taaaaaaaah!!",
+      "jpname": "エアメサイア",
+      "jptext": "――たぁあああああああっ！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hự, ư ư ư ư......!!",
+      "jpname": "ラインクラフト",
+      "jptext": "っ、うぅぅぅ～～～……！！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hự, hàa, hàa, hàa......!!",
+      "jpname": "エアメサイア",
+      "jptext": "っ、はぁ、はぁ、はぁ……！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Khàa...... hộc, hộc, hộc......!!",
+      "jpname": "ラインクラフト",
+      "jptext": "ぜぇっ……はーっ、はーっ、はーっ……！！",
+      "choice_data_list": [
+        "(Bị vượt qua mất rồi...... Kraft lại bị qua mặt......!)"
+      ],
+      "jpchoice_data_list": [
+        "（差し切られた……クラフトが……！）"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Xin cảm ơn, hai người rất nhiều ạ. Cả Kraft-san và Trainer-san nữa.",
+      "jpname": "エアメサイア",
+      "jptext": "……ありがとう、ございました。\nクラフトさん、トレーナーさんも。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nhớ không nhầm thì, mục tiêu tiếp theo hai người hướng tới là giải 'Fillies' Revue' đúng không ạ?",
+      "jpname": "エアメサイア",
+      "jptext": "確か、次は『フィリーズレビュー』を\n目指していらっしゃるのでしたよね？"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Tớ cũng giống vậy đấy. Và cả Heart-san nữa.",
+      "jpname": "エアメサイア",
+      "jptext": "私も、同じです。ハートさんも。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "! Hàa...... Cả Messiah-san và Heart-san...... đều tham dự 'Fillies' Revue' sao?",
+      "jpname": "ラインクラフト",
+      "jptext": "！　はぁっ……メサイアさんと、\nハートさんも……『フィリーズレビュー』に？"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ừ. Xem ra trận thư hùng thực sự sẽ lại diễn ra tại đó rồi nhỉ.",
+      "jpname": "エアメサイア",
+      "jptext": "ええ。真剣勝負はそこでまた、\nということになりますね。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vậy thì, tớ xin phép về trước đây.",
+      "jpname": "エアメサイア",
+      "jptext": "それでは、失礼いたします。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "À, ......ừ, ừm, hẹn gặp lại cậu nhé!",
+      "jpname": "ラインクラフト",
+      "jptext": "あっ、……う、うん、またね！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......Hự.",
+      "jpname": "ラインクラフト",
+      "jptext": "……っ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "(Thua, mất rồi. ......Không ổn rồi. Không ổn chút nào, cứ thế này thì mình sẽ không xong mất!)",
+      "jpname": "ラインクラフト",
+      "jptext": "（負け、ちゃった。\n……ダメだ。ダメだわたし、このままじゃ！）"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "(Giống hệt như lần đối đầu Heart-san. Chắc chắn là do quyết tâm của mình vẫn chưa đủ mạnh......!)",
+      "jpname": "ラインクラフト",
+      "jptext": "（ハートさんの時と同じだよ。\n気持ちが足りてないんだ、きっとまだ……！）"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hàa, phùu......! Trainer-san, anh ơi! Giáo án tiếp theo......",
+      "jpname": "ラインクラフト",
+      "jptext": "はぁっ、ふぅ……！　トレーナーさん、あの！\n次のメニュー……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Khụ khụ!?",
+      "jpname": "ラインクラフト",
+      "jptext": "ゴホゴホッ！？",
+      "choice_data_list": [
+        "Ối!? Kraft, em có sao không!?",
+        "Á!? Kraft, em ổn chứ!?"
+      ],
+      "jpchoice_data_list": [
+        "うわ！？クラフト、大丈夫か！？",
+        "わっ！？クラフト、大丈夫！？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Khặc...... kh, không, không sao đâu ạ. Em xin lỗi...... khừm.",
+      "jpname": "ラインクラフト",
+      "jptext": "ケホッ……だ、だい、大丈夫です。\nすみませんっ……ンンッ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hàa...... Giật cả mình. Tự dưng, hơi thở, khó lấy lại nhịp quá......",
+      "jpname": "ラインクラフト",
+      "jptext": "はぁ……ビックリした。\nなんか、息、整いにくくて……。",
+      "choice_data_list": [
+        "......Hơi thở sao em?"
+      ],
+      "jpchoice_data_list": [
+        "……息が？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Phùuuu...... Vâng, một chút thôi ạ. ......Quãng đường 2000m đúng là dài thật anh nhỉ.",
+      "jpname": "ラインクラフト",
+      "jptext": "ふーーー……はい、ちょっと。\n……2000mって、長いんですね。",
+      "choice_data_list": [
+        "(......'Dài' sao......)"
+      ],
+      "jpchoice_data_list": [
+        "（……『長い』……）"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "À, không phải chuyện đó! Thưa, Trainer-san.",
+      "jpname": "ラインクラフト",
+      "jptext": "っと、じゃなくて！\nあの、トレーナーさんっ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "'Fillies' Revue', hình như tất cả mọi người đều sẽ tham gia đấy ạ......!",
+      "jpname": "ラインクラフト",
+      "jptext": "『フィリーズレビュー』、\nみんな出てくるみたいですから……！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Giáo án tập luyện, xin anh hãy tăng độ khắt khe lên nữa đi ạ! Nhờ cả vào anh đấy ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "トレーニング、もっと厳しく！\nよろしくお願いしますっ。",
+      "choice_data_list": [
+        "......Ừ, đúng vậy đấy",
+        "......Ừm, đúng thế nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "……ああ、そうだな",
+        "……うん、そうだね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sự nôn nóng của Rhein Kraft. Và gợn sóng xôn xao khẽ dấy lên trong lòng.",
+      "jpname": "モノローグ",
+      "jptext": "ラインクラフトの焦り。\nかすかに生まれたざわめき。"
+    },
+    {
+      "name": "",
+      "text": "Dẫu mang theo dự cảm về những biến cố sắp tới...... một năm ở Cấp Junior cũng đang dần khép lại.",
+      "jpname": "モノローグ",
+      "jptext": "波乱の予兆を感じさせながらも……\nジュニア級の1年が、終わろうとしていた。"
+    }
+  ]
+}

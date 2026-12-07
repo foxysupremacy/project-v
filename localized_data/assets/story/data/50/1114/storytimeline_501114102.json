@@ -1,0 +1,486 @@
+{
+  "title": "Viếng đền đầu năm",
+  "jptitle": "初詣",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Buena Vista đã bước lên Cấp Senior. Với mong muốn năm nay lại có thể tiếp tục tỏa sáng, cả hai chúng tôi vốn dự định cùng nhau đi viếng đền đầu năm.",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタはシニア級にあがった。\nまた今年も活躍できるようにと、\nふたりで初詣に行く予定だった。"
+    },
+    {
+      "name": "",
+      "text": "――Thế nhưng mà.",
+      "jpname": "モノローグ",
+      "jptext": "――の、だが。"
+    },
+    {
+      "name": "Mẹ của Buena",
+      "text": "Ủa? Hai đứa đã về rồi đấy à? Tưởng hai đứa đi viếng đền đầu năm cơ mà?",
+      "jpname": "ブエナの母親",
+      "jptext": "あれ？　ふたりとももう帰ってきたの？\n初詣に行くんじゃなかった？",
+      "choice_data_list": [
+        "Chuyện là trên đường đi――"
+      ],
+      "jpchoice_data_list": [
+        "それが、行く途中で――"
+      ]
+    },
+    {
+      "name": "Người qua đường A",
+      "text": "Á! Cô bé kia chẳng phải Buena Vista sao!? Oa, người thật kìa!",
+      "jpname": "通行人A",
+      "jptext": "あ！　あの子ブエナビスタじゃない！？\nわあっ、本物だ！"
+    },
+    {
+      "name": "Người qua đường B",
+      "text": "Hả!? Buena-chan đấy à......!? Oaaaa, dễ thương quá đi mất!",
+      "jpname": "通行人B",
+      "jptext": "え！？　ブエナちゃん……！？\nわーーっっ、かわいい！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Xin chào mọi người ạ! Chúc mừng năm mới――",
+      "jpname": "ブエナビスタ",
+      "jptext": "こんにちは！\nあけましておめでとうございま――"
+    },
+    {
+      "name": "Mọi người",
+      "text": "\"Là Buena Vista kìa!\" \"Đâu đâu!?\" \"Em có xem trận đua của chị rồi ạ!\" \"Xin hãy chụp ảnh cùng em với\" \"Đỉnh quá đi!\" \"Buena-chan ơiiiiii!!!!\"",
+      "jpname": "みんな",
+      "jptext": "『ブエナビスタだって！』『どこどこ！？』\n『レース見ました！』『写真撮ってください』\n『やば～い！』『ブエナちゃ～ん！！！！』"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Á......!?",
+      "jpname": "ブエナビスタ",
+      "jptext": "きゃ……っ！？"
+    },
+    {
+      "name": "",
+      "text": "――Trong chớp mắt chúng tôi đã bị người hâm mộ vây kín, nên đành quay về nhà để tránh gây náo loạn.",
+      "jpname": "モノローグ",
+      "jptext": "――あっという間にファンに囲まれてしまい、\n混乱を避けるために戻ってきたのだった。"
+    },
+    {
+      "name": "Mẹ của Buena",
+      "text": "Vậy thì vất vả cho hai đứa quá nhỉ. Giờ Buena nổi tiếng lắm rồi mà......",
+      "jpname": "ブエナの母親",
+      "jptext": "それは大変だったわね。\nブエナ、今大人気だから……。"
+    },
+    {
+      "name": "",
+      "text": "Phải, Buena Vista ngay lúc này...... đã vượt ra khỏi khuôn khổ làng Mã Nương, đạt đến mức độ nổi tiếng có thể gọi là \"nữ anh hùng của thời đại\".",
+      "jpname": "モノローグ",
+      "jptext": "そう、ブエナビスタはまさに今……\nウマ娘界を超えて、“時代のヒロイン”と\n呼べる人気を博していた。"
+    },
+    {
+      "name": "MC chương trình",
+      "text": "Đã đến giờ điểm tin buổi trưa. Chủ đề đầu tiên của hôm nay chính là...... đây ạ!",
+      "jpname": "トーク司会者",
+      "jptext": "お昼のニュースの時間です。\nまず最初のトピックは……こちら！"
+    },
+    {
+      "name": "MC chương trình",
+      "text": "\"Đang gây sốt trên mạng hiện nay! Mã Nương siêu triển vọng lúc nào cũng hết mình là ai?\"",
+      "jpname": "トーク司会者",
+      "jptext": "『今ネットで大人気！\n“いつでも一生懸命”超期待のウマ娘とは？』"
+    },
+    {
+      "name": "Phóng viên phỏng vấn",
+      "text": "Chúng tôi đã có mặt tại ngôi trường đào tạo Mã Nương nổi tiếng ai cũng biết, Học Viện Tracen! Nhân vật mà hôm nay tôi muốn giới thiệu là...... á, kia rồi, kia rồi!",
+      "jpname": "インタビュアー",
+      "jptext": "言わずと知れたウマ娘養成学校、\n通称トレセン学園にやってきました！\n今回、紹介したいのは～……あ、いたいた！"
+    },
+    {
+      "name": "Phóng viên phỏng vấn",
+      "text": "Buena Vista-san ơiii!",
+      "jpname": "インタビュアー",
+      "jptext": "ブエナビスタさ～んっ！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Vâng ạ. À thì......",
+      "jpname": "ブエナビスタ",
+      "jptext": "はいっ。\nええと……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Nhắc tới tin tức buổi trưa là phải nhắc tới \"Ohiruma Talks\"! Xin chào tất cả mọi người lần đầu gặp gỡ, em là Buena Vista! Hôm nay rất mong được mọi người chiếu cố ạ!",
+      "jpname": "ブエナビスタ",
+      "jptext": "お昼のニュースは～、『おヒルマトークス』！\nみなさん初めまして、ブエナビスタです！\n本日はよろしくお願いします！"
+    },
+    {
+      "name": "Phóng viên phỏng vấn",
+      "text": "Vâng, đây chính là Buena Vista-san! Sau giải đua Mã Nương hàng đầu Nhật Bản \"Arima Kinen\", tên tuổi của cô đã bùng nổ và độ bàn tán tăng vọt chóng mặt!",
+      "jpname": "インタビュアー",
+      "jptext": "こちらのブエナビスタさん！\n日本有数のウマ娘レース、『有馬記念』で\n人気に火がつき、話題急上昇！"
+    },
+    {
+      "name": "Phóng viên phỏng vấn",
+      "text": "Cô từng độc chiếm từ khóa thịnh hành trên Umatter! Đích thực là \"nữ anh hùng của thời đại\"!",
+      "jpname": "インタビュアー",
+      "jptext": "ウマッターでは一時トレンドワードを独占！\nま、さ、に！　“時代のヒロイン”です！",
+      "color_text_info_list": [
+        "Umatter"
+      ],
+      "jpcolor_text_info_list": [
+        "ウマッター"
+      ]
+    },
+    {
+      "name": "Phóng viên phỏng vấn",
+      "text": "Và hôm nay, chương trình xin được khám phá đời sống thường nhật của Mã Nương đang gây chú ý này theo góc nhìn độc quyền nhé♪",
+      "jpname": "インタビュアー",
+      "jptext": "そんな注目ウマ娘の日常を、\n番組独自の視点で探っちゃいます♪"
+    },
+    {
+      "name": "Mẹ của Buena",
+      "text": "――Chương trình đó xem thú vị thật đấy nhỉ! <username>-kun cũng được lên sóng nữa chứ.",
+      "jpname": "ブエナの母親",
+      "jptext": "――あの番組、面白かったわね！\n<username>くんも出演してて。",
+      "choice_data_list": [
+        "Ban đầu cháu cũng từ chối rồi ạ, nhưng mà Buena......"
+      ],
+      "jpchoice_data_list": [
+        "最初は断ったんですけど、ブエナが……"
+      ]
+    },
+    {
+      "name": "Mẹ của Buena",
+      "text": "――Chương trình đó xem thú vị thật đấy nhỉ! <username>-chan cũng được lên sóng nữa chứ.",
+      "jpname": "ブエナの母親",
+      "jptext": "――あの番組、面白かったわね！\n<username>ちゃんも出演してて。",
+      "choice_data_list": [
+        "Ban đầu cháu cũng từ chối rồi ạ, nhưng mà Buena......"
+      ],
+      "jpchoice_data_list": [
+        "最初は断ったんですけど、ブエナが……"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Nếu muốn khai thác đời sống thường nhật của em thì không thể thiếu Trainer-san được đúng không ạ?",
+      "jpname": "ブエナビスタ",
+      "jptext": "私の日常を掘り下げるなら、\nトレーナーさんは必須でしょう？"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Với lại...... có anh ở bên thì em vững tâm hẳn lên mà. Chẳng ngờ lại có ngày hai chúng ta được lên chương trình giải trí trò chuyện thế này......",
+      "jpname": "ブエナビスタ",
+      "jptext": "それに……貴方がいると、心強いもの。\nまさかバラエティー番組で、\nお喋りする日が来るなんて……。"
+    },
+    {
+      "name": "Mẹ của Buena",
+      "text": "Cứ như nghệ sĩ giải trí ấy nhỉ. Mẹ cài chế độ tự động ghi hình theo tên con rồi đấy, nhưng dạo này nhiều quá xem không kịp luôn.",
+      "jpname": "ブエナの母親",
+      "jptext": "タレント扱い、よね。\n貴方の名前で自動録画してるんだけど、\n最近は見るのが追いつかないわ。"
+    },
+    {
+      "name": "Mẹ của Buena",
+      "text": "......Này, con có ổn thật không đấy? Nhiệm vụ chính của con vẫn là chạy đua mà, đâu cần phải gượng ép xuất hiện trên truyền thông quá nhiều......",
+      "jpname": "ブエナの母親",
+      "jptext": "……ねえ、大丈夫なの？\n貴方の本分はレースなんだし、\n無理にメディアに出なくても……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Không sao đâu mẹ! Được thử sức với những điều mới mẻ, con còn thấy vui nữa là đằng khác.",
+      "jpname": "ブエナビスタ",
+      "jptext": "平気だよ！\n新しいことができて、楽しいくらい。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hơn nữa, đó cũng là bằng chứng cho thấy mọi người đang mong đợi ở con mà. Con muốn đáp lại hết sức trong khả năng của mình!",
+      "jpname": "ブエナビスタ",
+      "jptext": "それに、みんなが求めてくれている証だもの。\nできる限り、応えたいの！",
+      "choice_data_list": [
+        "(Vì đây là lời thật lòng nên mới thấy em ấy phi thường thật đấy......)"
+      ],
+      "jpchoice_data_list": [
+        "（これが本心だからすごいよなぁ……）"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Quan trọng nhất là còn có Trainer-san đồng hành cùng con nữa mẹ ạ. Hì hì, nghe là thấy an tâm lắm đúng không ạ?",
+      "jpname": "ブエナビスタ",
+      "jptext": "なにより、トレーナーさんも一緒だからね。\nふふ、心強いでしょう～？"
+    },
+    {
+      "name": "Mẹ của Buena",
+      "text": "Ừ thì đúng là vậy nhưng mà...... <username>-kun cũng có công việc của Trainer mà......",
+      "jpname": "ブエナの母親",
+      "jptext": "まあ、そうだけれど……。\n<username>くんだって、\nトレーナーのお仕事があるわけで……。",
+      "choice_data_list": [
+        "Vì công việc của cháu là hỗ trợ điều Buena muốn làm mà ạ"
+      ],
+      "jpchoice_data_list": [
+        "ブエナのやりたいを支えるのが仕事なので"
+      ]
+    },
+    {
+      "name": "Mẹ của Buena",
+      "text": "Ừ thì đúng là vậy nhưng mà...... <username>-chan cũng có công việc của Trainer mà......",
+      "jpname": "ブエナの母親",
+      "jptext": "まあ、そうだけれど……。\n<username>ちゃんだって、\nトレーナーのお仕事があるわけで……。",
+      "choice_data_list": [
+        "Vì công việc của cháu là hỗ trợ điều Buena muốn làm mà ạ"
+      ],
+      "jpchoice_data_list": [
+        "ブエナのやりたいを支えるのが仕事なので"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thực tế, trong giới Trainer cũng có những người kiêm luôn vai trò quản lý cho Mã Nương mình phụ trách. Dù tôi không chắc mình có làm tròn được đến mức đó không, nhưng......",
+      "jpname": "モノローグ",
+      "jptext": "実際、トレーナーの中には担当ウマ娘の\nマネージャーを兼任している人もいる。\n自分にそこまでできるかわからないが……。",
+      "choice_data_list": [
+        "Chỉ cần là vì Buena thì việc gì cháu cũng sẵn sàng làm ạ"
+      ],
+      "jpchoice_data_list": [
+        "ブエナのためならなんでもやりますよ"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Trainer-san......",
+      "jpname": "ブエナビスタ",
+      "jptext": "トレーナーさん……。"
+    },
+    {
+      "name": "Mẹ của Buena",
+      "text": "Hì hì...... thôi được rồi, xem ra bác lo thừa rồi nhỉ. Nào, hai đứa định đi viếng đền đầu năm đúng không? Nếu là ngôi đền nhỏ gần đây thì chắc không có người đâu.",
+      "jpname": "ブエナの母親",
+      "jptext": "ふふ……はいはい、余計な心配だったわね。\nほら、初詣に行くんでしょう？\n近くの神社なら、人もいないと思うわよ。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "――Đúng thật này anh, chẳng có ai cả......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "――本当だ、誰もいないね……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Mà nhắc mới nhớ...... chỗ này hồi xưa vì vắng người qua lại nên mình hay rủ nhau chơi trốn tìm đúng không anh nhỉ?",
+      "jpname": "ブエナビスタ",
+      "jptext": "そういえば……ここ、人が来ないからって、\nよくかくれんぼしたところだっけ。",
+      "choice_data_list": [
+        "......Không, hình như cuối cùng có chơi được đâu nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "……いや、結局してないような？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Ơ...... thế ạ? Nhưng rõ ràng trong ký ức của em......",
+      "jpname": "ブエナビスタ",
+      "jptext": "え……そうかな？\nでも、確かに記憶が……。",
+      "choice_data_list": [
+        "Tại em sợ ma rồi chạy vọt ra ngay lập tức còn gì――",
+        "Vì em sợ quá nên vừa trốn đã chạy ùa ra ngay còn gì――"
+      ],
+      "jpchoice_data_list": [
+        "君が怖がって、すぐ飛び出すから――",
+        "貴方が怖がって、すぐ飛び出すから――"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "! Th-Thôi mình đừng nhắc lại chuyện này nữa được không ạ!?",
+      "jpname": "ブエナビスタ",
+      "jptext": "！\nも、もうこのお話、やめよっか！？"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Nào, mình cùng cầu nguyện đi anh? Lối này lối này!",
+      "jpname": "ブエナビスタ",
+      "jptext": "ほら、お祈りしよう？\nこっちこっち！"
+    },
+    {
+      "name": "",
+      "text": "Sánh vai bên cạnh Buena Vista, tôi lặng lẽ chắp hai tay lại. Điều tôi cầu nguyện là――",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタと肩を並べて、\n静かに手を合わせる。\n祈ることは――",
+      "choice_data_list": [
+        "Mong sao Buena có thật nhiều thời gian ngủ nghỉ",
+        "Mong sao Buena sẽ ngày càng mạnh mẽ hơn nữa",
+        "Mong sao Buena sẽ có thật nhiều trải nghiệm phong phú"
+      ],
+      "jpchoice_data_list": [
+        "ブエナがたくさん寝られますように",
+        "ブエナがもっと強くなれますように",
+        "ブエナが色んな経験をできますように"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thời gian tới, em ấy chắc chắn sẽ còn bận rộn hơn nữa. Khi ấy, điều quan trọng nhất chính là...... giấc ngủ. Tôi cầu nguyện cho em ấy có thể nghỉ ngơi thật tốt để xua tan mệt mỏi.",
+      "jpname": "モノローグ",
+      "jptext": "この先、彼女はますます忙しくなるだろう。\nその時、大事になるのは……睡眠時間だ。\nたくさん疲れをとれるように祈った。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "(Á, Trainer-san...... Trông mặt anh nghiêm túc quá......)",
+      "jpname": "ブエナビスタ",
+      "jptext": "（あ、トレーナーさん……\n真剣な顔……）"
+    },
+    {
+      "name": "",
+      "text": "Phía trước Buena Vista là những trận chiến còn khốc liệt hơn nữa đang chờ đón. Tôi cầu nguyện để khi ấy em ấy vẫn có thể tỏa sáng hết mình.",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタにはこの先、\n更に厳しい戦いが待っている。\nその時も目いっぱい輝けるよう、祈った。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "(Á, Trainer-san...... Trông mặt anh nghiêm túc quá......)",
+      "jpname": "ブエナビスタ",
+      "jptext": "（あ、トレーナーさん……\n真剣な顔……）"
+    },
+    {
+      "name": "",
+      "text": "Từ việc xuất hiện trên truyền thông trở đi, hẳn em ấy sẽ còn được đón nhận rất nhiều trải nghiệm mới mẻ. Tôi cầu nguyện cho mọi điều ấy đều trở thành hành trang quý giá cho em về sau.",
+      "jpname": "モノローグ",
+      "jptext": "メディア出演を始めとして、この先\n色んな経験が彼女を待っているはずだ。\nそれらがこの先も糧となるように祈った。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "(Á, Trainer-san...... Trông mặt anh nghiêm túc quá......)",
+      "jpname": "ブエナビスタ",
+      "jptext": "（あ、トレーナーさん……\n真剣な顔……）"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "(Chắc hẳn anh ấy đang nghĩ cho em đây mà. Nếu vậy thì, em cũng――)",
+      "jpname": "ブエナビスタ",
+      "jptext": "（私のこと、考えてくれているんだろうな。\nなら、私も――）"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "(Cầu mong cho anh năm nay cũng luôn khỏe mạnh bình an. Và mong cho tuyệt cảnh của riêng hai chúng ta sẽ sớm được tìm thấy)",
+      "jpname": "ブエナビスタ",
+      "jptext": "（貴方が今年も、健康でいられますように。\n私たちだけの絶景が、見つかりますように）"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "(Dù chưa biết đó sẽ là khung cảnh như thế nào...... nhưng cầu mong em sẽ được cùng anh chạm tới nơi ấy――!)",
+      "jpname": "ブエナビスタ",
+      "jptext": "（どんな景色かは、まだわからないけれど……\n貴方と一緒に、辿りつけますように――！）"
+    },
+    {
+      "name": "",
+      "text": "Sau khi viếng đền đầu năm xong xuôi, trên đường quay trở lại học viện...... Để đề phòng, chúng tôi chọn lối vắng người mà đi, thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "無事初詣を終えて、学園へと戻る途中……\n念のため、人気を避けて歩いていると――"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Á! ――Nakayama-san ơiii!",
+      "jpname": "ブエナビスタ",
+      "jptext": "あ！\n――ナカヤマさ～んっ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Hả? Này, sao cô nhóc lại ở chỗ này......",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……あ？\nオイ、なんでアンタがここに……。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Đừng bảo là lại đi lạc nữa đấy nhé? Có cả Trainer đi cùng thế kia mà......",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……まさか、また迷い込んだのか？\nトレーナーも一緒だってのに……。",
+      "choice_data_list": [
+        "\"Lại\", ý cậu là sao......"
+      ],
+      "jpchoice_data_list": [
+        "また、って……"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Cô nhóc nhà cậu hở ra là đi lạc ngay được đấy. Nắm chặt tay dắt đi cho đàng hoàng vào nhé?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "アンタんとこの嬢ちゃん、\nすぐ迷子になりやがる。\nしっかり手でも繋いでおけよ？"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Không sao đâu ạ! Vì trên đời này có rất nhiều người tốt bụng như Nakayama-san mà!",
+      "jpname": "ブエナビスタ",
+      "jptext": "大丈夫ですよ！\nナカヤマさんみたいに優しい方が、\n世の中にはいーっぱいいますから！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Với lại hôm nay em không hề bị lạc đâu ạ! Tại vì...... có chút chuyện xảy ra thôi.",
+      "jpname": "ブエナビスタ",
+      "jptext": "それに今日は、迷子じゃないんです！\nその……いろいろありまして。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Có chút chuyện, là sao...... ......À.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "いろいろ、って……。\n……ああ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "\"Ohiruma Talks\"...... phải không nhỉ? Làm người nổi tiếng cũng khổ ghê ha?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "『おヒルマトークス』……だったか？\n人気者はつらいなァ？"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Á! Nakayama-san có xem chương trình đó sao ạ? Em vui quá.",
+      "jpname": "ブエナビスタ",
+      "jptext": "あ！　見てくださったんですか？\n嬉しいっ。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Nếu có cơ hội, em cũng rất muốn Nakayama-san tham gia cùng ạ! Toàn bộ ê-kíp đều là những người tuyệt vời lắm đấy!",
+      "jpname": "ブエナビスタ",
+      "jptext": "もし機会があったら、\nナカヤマさんも出演してほしいです！\nスタッフのみなさん、素敵な方ばかりなので！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Khác với người đã vang danh như cô, đằng này chỉ là Mã Nương về hạng 12 ở \"Kikuka Sho\" thôi. Đời nào có chuyện được mời chứ.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……名を揚げたアンタと違って、\nこっちは『菊花賞』12着のウマ娘だ。\n呼ばれるわけがねェだろ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Mà, nếu tôi nuốt chửng được cô thì...... chuyện đó cũng chưa biết chừng đâu.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ま、アンタを食えば……\nその限りじゃないんだろうが。",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Ở Cấp Senior cũng cứ đường hoàng mà tiến bước trên con đường chính đạo nhé. ......Coi như vì cả tôi nữa đấy. ――Vậy nhé, chúc mừng năm mới.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "シニア級も王道を行ってくれよ。\n……私のためにもな。\n――んじゃ、あけましておめでとさん。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Không biết có bị ăn thịt thật không nhỉ. Ngoạm một cái ấy.",
+      "jpname": "ブエナビスタ",
+      "jptext": "……食べられちゃうのかな。\nぱくんと。",
+      "choice_data_list": [
+        "Vậy thì em ăn ngược lại cậu ấy luôn đi"
+      ],
+      "jpchoice_data_list": [
+        "逆に食べ返しちゃえ"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "À ha ha, ý đó hay đấy ạ! Ngoạm một cái, năm nay cùng cố gắng hết mình nhé anh!",
+      "jpname": "ブエナビスタ",
+      "jptext": "あははっ、それ、いいかも！\nぱくっと、今年も頑張ろう！"
+    }
+  ]
+}

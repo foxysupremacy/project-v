@@ -1,0 +1,460 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "Stay Gold",
+      "text": "————Bốc thăm trúng thưởng?",
+      "jpname": "ステイゴールド",
+      "jptext": "――――福引？",
+      "choice_data_list": [
+        "Ừ, lúc nãy ngoài phố mua sắm anh thấy họ đang quảng cáo——"
+      ],
+      "jpchoice_data_list": [
+        "そう、さっき商店街で宣伝してて――"
+      ]
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Nào nào, Lễ hội Bốc thăm Đại Cát đầu xuân đang diễn ra đây! Giải Đặc biệt lại là \"Vé du lịch suối nước nóng\" đấy nhé!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Vé du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Giải Nhất là \"Hamburg cà rốt thượng hạng\", giải Nhì là \"Cà rốt chất đầy núi\", giải Ba là \"1 củ cà rốt\"!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Nào nào, trò chơi bốc thăm vui hết sảy đây! Ai cũng mời vào thử vận may nhé!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "——......Suối nước nóng à. Nghĩ lại thì, hình như lâu lắm rồi chưa đi thì phải.",
+      "jpname": "ステイゴールド",
+      "jptext": "――……温泉か。\nそういや、久しく行ってないかもなぁ。",
+      "choice_data_list": [
+        "Dành riêng cho em đây, phiếu bốc thăm trúng thưởng!"
+      ],
+      "jpchoice_data_list": [
+        "そんなあなたにこちら、福引券！"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ồ! Gì thế, đã nhanh tay kiếm sẵn từ lúc nào rồi à.",
+      "jpname": "ステイゴールド",
+      "jptext": "おお！\nなんだよ、ちゃっかり調達してたのか。",
+      "choice_data_list": [
+        "Chỉ một vé thử vận may thôi, chơi thử cùng anh không em?",
+        "Thử vận may với duy nhất một tấm vé này nhé em?"
+      ],
+      "jpchoice_data_list": [
+        "1枚だけの運試し、やっていかないか？",
+        "1枚だけの運試し、やっていかない？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Nghe hay đấy. Có vẻ thú vị đây......!",
+      "jpname": "ステイゴールド",
+      "jptext": "いいねぇ。面白そうだ……！"
+    },
+    {
+      "name": "",
+      "text": "Và thế là, chúng tôi đi thẳng tới khu vực bốc thăm trúng thưởng——",
+      "jpname": "モノローグ",
+      "jptext": "そして、福引会場にまでやってきて――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "——Rồi, mất công tới đây rồi. Thử dùng vận may của cả hai người phân thắng bại xem sao......!",
+      "jpname": "ステイゴールド",
+      "jptext": "――よし、せっかくだ。\n二人分の運で勝負してみるか……！",
+      "choice_data_list": [
+        "Được thôi, cùng anh giật giải lớn nào em!",
+        "Ừ, nhất định sẽ giật giải thôi em!"
+      ],
+      "jpchoice_data_list": [
+        "よしきた、絶対当てるぞ！",
+        "よしきた、絶対当てるよ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi cùng Stay Gold hăm hở xoay tay cầm của lồng quay xổ số!",
+      "jpname": "モノローグ",
+      "jptext": "ステイゴールドとふたりで勇んで\n抽選器のレバーを回した！"
+    },
+    {
+      "name": "",
+      "text": "Và kết quả là——",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Trời đất ơi! Xin chúc mừừừng!! Giải Đặc biệt \"Vé du lịch suối nước nóng\" đã nổ rồiiii!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ối giời ơiii!?",
+      "jpname": "ステイゴールド",
+      "jptext": "おおおっ！？"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Hahaha! Trúng thật luôn rồi này, trời ơi!",
+      "jpname": "ステイゴールド",
+      "jptext": "はっはっは！\n当たっちゃったなぁ、おい！",
+      "choice_data_list": [
+        "Không ngờ lại trúng thật luôn đấy......!"
+      ],
+      "jpchoice_data_list": [
+        "まさか本当に当たるなんて……！"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Chà. Là do anh, do tôi, hay là do cả hai đây. Xem ra chúng ta cũng mang đại vận trong người đấy chứ nhỉ.",
+      "jpname": "ステイゴールド",
+      "jptext": "いや～。あんたか私か、あるいは両方か。\nけっこうな豪運を持ってるみたいだなぁ。",
+      "choice_data_list": [
+        "Mà tấm vé này, khi nào em định dùng thế?"
+      ],
+      "jpchoice_data_list": [
+        "ところでこの券、いつ使う？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "À, đúng rồi nhỉ. Tính sao đây ta——",
+      "jpname": "ステイゴールド",
+      "jptext": "あ～、確かに。どうするかな――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Tạm thời thì bây giờ cứ để đấy đã. Anh giữ hộ tôi trước được không?",
+      "jpname": "ステイゴールド",
+      "jptext": "……とりあえず、今はまだいいかな。\nあんたの方で預かっておいてくれるか？"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Để khi nào tìm được thời điểm thích hợp, ta đi tận hưởng một chuyến thật đã đời luôn.",
+      "jpname": "ステイゴールド",
+      "jptext": "頃合いをみて、\n思いっきり楽しんでやろう。",
+      "choice_data_list": [
+        "Anh hiểu rồi!"
+      ],
+      "jpchoice_data_list": [
+        "わかった！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Mong chờ tới ngày ấy sẽ đến, tôi cất kỹ tấm \"Vé du lịch suối nước nóng\" đi......",
+      "jpname": "モノローグ",
+      "jptext": "いつか来るその日を楽しみにして、\n『温泉旅行券』をしまうのだった……。"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Xin chúc mừng, giải Nhất đây rồi! Phần thưởng là \"Hamburg cà rốt thượng hạng\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ồ, giải Nhất cơ à!",
+      "jpname": "ステイゴールド",
+      "jptext": "おっ、1等か！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ồ, nhìn qua cũng thấy là loại thịt thượng hạng phết đấy. Dù lỡ mất suối nước nóng, nhưng thế này cũng chẳng tệ chút nào.",
+      "jpname": "ステイゴールド",
+      "jptext": "お～、見たところかなり上等な肉だな。\n温泉は逃したが、これはこれで。",
+      "choice_data_list": [
+        "Về học viện chế biến ăn nhé em"
+      ],
+      "jpchoice_data_list": [
+        "学園で調理して食べようか"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Không, khoan đã. Mất công có được thì——",
+      "jpname": "ステイゴールド",
+      "jptext": "いや待て。せっかくなら――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "——Rồi, lửa cháy vừa đẹp rồi đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "――よ～し、いい火加減だ。"
+    },
+    {
+      "name": "",
+      "text": "Tôi và Stay Gold thuê một khu cắm trại ven biển cho phép đốt lửa trại, rồi tự tay nướng món hamburg tại đó......",
+      "jpname": "モノローグ",
+      "jptext": "ステイゴールドと自分は、\n焚火ができる海辺のキャンプサイトを借り、\nそこでハンバーグを調理していた……。",
+      "choice_data_list": [
+        "Ôiii......! Mùi thơm nức mũi luôn rồi nè em......!"
+      ],
+      "jpchoice_data_list": [
+        "おお～……！いい匂いがしてきた……！"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Haha, món này đúng là nguồn tiếp sức tuyệt vời cho chuyến lữ hành đấy......!",
+      "jpname": "ステイゴールド",
+      "jptext": "ハハッ、こいつは旅のいい糧になるぞ……！"
+    },
+    {
+      "name": "",
+      "text": "Và hương vị thơm ngon của miếng hamburg thưởng thức trong lúc ngước nhìn bầu trời đầy sao ấy, đã trở thành một ký ức khó quên của chuyến hành trình——",
+      "jpname": "モノローグ",
+      "jptext": "そうして星空を見上げながら食べた\nハンバーグの美味しさは、\n忘れられない旅の記憶になった――"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Giải Nhì đây rồi!! Phần thưởng là \"Cà rốt chất đầy núi\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ồ, trúng được gì đó rồi kìa!",
+      "jpname": "ステイゴールド",
+      "jptext": "お～、なんか当たった！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Cơ mà, số lượng cũng kha khá đấy nhỉ. Nhiều thế này thì——",
+      "jpname": "ステイゴールド",
+      "jptext": "……しかし、結構な量だなぁ。\nこんだけ多いとなると――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Chắc phải nhờ cậy tới duyên lành rồi đây.",
+      "jpname": "ステイゴールド",
+      "jptext": "縁を頼った方がよさそうだ。"
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "Ồ ồ! Bánh từ trên trời rơi xuống, cà rốt từ tay Stego-san! Tôi xin phép nhận lấy với tất cả lòng biết ơn nhé!",
+      "jpname": "マチカネフクキタル",
+      "jptext": "おお～っ！\n棚から牡丹餅、ステゴさんから人参！\nありがたくいただいちゃいますね～！"
+    },
+    {
+      "name": "Mejiro Bright",
+      "text": "Hihi, hiếm khi có dịp thế này nên tôi sẽ cùng Dober nấu món gì đó xem sao ạ. Khi nào xong tôi sẽ mang qua chia một phần nhé.",
+      "jpname": "メジロブライト",
+      "jptext": "ふふっ、せっかくですからドーベルと何か\n作ってみますわ～。\nできたらおすそ分けいたしますね～。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Em cảm ơn tiền bối ạ. Em sẽ chia cho cả Spe-chan nữa nhé.",
+      "jpname": "サイレンススズカ",
+      "jptext": "ありがとうございます、先輩。\nスペちゃんとも分けますね。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ừ, cứ tự nhiên đi. Bên này cũng đỡ được một mối lo mà.",
+      "jpname": "ステイゴールド",
+      "jptext": "お～、ぜひそうしてくれ。\nこっちとしても助かるからな。"
+    },
+    {
+      "name": "",
+      "text": "Thế là Stay Gold đem số cà rốt chia sẻ cùng các bạn học, dùng hết sạch sẽ mà chẳng để lãng phí chút nào.",
+      "jpname": "モノローグ",
+      "jptext": "こうしてステイゴールドは\n学友たちと人参を分け合い、\n無駄にすることなく使い切ったのだった。"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Giải Ba đây! Phần thưởng là \"1 củ cà rốt\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Chà, tầm này cũng được rồi. Trúng là hên lắm rồi.",
+      "jpname": "ステイゴールド",
+      "jptext": "ま、こんなもんか。\n当たれば上々ってことで。",
+      "choice_data_list": [
+        "Cơ mà chỉ có 1 củ thì hơi khó chế biến nhỉ em"
+      ],
+      "jpchoice_data_list": [
+        "しかし1本だけって使いづらいね"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Thế à? Thứ này thì——",
+      "jpname": "ステイゴールド",
+      "jptext": "そうか？　こんなん――"
+    },
+    {
+      "name": "",
+      "text": "(Rốp, rộp, rộp!)",
+      "jpname": "モノローグ",
+      "jptext": "（バリッ、ボリッ、ボリッ！）"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "————Ừm, cà rốt ngon đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "――――うん、いいにんじんだった。",
+      "choice_data_list": [
+        "T-Trong chớp mắt mà em ăn hết luôn rồi......!"
+      ],
+      "jpchoice_data_list": [
+        "い、一瞬で食べた……！"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ủa? Chẳng lẽ anh cũng muốn ăn à?",
+      "jpname": "ステイゴールド",
+      "jptext": "あれ？　もしかしてあんた食べたかったか？",
+      "choice_data_list": [
+        "Không, đâu có ý đó đâu em......"
+      ],
+      "jpchoice_data_list": [
+        "いや、そういうわけでは……"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Vậy thì, cảm ơn vì bữa ăn nhé.",
+      "jpname": "ステイゴールド",
+      "jptext": "なら、ごちそうさんってことで。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Anh yên tâm đi. Một củ này tôi nhất định sẽ biến thành nguồn năng lượng cho chuyến hành trình mà.",
+      "jpname": "ステイゴールド",
+      "jptext": "安心しなよ。\nこの一本はちゃんと、旅の糧にするからさ。"
+    },
+    {
+      "name": "Người ở phố mua sắm",
+      "text": "Tiếc quá, trật mất rồi! Giải khuyến khích là \"Khăn giấy\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ái chà...... tạch mất rồi à......",
+      "jpname": "ステイゴールド",
+      "jptext": "あ～……ダメか～……。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Dù không trúng suối nước nóng, chỉ cần trúng đại thứ gì đó cũng đã tốt lắm rồi, thế mà——",
+      "jpname": "ステイゴールド",
+      "jptext": "温泉でなくとも、\nなんかしら当たってくれりゃあ、\nそれはそれでよかったんだが――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Trật lất thế này thì...... hơi bị chán thật đấy......——",
+      "jpname": "ステイゴールド",
+      "jptext": "はずれはな～……\nちょっと面白くないなぁ……――",
+      "choice_data_list": [
+        "(T-Tâm trạng em ấy tụt dốc hơn tôi tưởng nhiều......)"
+      ],
+      "jpchoice_data_list": [
+        "（お、思ったよりテンション落ちてる……）"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Thà đặt luật hễ bốc trật là bị phạt uống nước ép siêu cay có khi còn vui hơn ấy chứ——",
+      "jpname": "ステイゴールド",
+      "jptext": "いっそはずれたら激辛ジュースを\n飲まされるとかの方が、まだ面白いんだが――",
+      "choice_data_list": [
+        "Thôi, bốc thăm kiểu đó đáng sợ quá em ơi......"
+      ],
+      "jpchoice_data_list": [
+        "そんな福引、いやすぎる……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau đó một lúc lâu, Stay Gold vẫn giữ vẻ mặt tiếc nuối khôn nguôi......",
+      "jpname": "モノローグ",
+      "jptext": "その後もしばらくの間、\nステイゴールドは\n残念そうにしていたのだった……。"
+    }
+  ]
+}

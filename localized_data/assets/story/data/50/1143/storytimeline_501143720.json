@@ -1,0 +1,878 @@
+{
+  "title": "Bậc thầy kim châm 'an tâm nhaaa' xuất☆hiện",
+  "jptitle": "あんし～ん笹針師、参☆上",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, tôi đưa <chrname> đến phòng y tế để kiểm tra tình trạng cơ thể thì――",
+      "jpname": "モノローグ",
+      "jptext": "ある日、<chrname>の体の調子を\n見てもらうため、保健室へやって来ると――"
+    },
+    {
+      "name": "???",
+      "text": "Á, vâng vâng! Quý khá...... à nhầm, em học sinh đấy à!",
+      "jpname": "？？？",
+      "jptext": "あっ、はいはーい！　お客さ……じゃない、\n生徒さんね！"
+    },
+    {
+      "name": "???",
+      "text": "Chấn thương? Đau ốm? Hay cần chăm sóc tinh thần? Thôi thì tất tần tật cứ giao hết cho chị đây lo nhé!",
+      "jpname": "？？？",
+      "jptext": "ケガ？　病気？　それともメンタルケア？\nま、ぜーんぶドドンと任せちゃってよ！",
+      "choice_data_list": [
+        "......Cô là ai vậy!?"
+      ],
+      "jpchoice_data_list": [
+        "……誰ですか！？"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "Hả? Thì đang ở phòng y tế nên...... chắc là cô giáo y tế hơi bị kỳ ảo một chút? Kiểu kiểu thế?",
+      "jpname": "？？？",
+      "jptext": "え？　そりゃー保健室にいるんだから……\nちょっぴりファンタスティックな保健の先生？\n的な？",
+      "choice_data_list": [
+        "Không phải đâu nhỉ......?"
+      ],
+      "jpchoice_data_list": [
+        "違いますよね……？"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "Ahaha, quả nhiên là chẳng lừa nổi rồi. Thôi để chị đàng hoàng xưng danh vậy nhé.",
+      "jpname": "？？？",
+      "jptext": "あっはっは、さすがに騙されないか。\nやっぱ普通に名乗る感じでいくわね。"
+    },
+    {
+      "name": "???",
+      "text": "E hèm! Chẳng giấu gì hai người, chính chị đây――",
+      "jpname": "？？？",
+      "jptext": "ぉほん！　何を隠そう、このあたしこそ――"
+    },
+    {
+      "name": "???",
+      "text": "Vị cứu tinh (có lẽ) dẫn lối cho muôn vàn Mã Nương! Bậc thầy kim châm lá trúc huyền thoại sở hữu đôi tay màu nhiệm (tự xưng)!",
+      "jpname": "？？？",
+      "jptext": "数多のウマ娘を（たぶん）導く救世主！\n奇跡の腕を持つ（自称）伝説的笹針師！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Tên chị chính là \"Sasami Anshinzawa\" đấy nhé!! Wao, an tâââm☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "その名も、『安心沢　刺々美』よっ！！\nワォ、あんし～ん☆",
+      "choice_data_list": [
+        "......"
+      ],
+      "jpchoice_data_list": [
+        "…………"
+      ],
+      "color_text_info_list": [
+        "Sasami Anshinzawa"
+      ],
+      "jpcolor_text_info_list": [
+        "安心沢　刺々美"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Cô là Anshinzawa-san đúng không ạ. Rất hân hạnh được...... Ơ, Trainer-san? Trông nét mặt anh có vẻ hơi căng thẳng thì phải......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "安心沢さん、ですね。どうぞよろし――\n……トレーナーさん？\nなんだかお顔が険しいような……。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Wao, xem chừng chẳng an tâââm chút nào rồiii☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "ワォ、あんし～んしてなさそ～う☆"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Thôi nào thôi nào, tạm thời cứ thế đi. Chào hỏi cũng xong xuôi rồi, giờ làm một phát châm phập luôn nha?",
+      "jpname": "安心沢刺々美",
+      "jptext": "まあまあまあまあ、とりあえずね。\n自己紹介も済んだし、ブスッといっとく？"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Châm phập...... ạ? Rốt cuộc thì đó là phương pháp thế nào vậy ạ......?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ブスッ……ですか。\nそれはいったい、どのような……？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Ahaha! Không cần sợ đâu cưng? Chỉ là dùng kim châm lá trúc bí truyền chọc nhẹ vào mấy chỗ kiểu yếu huyệt thôi mà.",
+      "jpname": "安心沢刺々美",
+      "jptext": "あっはっは！　怖がらなくていいのよ？\n秘伝の笹針でちょっと秘孔的なのを突くだけ。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Xong xuôi là đảm bảo mạnh lên trông thấy...... cuồn cuộn...... tóm lại là sẽ cực kỳ lợi hại luôn đấy nhé!",
+      "jpname": "安心沢刺々美",
+      "jptext": "そしたらもー、メキメキと……モリモリと……\nとにかくすんんんごいことになるんだから！",
+      "choice_data_list": [
+        "(Trông khả nghi cực kỳ......)"
+      ],
+      "jpchoice_data_list": [
+        "（ものすごく怪しい……）"
+      ]
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "À! Nói trước là không hề khả nghi chút nào đâu nhé! Chưa từng thất bại dù chỉ một lần đâu đấy!",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ！　言っとくけど怪しくないわよ！\n失敗したことなんか一度もないんだから！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "......Sư phụ của chị ấy.",
+      "jpname": "安心沢刺々美",
+      "jptext": "……師匠は。",
+      "choice_data_list": [
+        "Sư phụ \"cơ á\"!?"
+      ],
+      "jpchoice_data_list": [
+        "師匠『は』！？"
+      ]
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Thì thì, đây cũng là phi vụ đầu tay của chị nên xét theo nghĩa rộng thì chị cũng chưa thất bại lần nào mà!",
+      "jpname": "安心沢刺々美",
+      "jptext": "まーまーあたしだってこれが初仕事なんだし\n広義じゃ失敗したことないわよ！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Chị còn có kinh nghiệm suốt 10 năm trời pha trà bưng nước...... à nhầm, tu luyện dưới trướng vị sư phụ huyền thoại nữa đấy.",
+      "jpname": "安心沢刺々美",
+      "jptext": "伝説の師匠のもとで10年もの間お茶くみ……\nじゃない、修行した経験もあるんだから。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Wao, an tâââm☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "ワォ、あんし～ん☆",
+      "choice_data_list": [
+        "(Toát ra mùi khả nghi nồng nặc luôn rồi......!)"
+      ],
+      "jpchoice_data_list": [
+        "（迸るほどに怪しい……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dĩ nhiên là tôi không thể hùa theo câu chuyện thế này được. Tôi bèn đưa <chrname> định rời khỏi phòng, thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "さすがにこんな話に乗るわけにはいかない。\n<chrname>を連れ、\n出て行こうとしたのだが――"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "K-Khoan đã khoan đã khoan đã, khoan đã nào hai bạn ơi!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ま、待って待って待って、待ってってば！！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Em là Victoire Pisa-chan đúng không!? Mã Nương trong sáng dịu dàng, chẳng thể làm ngơ trước những ai cô đơn hay gặp khó khăn, hệt như một thiên thần vậy!",
+      "jpname": "安心沢刺々美",
+      "jptext": "あなた、ヴィクトワールピサちゃんでしょ！？\n清く優しく、孤独な人や困っている人を\n放っておけない、まるで天使なウマ娘！",
+      "choice_data_list": [
+        "......Cô biết em ấy sao"
+      ],
+      "jpchoice_data_list": [
+        "……知ってるんですか"
+      ]
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Tất nhiên là chị biết chứ! Chị xem rồi mà!! Chị là fan của em ấy đấy!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "そりゃ知ってるわよ！　見たもの！！\nファンだものっ！！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Chị đến đây để cổ vũ cho hai bạn đấy! Dù trông thế này nhưng chị thật lòng muốn giúp sức cho hai bạn lắm!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "あたし、あなたたちを応援しに来たの！\n手助けしに来たのよ、これでもっ！！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Thế nên làm ơn điii!! Hãy cho chị một cơ hội đi màaa!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "だからお願いぃ～～～！！\nあたしにチャンスをちょうだいよぉ～！！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hiếm lắm mới có cơ duyên kết nối được thế này, nếu có thể thì em cũng muốn giúp đỡ cô ấy một tay―― Anh thấy sao ạ, Trainer-san?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "せっかくこうして繋がったご縁ですし、\nできればお力になりたいのですが――\nいかがでしょうか、トレーナーさん？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Làm ơn làm ơn làm ơn đấy! Chị cho chọn luôn cả vị trí huyệt đạo đấy!",
+      "jpname": "安心沢刺々美",
+      "jptext": "お願いお願いお願いっ！\n秘孔の場所も選ばせてあげるから！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Chị tuuyệệt đối không bao giờ thất bại đâu màaa!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ぜ～ったい失敗しないからぁ～！！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "......Chắc thế.",
+      "jpname": "安心沢刺々美",
+      "jptext": "……多分。",
+      "choice_data_list": [
+        "Chắc thế á!?"
+      ],
+      "jpchoice_data_list": [
+        "多分！？"
+      ]
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "À không, kiểu chắc chắn đến mức gần như tuyệt đối ấy? Đại loại thế? ......Mà thôi mấy chuyện tiểu tiết đó bỏ qua đi!",
+      "jpname": "安心沢刺々美",
+      "jptext": "あーいや多分に程近い絶対？　みたいな？\n……まあ細かいことはいいのよ！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Quan trọng hơn là định nhắm vào huyệt đạo nào đây!? Nào là tăng năng lực, tăng độ khỏe khoắn...... còn có cả tăng sức cuốn hút nữa cơ đấy!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "それよりどんな秘孔を狙っちゃう！？\n能力アップに健康度アップ……\n魅力アップな～んてのもあるわよ！！"
+    },
+    {
+      "name": "",
+      "text": "......Tuy ngửi thấy mùi nguy hiểm rợn người thật đấy, nhưng biết đâu lại có khả năng tạo ra hiệu quả phi thường...... cũng nên.",
+      "jpname": "モノローグ",
+      "jptext": "……恐ろしく危険な香りもするのだが、\nひょっとするとすごい効果が出る可能性も\nなくはない……かもしれない。"
+    },
+    {
+      "name": "",
+      "text": "Làm sao bây giờ nhỉ......?",
+      "jpname": "モノローグ",
+      "jptext": "どうしようか……？",
+      "choice_data_list": [
+        "Nhắm vào huyệt giúp trở thành Mã Nương mạnh mẽ",
+        "Nhắm vào huyệt giúp chiến thắng trong cuộc đua",
+        "Nhắm vào huyệt giúp khỏe mạnh tràn đầy sức sống",
+        "Nhắm vào huyệt giúp tăng sức cuốn hút",
+        "Thấy bất an nên thôi vậy"
+      ],
+      "jpchoice_data_list": [
+        "強いウマ娘になれる秘孔を狙う",
+        "レースで勝てる秘孔を狙う",
+        "元気で健康になれる秘孔を狙う",
+        "魅力アップの秘孔を狙う",
+        "不安なのでやめておく"
+      ]
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Hừm hừm, \"huyệt giúp trở thành Mã Nương mạnh mẽ\" chứ gì!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ほむほむ、\n『強いウマ娘になれる秘孔』ね！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Vậy chị châm một phát đây nhé? Được chứ? ......Thậttttttttt sự là được chứ hả?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃあブスッといくわよ？　いいのね？\n……本ッッッッッッッ当に、いいのね？",
+      "choice_data_list": [
+        "Đồng ý",
+        "Không đồng ý"
+      ],
+      "jpchoice_data_list": [
+        "はい",
+        "いいえ"
+      ]
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Okê okê cứ giao cho chị! Hiện ra nào kim châm lá trúc! Lộ diện đi hỡi huyệt đạo!",
+      "jpname": "安心沢刺々美",
+      "jptext": "おっけーおっけー任しといて！\n出でよ笹針！　見つかれ秘孔！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Nào thả lỏng người ra nhaaa...... Wao, an tâââm☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "さあ力を抜いて～……ワォ、あんし～ん☆"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Châm một phát nàooo!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ブスッとな！！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hự......!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "っ……！"
+    },
+    {
+      "name": "",
+      "text": "Châm một phát đại thành công!",
+      "jpname": "モノローグ",
+      "jptext": "ブスッと大成功！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Cảm giác này là......――! Kỳ lạ quá...... lồng ngực em ấm rực lên, một nguồn sức mạnh dịu dàng đang dâng trào......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "これは……――！\n不思議……胸の奥が熱くて、\n温かな力が湧いてくる……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Xin cảm ơn cô rất nhiều, Anshinzawa-san......! ――Em thật lòng biết ơn cuộc gặp gỡ với cô.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ありがとうございます、安心沢さん……！\n――あなたとの出会いに、感謝を。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "......Ủa, thành công á? Thật luôn hả!? Ơ!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "……えっ、成功？　マジ！？　え！？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Khó tin quá điii!! Chị đây làm kiểu gì mà hay thế không biết nữa?!?! Thiên tài rồiiii!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "うっそ～～～！！\nあたし、どうやったんだろ～！？！？\n天才～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "<chrname> đang tràn trề sức mạnh khác hẳn lúc trước!",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は見違えるほど\n力をみなぎらせていた！"
+    },
+    {
+      "name": "",
+      "text": "Xem ra em ấy đã nắm bắt được tiềm năng mới rồi. Tôi cảm nhận rõ bước tiến lớn hướng tới ước mơ......!",
+      "jpname": "モノローグ",
+      "jptext": "どうやら可能性を掴み取ったようだ。\n夢に向けて大きく前進したのを感じた……！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ủa......? Tự dưng...... sức lực cứ rút hết ra......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "あら……？\nなんだか……力が、抜けて……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "À...... Anshinzawa-san ơi...... đây có phải là phản ứng bình thường...... không ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "あの……安心沢さん……\nこれは、正常な作用……なのでしょうか？"
+    },
+    {
+      "name": "",
+      "text": "<chrname> suy sụp phong độ thấy rõ luôn......",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、目に見えて\n調子を崩していた……。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "À ừm...... thì, cái đó...... nhỉ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ～……まあ、その……ね？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "......Wao, tạm biệệệt☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、さようなら～☆"
+    },
+    {
+      "name": "",
+      "text": "Đáng lẽ tôi không bao giờ nên nghe theo lời mời gọi khả nghi ấy...... trong lòng hối hận khôn nguôi.",
+      "jpname": "モノローグ",
+      "jptext": "怪しい誘いになど乗るべきでなかった……と、\n大いに後悔したのだった。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Hừm hừm, \"nhắm vào huyệt giúp chiến thắng trong cuộc đua\" chứ gì!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ほむほむ、\n『レースで勝てる秘孔を狙う』ね！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Vậy chị châm một phát đây nhé? Được chứ? ......Thậttttttttt sự là được chứ hả?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃあブスッといくわよ？　いいのね？\n……本ッッッッッッッ当に、いいのね？",
+      "choice_data_list": [
+        "Đồng ý",
+        "Không đồng ý"
+      ],
+      "jpchoice_data_list": [
+        "はい",
+        "いいえ"
+      ]
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Okê okê cứ giao cho chị! Hiện ra nào kim châm lá trúc! Lộ diện đi hỡi huyệt đạo!",
+      "jpname": "安心沢刺々美",
+      "jptext": "おっけーおっけー任しといて！\n出でよ笹針！　見つかれ秘孔！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Nào thả lỏng người ra nhaaa...... Wao, an tâââm☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "さあ力を抜いて～……ワォ、あんし～ん☆"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Châm một phát nàooo!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ブスッとな！！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hự......!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "っ……！"
+    },
+    {
+      "name": "",
+      "text": "Châm một phát đại thành công!",
+      "jpname": "モノローグ",
+      "jptext": "ブスッと大成功！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Cảm giác này là......――! Kỳ lạ quá...... lồng ngực em ấm rực lên, một nguồn sức mạnh dịu dàng đang dâng trào......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "これは……――！\n不思議……胸の奥が熱くて、\n温かな力が湧いてくる……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Xin cảm ơn cô rất nhiều, Anshinzawa-san......! ――Em thật lòng biết ơn cuộc gặp gỡ với cô.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ありがとうございます、安心沢さん……！\n――あなたとの出会いに、感謝を。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "......Ủa, thành công á? Thật luôn hả!? Ơ!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "……えっ、成功？　マジ！？　え！？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Khó tin quá điii!! Chị đây làm kiểu gì mà hay thế không biết nữa?!?! Thiên tài rồiiii!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "うっそ～～～！！\nあたし、どうやったんだろ～！？！？\n天才～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Tôi cảm nhận rõ kỹ năng của <chrname> đã tăng lên vượt bậc!",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>の技量が\n大きくアップしているのを感じた！"
+    },
+    {
+      "name": "",
+      "text": "Xem ra em ấy đã nắm bắt được tiềm năng mới rồi. Tôi cảm nhận rõ bước tiến lớn hướng tới ước mơ......!",
+      "jpname": "モノローグ",
+      "jptext": "どうやら可能性を掴み取ったようだ。\n夢に向けて大きく前進したのを感じた……！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ủa......? Tự dưng...... sức lực cứ rút hết ra......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "あら……？\nなんだか……力が、抜けて……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "À...... Anshinzawa-san ơi...... đây có phải là phản ứng bình thường...... không ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "あの……安心沢さん……\nこれは、正常な作用……なのでしょうか？"
+    },
+    {
+      "name": "",
+      "text": "<chrname> suy sụp phong độ thấy rõ luôn......",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、目に見えて\n調子を崩していた……。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "À ừm...... thì, cái đó...... nhỉ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ～……まあ、その……ね？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "......Wao, tạm biệệệt☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、さようなら～☆"
+    },
+    {
+      "name": "",
+      "text": "Tôi vô cùng hối hận vì đã lỡ nghe theo một lời mời gọi khả nghi đến thế......",
+      "jpname": "モノローグ",
+      "jptext": "怪しい誘いになど乗るべきでなかった、と\n大いに後悔したのだった……。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Hừm hừm, \"nhắm vào huyệt giúp khỏe mạnh tràn đầy sức sống\" chứ gì!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ほむほむ、\n『元気で健康になれる秘孔を狙う』ね！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Vậy chị châm một phát đây nhé? Được chứ? ......Thậttttttttt sự là được chứ hả?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃあブスッといくわよ？　いいのね？\n……本ッッッッッッッ当に、いいのね？",
+      "choice_data_list": [
+        "Đồng ý",
+        "Không đồng ý"
+      ],
+      "jpchoice_data_list": [
+        "はい",
+        "いいえ"
+      ]
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Okê okê cứ giao cho chị! Hiện ra nào kim châm lá trúc! Lộ diện đi hỡi huyệt đạo!",
+      "jpname": "安心沢刺々美",
+      "jptext": "おっけーおっけー任しといて！\n出でよ笹針！　見つかれ秘孔！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Nào thả lỏng người ra nhaaa...... Wao, an tâââm☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "さあ力を抜いて～……ワォ、あんし～ん☆"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Châm một phát nàooo!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ブスッとな！！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hự......!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "っ……！"
+    },
+    {
+      "name": "",
+      "text": "Châm một phát đại thành công!",
+      "jpname": "モノローグ",
+      "jptext": "ブスッと大成功！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Cảm giác này là......――! Kỳ lạ quá...... lồng ngực em ấm rực lên, một nguồn sức mạnh dịu dàng đang dâng trào......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "これは……――！\n不思議……胸の奥が熱くて、\n温かな力が湧いてくる……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Xin cảm ơn cô rất nhiều, Anshinzawa-san......! ――Em thật lòng biết ơn cuộc gặp gỡ với cô.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ありがとうございます、安心沢さん……！\n――あなたとの出会いに、感謝を。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "......Ủa, thành công á? Thật luôn hả!? Ơ!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "……えっ、成功？　マジ！？　え！？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Khó tin quá điii!! Chị đây làm kiểu gì mà hay thế không biết nữa?!?! Thiên tài rồiiii!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "うっそ～～～！！\nあたし、どうやったんだろ～！？！？\n天才～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Toàn thân <chrname> bóng khỏe như sắp phát sáng đến nơi! Nguồn năng lượng tràn đầy sức sống đang tuôn trào......!",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>の全身が、今にも\n光り輝きそうなほどツヤツヤしていた！\n健康的なエネルギーが迸っている……！"
+    },
+    {
+      "name": "",
+      "text": "Xem ra em ấy đã nắm bắt được tiềm năng mới rồi. Tôi cảm nhận rõ bước tiến lớn hướng tới ước mơ......!",
+      "jpname": "モノローグ",
+      "jptext": "どうやら可能性を掴み取ったようだ。\n夢に向けて大きく前進したのを感じた……！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ủa......? Tự dưng...... sức lực cứ rút hết ra......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "あら……？\nなんだか……力が、抜けて……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "À...... Anshinzawa-san ơi...... đây có phải là phản ứng bình thường...... không ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "あの……安心沢さん……\nこれは、正常な作用……なのでしょうか？"
+    },
+    {
+      "name": "",
+      "text": "<chrname> suy sụp phong độ thấy rõ luôn......",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、目に見えて\n調子を崩していた……。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "À ừm...... thì, cái đó...... nhỉ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ～……まあ、その……ね？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "......Wao, tạm biệệệt☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、さようなら～☆"
+    },
+    {
+      "name": "",
+      "text": "Tôi vô cùng hối hận vì đã lỡ nghe theo một lời mời gọi khả nghi đến thế......",
+      "jpname": "モノローグ",
+      "jptext": "怪しい誘いになど乗るべきでなかった、と\n大いに後悔したのだった……。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Hừm hừm, \"nhắm vào huyệt giúp tăng sức cuốn hút\" chứ gì!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ほむほむ、\n『魅力アップの秘孔を狙う』ね！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Vậy chị châm một phát đây nhé? Được chứ? ......Thậttttttttt sự là được chứ hả?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃあブスッといくわよ？　いいのね？\n……本ッッッッッッッ当に、いいのね？",
+      "choice_data_list": [
+        "Đồng ý",
+        "Không đồng ý"
+      ],
+      "jpchoice_data_list": [
+        "はい",
+        "いいえ"
+      ]
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Okê okê cứ giao cho chị! Hiện ra nào kim châm lá trúc! Lộ diện đi hỡi huyệt đạo!",
+      "jpname": "安心沢刺々美",
+      "jptext": "おっけーおっけー任しといて！\n出でよ笹針！　見つかれ秘孔！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Nào thả lỏng người ra nhaaa...... Wao, an tâââm☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "さあ力を抜いて～……ワォ、あんし～ん☆"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Châm một phát nàooo!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ブスッとな！！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hự......!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "っ……！"
+    },
+    {
+      "name": "",
+      "text": "Châm một phát đại thành công!",
+      "jpname": "モノローグ",
+      "jptext": "ブスッと大成功！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Cảm giác này là......――! Kỳ lạ quá...... lồng ngực em ấm rực lên, một nguồn sức mạnh dịu dàng đang dâng trào......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "これは……――！\n不思議……胸の奥が熱くて、\n温かな力が湧いてくる……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Xin cảm ơn cô rất nhiều, Anshinzawa-san......! ――Em thật lòng biết ơn cuộc gặp gỡ với cô.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ありがとうございます、安心沢さん……！\n――あなたとの出会いに、感謝を。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "......Ủa, thành công á? Thật luôn hả!? Ơ!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "……えっ、成功？　マジ！？　え！？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Khó tin quá điii!! Chị đây làm kiểu gì mà hay thế không biết nữa?!?! Thiên tài rồiiii!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "うっそ～～～！！\nあたし、どうやったんだろ～！？！？\n天才～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "<chrname> đang tỏa ra sức cuốn hút khiến bất kỳ ai đi ngang qua cũng phải ngoái nhìn!",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、道行く誰もが\n振り返りたくなる魅力を溢れさせていた！"
+    },
+    {
+      "name": "",
+      "text": "Xem ra em ấy đã nắm bắt được tiềm năng mới rồi. Tôi cảm nhận rõ bước tiến lớn hướng tới ước mơ......!",
+      "jpname": "モノローグ",
+      "jptext": "どうやら可能性を掴み取ったようだ。\n夢に向けて大きく前進したのを感じた……！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ủa......? Tự dưng...... sức lực cứ rút hết ra......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "あら……？\nなんだか……力が、抜けて……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "À...... Anshinzawa-san ơi...... đây có phải là phản ứng bình thường...... không ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "あの……安心沢さん……\nこれは、正常な作用……なのでしょうか？"
+    },
+    {
+      "name": "",
+      "text": "<chrname> suy sụp phong độ thấy rõ luôn......",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、目に見えて\n調子を崩していた……。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "À ừm...... thì, cái đó...... nhỉ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ～……まあ、その……ね？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "......Wao, tạm biệệệt☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、さようなら～☆"
+    },
+    {
+      "name": "",
+      "text": "Tôi vô cùng hối hận vì đã lỡ nghe theo một lời mời gọi khả nghi đến thế......",
+      "jpname": "モノローグ",
+      "jptext": "怪しい誘いになど乗るべきでなかった、と\n大いに後悔したのだった……。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Hảảả!? Đ-Đừng nói thế màaa......",
+      "jpname": "安心沢刺々美",
+      "jptext": "ええ！？　そ、そう言わずに～……。",
+      "choice_data_list": [
+        "Thôi không làm nữa",
+        "Nghĩ lại đã"
+      ],
+      "jpchoice_data_list": [
+        "やめておく",
+        "考え直す"
+      ]
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "――Này, cô kia! Cô đột nhập trái phép vào Học viện đúng không hả!?",
+      "jpname": "駿川たづな",
+      "jptext": "――こらっ、あなた！\n学園に不法侵入しましたねっ！？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Ái chà chà!? Thôi chết, bị phát hiện rồi!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ぎゃはー！？　やば、見つかった！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "......Wao, chuồn thôiii☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、退散～☆"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "Á!? Đ-Đứng lại ngayyy!!",
+      "jpname": "駿川たづな",
+      "jptext": "あ！？　ま、待ちなさぁーいっ！！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi chao...... đột nhập trái phép cơ à......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まあ……不法侵入……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Tiếc thật đấy ạ...... Giá như có thể gặp gỡ theo một cách khác, chắc hẳn chúng ta đã có thể trò chuyện đàng hoàng và kết nối với nhau rồi......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "残念です……。\n違う出会い方ができれば、もっとちゃんと\nお話しして、繋がることができたのに……。",
+      "choice_data_list": [
+        "Ừ nhỉ",
+        "Đúng thế thật"
+      ],
+      "jpchoice_data_list": [
+        "だな",
+        "だね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Anshinzawa rốt cuộc là ai...... Nghĩ ngợi thêm cũng chẳng ích gì, nên tôi quyết định quên luôn chuyện hôm nay.",
+      "jpname": "モノローグ",
+      "jptext": "安心沢とは何者だったのか……\n考えても仕方がなさそうなので、\n今日の一件は忘れることにした。"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Ái chà chà, chọn nhầm hả? Thì cũng thường thôi, ai chẳng có lúc như thế mà!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ありゃま、間違えちゃった？\nまーあるある、あるわよねーそういうの！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Vậy nói lại cho chị nghe coi nào. Định nhắm vào huyệt đạo nào đây!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃ、もう1回教えてちょーだいな。\nどの秘孔狙っちゃう！？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Cứ làm người ta sốt ruột hoàiii thế!? Khoan đã, cứ câu giờ kiểu này thì――",
+      "jpname": "安心沢刺々美",
+      "jptext": "焦らすわね～！？\nいやでも待って、こんな時間かけてると――"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "――Này, cô kia! Cô đột nhập trái phép vào Học viện đúng không hả!?",
+      "jpname": "駿川たづな",
+      "jptext": "――こらっ、あなた！\n学園に不法侵入しましたねっ！？"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "Ái chà chà!? Thôi chết, bị phát hiện rồi!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ぎゃはー！？　やば、見つかった！"
+    },
+    {
+      "name": "Sasami Anshinzawa",
+      "text": "......Wao, chuồn thôiii☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、退散～☆"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "Á!? Đ-Đứng lại ngayyy!!",
+      "jpname": "駿川たづな",
+      "jptext": "あ！？　ま、待ちなさぁーいっ！！"
+    },
+    {
+      "name": "",
+      "text": "......Cứ đứng đắn đo mãi, rốt cuộc mọi chuyện lại trôi qua trong mơ hồ.",
+      "jpname": "モノローグ",
+      "jptext": "……いつまでも悩んでいたら、\nなんだかうやむやになってしまった。"
+    },
+    {
+      "name": "",
+      "text": "Rốt cuộc chuyện vừa rồi là sao nhỉ...... Tôi cùng <chrname> nhìn nhau rồi nghiêng đầu khó hiểu.",
+      "jpname": "モノローグ",
+      "jptext": "いったいなんだったのか……\n<chrname>と顔を見合わせ、\n首をひねるのだった。"
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "title": "Đuổi theo ánh mặt trời",
+  "jptitle": "お日さまを追いかけて",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, nghe theo lời khuyên của Rhein Kraft, tôi cùng em ấy ra ngoài tắm nắng xả hơi, thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "ある日、ラインクラフトのすすめで\n息抜きに日向ぼっこをしに来たのだが――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hyaaa! Chói quá đi mất! Mặt trời hôm nay hừng hực khí thế ghê anh nhỉ!",
+      "jpname": "ラインクラフト",
+      "jptext": "ひゃ～！　眩しい～！\n今日のお日さまは、やる気満々ですね！",
+      "choice_data_list": [
+        "Nắng thế này để xả hơi thì hơi gắt quá nhỉ......",
+        "Để thư giãn thì nắng hôm nay gắt quá mất rồi......"
+      ],
+      "jpchoice_data_list": [
+        "息抜きにしては日が強すぎるな……",
+        "息抜きにしては日が強すぎるね……"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Thế này thì hơi khó mà thư giãn thật anh ạ. Vậy thì......",
+      "jpname": "ラインクラフト",
+      "jptext": "これだとリフレッシュしにくいですね。\nそしたら……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Nhà hàng ngoài rìa thị trấn có sân thượng nhưng giờ đã hết ca trưa mất rồi―― Còn rừng trúc phía Bắc thì hôm nay bác quản lý-san lại nghỉ――",
+      "jpname": "ラインクラフト",
+      "jptext": "町はずれのレストランはテラスがあるけど、\nもう昼営業が終わってるもんなぁ――\n北の竹林は管理人さんいない日だし――",
+      "choice_data_list": [
+        "K-Kraft......?"
+      ],
+      "jpchoice_data_list": [
+        "く、クラフト……？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vâng, em tìm ra rồi! Trainer-san cũng đi cùng em nhé.",
+      "jpname": "ラインクラフト",
+      "jptext": "はい、見つけました！\nトレーナーさんも、一緒に行きましょう。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ưmmm! Dễ chịu quá đi mất! Nắng gắt quá thì cứ ngắm qua lớp kính là chuẩn bài nhất đấy ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "うう～～ん！　気持ちいい～～。\n強すぎる日差しはガラス越しに限りますね。",
+      "choice_data_list": [
+        "Đồ bơi với kính râm mà em mang theo ở đâu ra thế?"
+      ],
+      "jpchoice_data_list": [
+        "水着とサングラスなんて、どこにあったの？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Đâu ra là sao...... ở sẵn trong cặp của em chứ đâu ạ? Đồ dùng chuyên để tắm nắng là vật bất ly thân của em mà!",
+      "jpname": "ラインクラフト",
+      "jptext": "どこ、って……カバンの中ですよ？\n日向ぼっこ用のアイテムは必需品ですから！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Thêm chút không khí khu nghỉ dưỡng thế này càng tăng cảm giác sảng khoái! Niềm vui tắm nắng cũng nhân đôi luôn ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "リゾートっぽさで、リフレッシュ感がプラス！\n日向ぼっこの楽しさも倍増です！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hừm hứm hưm. Cứ thế này sưởi ấm đến tận chiều tà luôn anh nhé.",
+      "jpname": "ラインクラフト",
+      "jptext": "ふっふんふ～ん。\nこのまま夕暮れまでぬくぬくしましょうね～。"
+    },
+    {
+      "name": "",
+      "text": "(Tinh♪)",
+      "jpname": "モノローグ",
+      "jptext": "（ポピン♪）"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "A, thông báo có mây mưa đang kéo đến......! Hình như từ hướng Nam Tây Nam thì phải ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "あ、雨雲接近のお知らせ……！\n南南西からみたいですね。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......Trainer-san, để em thay đồ gấp đã! Mình ra ngoài thôi anh!",
+      "jpname": "ラインクラフト",
+      "jptext": "……トレーナーさん、急いで着替えます！\n出ましょう！"
+    },
+    {
+      "name": "",
+      "text": "Rhein Kraft vừa thay đồ xong, chẳng hiểu sao lại lao thẳng ra ngoài trời mưa......",
+      "jpname": "モノローグ",
+      "jptext": "ラインクラフトは着替えると、\nなぜか雨の中へ飛び出した……。",
+      "choice_data_list": [
+        "Em định đi đâu thế hả!?",
+        "Em tính chạy đi đâu vậy hả!?"
+      ],
+      "jpchoice_data_list": [
+        "どこへ行くつもりなんだ！？",
+        "どこへ行くつもりなの！？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Tất nhiên rồi! Em đi tìm chỗ nào trời đang nắng đấy ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "もちろん！　晴れてる場所までです！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Được rồi, tầm khu vực này đây......",
+      "jpname": "ラインクラフト",
+      "jptext": "よし、この辺りですね……。",
+      "choice_data_list": [
+        "May quá, ở đây không mưa!"
+      ],
+      "jpchoice_data_list": [
+        "よかった、雨降ってない！"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ủa......? Đây vẫn chưa phải điểm đến đâu anh ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "えっ……？\nここが目的地じゃないですよ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Chú ơi, chú chở tụi cháu ra hòn đảo phía ngoài khơi kia được không ạ?",
+      "jpname": "ラインクラフト",
+      "jptext": "あの、沖のほうの島までお願いできますか？"
+    },
+    {
+      "name": "Ngư dân",
+      "text": "Ồ, lại là cô bé đấy à! Được thôi, cứ để chú lo!",
+      "jpname": "漁師",
+      "jptext": "お、また嬢ちゃんか！\nあいよ、任せな！",
+      "choice_data_list": [
+        "Lại là...... nghĩa là em hay đi thuyền này lắm sao?",
+        "Lại là...... bộ em thường xuyên ra đây lắm à?"
+      ],
+      "jpchoice_data_list": [
+        "また……っていつも乗ってるのか？",
+        "また……っていつも乗ってるの？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vâng ạ! Hòn đảo hoang phía trước chính là tọa độ tuyệt đỉnh luôn! Lúc chưa có mây mưa thế này đúng là cơ hội vàng!",
+      "jpname": "ラインクラフト",
+      "jptext": "はい！　この先の無人島が絶好のスポットで！\n雨雲のない今がチャンスです！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Tắm nắng nào, tắm nắng nàooo♪",
+      "jpname": "ラインクラフト",
+      "jptext": "日向ぼっこ、日向ぼっこ～♪"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Úi giời ơiiiiii!?",
+      "jpname": "ラインクラフト",
+      "jptext": "どぅわ～～～～っ！？",
+      "choice_data_list": [
+        "Ch-Chuyện gì đang xảy ra thế này!?",
+        "C-Có chuyện gì thế này hả!?"
+      ],
+      "jpchoice_data_list": [
+        "ど、どうなってるんだ！？",
+        "ど、どうなってるの！？"
+      ]
+    },
+    {
+      "name": "Ngư dân",
+      "text": "Biển tự dưng động dữ dội rồi! Quay đầu vào bờ thôi!",
+      "jpname": "漁師",
+      "jptext": "急に荒れやがった！　引き返すぞ！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "K-Không thể nàoooo!?",
+      "jpname": "ラインクラフト",
+      "jptext": "そ、そんな～～～！？"
+    },
+    {
+      "name": "",
+      "text": "Thế rồi, rốt cuộc chúng tôi lại quay về Học viện Tracen đang tầm tã mưa rơi, nhưng mà......",
+      "jpname": "モノローグ",
+      "jptext": "こうして、結局は雨の降るトレセン学園へ\n戻ってきてしまったのだが……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ừm, trên đỉnh núi có vẻ không có mây. Nhưng giờ mà đi thì mặt trời cũng lặn mất rồi――",
+      "jpname": "ラインクラフト",
+      "jptext": "うーん、山の頂上は雲がなさそう。\nでも今出たって日が落ちちゃうし――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Để em tìm thử thêm vài chỗ nữa nhé. Anh đợi em một chút nha, Trainer-san!",
+      "jpname": "ラインクラフト",
+      "jptext": "もうちょっと当たってみますね。\n待っててください、トレーナーさん！"
+    },
+    {
+      "name": "",
+      "text": "Xem chừng em ấy chẳng có ý định bỏ cuộc chút nào cả. Rốt cuộc điều gì đã thôi thúc em ấy đến mức này vậy nhỉ......",
+      "jpname": "モノローグ",
+      "jptext": "当然のように諦めるつもりはないようだ。\n何がそこまで彼女を\n突き動かすのだろうか……。"
+    },
+    {
+      "name": "",
+      "text": "Trước giờ tôi chưa từng hỏi sâu về chuyện này, nhưng biết đâu lại có lý do sâu xa nào đó ẩn giấu đằng sau.",
+      "jpname": "モノローグ",
+      "jptext": "あまり踏み込んで聞いてこなかったが、\n深い理由が隠されているのかもしれない。",
+      "choice_data_list": [
+        "Này, Kraft......",
+        "Kraft này......"
+      ],
+      "jpchoice_data_list": [
+        "なあ、クラフト……",
+        "ねえ、クラフト……"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Dạ? Có chuyện gì thế anh?",
+      "jpname": "ラインクラフト",
+      "jptext": "はい？　なんでしょう？",
+      "choice_data_list": [
+        "Việc em chấp niệm chuyện tắm nắng đến vậy là có lý do sâu xa nào sao?"
+      ],
+      "jpchoice_data_list": [
+        "日向ぼっこにこだわるのには、深い理由が？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Lý do sâu xa...... Dạ, đúng là có đấy ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "深い理由……。\nそうですね、ありますよ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Em――",
+      "jpname": "ラインクラフト",
+      "jptext": "わたし――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Em cực kỳ, cực kỳ thích tắm nắng luôn ạ!!",
+      "jpname": "ラインクラフト",
+      "jptext": "日向ぼっこが大大大好きなんです！！",
+      "choice_data_list": [
+        "Ủa, chuyện đó anh biết rồi mà...... ch-chỉ vậy thôi sao?"
+      ],
+      "jpchoice_data_list": [
+        "えっ、知ってるけど……そ、それだけ？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vâng! Chỉ có vậy thôi ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "はい！　それだけです！"
+    },
+    {
+      "name": "",
+      "text": "Chỉ vì yêu thích thôi mà có thể quyết liệt đến mức này ư. ......Kể cả nỗi chấp niệm với chiếc vương miện Tiara nữa, quả thực đúng là tính cách rất riêng của Rhein Kraft.",
+      "jpname": "モノローグ",
+      "jptext": "好きだけで、ここまで突き抜けられるのか。\n……ティアラへの拘りを含め、\n確かにラインクラフトらしいとも言える。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ôi, bao giờ trời mới tạnh ráo hửng nắng lại đây nhỉ?",
+      "jpname": "ラインクラフト",
+      "jptext": "ああ、早く晴れないかな～？",
+      "choice_data_list": [
+        "Ừ, anh cũng muốn mau chóng được tắm nắng lắm rồi!",
+        "Phải đó, anh cũng nóng lòng được đón ánh nắng quá rồi!",
+        "Cùng đợi ở đây đến khi trời đẹp trở lại nhé",
+        "Cùng làm búp bê cầu nắng treo lên không em?"
+      ],
+      "jpchoice_data_list": [
+        "ああ、俺も早く日光を浴びたい！",
+        "うん、私も早く日光を浴びたい！",
+        "天気がよくなるまで、ここで待とう",
+        "一緒にてるてる坊主を飾る？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ôi, bao giờ trời mới tạnh ráo hửng nắng lại đây nhỉ?",
+      "jpname": "ラインクラフト",
+      "jptext": "ああ、早く晴れないかな～？",
+      "choice_data_list": [
+        "Ừ, anh cũng muốn mau chóng được tắm nắng lắm rồi!",
+        "Phải đó, anh cũng nóng lòng được đón ánh nắng quá rồi!",
+        "Cùng đợi ở đây đến khi trời đẹp trở lại nhé",
+        "Cùng làm búp bê cầu nắng treo lên không em?"
+      ],
+      "jpchoice_data_list": [
+        "ああ、俺も早く日光を浴びたい！",
+        "うん、私も早く日光を浴びたい！",
+        "天気がよくなるまで、ここで待とう",
+        "一緒にてるてる坊主を飾る？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Đúng không ạ! Trainer-san cũng cùng hội cùng thuyền với em rồi♪",
+      "jpname": "ラインクラフト",
+      "jptext": "ですよね！\nトレーナーさんも仲間ですね♪"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vậy thì ngày mai mình phục thù đi anh! Hẹn lúc bình minh trước cổng trường thì sao ạ!?",
+      "jpname": "ラインクラフト",
+      "jptext": "そしたら、明日リベンジしましょう！\n日の出の時間に校門前でどうでしょう！？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "À, em sẽ mang theo võng xếp với đủ thứ đồ luôn! Anh cứ đi tay không là được ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "あ、ハンモックとか持っていくんで！\n手ぶらで大丈夫ですよ！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ufufu, ngày mai mình cùng tận hưởng cho đã đời luôn anh nhé.",
+      "jpname": "ラインクラフト",
+      "jptext": "うふふ、たっぷり満喫しましょうね～。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Đúng rồi ạ...... Em sẽ thử tin vào sự đỏng đảnh của thời tiết mà chờ xem sao!",
+      "jpname": "ラインクラフト",
+      "jptext": "そうですね……お天気の気まぐれを\n信じて待ってみます！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Nếu anh muốn làm việc thì cứ tự nhiên nhé! Em sẽ thong thả ngồi đợi trời tạnh mưa sau.",
+      "jpname": "ラインクラフト",
+      "jptext": "もし仕事したかったら、どうぞ！\nわたしはゆっくり雨上がりを待つので。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hừm hưm hứm♪",
+      "jpname": "ラインクラフト",
+      "jptext": "ふんふんふん♪"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Khoảng thời gian vừa ngóng \"sắp tạnh chưa nhỉ\" vừa chờ mặt trời ló dạng thế này cũng vui lắm đấy anh♪",
+      "jpname": "ラインクラフト",
+      "jptext": "まだかな～まだかな～って\n太陽を待つこの時間も、楽しいんですよね♪"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Em thấy ý tưởng đó cực kỳ hay luôn đấy ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "それ、すごくいいアイディアだと思います！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "À, khăn giấy với bút thì không cần đâu ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "あ、ティッシュペーパーとか\nペンはなくて大丈夫ですよ！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vì trong tủ đồ của em có trữ sẵn cả đống rồi! Để em chạy đi lấy ngay nha.",
+      "jpname": "ラインクラフト",
+      "jptext": "ロッカーにストックがあるので！\n取ってきますね～。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......Vì treo kín cả khung cửa sổ nên chắc làm tầm 100 con là đủ nhỉ.",
+      "jpname": "ラインクラフト",
+      "jptext": "……窓一面にだから、\n100個くらいあればいいかな。"
+    }
+  ]
+}

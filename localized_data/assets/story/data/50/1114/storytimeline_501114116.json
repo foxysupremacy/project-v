@@ -1,0 +1,656 @@
+{
+  "title": "Trở nên mờ mịt",
+  "jptitle": "不透明になる",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Đúng ngày diễn ra trận đua biểu diễn quy tụ những Mã Nương huyền thoại từ khắp các quốc gia mà Buena Vista được mời tham dự.",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタが招待された、\n各国の伝説的なウマ娘の集結する\nエキシビションレース当日。"
+    },
+    {
+      "name": "",
+      "text": "Vì đây là trận đua quy mô lớn hiếm hoi ngay trước thềm mùa giải mùa thu——bên trong trường đua đang sục sôi vô cùng náo nhiệt.",
+      "jpname": "モノローグ",
+      "jptext": "秋レース開催直前の、\n久々の大型レースとあって――\n場内は、大いに盛り上がっていた。"
+    },
+    {
+      "name": "Special Week",
+      "text": "Oaaa......! Đông người quá chừng luôn nè......!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "わあ……！\nすごい、人がたくさんだぁ～……！"
+    },
+    {
+      "name": "Special Week",
+      "text": "Mà ai nấy đều cười tươi rạng rỡ...... quầy hàng cũng bày bán la liệt, cứ như lễ hội vậy đó!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "しかも、み～んなニコニコで……\n屋台もいっぱい来てたし、お祭りみたい♪"
+    },
+    {
+      "name": "Special Week",
+      "text": "Được mời góp mặt trong một trận đua hoành tráng nhường này. Buena-san siêu thật đấy......——",
+      "jpname": "スペシャルウィーク",
+      "jptext": "こんなおっきなレースに呼ばれるなんて。\nすごいなぁ、ブエナさん……――"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Quy tụ dàn gương mặt khủng khiếp thật, nhưng mà...... tâm điểm chú ý quả nhiên vẫn là Buena Vista nhỉ!",
+      "jpname": "観客A",
+      "jptext": "すっごいメンツが集まったけど……\nやっぱり注目はブエナビスタだよなぁ！"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Không ngờ em ấy chịu nhận lời ra sân đấy! Đang là Mã Nương đỉnh cao phong độ cơ mà? Nhận được lời mời từ chối cũng có sao đâu!",
+      "jpname": "観客A",
+      "jptext": "まさか出てきてくれるなんて！\n現役バリバリのウマ娘だぜ？\nオファーきたって断っていいのにさ！"
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Cậu xem phát biểu chưa? 'Tôi muốn dốc hết sức để đáp lại kỳ vọng của người hâm mộ'...... đấy nhé. Thế này thì làm sao mà không cổ vũ cho được!",
+      "jpname": "観客B",
+      "jptext": "コメント見たか？　『ファンの期待に、\n全力で応えたい』……だってよ。\nこりゃ応援するしかないよなぁ！"
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Hãy cho thế giới thấy sức mạnh của nữ chính Nhật Bản đi! Buena-chan ơi, cố lên nào!",
+      "jpname": "観客B",
+      "jptext": "世界に示せ、日本のヒロインの力！\nブエナちゃ～ん、頑張れ～！"
+    },
+    {
+      "name": "",
+      "text": "Sự kỳ vọng dành cho Buena Vista vẫn như mọi khi...... không, riêng ngày hôm nay dường như còn phồng to hơn cả trước đây nữa.",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタへの期待は、これまで通り……\nいや、今日に関してはこれまで以上に\n膨れ上がっているようだった。"
+    },
+    {
+      "name": "",
+      "text": "Em cũng giữ vị trí hạng 1 áp đảo trên \"The 1st\", thậm chí bầu không khí xung quanh còn tin chắc không chút nghi ngờ vào chiến thắng của nữ chính mạnh nhất.",
+      "jpname": "モノローグ",
+      "jptext": "“The 1st”でも圧倒的な1位を誇り、\n最強ヒロインの勝利を誰もが信じて疑わない。\nそんな空気さえある。",
+      "choice_data_list": [
+        "Buena, cứ chạy như mọi khi em nhé",
+        "Buena, cứ chạy như bình thường là được em nhé"
+      ],
+      "jpchoice_data_list": [
+        "ブエナ、いつも通り走るんだぞ",
+        "ブエナ、いつも通り走るんだよ"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Vâng.",
+      "jpname": "ブエナビスタ",
+      "jptext": "……うん。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Không sao đâu ạ. Em hiểu rồi mà.",
+      "jpname": "ブエナビスタ",
+      "jptext": "大丈夫。\nわかってるよ。",
+      "choice_data_list": [
+        "(Lời nói thì điềm tĩnh đấy, nhưng......)"
+      ],
+      "jpchoice_data_list": [
+        "（言葉は冷静だけど……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Từ sau khi bước vào phòng chờ, tôi thấy dáng vẻ của Buena Vista có gì đó hơi khác thường. Toàn thân em gồng cứng lại, nét mặt cũng căng thẳng.",
+      "jpname": "モノローグ",
+      "jptext": "控室に入ってから、ブエナビスタの様子は\nどこかおかしい気がした。全身に力が入り、\n表情も強張っている。",
+      "choice_data_list": [
+        "Buena, mình hít thở sâu nào em"
+      ],
+      "jpchoice_data_list": [
+        "ブエナ、深呼吸しようか"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Vâng......",
+      "jpname": "ブエナビスタ",
+      "jptext": "うん……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hít vào...... ......Thở ra......",
+      "jpname": "ブエナビスタ",
+      "jptext": "すぅ……。\n……ふぅ～……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Vâng, cảm ơn anh.",
+      "jpname": "ブエナビスタ",
+      "jptext": "……うん、ありがとう。",
+      "choice_data_list": [
+        "......Em còn muốn anh làm gì giúp nữa không?"
+      ],
+      "jpchoice_data_list": [
+        "……他に、何かしてほしいことは？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Không sao đâu anh! ......Cảm ơn anh nhiều.",
+      "jpname": "ブエナビスタ",
+      "jptext": "大丈夫！\n……ありがとう。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Cũng sắp đến giờ em phải ra rồi. Em đi cố gắng hết sức đây ạ!",
+      "jpname": "ブエナビスタ",
+      "jptext": "そろそろ行かなくちゃ。\n頑張ってくるね！",
+      "choice_data_list": [
+        "Buena...... Hãy tự tin mà chạy nhé!",
+        "Buena...... Cứ tự tin mà chạy hết mình em nhé!"
+      ],
+      "jpchoice_data_list": [
+        "ブエナ……自信を持って走れ！",
+        "ブエナ……自信を持って走ってね！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Buena Vista là một Mã Nương rất mạnh. Vì vậy, sau khi tiễn em ra sân...... tôi chưa từng phải cảm thấy bất lực sốt ruột bao giờ. Thế nhưng lúc này——",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタはとても強いウマ娘だ。\nだから、送り出した後……歯がゆさを\n覚えたことはなかった。だが、今は――",
+      "choice_data_list": [
+        "(Không thể chạy cùng em ấy...... thật bứt rứt quá)"
+      ],
+      "jpchoice_data_list": [
+        "（一緒に走れないのが……もどかしい）"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Hự, phù......",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っ、ふー……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hít thở sâu, hít thở sâu...... Không sao, không sao đâu......——",
+      "jpname": "ブエナビスタ",
+      "jptext": "深呼吸、深呼吸……。\n大丈夫、大丈夫……――"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Phù, phù. Phù......",
+      "jpname": "ブエナビスタ",
+      "jptext": "……ふぅ、ふぅ。\nふぅ……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "(......Hự, không ổn rồi. Trainer-san ơi, quả nhiên...... em......!)",
+      "jpname": "ブエナビスタ",
+      "jptext": "（……っ、ダメ。トレーナーさん、\nやっぱり……私……！）"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Ư, không được. ——Mình không thể dựa dẫm được......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っ、ううん。\n――頼れないよ……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Chỉ mình mình thôi——phải tự mình chiến đấu.",
+      "jpname": "ブエナビスタ",
+      "jptext": "私だけで――戦わなくちゃ。"
+    },
+    {
+      "name": "",
+      "text": "(Òaaaaaaaa......!! Buena Vistaaaaa!!)",
+      "jpname": "モノローグ",
+      "jptext": "（わあああああああ……！！\nブエナビスタ～～っっ！）"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Hự!",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っ！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "(Tiếng hô vang——ngày càng trở nên nặng nề...... Ngực đau thắt lại...... Tai như bị bịt kín——)",
+      "jpname": "ブエナビスタ",
+      "jptext": "（声が――どんどん、重くなる……\n胸が苦しい……耳が、塞がる――）"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "(——Nặng quá. Sự kỳ vọng của mọi người——)",
+      "jpname": "ブエナビスタ",
+      "jptext": "（――重い。\nみんなの、期待が――）"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Không, không phải thế......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っ、違う……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Đó là tiếng hò reo đấy. Là sự cổ vũ đấy. ——Là niềm tin đấy......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "歓声なんだよ。応援、なんだよ。\n――信頼、なんだよ……っ！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Mọi người đang chờ đợi mình. Biết bao nhiêu người...... đang chờ chiến thắng của mình!",
+      "jpname": "ブエナビスタ",
+      "jptext": "みんなが、待ってくれてる。\n私の勝利を……たくさんの人が……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Phải thắng. Phải đáp lại bằng được......! ——Biến kỳ vọng thành sức mạnh......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "勝たなくちゃ。応えなくちゃ……！\n――期待を、力にして……！"
+    },
+    {
+      "name": "",
+      "text": "Và thế là trận đua biểu diễn gom trọn biết bao kỳ vọng lớn lao đã chính thức khởi tranh, thế nhưng——",
+      "jpname": "モノローグ",
+      "jptext": "こうして、大きな大きな期待を集めて\n始まったエキシビションレースだったが――"
+    },
+    {
+      "name": "",
+      "text": "Buena Vista——kiên nhẫn chờ đợi ở nhóm sau, không hề nóng vội...... lặng lẽ tích tụ nội lực từng chút một rồi——",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタは――後方で待機し、\n焦らず……じっくりと脚を溜めると――"
+    },
+    {
+      "name": "",
+      "text": "(Òaaaa......!!)",
+      "jpname": "モノローグ",
+      "jptext": "（わあああ……！！）"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Phải đáp lại cho bằng được......! Haaaa——!!",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っ、応えなくちゃ……！\nはっっ……――！！"
+    },
+    {
+      "name": "",
+      "text": "Ở đoạn thẳng cuối cùng, em kích nổ cú mạt cước sở trường của mình và xuất sắc cán đích ở vị trí thứ nhất. Thế nhưng——",
+      "jpname": "モノローグ",
+      "jptext": "最終直線で彼女の持ち味である末脚を\n爆発させ、見事1位へ入線した。しかし――"
+    },
+    {
+      "name": "Fan của Buena A",
+      "text": "......Hở!? Ơ......? Khoan, khoan đã. Trên bảng điện tử, đèn xét lỗi...... đang nhấp nháy kìa.",
+      "jpname": "ブエナのファンA",
+      "jptext": "……っ！？　え……？　ま、待って。\n掲示板、審議ランプが……光ってる。"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "À vâng...... vừa mới có kết quả xét lỗi xong rồi ạ. Buena Vista là người cán đích đầu tiên, nhưng——",
+      "jpname": "実況",
+      "jptext": "えー……ただいま、審議が終わりました。\n1位入線となったブエナビスタですが――"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Do bị xác định đã cản trở lộ trình chạy của Mã Nương khác, nên bị giáng xuống hạng 2. Người được đôn lên hạng 1 là——",
+      "jpname": "実況",
+      "jptext": "他ウマ娘の進路を妨害したとして、\n2着降着。繰り上がりで1着は――"
+    },
+    {
+      "name": "",
+      "text": "(Xôn xao......!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ざわっ……！！）"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Hự!!!!",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っっ！！！！",
+      "choice_data_list": [
+        "(Buena......!)"
+      ],
+      "jpchoice_data_list": [
+        "（ブエナ……！）"
+      ]
+    },
+    {
+      "name": "Khán giả C",
+      "text": "Đùa đấy àaaaaaa!? Buena-chan mà bị giáng hạng thật hả trời!?",
+      "jpname": "観客C",
+      "jptext": "うそぉ～～～～っ！？\nブエナちゃん、降着ってマジ！？"
+    },
+    {
+      "name": "Khán giả D",
+      "text": "Công nhận lúc nãy thấy chạy hơi ẩu thật, nhưng mà...... Buena Vista...... sao hôm nay lại thành ra thế này......",
+      "jpname": "観客D",
+      "jptext": "ちょっと、荒い走りかもとは思ったけど……\nブエナビスタ……どうしちゃったんだ……。"
+    },
+    {
+      "name": "Special Week",
+      "text": "Buena-san......",
+      "jpname": "スペシャルウィーク",
+      "jptext": "ブエナさん……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "À, em...... em......",
+      "jpname": "ブエナビスタ",
+      "jptext": "あ、私……私……。"
+    },
+    {
+      "name": "",
+      "text": "(——Thất vọng tràn trề)",
+      "jpname": "モノローグ",
+      "jptext": "（――ガッカリだ）"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Ư ư ư ư.",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っっっっ。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Xin, lỗi......——",
+      "jpname": "ブエナビスタ",
+      "jptext": "……ごめん、なさい……――"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Hức, nấc......",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っ、ひっく……。"
+    },
+    {
+      "name": "",
+      "text": "Sau trận đua...... tôi cùng em ấy đến thành khẩn xin lỗi Mã Nương bị cản trở lộ trình và các thành viên ban tổ chức giải. Thế rồi ngay khi vừa trở về phòng chờ——",
+      "jpname": "モノローグ",
+      "jptext": "レースのあと……彼女とともに、進路を\n妨害してしまったウマ娘とレース関係者に\n真摯に謝罪した。そして控室に戻った途端――"
+    },
+    {
+      "name": "",
+      "text": "Nước mắt Buena Vista vỡ òa, và rồi...... cứ thế tuôn rơi không ngừng.",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタの涙は溢れ、そして……\nとめどなく流れ続けた。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Em xin lỗi, mọi người ơi...... Em xin lỗi, Trainer-san......",
+      "jpname": "ブエナビスタ",
+      "jptext": "ごめんなさい、みんな……。\nごめんなさい、トレーナーさん……。",
+      "choice_data_list": [
+        "Buena......"
+      ],
+      "jpchoice_data_list": [
+        "ブエナ……"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Em...... đã làm chuyện tuyệt đối không thể tha thứ...... Được mọi người...... cổ vũ nhiều...... đến thế mà......",
+      "jpname": "ブエナビスタ",
+      "jptext": "私……絶対に、許されないこと……。\nこんなに……応援して……もらって……っ。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Hức, em xin lỗi......! ......Ư, hu hu......",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っ、ごめんなさい……！\n……っ、ぅう～～……っっ。"
+    },
+    {
+      "name": "",
+      "text": "Dù tôi có vỗ về lưng em bao nhiêu lần đi nữa...... nước mắt vẫn cứ thi nhau lăn dài. Trong thân hình mảnh mai này, biết bao cảm giác tội lỗi đang dâng trào đến nhường nào——",
+      "jpname": "モノローグ",
+      "jptext": "背中をさすっても、さすっても……\n涙は零れ落ちていく。この華奢な体に、\nどれほどの罪悪感がこみあげているのか――",
+      "choice_data_list": [
+        "(Chỉ có thể đồng cảm bằng trí tưởng tượng thế này...... xin lỗi em)"
+      ],
+      "jpchoice_data_list": [
+        "（想像でしか寄り添えなくて……ごめん）"
+      ]
+    },
+    {
+      "name": "Special Week",
+      "text": "......Xin lỗi, cho tớ vào một lát ạ.",
+      "jpname": "スペシャルウィーク",
+      "jptext": "……すみません、失礼します。"
+    },
+    {
+      "name": "Special Week",
+      "text": "À...... Buena-san ơi——",
+      "jpname": "スペシャルウィーク",
+      "jptext": "あの……ブエナさん――"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Hức, Spe-san......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っ、スペさん……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Em xin lỗi chị, em...... em đã gây ra chuyện tày đình mất rồi......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "ごめんなさい、私……っ、\n私……とんでもないことを……！",
+      "choice_data_list": [
+        "......Spe, nhờ cậu một chút——"
+      ],
+      "jpchoice_data_list": [
+        "……スペ、ちょっと――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi gửi gắm Buena Vista lại cho Special Week chăm sóc, rồi một mình bước ra ngoài. Để đích thân xin lỗi những người hâm mộ đang ra về.",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタをスペシャルウィークに預けて、\n自分は外へ出てきた。\n帰っていくファンたちに、謝罪するためだ。",
+      "choice_data_list": [
+        "Hôm nay thật sự vô cùng xin lỗi quý vị......!"
+      ],
+      "jpchoice_data_list": [
+        "本日は申し訳ございませんでした……！"
+      ]
+    },
+    {
+      "name": "Khán giả D",
+      "text": "À...... Trainer-san của Buena Vista đó hả? Sao lại ra đây xin lỗi thế?",
+      "jpname": "観客D",
+      "jptext": "あ……ブエナビスタのトレーナーさん？\nなんで謝ってるの？"
+    },
+    {
+      "name": "Khán giả E",
+      "text": "Nghe bảo là 'Hôm nay không chỉ với ban tổ chức mà còn phụ lòng kỳ vọng của người hâm mộ, thật sự rất xin lỗi' với lại——",
+      "jpname": "観客E",
+      "jptext": "『今日は関係者のみならず、\nファンの期待も裏切ってしまい申し訳ない』\nってことと――"
+    },
+    {
+      "name": "Khán giả E",
+      "text": "'Mong mọi người tiếp tục dịu dàng dõi theo Buena Vista'...... đấy. ......Mà phản ứng thế này cũng hơi sớm quá thì phải.",
+      "jpname": "観客E",
+      "jptext": "『引き続き、ブエナビスタを温かく\n見守ってほしい』……ってさ。\n……ちょっと早い感じ、するけどね。"
+    },
+    {
+      "name": "Fan của Buena A",
+      "text": "...... Buena-chan.",
+      "jpname": "ブエナのファンA",
+      "jptext": "…………。\nブエナちゃん。"
+    },
+    {
+      "name": "",
+      "text": "Ngay sau trận đua, tôi đưa Buena Vista đang suy sụp về nhà bố mẹ em ấy...... rồi giải quyết hàng loạt công việc hậu kỳ như trả lời truyền thông, đến sáng hôm sau.",
+      "jpname": "モノローグ",
+      "jptext": "レース直後、落ち込むブエナビスタを\n実家に送り届け……メディア対応など、\n様々な事後処理を行ったあくる日の朝。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Trainer-san, em về rồi đây ạ.",
+      "jpname": "ブエナビスタ",
+      "jptext": "トレーナーさん、ただいま。",
+      "choice_data_list": [
+        "Buena...... Em ổn để quay lại chưa?",
+        "Buena...... Em chắc là mình ổn rồi chứ?"
+      ],
+      "jpchoice_data_list": [
+        "ブエナ……もういいのか？",
+        "ブエナ……もういいの？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Vâng. ......Em xin lỗi vì đã gây phiền phức cho anh.",
+      "jpname": "ブエナビスタ",
+      "jptext": "うん。\n……ごめんなさい、迷惑をかけてしまって。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Lúc đó, em hoàn toàn không nhìn thấy xung quanh nữa...... Chắc là do em đã bị cuống lên mất rồi.",
+      "jpname": "ブエナビスタ",
+      "jptext": "あの時、全然周りが見えてなくて……。\n焦っちゃったんだと、思う。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Em cứ nghĩ...... mình phải tự thân cố gắng một mình......",
+      "jpname": "ブエナビスタ",
+      "jptext": "私……\nひとりで頑張らなくちゃって……。",
+      "choice_data_list": [
+        "Một mình, là sao em......"
+      ],
+      "jpchoice_data_list": [
+        "ひとりで、って……"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Tại vì...... ......Tại vì.",
+      "jpname": "ブエナビスタ",
+      "jptext": "だって……。\n……だって。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Với anh...... chỉ riêng trước mặt anh, em không thể nào nói ra được. ——Nào là 'kỳ vọng nặng nề quá', làm sao em dám nói chứ.",
+      "jpname": "ブエナビスタ",
+      "jptext": "貴方には……貴方にだけは、言えなかったの。\n――“期待が重い”、だなんて。",
+      "choice_data_list": [
+        "......!!"
+      ],
+      "jpchoice_data_list": [
+        "…………！！"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Đáng lẽ ra em không được phép chạy trong tâm trạng cuống cuồng như thế.",
+      "jpname": "ブエナビスタ",
+      "jptext": "……そんなふうに焦ったまま、\n走っちゃいけなかったんだよ。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Giá mà lúc đó em nghe theo chỉ thị của Trainer-san mà rút lui không chạy nữa thì......",
+      "jpname": "ブエナビスタ",
+      "jptext": "あの時、トレーナーさんの指示に従って、\n出るのをやめていたら……。",
+      "choice_data_list": [
+        "Nhưng người đưa ra quyết định cuối cùng vẫn là anh",
+        "Nhưng người chốt quyết định cuối cùng là anh mà"
+      ],
+      "jpchoice_data_list": [
+        "でも、最終的に決断したのは俺だ",
+        "でも、最終的に決断したのは私"
+      ]
+    },
+    {
+      "name": "",
+      "text": "'Chính tôi mới phải xin lỗi vì đã không bước sâu hơn vào lòng em'...... Tôi nuốt ngược câu nói ấy vào trong. Với em lúc này, lời xin lỗi đó chỉ càng trở thành gánh nặng mà thôi.",
+      "jpname": "モノローグ",
+      "jptext": "『こっちこそ踏み込まなくてごめん』\n……その言葉は飲み込む。\n今の彼女には、負担になるだけの謝罪だ。",
+      "choice_data_list": [
+        "Chuyện cần rút kinh nghiệm thì mình rút kinh nghiệm, rồi xốc lại tinh thần em nhé"
+      ],
+      "jpchoice_data_list": [
+        "反省すべきは反省して、切り替えよう"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Nhưng mà.",
+      "jpname": "ブエナビスタ",
+      "jptext": "……でも。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Chắc chắn từ giờ mọi người...... sẽ không còn kỳ vọng vào em nữa đâu anh nhỉ.",
+      "jpname": "ブエナビスタ",
+      "jptext": "きっともう、みんな……\n期待してくれなくなっちゃったよね。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Tuyệt cảnh, ngày càng xa mất rồi.",
+      "jpname": "ブエナビスタ",
+      "jptext": "……絶景、遠くなっちゃった。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Em xin lỗi, Trainer-san...... Rõ ràng em đã muốn cùng anh chạm tới nơi đó cơ mà......",
+      "jpname": "ブエナビスタ",
+      "jptext": "ごめんね、トレーナーさん……。\n一緒に、辿りつきたかったのに……。",
+      "choice_data_list": [
+        "......Buena"
+      ],
+      "jpchoice_data_list": [
+        "……ブエナ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chuyện vừa xảy ra, chính tôi cũng cảm thấy vô cùng nặng lòng. Thế nhưng——",
+      "jpname": "モノローグ",
+      "jptext": "起きたことは、自分も重く受け止めている。\nだが――"
+    },
+    {
+      "name": "",
+      "text": "'Sẽ không còn kỳ vọng nữa'...... Liệu sự thật có phải như thế không?",
+      "jpname": "モノローグ",
+      "jptext": "“期待してくれなくなった”……\n本当に、そうだろうか。"
+    },
+    {
+      "name": "",
+      "text": "Buena Vista vẫn ngoan cường tỏ ra tươi tỉnh, thề sẽ đứng dậy làm lại từ đầu. Nhưng hiển nhiên, chẳng thể nào gạt bỏ nỗi buồn ngay lập tức được......",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタは健気にも明るく振る舞って、\n再起を誓ってくれた。だが当然、\nすぐに切り替えられるわけはない……。"
+    },
+    {
+      "name": "",
+      "text": "Hơn nữa...... tôi cũng thấy sốc. Thấy mình thật vô dụng. Khi lại để mặc em phải chiến đấu một mình như thế.",
+      "jpname": "モノローグ",
+      "jptext": "それに……ショックだった。不甲斐なかった。\n彼女を、ひとりで戦わせていたなんて。"
+    },
+    {
+      "name": "",
+      "text": "——Rõ ràng tuyệt cảnh là giấc mơ hai người cùng nhau chạm tới cơ mà.",
+      "jpname": "モノローグ",
+      "jptext": "――絶景は、ふたりで辿りつく夢なのに。",
+      "choice_data_list": [
+        "(Hửm?...... Email à?)"
+      ],
+      "jpchoice_data_list": [
+        "（ん？……メール？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Đó là một bức email được gửi tới từ một người hâm mộ. Nội dung là——",
+      "jpname": "モノローグ",
+      "jptext": "それは、あるファンから届いたメールだった。\n内容は――"
+    },
+    {
+      "name": "",
+      "text": "'Chúng tôi muốn tổ chức một sự kiện để động viên tinh thần Buena Vista-chan'——với ngỏ ý mong nhận được sự hợp tác của chúng tôi.",
+      "jpname": "モノローグ",
+      "jptext": "『ブエナビスタちゃんを励ますための、\nイベントを行いたい』――その協力を\nしてもらえないか、という趣旨だ。"
+    },
+    {
+      "name": "",
+      "text": "——Tôi lập tức viết thư hồi âm. Đính kèm dòng chữ: 'Tôi rất sẵn lòng hợp tác ạ'.",
+      "jpname": "モノローグ",
+      "jptext": "――すぐに返事をした。\n『ぜひ、協力させてください』と添えて。"
+    }
+  ]
+}

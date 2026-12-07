@@ -1,0 +1,502 @@
+{
+  "title": "Tìm kiếm điềm báo",
+  "jptitle": "兆しを求めて",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ khi mùa thu đang tới gần——",
+      "jpname": "モノローグ",
+      "jptext": "秋迫る、ある日――"
+    },
+    {
+      "name": "",
+      "text": "......Tôi cứ mãi bận tâm về dáng vẻ của Stay Gold hôm trước.",
+      "jpname": "モノローグ",
+      "jptext": "……自分は、先日のステイゴールドの様子が\nどうにも気になっていた。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Quá nhanh rồi——",
+      "jpname": "ステイゴールド",
+      "jptext": "…………早過ぎる――"
+    },
+    {
+      "name": "",
+      "text": "......Bộ dạng của Stay Gold lúc đó dường như ẩn chứa một sự căng thẳng chưa từng thấy bao giờ.",
+      "jpname": "モノローグ",
+      "jptext": "……あの時のステイゴールドの様子は、\nこれまでにない緊迫感があったように思えた。"
+    },
+    {
+      "name": "",
+      "text": "Nói cách khác, hoàn toàn chẳng giống phong cách thường ngày của em ấy chút nào——",
+      "jpname": "モノローグ",
+      "jptext": "言い換えると、彼女らしくないとも――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Anh nhăn hết cả giữa hai đầu mày lại rồi kìa.",
+      "jpname": "ステイゴールド",
+      "jptext": "随分とまぁ、眉間にシワが寄ってるな。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Chào.",
+      "jpname": "ステイゴールド",
+      "jptext": "よう。",
+      "choice_data_list": [
+        "Stego......! Có chuyện gì à em?",
+        "Stego......! Em sao thế?"
+      ],
+      "jpchoice_data_list": [
+        "ステゴ……！どうかしたのか？",
+        "ステゴ……！どうかしたの？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Việc em ấy tự mình chủ động tìm đến thế này là cực kỳ hiếm thấy. Nghĩ rằng hẳn phải có chuyện gì đó, tôi liền gạn hỏi——",
+      "jpname": "モノローグ",
+      "jptext": "彼女が自分から現れるのは、非常に珍しい。\n何かあったのだろうかと思い、問うと――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Anh tra giúp tôi xem trận tiếp theo Suzuka tham gia là giải nào được không?",
+      "jpname": "ステイゴールド",
+      "jptext": "スズカが次に出るレースが何か、\n調べてくれないか？",
+      "choice_data_list": [
+        "Được thôi, nhưng...... sao tự dưng em lại hỏi thế?"
+      ],
+      "jpchoice_data_list": [
+        "構わないけど……どうして？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Tôi có chút chuyện hơi bận tâm.",
+      "jpname": "ステイゴールド",
+      "jptext": "……少し、気になることがあってな。"
+    },
+    {
+      "name": "",
+      "text": "——Sau khi tra cứu, tôi lập tức biết được Silence Suzuka vừa tuyên bố ý định góp mặt tại giải Mainichi Okan sắp tới.",
+      "jpname": "モノローグ",
+      "jptext": "――調べたところ、サイレンススズカが\n直近で『毎日王冠』出走への意欲を\n表明していることがすぐにわかった。",
+      "color_text_info_list": [
+        "Mainichi Okan"
+      ],
+      "jpcolor_text_info_list": [
+        "毎日王冠"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Mainichi Okan, ư——",
+      "jpname": "ステイゴールド",
+      "jptext": "『毎日王冠』、か――",
+      "choice_data_list": [
+        "......Anh với em cùng đi xem thử nhé"
+      ],
+      "jpchoice_data_list": [
+        "……観にいってみようか"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Một khi Stay Gold đã để tâm tới mức này, chắc chắn phải có điều gì đó đáng để tận mắt chứng kiến. Bản thân tôi cũng muốn cùng em ấy kiểm chứng điều đó.",
+      "jpname": "モノローグ",
+      "jptext": "ステイゴールドがここまで気にするからには、\nきっと直接観るべき何かがあるはずだ。\n自分もそれを、共に確かめておきたい。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Phải đấy. Làm vậy cho nhanh.",
+      "jpname": "ステイゴールド",
+      "jptext": "……そうだな。\nその方が手っ取り早い。"
+    },
+    {
+      "name": "",
+      "text": "Và rồi, vào đúng ngày diễn ra giải Mainichi Okan——",
+      "jpname": "モノローグ",
+      "jptext": "そして、『毎日王冠』当日――"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "——Phía bên kia cây cử đại thụ! Nào, sao đây sao đây sao đây!?",
+      "jpname": "実況",
+      "jptext": "――大ケヤキの向こう側！\nさぁ、どうだどうだどうだ！？"
+    },
+    {
+      "name": "Fan đua A",
+      "text": "Ái chà, sắp bị bắt kịp rồi! Dù có ở vị trí đó thì quả nhiên vẫn——",
+      "jpname": "レースファンA",
+      "jptext": "ああっ、追いつかれる！\nさすがにあの位置じゃ――"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "————Hừ......!!",
+      "jpname": "サイレンススズカ",
+      "jptext": "――――ふッ……！！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Đang lao lên dốc!! Silence vẫn đang dẫn đầu!! Đã vượt qua mốc 200!! Chính là Silence Suzuka!! Là Silence Suzuka!!",
+      "jpname": "実況",
+      "jptext": "坂を上るッ！！　サイレンスまだ逃げッ！！\n200を通過ッ！　サイレンススズカだ！！\nサイレンススズカだッ！！",
+      "color_text_info_list": [
+        "Silence Suzuka",
+        "Silence"
+      ],
+      "jpcolor_text_info_list": [
+        "サイレンススズカ",
+        "サイレンス"
+      ]
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Silence Suzuka, cán đích đầu tiên!!",
+      "jpname": "実況",
+      "jptext": "サイレンススズカ、ゴールインッ！！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Dù đi tới đâu cũng sẽ bứt chạy dẫn đầu!! Tuyệt vời, quá tuyệt vời! Silence Suzuka!!",
+      "jpname": "実況",
+      "jptext": "どこまで行っても逃げてやる！！\n見事だ、見事だ！　サイレンススズカッ！！"
+    },
+    {
+      "name": "",
+      "text": "(Òa aaaaaaaaaaaaaaaaaaaaa!!!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ワァァァァァァーーーーーーッ！！！！）"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "————......Ừm.",
+      "jpname": "サイレンススズカ",
+      "jptext": "――――……うん。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Cảm giác ăn nhịp nhất từ trước tới giờ...... Nếu là ở trận đấu tiếp theo...... chắc chắn......!",
+      "jpname": "サイレンススズカ",
+      "jptext": "今までで一番、手ごたえがある……\n次のレースでなら……きっと……！"
+    },
+    {
+      "name": "Fan đua B",
+      "text": "——Silence Suzuka, ghê gớm thật đấy......! Khác một trời một vực so với hồi Tokyo Yushun (Nippon Derby) luôn!",
+      "jpname": "レースファンB",
+      "jptext": "――サイレンススズカ、すごかったな……！\n『日本ダービー』の時とは次元が違ったぞ！"
+    },
+    {
+      "name": "Fan đua C",
+      "text": "Màn chạy dẫn đầu đỉnh quá đi mất, tim mình đập thình thịch luôn nè......! Không ngờ em ấy có thể chạy được tới mức đó......!",
+      "jpname": "レースファンC",
+      "jptext": "すっごい逃げで、ドキドキしたぁ～……！\nこんな走りができる子だったなんて……！"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Suzuka, cậu——",
+      "jpname": "ステイゴールド",
+      "jptext": "スズカ、お前――"
+    },
+    {
+      "name": "???",
+      "text": "\"——Khúc cua thứ ba! Silence Suzuka lao đi với tốc độ kinh hồn!!——\"",
+      "jpname": "？？？",
+      "jptext": "『――第3コーナー！\n飛ばしに飛ばしてサイレンススズカ！！――』"
+    },
+    {
+      "name": "???",
+      "text": "\"——Cô ấy đã vụt qua phía bên kia cây cử đại thụ rồi!!——\"",
+      "jpname": "？？？",
+      "jptext": "『――大ケヤキの向こうを\n過ぎていきました！！――』"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Đã định chạm tới nơi ấy rồi sao.",
+      "jpname": "ステイゴールド",
+      "jptext": "……もう、到達する気か。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "————",
+      "jpname": "ステイゴールド",
+      "jptext": "――――",
+      "choice_data_list": [
+        "Stego? Em định đi đâu vậy!?",
+        "Stego? Em đi đâu thế!?"
+      ],
+      "jpchoice_data_list": [
+        "ステゴ？どこに行くんだ！？",
+        "ステゴ？どこに行くの！？"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "......Phù.",
+      "jpname": "サイレンススズカ",
+      "jptext": "…………ふぅ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "————Suzuka.",
+      "jpname": "ステイゴールド",
+      "jptext": "――――スズカ。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Stego-senpai......? Sao senpai lại ở đây......",
+      "jpname": "サイレンススズカ",
+      "jptext": "ステゴ先輩……？\nどうしてここに……。"
+    },
+    {
+      "name": "",
+      "text": "......Chạy đuổi theo Stay Gold, tôi thấy em ấy đang đứng đối diện với Silence Suzuka vừa mới kết thúc cuộc đua.",
+      "jpname": "モノローグ",
+      "jptext": "……ステイゴールドの後を追うと、\n彼女は走り終えたばかりの\nサイレンススズカと対面していた。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Tại bước chạy hôm nay của cậu đỉnh quá mức đấy. Tự dưng làm tôi muốn ra bắt chuyện một tiếng.",
+      "jpname": "ステイゴールド",
+      "jptext": "……今日のお前の走りがすごかったんでな。\nつい、声をかけたくなったんだよ。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "À, em cảm ơn ạ. ......Hiếm thấy thật đấy nhỉ.",
+      "jpname": "サイレンススズカ",
+      "jptext": "あ、ありがとうございます。\n……珍しい、ですね。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Chắc thế. ......Mà này, trận tiếp theo của cậu là Tenno Sho (Mùa Thu) phải không?",
+      "jpname": "ステイゴールド",
+      "jptext": "そうかもな。……ところでお前、\n次走は『天皇賞（秋）』か？"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Ơ? ......Vâng. Đúng là vậy ạ——",
+      "jpname": "サイレンススズカ",
+      "jptext": "え？\n……はい。そうですけど――"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "À ừm...... chuyện đó có vấn đề gì sao ạ......?",
+      "jpname": "サイレンススズカ",
+      "jptext": "えっと……それが何か……？"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Không. Chỉ là tôi hơi tò mò chút thôi.",
+      "jpname": "ステイゴールド",
+      "jptext": "……いや。ちょっと、気になってな。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Tenno Sho (Mùa Thu), tôi mong chờ lắm đấy. ......Cố lên nhé.",
+      "jpname": "ステイゴールド",
+      "jptext": "『天皇賞（秋）』、楽しみにしてるぞ。\n……頑張れよ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Đi thôi, Trainer. Điều cần hỏi tôi cũng hỏi xong rồi.",
+      "jpname": "ステイゴールド",
+      "jptext": "行こう、トレーナー。\nもう聞きたいことは聞けた。",
+      "choice_data_list": [
+        "Ừ, anh biết rồi"
+      ],
+      "jpchoice_data_list": [
+        "わ、わかった"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......——",
+      "jpname": "ステイゴールド",
+      "jptext": "…………――",
+      "choice_data_list": [
+        "......Có chuyện gì không ổn sao em?",
+        "......Đã xảy ra chuyện gì vậy em?"
+      ],
+      "jpchoice_data_list": [
+        "……何かあったのか？",
+        "……何かあったの？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Bước chạy hôm nay của Suzuka, dưới góc nhìn của anh thì thế nào?",
+      "jpname": "ステイゴールド",
+      "jptext": "今日のスズカの走り、\nあんたから見てどうだった？",
+      "choice_data_list": [
+        "......Thật sự quá kinh khủng"
+      ],
+      "jpchoice_data_list": [
+        "……凄まじかったよ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Một bước chạy áp đảo đến mức không thể tin nổi đó là của một Mã Nương Cấp Classic. Thú thực, ấn tượng của tôi là tốc độ trưởng thành ấy nhanh đến mức nhìn mà thấy rợn người.",
+      "jpname": "モノローグ",
+      "jptext": "クラシック級のウマ娘とは思えないほどの、\n圧倒的な走り。見ていて恐ろしくなるほどの\n成長速度だというのが、正直な印象だった。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Đúng thế, quá nhanh rồi.",
+      "jpname": "ステイゴールド",
+      "jptext": "……そう、早過ぎるんだよな。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Chẳng hiểu vì lẽ gì, mà cậu ấy đã sắp sửa chạm tới cực quang rồi.",
+      "jpname": "ステイゴールド",
+      "jptext": "どういうわけか、\nあいつはもう極光に至ろうとしている。",
+      "choice_data_list": [
+        "......Cực quang?"
+      ],
+      "jpchoice_data_list": [
+        "……極光？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Khoảnh khắc chói lọi và mạnh mẽ nhất của \"những kẻ rực rỡ\". Dáng hình khắc sâu vào \"ký ức\" mà tuyệt đối không bao giờ phai nhòa——",
+      "jpname": "ステイゴールド",
+      "jptext": "“輝けるもの”の、最も眩しく強い瞬間。\n“記憶”に焼きついて、決して消えない姿――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Nói nôm na thì anh cứ coi như một dạng thời kỳ đỉnh cao nhất đi.",
+      "jpname": "ステイゴールド",
+      "jptext": "……ま、ある種の\n最盛期みたいなもんだと思ってくれ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Lẽ ra thời điểm cậu ấy chạm tới nơi đó, chí ít cũng không phải là khi đang ở Cấp Classic. ......Ít nhất là trong \"ký ức\" phải thế.",
+      "jpname": "ステイゴールド",
+      "jptext": "あいつがそこに至るのは、少なくとも、\nクラシック級の時点ではなかったはずだ。\n……“記憶”の中ではな。",
+      "choice_data_list": [
+        "Ấy vậy mà bây giờ, cô ấy lại sắp chạm tới nơi đó rồi, sao em"
+      ],
+      "jpchoice_data_list": [
+        "なのに今、もう到達しようとしている、と"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ừ. ......Nếu cậu ấy lúc này mà hóa thành cực quang giống hệt như trong \"ký ức\" thì......——",
+      "jpname": "ステイゴールド",
+      "jptext": "ああ。……もし今のあいつが、\n“記憶”と同じように極光と成れば……――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "————",
+      "jpname": "ステイゴールド",
+      "jptext": "――――"
+    },
+    {
+      "name": "",
+      "text": "......Đó chỉ là một khoảng lặng thật ngắn ngủi, tính bằng giây còn chưa đầy vài nhịp.",
+      "jpname": "モノローグ",
+      "jptext": "……それは、時間にすれば数秒にも満たない、\n本当にわずかな静寂であった。"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng với tôi, khoảng lặng ấy lại kéo dài đến đáng sợ, khiến tôi cảm giác như bên trong sự im lặng của em đang có thứ gì đó cuộn xoáy âm ỉ——",
+      "jpname": "モノローグ",
+      "jptext": "だが自分には、それが恐ろしく長く感じられ、\n沈黙する彼女の内に、何かが小さく\n渦巻いているように思えた――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Trainer. Tôi có chuyện muốn nhờ.",
+      "jpname": "ステイゴールド",
+      "jptext": "……トレーナー。\n頼みがある。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "————Hãy để tôi chạy giải Tenno Sho (Mùa Thu).",
+      "jpname": "ステイゴールド",
+      "jptext": "――――『天皇賞（秋）』を、走らせてくれ。",
+      "choice_data_list": [
+        "!! ......Nếu vậy thì còn Kikuka Sho——"
+      ],
+      "jpchoice_data_list": [
+        "！！……そうなると『菊花賞』は――"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ừ. Tôi sẽ không tham gia đâu.",
+      "jpname": "ステイゴールド",
+      "jptext": "ああ。出走しない。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Tôi cần phải chạy cùng cậu ấy ở chính trận đua tiếp theo mà Suzuka góp mặt, để trực tiếp xác nhận.",
+      "jpname": "ステイゴールド",
+      "jptext": "……スズカが次に走るそのレースで、\nあいつと競って、確かめる必要がある。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Xem rốt cuộc trong chuyến hành trình phá vỡ mọi quá khứ này, điều gì đang thực sự xảy ra.",
+      "jpname": "ステイゴールド",
+      "jptext": "全ての過去を壊すこの旅で今、\n何が起きているのかを。"
+    },
+    {
+      "name": "",
+      "text": "Ánh mắt của Stay Gold đã hướng thẳng về phía trước. Hướng tới nơi em cần nhắm tới tiếp theo, không một chút dao động. Nếu đã vậy thì——",
+      "jpname": "モノローグ",
+      "jptext": "ステイゴールドの瞳はすでに向けられている。\n次に目指すべき場所へ、揺らぐことなく。\nならば――",
+      "choice_data_list": [
+        "Anh hiểu rồi. Việc điều chỉnh lại giáo án cứ giao cho anh",
+        "Anh rõ rồi. Khâu điều chỉnh lại cứ để anh lo cho"
+      ],
+      "jpchoice_data_list": [
+        "わかった。再調整は任せてくれ",
+        "わかった。再調整は任せて"
+      ]
+    },
+    {
+      "name": "",
+      "text": "......Tôi lập tức chuyển toàn bộ kế hoạch vốn đang chuẩn bị cho Kikuka Sho sang hướng tới Tenno Sho (Mùa Thu). Ngoài ra, cũng cần phải lên đối sách cho Silence Suzuka nữa.",
+      "jpname": "モノローグ",
+      "jptext": "……『菊花賞』向けに調整していた全てを、\n『天皇賞（秋）』にすぐに切り替える。\n加えて、サイレンススズカ対策も必要だ。"
+    },
+    {
+      "name": "",
+      "text": "Người ngoài nhìn vào hẳn sẽ thấy đây là một màn đổi kế hoạch điên rồ vô lối. Thế nhưng, chính vì là một chuyến hành trình chẳng thể đoán trước như thế này, tôi mới chợt nghĩ——",
+      "jpname": "モノローグ",
+      "jptext": "端から見れば、無茶苦茶なプラン変更だろう。\nしかし、そんな予想もつかない旅だからこそ、\nこうも思う――",
+      "choice_data_list": [
+        "......Bắt đầu thấy thú vị rồi đấy em nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "……面白くなってきたね"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Haha——",
+      "jpname": "ステイゴールド",
+      "jptext": "ハハッ――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Phải thế chứ.",
+      "jpname": "ステイゴールド",
+      "jptext": "それでこそだよ。"
+    },
+    {
+      "name": "",
+      "text": "......Và thế là chúng tôi bẻ lái khỏi Kikuka Sho vốn định tiến bước, chuyển hướng thẳng tới Tenno Sho (Mùa Thu).",
+      "jpname": "モノローグ",
+      "jptext": "……こうして、\n進むはずだった『菊花賞』から進路を変え、\n『天皇賞（秋）』へと歩み出す。"
+    },
+    {
+      "name": "",
+      "text": "Thứ đang chờ đợi phía trước là cơn bão tố mây đen vần vũ chắn lối. Hay là ánh cực quang xé tan màn đêm soi sáng con đường——",
+      "jpname": "モノローグ",
+      "jptext": "待ち受けるものは、黒雲渦巻き道鎖す嵐か。\nあるいは、闇を裂き道照らす極光か――"
+    }
+  ]
+}

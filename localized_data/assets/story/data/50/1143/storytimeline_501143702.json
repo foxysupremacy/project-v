@@ -1,0 +1,396 @@
+{
+  "title": "Men theo mối duyên, tiến xa hơn nữa",
+  "jptitle": "縁を辿って、うんと遠くへ",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Trên đường trở về từ chuyến đi chơi. Đang ngồi trên tàu điện thì Victoire Pisa đã bắt chuyện thân thiết với người ngồi bên cạnh.",
+      "jpname": "モノローグ",
+      "jptext": "お出かけからの帰り道。\n電車に乗っていたら、ヴィクトワールピサが\n隣席の人と仲良くなっていた。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "——Ôi. Suối ngâm chân sao ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "――まあ。足湯ですか？"
+    },
+    {
+      "name": "Bà cụ ngồi cạnh",
+      "text": "Ừ, phong cảnh ở đó đẹp lắm, lại còn được mượn cả yukata nữa. Là một nơi tuyệt vời lắm đấy......",
+      "jpname": "隣の席のおばあさん",
+      "jptext": "ええ、景色がよくて、浴衣も借りられて。\nとっても素敵な場所なのよ～。"
+    },
+    {
+      "name": "Bà cụ ngồi cạnh",
+      "text": "Với các Mã Nương thì đôi chân quan trọng lắm đúng không nào? Bà mong cháu nhất định hãy ghé qua thử xem nhé......",
+      "jpname": "隣の席のおばあさん",
+      "jptext": "ウマ娘さんって、脚が大事でしょう？\nぜひ行ってみてほしいわ～。"
+    },
+    {
+      "name": "",
+      "text": "Thế là, nhân lúc vẫn còn thời gian, chúng tôi lập tức tìm đến khu suối ngâm chân vừa được giới thiệu.",
+      "jpname": "モノローグ",
+      "jptext": "というわけで。時間もあったので、\n早速おススメされた足湯にやってきた。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Phù...... Cảm giác như cả cơ thể đang được thả lỏng hoàn toàn vậy ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ふぅ……。\n全身がほぐれるようですね。",
+      "choice_data_list": [
+        "Ừ, ngấm thật đấy......",
+        "Ừm, dễ chịu thật nhỉ......"
+      ],
+      "jpchoice_data_list": [
+        "ああ、染みるな……",
+        "うん、染みるね……"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "......Ủa? Dây đeo kia của chị......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "……あら？\nそちらのストラップ……。"
+    },
+    {
+      "name": "Chị gái ngồi bên cạnh",
+      "text": "Hở? À, cái móc khóa màu trắng này hả em? Cái này là quà tặng khi ghé đây nhiều lần đấy.",
+      "jpname": "隣に座るお姉さん",
+      "jptext": "へ？　あ、この白いやつですか？　これ、\nここに何度も通うともらえるやつですよ。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi, ra là vậy ạ. Tại bà cụ giới thiệu chỗ này cho em cũng đeo một cái giống hệt nên em mới để ý.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まあ、そうだったのですね。\nこちらをオススメしてくれたおばあさまが、\n同じものをつけていたので、つい。"
+    },
+    {
+      "name": "Chị gái ngồi bên cạnh",
+      "text": "Đeo cái này...... À, có phải là bà cụ trông rất trang nhã, tay cầm chiếc gậy màu đỏ không em?",
+      "jpname": "隣に座るお姉さん",
+      "jptext": "これをつけてる……あ、それって、\n赤色の杖をお持ちで、上品なおばあ様ですか？"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Vâng, đúng rồi ạ. Chẳng lẽ chị quen bà ấy sao ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ええ、そうです。\nもしかして、お知り合いですか？"
+    },
+    {
+      "name": "Chị gái ngồi bên cạnh",
+      "text": "Phải rồi! Bà ấy là bạn ngâm chân mà chị quen ở đây đấy.",
+      "jpname": "隣に座るお姉さん",
+      "jptext": "はい！\nここで知り合った、足湯友だちなんです。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi chao, ra là thế ạ. Thật là một sự tình cờ kỳ diệu quá.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まあまあ、そうだったのですね。\nなんて素敵な偶然でしょうか。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Chị hay tới đây từ bao giờ vậy ạ? Có cách nào tận hưởng chỗ này mà chị thấy thích nhất không ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "お姉さまは、いつからこちらに？\nオススメの過ごし方など、あるのでしょうか？"
+    },
+    {
+      "name": "Chị gái ngồi bên cạnh",
+      "text": "Ái chà, được nói chuyện với Pisa-chan thích quá đi mất...... Bao nhiêu căng thẳng công việc như được gột rửa hết sạch luôn ấy......",
+      "jpname": "隣に座るお姉さん",
+      "jptext": "あ～ピサちゃんとお話できてよかった～。\n仕事のストレスが浄化されていく～～。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Thật vậy sao ạ? Hi hi hi.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "本当ですか？\nふふふっ。",
+      "choice_data_list": [
+        "(Lại thân thiết với người ta chỉ trong nháy mắt nữa rồi!)"
+      ],
+      "jpchoice_data_list": [
+        "（またあっという間に仲良くなってる！）"
+      ]
+    },
+    {
+      "name": "Chị gái ngồi bên cạnh",
+      "text": "À đúng rồi. Gần đây chị mới tìm được một chỗ bí mật ít người biết mà thư giãn cực kỳ luôn......",
+      "jpname": "隣に座るお姉さん",
+      "jptext": "あ、そうだ。最近見つけたんだけど、\nすごく癒される穴場スポットがあって……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Đẹp thật đấy ạ......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "本当に綺麗ですね……。"
+    },
+    {
+      "name": "",
+      "text": "Sau khi rời khỏi khu suối ngâm chân, chúng tôi liền đi thẳng đến thủy cung nhỏ mà chị gái kia giới thiệu.",
+      "jpname": "モノローグ",
+      "jptext": "足湯を後にしたのち。その足で、\nおススメされた小さな水族館にやってきた。",
+      "choice_data_list": [
+        "(Khả năng kết nối mọi người của Pisa đỉnh thật đấy)",
+        "(Khả năng kết nối của Pisa đúng là tuyệt thật)"
+      ],
+      "jpchoice_data_list": [
+        "（ピサの繋がる力ってすごいな）",
+        "（ピサの繋がる力ってすごい）"
+      ]
+    },
+    {
+      "name": "Narita Taishin",
+      "text": "À.",
+      "jpname": "ナリタタイシン",
+      "jptext": "あ。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi, Taishin-san. Chào buổi trưa ạ, thật tình cờ quá.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "あら、タイシンさん。\nこんにちは、偶然ですね。"
+    },
+    {
+      "name": "Narita Taishin",
+      "text": "Sao lại tới đây...... Thủy cung này hẳn là chỗ ít người biết lắm đấy.",
+      "jpname": "ナリタタイシン",
+      "jptext": "なんでここに……。\nこの水族館、相当穴場だと思うんだけど。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Em có chút duyên nên mới tìm đến được đây ạ. Nghe nói đây là nơi bí mật của một người quen.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "少し、縁あって辿り着きまして。\n知り合いの方の、秘密の場所だと。"
+    },
+    {
+      "name": "Narita Taishin",
+      "text": "Ừm...... Mà thôi, vậy thì chắc cũng không bị đồn ầm lên đâu nhỉ.",
+      "jpname": "ナリタタイシン",
+      "jptext": "ふ～ん。\n……ま、それなら変には広まらないか。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "......Quả thật là một nơi rất tuyệt vời ạ. Em cũng hiểu vì sao mọi người lại muốn giữ làm bí mật riêng rồi.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "……本当に素敵な場所ですね。\n秘密にしてしまいたいのも、よくわかります。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Nào, vậy thì chúng ta cũng chuẩn bị xin phép về thôi anh nhỉ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "さあ、それでは私たちは\nそろそろお暇いたしましょうか。",
+      "choice_data_list": [
+        "Vậy là đủ rồi à em?",
+        "Em xem xong rồi sao?"
+      ],
+      "jpchoice_data_list": [
+        "もういいのか？",
+        "もういいの？"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Vâng ạ. Em đã được tham quan đủ rồi. ......Vậy Taishin-san, hẹn gặp lại sau nhé.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "はい。十分、見て回れましたので。\n……ではタイシンさん、また。"
+    },
+    {
+      "name": "Narita Taishin",
+      "text": "————Con hẻm nhỏ.",
+      "jpname": "ナリタタイシン",
+      "jptext": "――――路地裏。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Dạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "え？"
+    },
+    {
+      "name": "Narita Taishin",
+      "text": "Ra khỏi đây rẽ trái đi xuyên qua con hẻm nhỏ là đường tắt ra ga đấy. ......Thôi tớ đi đây.",
+      "jpname": "ナリタタイシン",
+      "jptext": "出てすぐ左の路地裏抜けると、\n駅まで近道だから。……じゃ。"
+    },
+    {
+      "name": "",
+      "text": "Lúc chúng tôi rời khỏi thủy cung, bầu trời đã nhuốm một màu đỏ cam rực rỡ.",
+      "jpname": "モノローグ",
+      "jptext": "水族館を出る頃には、\nすっかり空は茜色に染まっていた。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Đường tắt của Taishin-san ạ. Cảm giác như con đường bí mật chỉ người trong cuộc mới biết ấy, thú vị thật đấy nhỉ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "タイシンさんの近道。知る人ぞ知る道\nという感じで、ワクワクしましたね。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Dù sao thì...... phù. Hôm nay đúng là một ngày thật ý nghĩa ạ......♪",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "それにしても……ふ～。\nとっても有意義な一日でした……♪",
+      "choice_data_list": [
+        "Suốt cả ngày nay trông em vui lắm mà",
+        "Từ đầu tới giờ trông em vui vẻ lắm mà"
+      ],
+      "jpchoice_data_list": [
+        "ずっと楽しそうだったもんな",
+        "ずっと楽しそうだったもんね"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Vâng ạ. Suốt cả ngày, em lúc nào cũng thấy rất vui.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "はい。\nずっと、ずっと楽しかったです。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Cảm giác cứ như thể em đang bước qua cây cầu nối liền nhân duyên giữa mọi người với nhau vậy......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まるで、人の繋がりの懸け橋を\n渡っているようで……。",
+      "choice_data_list": [
+        "Vậy thì lần sau chúng ta lại làm thế nữa nhé"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ、また今度やろうよ"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Dạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "え？",
+      "choice_data_list": [
+        "Anh cũng thấy rất vui, chỉ cần Pisa đồng ý là được",
+        "Anh cũng thấy vui lắm, nếu Pisa thấy ổn thì hẹn em lần tới nhé"
+      ],
+      "jpchoice_data_list": [
+        "俺も楽しかったし、ピサさえよければ",
+        "私も楽しかったし、ピサさえよければ"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "V-Vâng ạ! Nhất định rồi......!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "は、はい！\nぜひ……！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "......Hi hi hi. Không ngờ lại được chính Trainer-san mở lời rủ như vậy đấy ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "……ふふふ。まさかトレーナーさんから、\nご提案いただけるなんて。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi, ngay từ bây giờ em đã thấy háo hức lắm rồi......♪",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ああ、今からとっても楽しみです……♪",
+      "choice_data_list": [
+        "Mà công nhận em khéo bắt chuyện thật đấy",
+        "Mà công nhận em giỏi ăn nói thật đấy nhỉ",
+        "Hiếm khi thấy em phấn khích thế này đấy",
+        "Hiếm khi thấy em hào hứng như vậy đấy nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "それにしても、話し上手だな",
+        "それにしても、話し上手だね",
+        "そんなにはしゃいでるの珍しいな",
+        "そんなにはしゃいでるの珍しいね"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi, ngay từ bây giờ em đã thấy háo hức lắm rồi......♪",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ああ、今からとっても楽しみです……♪",
+      "choice_data_list": [
+        "Mà công nhận em khéo bắt chuyện thật đấy",
+        "Mà công nhận em giỏi ăn nói thật đấy nhỉ",
+        "Hiếm khi thấy em phấn khích thế này đấy",
+        "Hiếm khi thấy em hào hứng như vậy đấy nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "それにしても、話し上手だな",
+        "それにしても、話し上手だね",
+        "そんなにはしゃいでるの珍しいな",
+        "そんなにはしゃいでるの珍しいね"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Dạ? Thật vậy sao ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "？\nそうでしょうか？",
+      "choice_data_list": [
+        "Ừ. Việc em dễ dàng thân thiết với mọi người thật sự rất tuyệt đấy"
+      ],
+      "jpchoice_data_list": [
+        "うん。すぐ人と仲良くなれるのはすごいよ"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hi hi. Nhắc mới nhớ ngày xưa, em từng khiến mẹ phải bối rối vì chuyện đó suốt đấy ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ふふっ。\nそういえば昔、それで母を困らせていました。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Tại em cứ liên tục kết bạn với hết đứa trẻ mới này đến đứa trẻ mới khác, nên mẹ bảo không tài nào nhớ xuể tên các bạn được.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "どんどん新しい子と仲良くなるから、\n名前が覚えられない、と。",
+      "choice_data_list": [
+        "À, nghe thế thì đúng là vất vả thật đấy",
+        "Ừ, chuyện đó đúng là nan giải thật"
+      ],
+      "jpchoice_data_list": [
+        "あー、それはたしかに大変そうだ",
+        "あー、それはたしかに大変そう"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Cuối cùng, mẹ em phải mang theo cả sổ tay bên mình luôn đấy ạ. ......Hi hi, đúng là một người con hay làm mẹ vất vả mà.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "結局、母はメモ帳を持ち歩くようになって。\n……ふふ、困ったさんでした。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Á! ......E-Em xin lỗi ạ. Tự dưng lại thế.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "！\n……も、申し訳ございません。つい。",
+      "choice_data_list": [
+        "Đâu có sao. Em cứ vui vẻ hào hứng hơn nữa cũng được mà!"
+      ],
+      "jpchoice_data_list": [
+        "そんな。もっとはしゃいだっていいよ！"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "H-Hơn nữa sao ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "も、もっとですか？"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Em đang rất, rấttt là mong chờ luôn đấy ạ......♪",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "と、とっても、とーっても！\n楽しみです……♪"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ừm...... như thế này đã được chưa ạ......?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "その……こんな感じでしょうか……？"
+    }
+  ]
+}

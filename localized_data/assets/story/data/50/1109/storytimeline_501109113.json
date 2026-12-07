@@ -1,0 +1,646 @@
+{
+  "title": "Tâm nguyện tỏa sáng",
+  "jptitle": "カガヤクオモイ",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "(Renggggggg......)",
+      "jpname": "モノローグ",
+      "jptext": "（プルルルルルルル……）"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Á á á á á á......!!",
+      "jpname": "ラインクラフト",
+      "jptext": "わたたたたたたたっ……！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hàaa......! K, k, kịp mất rồi......!!",
+      "jpname": "ラインクラフト",
+      "jptext": "はぁーーーっ……！\nま、ま、間に合ったぁ～……！！",
+      "choice_data_list": [
+        "Ng, nguy hiểm quá nhỉ......",
+        "Ôi, suýt nữa thì muộn rồi đấy......"
+      ],
+      "jpchoice_data_list": [
+        "あ、危なかったな……",
+        "あ、危なかったね……"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vâng ạ......! Em xin lỗi Trainer-san, tại em cứ mải đi bộ thong thả quá......",
+      "jpname": "ラインクラフト",
+      "jptext": "はい～……！　すみませんトレーナーさん、\nわたしがゆっくり歩きすぎたせいで……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ưm, tại hôm nay trời cũng đẹp quá trời luôn, nên vừa tắm nắng xong là lòng em cứ thấy lâng lâng êm ả thế nào ấy......!",
+      "jpname": "ラインクラフト",
+      "jptext": "うぅ、今日もいいお天気だったので、\nお日さま浴びてたら\nつい気持ちがほっこりしちゃって……！",
+      "choice_data_list": [
+        "Thôi nào. Trước hết cứ vào chỗ ngồi đã nhé"
+      ],
+      "jpchoice_data_list": [
+        "まあまあ。とりあえず席に行こうか"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tháng 10, sáng sớm. Tôi và Rhein Kraft đã lên chuyến tàu cao tốc Shinkansen hướng về Kyoto. Lý do là vì —",
+      "jpname": "モノローグ",
+      "jptext": "10月、早朝。自分とラインクラフトは、\n京都へと向かう新幹線に乗り込んでいた。\nと、いうのも――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ở phía Kyoto nghe bảo hôm nay trời cũng nắng đẹp đến tận chiều luôn đấy ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "京都のほうも、今日は午後までずっと\n晴れてるみたいです！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Trận 'Shuka Sho' của Sweep-san...... chắc chắn sẽ diễn ra dưới bầu trời quang và mặt sân tốt đấy anh nhỉ.",
+      "jpname": "ラインクラフト",
+      "jptext": "スイープさんの『秋華賞』……\n晴れの、良バ場になりそうですね。",
+      "choice_data_list": [
+        "Trận đua của Sweep đáng mong chờ thật đấy",
+        "Trận đua của Sweep hứa hẹn thú vị lắm đây"
+      ],
+      "jpchoice_data_list": [
+        "スイープのレース、楽しみだな",
+        "スイープのレース、楽しみだね"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vâng, cực kỳ cực kỳ mong chờ luôn ạ!!",
+      "jpname": "ラインクラフト",
+      "jptext": "はい、すっっっごく！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......À đúng rồi, Trainer-san. Thật ra có thứ này em muốn cùng xem với anh ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "……そうだ、トレーナーさん。\n実は一緒に見てほしいものがあるんです。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Thời gian di chuyển vẫn còn dài mà. Được không ạ?",
+      "jpname": "ラインクラフト",
+      "jptext": "移動時間、まだまだありますし。\nいいですか？",
+      "choice_data_list": [
+        "Được chứ. Gì thế em?",
+        "Tất nhiên rồi. Cái gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "もちろん。なんだ？",
+        "もちろん。なに？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Đoạn băng phỏng vấn đấy ạ. Được thực hiện ngay sau giải 'Oka Sho' năm nay — của Sweep-san ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "取材映像です。\n今年の『桜花賞』の後に行われた――\nスイープさんの。"
+    },
+    {
+      "name": "Sweep Tosho",
+      "text": "Hảaaa? Gì thế hả, toàn nói mấy chuyện chán phèo vậy trời!",
+      "jpname": "スイープトウショウ",
+      "jptext": "はぁぁ～～～？\nなぁによ、つっっっまんない話しちゃって！"
+    },
+    {
+      "name": "Sweep Tosho",
+      "text": "'Nhắc đến đỉnh cao mơ ước thì phải là Nippon Derby, nên quả nhiên những Mã Nương tranh tài ở đó trông thành tích vẫn hào nhoáng hơn' à?",
+      "jpname": "スイープトウショウ",
+      "jptext": "『夢の頂点といえば日本ダービーだから、\nやっぱりそこで競い合った子たちのほうが\n実績としては華々しく見える』？",
+      "color_text_info_list": [
+        "Nippon Derby"
+      ],
+      "jpcolor_text_info_list": [
+        "日本ダービー"
+      ]
+    },
+    {
+      "name": "Sweep Tosho",
+      "text": "'Những đứa ở lộ trình Tiara khi lên Cấp Senior mà đấu với đám bên lộ trình Tam Miện thì kiểu gì cũng hay bị lép vế về thực lực' hả?",
+      "jpname": "スイープトウショウ",
+      "jptext": "『ティアラ路線の子は、シニア級で\n三冠路線の子たちと戦った場合には\nどうしても力負けしがち』？",
+      "color_text_info_list": [
+        "Cấp Senior"
+      ],
+      "jpcolor_text_info_list": [
+        "シニア級"
+      ]
+    },
+    {
+      "name": "Sweep Tosho",
+      "text": "'Vì vậy xét về thực lực nền tảng, phe lộ trình Tam Miện vẫn nhỉnh hơn phe lộ trình Tiara' sao chứ?",
+      "jpname": "スイープトウショウ",
+      "jptext": "『だからやっぱり、地力の面では\n三冠路線の子たちのほうが、\nティアラ路線の子たちを上回ってる』～？"
+    },
+    {
+      "name": "Sweep Tosho",
+      "text": "Nực cười hết sức! Trước giờ là thế thì liên quan gì đến việc từ nay về sau cũng phải như thế chứ!",
+      "jpname": "スイープトウショウ",
+      "jptext": "おっかしな話だわ！\nこれまでがそうだったからって、\nこれからもそうだなんてわかんないのに！"
+    },
+    {
+      "name": "Sweep Tosho",
+      "text": "Kết quả cuộc đua của bọn tôi ấy! Trước khi chạy để phân định xem ai mạnh hơn, thì chẳng thể nào biết trước được điều gì cả đâu nhé!!",
+      "jpname": "スイープトウショウ",
+      "jptext": "アタシたちのレース結果は！\n走って、どっちが強いか決めるまで、\nなーーーんにもわかんないのにっ！！"
+    },
+    {
+      "name": "Sweep Tosho",
+      "text": "......Được lắm. Tôi là thiếu nữ phép thuật. Và việc đảo lộn sạch sẽ mấy cái lẽ thường nhàm chán đó, chính là phép thuật đấy!",
+      "jpname": "スイープトウショウ",
+      "jptext": "……いいわよ。アタシは魔法少女。\nで、つまんないジョーシキなんか\nぜーんぶ変えてやるのが、魔法ってものよ！"
+    },
+    {
+      "name": "Sweep Tosho",
+      "text": "Để tôi cho các người chứng kiến nhé. Phép thuật trên đường đua!!",
+      "jpname": "スイープトウショウ",
+      "jptext": "見せてやろうじゃない。\nアンタたちに、レースの魔法をね！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ưưưư......!!",
+      "jpname": "ラインクラフト",
+      "jptext": "～～～～っ……！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Tuyệt vời quá. Xem đi xem lại bao nhiêu lần vẫn thấy tuyệt...... Thật sự thật sự, ngầu quá đi mất!",
+      "jpname": "ラインクラフト",
+      "jptext": "すごい。何度見ても、すごい……\nすっごくすっごく、かっこいいです！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Sweep-san đã nói thế đấy ạ. Không phân biệt Tam Miện hay Tiara...... chị ấy sẽ chứng minh rằng 'Mã Nương mạnh mẽ mới chính là kẻ mạnh'.",
+      "jpname": "ラインクラフト",
+      "jptext": "スイープさん、言ってました。\n三冠もティアラも関係ない……\n『強いウマ娘こそが強い』と示す、って。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Chị ấy bảo ở các cuộc đua Cấp Senior, chị ấy sẽ đối đầu với các Mã Nương bên lộ trình Tam Miện. Nhất định sẽ thắng để cho tất cả phải công nhận!",
+      "jpname": "ラインクラフト",
+      "jptext": "シニア級のレースで、三冠路線の子たちと\n戦って。必ず勝って、わからせてやるって！",
+      "choice_data_list": [
+        "Chuyện đó chẳng phải là......"
+      ],
+      "jpchoice_data_list": [
+        "それって……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Ký ức trước khi ký hợp đồng phụ trách bỗng ùa về trong tâm trí tôi. Hình như hồi đó, Rhein Kraft cũng từng —",
+      "jpname": "モノローグ",
+      "jptext": "担当契約前の記憶が、ふとよみがえる。\nたしかあの時、ラインクラフトも――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Giành lấy ngôi vị Triple Tiara. Rồi sau đó, ở những cuộc đua Cấp Senior, đối đầu với các Mã Nương lộ trình Tam Miện.",
+      "jpname": "ラインクラフト",
+      "jptext": "トリプルティアラの座を掴んで。\nそれから、シニア級のレースで、\n三冠路線の子たちと戦って。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "— Nhất định, sẽ chiến thắng! Em sẽ chứng minh sức mạnh của các Mã Nương Tiara cho mọi người thấy!",
+      "jpname": "ラインクラフト",
+      "jptext": "――必ず、勝って！\nティアラウマ娘たちの強さを、\n証明してみせますっ！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Bởi vì họ thực sự rất mạnh mà. Họ...... và cả chúng em nữa!",
+      "jpname": "ラインクラフト",
+      "jptext": "だって本当に、強いんですから。\n彼女たちは。……わたしたちは！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Đúng vậy đấy ạ. ......Sweep-san đang đứng ở phía trước, ngay tại nơi ước mơ của em hướng tới rồi!",
+      "jpname": "ラインクラフト",
+      "jptext": "そうなんです。……スイープさんは、\nわたしの夢の先に、もう立ってるんです！"
+    },
+    {
+      "name": "",
+      "text": "Rhein Kraft siết chặt nắm tay, say sưa nói. Em ấy tin tưởng vào \"sức mạnh\" của Sweep Tosho từ tận đáy lòng.",
+      "jpname": "モノローグ",
+      "jptext": "ラインクラフトは拳を握り、力説する。\nスイープトウショウの“強さ”を\n彼女は心から信じているのだ。"
+    },
+    {
+      "name": "",
+      "text": "Trên thực tế, Sweep Tosho lúc này mới chỉ là một Mã Nương chưa từng thắng trận G1 nào. Thế nhưng, nếu là em ấy thì có lẽ —",
+      "jpname": "モノローグ",
+      "jptext": "実際のところ、今のスイープトウショウは\nまだGⅠ未勝利のウマ娘に過ぎない。\nけれども、彼女ならばと――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Trainer-san. Nhất định Sweep-san sẽ làm được thôi ạ. Chị ấy sẽ cho mọi người thấy phép thuật đó!",
+      "jpname": "ラインクラフト",
+      "jptext": "トレーナーさん。スイープさんはきっと、\nやり遂げますよ。魔法を、見せてくれますよ！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Chắc chắn...... ngay cả hôm nay cũng vậy —!!",
+      "jpname": "ラインクラフト",
+      "jptext": "きっと……今日だって――！！"
+    },
+    {
+      "name": "",
+      "text": "— Woooooooaahhh!!",
+      "jpname": "モノローグ",
+      "jptext": "――ワァアアアアアッ！！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Từ phía ngoài là Sweep Tosho! Sweep Tosho đang lao lên như vũ bão!!",
+      "jpname": "実況",
+      "jptext": "外からスイープトウショウ！\nスイープトウショウ一気にきた！！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Sweep Tosho! Sweep Tosho đã vượt lên cắt mặt toàn bộ đối thủ!! Bỏ xa nửa thân Mã Nương và — cán đích đầu tiên!!",
+      "jpname": "実況",
+      "jptext": "スイープトウショウ！\nスイープトウショウ差し切った！！\nリードは半バ身で――ゴールインッ！！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Một cú mạt cước đáng kinh ngạc! Chiến thắng tại chiếc vương miện Tiara cuối cùng, 'Shuka Sho', đã gọi tên cô phù thủy nhỏ Sweep Tosho!!",
+      "jpname": "実況",
+      "jptext": "恐るべき末脚！　最後のティアラ、\n『秋華賞』の勝利は小さな魔女、\nスイープトウショウの頭上に輝きましたっ！"
+    },
+    {
+      "name": "",
+      "text": "(Woooooooooooaahhh!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ワァアアアアアアアアアー！！）"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Đùa nhau à, Sweep Tosho......! Lúc qua góc cua thứ 4 vẫn còn đang ở gần chót đoàn cơ mà!?",
+      "jpname": "観客A",
+      "jptext": "ウッソだろ、スイープトウショウ……！\n第4コーナーの時点じゃ、\nまだ最後尾あたりにいなかったか！？"
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Hình như lúc đó đứng thứ 16 đấy...... nghĩa là vượt một mạch 15 người luôn sao!? Đỉnh quá mức rồiiii......!!",
+      "jpname": "観客B",
+      "jptext": "確か16番手だったから……\n15人をごぼう抜きってこと！？\nやっばぁ～～～……！！"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "......Này. Cô bé đó hồi sau 'Oka Sho' hình như từng tuyên bố một câu nghe ghê gớm lắm đúng không —",
+      "jpname": "観客A",
+      "jptext": "……なあ。あの子さ、『桜花賞』の後に\nなんだかデッケェこと言ってたけど――"
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Ừ. ......Phép thuật phá vỡ lẽ thường...... Nếu là cô ấy, biết đâu sẽ làm được thật đấy......!",
+      "jpname": "観客B",
+      "jptext": "うん。……常識を覆す魔法……\nあの子なら、マジで見せてくれるのかも……！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Sweep-san......!! Sweep-san, Sweep-san ơi......!!",
+      "jpname": "ラインクラフト",
+      "jptext": "スイープさんっ……！！\nスイープさん、スイープさん……！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "(Tuyệt vời, tuyệt vời, tuyệt vời quá đi mất!! Các tiền bối ở lộ trình Tiara quả nhiên toàn những Mã Nương phi thường!!)",
+      "jpname": "ラインクラフト",
+      "jptext": "（すごい、すごい、すごいすごいっ！！\nティアラ路線の先輩たちは、\nやっぱりすごいウマ娘たちばっかり！！）"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Trainer-san!! Trainer-san ơi, Trainer-san, cái đó, em!! Em, em......!!",
+      "jpname": "ラインクラフト",
+      "jptext": "トレーナーさん！！\nトレーナーさんトレーナーさんっ、\nあの、わたし！！　わたし、わたし……！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ưưưưư!!",
+      "jpname": "ラインクラフト",
+      "jptext": "～～～～っ！！"
+    },
+    {
+      "name": "",
+      "text": "'Cảm xúc dâng trào đến mức không nói nên lời!' Tôi bất giác mỉm cười nhìn Rhein Kraft đang nhảy cẫng lên y hệt câu nói đó, rồi khẽ lên tiếng.",
+      "jpname": "モノローグ",
+      "jptext": "『気持ちが溢れて言葉にならない！』\nまさしくそんな様子でぴょんぴょん跳ねる\nラインクラフトに思わず微笑みながら、言う。",
+      "choice_data_list": [
+        "Đúng vậy đấy. Tiếp theo sẽ đến lượt em rồi, Kraft",
+        "Đúng thế đấy. Lần tới sẽ là lượt của em đấy, Kraft"
+      ],
+      "jpchoice_data_list": [
+        "そうだな。次は君の番だ、クラフト",
+        "そうだね。次は貴方の番だよ、クラフト"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......—!!",
+      "jpname": "ラインクラフト",
+      "jptext": "……――！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vâng ạ! Trước hết là thử thách 'Hanshin JF'! Và rồi sang năm sau —",
+      "jpname": "ラインクラフト",
+      "jptext": "はいっ！　まずは『阪神JF』挑戦！\nそして、来年になったら――"
+    },
+    {
+      "name": "Cả hai",
+      "text": "'Triple Tiara sẽ thuộc về em!' 'Triple Tiara sẽ thuộc về tôi.'",
+      "jpname": "2人",
+      "jptext": "『トリプルティアラは、わたしが！』\n『トリプルティアラは、私が。』"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......Hả?",
+      "jpname": "ラインクラフト",
+      "jptext": "……へっ？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Ôi chà, trùng hợp ghê nhỉ. Hi, Kraft!",
+      "jpname": "デアリングハート",
+      "jptext": "あら、揃っちゃったわね。\nHi、クラフト！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ủa, á!? Heart-san......!?",
+      "jpname": "ラインクラフト",
+      "jptext": "って、わぁ！？\nハートさん……！？",
+      "choice_data_list": [
+        "Em cũng đến xem sao!",
+        "Em cũng có mặt ở đây à!"
+      ],
+      "jpchoice_data_list": [
+        "君も来てたのか！",
+        "貴方も来てたんだ！"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Ừ, đương nhiên rồi♪ Không thể bỏ lỡ trận này được đâu.",
+      "jpname": "デアリングハート",
+      "jptext": "ええ、もちろん♪\n見ておかない手はないわ。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "— Bởi vì đó là giải đua mà sang năm nhất định tôi phải giành chiến thắng cơ mà.",
+      "jpname": "デアリングハート",
+      "jptext": "――だって、来年私が\n必ず勝利すべきレースだもの。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "!",
+      "jpname": "ラインクラフト",
+      "jptext": "！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Phì phì. ......À phải rồi, cả câu nói ban nãy, rồi chuyện Triple Tiara nữa. Once again...... chúng ta lại có thêm một điểm chung nữa rồi đấy.",
+      "jpname": "デアリングハート",
+      "jptext": "フフッ。……そうそう、\nさっきのセリフに、トリプルティアラに。\nOnce again……お揃いが、あともう1つ。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Mục tiêu tiếp theo của hai người là 'Hanshin JF' đúng không? — Tôi cũng vậy đấy.",
+      "jpname": "デアリングハート",
+      "jptext": "あなたたち、次の目標は『阪神JF』なのね？\n――私もよ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hả!? Heart-san cũng tham dự 'Hanshin JF' sao......!",
+      "jpname": "ラインクラフト",
+      "jptext": "えっ！\nハートさんも、『阪神JF』に……！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Ừ. Trận so tài trên sân khấu lớn giữa tôi và cậu xem ra sẽ khởi đầu ở chính giải đua đó đấy.",
+      "jpname": "デアリングハート",
+      "jptext": "ええ。私とあなた、大舞台での勝負は\nそこが初戦になるみたい。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Này, đáng mong chờ lắm nhé, Kraft! Hãy cùng dốc hết sức mình để tranh tài nhé♪",
+      "jpname": "デアリングハート",
+      "jptext": "ね、楽しみね、クラフト！\n全力で競い合いましょうね♪"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Và tôi sẽ — vượt qua cả phiên bản dốc hết sức ấy của cậu.",
+      "jpname": "デアリングハート",
+      "jptext": "全力のあなたを――上回ってみせるわ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hự......!!",
+      "jpname": "ラインクラフト",
+      "jptext": "っ……！！"
+    },
+    {
+      "name": "",
+      "text": "......Ngày hôm sau. Rhein Kraft đến buổi họp với vẻ mặt vô cùng nghiêm túc.",
+      "jpname": "モノローグ",
+      "jptext": "……翌日。\nラインクラフトは、神妙な面持ちで\nミーティングへとやってきた。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......À thưa, Trainer-san.",
+      "jpname": "ラインクラフト",
+      "jptext": "……あのっ、トレーナーさん。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Là về chuyện của Heart-san ạ......!",
+      "jpname": "ラインクラフト",
+      "jptext": "ハートさんのこと、なんですけど……！",
+      "choice_data_list": [
+        "Ừ. ......Bên phía anh cũng đã thử tìm hiểu qua rồi",
+        "Ừm. ......Anh cũng đã tự tìm hiểu qua một chút rồi"
+      ],
+      "jpchoice_data_list": [
+        "ああ。……俺のほうでも調べてみた",
+        "うん。……私のほうでも調べてみた"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vừa nói, tôi vừa trải tập tài liệu ra bàn. — Daring Heart. Một Mã Nương du học sinh đến từ nước Mỹ.",
+      "jpname": "モノローグ",
+      "jptext": "告げながら、資料を広げる。\n――デアリングハート。\nアメリカからやってきた、留学生のウマ娘。"
+    },
+    {
+      "name": "",
+      "text": "Mẹ em ấy là một Mã Nương xuất thân từ danh gia vọng tộc nổi tiếng khắp nước Mỹ, còn cha là một doanh nhân. Cả hai từng có thời gian cùng làm việc tại một CLB Đào tạo Mã Nương ở Nhật Bản —",
+      "jpname": "モノローグ",
+      "jptext": "母はアメリカでその名を広く知られた名家の\nウマ娘であり、父は実業家。2人とも一時期\n日本のあるウマ娘育成クラブで働いており――"
+    },
+    {
+      "name": "",
+      "text": "Cũng từ mối duyên ấy mà họ gặp gỡ rồi kết hôn. Daring Heart đã theo mẹ sang Mỹ sinh sống từ trước khi kịp có ký ức tuổi thơ.",
+      "jpname": "モノローグ",
+      "jptext": "その縁で出会い、結婚。\nデアリングハートは物心つく前に\n母と共にアメリカへと渡った。"
+    },
+    {
+      "name": "",
+      "text": "......Nhưng điều đáng chú ý nhất chính là cơ duyên đưa em ấy tìm đến Học Viện Tracen.",
+      "jpname": "モノローグ",
+      "jptext": "……だが特筆すべきは、それから彼女が\nトレセン学園へとやってくるまでの経緯だ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Nghe bảo cậu ấy đã nói rằng mình 'cảm nhận được định mệnh'...... khi xem các cuộc đua Triple Tiara của Nhật Bản đấy ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "『運命を感じた』んだって……言ってました。\n日本の、トリプルティアラのレースを見て。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Trở thành Queen tại đó chính là định mệnh của bản thân. Cậu ấy đã cảm nhận điều đó vô cùng mãnh liệt......",
+      "jpname": "ラインクラフト",
+      "jptext": "そこでクイーンになることが、自分の運命。\n強く、強く……そう感じたんだって。"
+    },
+    {
+      "name": "",
+      "text": "......Và rồi Daring Heart một mình trở về Nhật Bản, hướng tới việc ra mắt tại Twinkle Series.",
+      "jpname": "モノローグ",
+      "jptext": "……そしてデアリングハートは単身\n日本へ渡り、トゥインクル・シリーズへの\n出走を目指してゆく。"
+    },
+    {
+      "name": "",
+      "text": "Nơi đã hậu thuẫn cực kỳ mạnh mẽ cho em ấy chính là — \"Hillesta Academy\".",
+      "jpname": "モノローグ",
+      "jptext": "そんな彼女を強烈に後押ししたのが、\n――“ヒルエスタ・アカデミー”。",
+      "color_text_info_list": [
+        "Hillesta Academy"
+      ],
+      "jpcolor_text_info_list": [
+        "ヒルエスタ・アカデミー"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Đó chính là CLB Đào tạo Mã Nương nơi cha mẹ Daring Heart từng gặp nhau, và cũng là......",
+      "jpname": "モノローグ",
+      "jptext": "かつてデアリングハートの両親が出会った\nウマ娘育成クラブであり、そして……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Em cũng biết tên câu lạc bộ đó ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "わたしも、そのクラブの名前は知ってます。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Mà nói đúng hơn là...... đã hướng tới thế giới đua tranh thì chắc chẳng có ai chưa từng nghe qua cái tên \"Hillesta Academy\" đâu ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "というか……レースの世界を目指してて\n“ヒルエスタ・アカデミー”の名前を\n聞いたことないって子、いないと思います。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Đó là CLB Đào tạo Mã Nương quy mô lớn nhất Nhật Bản. Với đội ngũ huấn luyện viên siêu hạng cùng môi trường đào tạo đẳng cấp cao nhất. Một ngôi trường đào tạo đua tranh tuyệt vời hội tụ mọi yếu tố......",
+      "jpname": "ラインクラフト",
+      "jptext": "日本最大規模の、ウマ娘育成クラブ。\n超一流のコーチ陣と、最高級の育成環境。\n全てが揃ってるすごいレーススクールで……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Nơi ấy cũng đã sản sinh ra rất nhiều Mã Nương lập nên thành tích vang dội tại Twinkle Series.",
+      "jpname": "ラインクラフト",
+      "jptext": "トゥインクル・シリーズで実績を残した\nウマ娘たちも、たくさん輩出してます。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Người ta còn bảo nếu muốn thi đỗ Học Viện Tracen và bước vào thế giới đường đua, thì gia nhập nơi đó trước chính là con đường tắt nhanh nhất đấy ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "トレセン学園に合格して、レースの世界を\n目指すなら、まずはそこに入るのが\n一番の近道だって言われてるぐらいです。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Heart-san...... đã được \"Hillesta Academy\" công nhận thực lực và hết lòng hậu thuẫn.",
+      "jpname": "ラインクラフト",
+      "jptext": "ハートさんは……そんな\n“ヒルエスタ・アカデミー”に\n実力を認められて、後押しを受けて。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Chỉ với một tâm niệm duy nhất 'Đoạt lấy Triple Tiara'...... mà cậu ấy đã đến với Học Viện Tracen.",
+      "jpname": "ラインクラフト",
+      "jptext": "『トリプルティアラを獲る』、\nその一心で……トレセン学園にやってきた。",
+      "choice_data_list": [
+        "Em ấy mang trong mình ý chí mạnh mẽ và tiềm năng rất cao đấy nhỉ",
+        "Đúng là một đối thủ có ý chí kiên định và tiềm năng lớn thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "相当強い意志と、高い可能性の持ち主だな",
+        "相当強い意志と、高い可能性の持ち主だね"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......Vâng ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "……はい。"
+    },
+    {
+      "name": "",
+      "text": "Thành tích của Daring Heart tính đến nay: tuy trận ra mắt chỉ về nhì đầy tiếc nuối, nhưng ở trận Chưa Đủ Điều Kiện em ấy đã đáp lại kỳ vọng hạng 1 được yêu thích và giành chiến thắng.",
+      "jpname": "モノローグ",
+      "jptext": "デアリングハートのここまでの戦績は、\nデビュー戦こそ2着と惜しい結果だったが、\n未勝利戦では1番人気に応え、勝利している。"
+    },
+    {
+      "name": "",
+      "text": "Dù thực lực thực sự vẫn còn là ẩn số...... nhưng không nghi ngờ gì nữa, em ấy chắc chắn là một đối thủ đáng gờm cần phải dè chừng.",
+      "jpname": "モノローグ",
+      "jptext": "実力は未知数といったところだが……\n警戒すべき相手であるということは、\n間違いないだろう。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vì học cùng lớp nên bọn em cũng từng chạy chung vài lần trong các trận mô phỏng rồi —",
+      "jpname": "ラインクラフト",
+      "jptext": "同じクラスですから、模擬レースなんかでも\n何度か走ったことがあるんですが――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Heart-san cũng giống em, là kiểu chạy Tiên phong bám tốp đầu ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "ハートさんはわたしと同じで、\n前めに走る先行型です。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Nếu dùng cùng một chiến thuật...... thì chắc chắn sẽ thành cuộc tranh chấp vị trí đấy ạ.",
+      "jpname": "ラインクラフト",
+      "jptext": "同じ作戦でいくなら……\nきっと、ポジション争いになります。",
+      "choice_data_list": [
+        "Vậy thì phải rèn luyện thực lực vững vàng để không thua em ấy mới được",
+        "Nếu thế thì phải trau dồi nền tảng thật chắc để không chịu thua mới được nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "なら、負けない地力をつけないとな",
+        "なら、負けない地力をつけないとね"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vâng!!",
+      "jpname": "ラインクラフト",
+      "jptext": "はい！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Heart-san...... nhất định là rất mạnh. Nhưng 'Hanshin JF', ngay cả em cũng sẽ không chịu thua đâu!",
+      "jpname": "ラインクラフト",
+      "jptext": "ハートさんは……きっと、強いです。\nでも『阪神JF』、わたしだって負けません！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Việc tập luyện sắp tới, xin nhờ cả vào anh đấy ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "トレーニング、よろしくお願いしますっ！"
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "title": "Viết tiếp câu chuyện ấy",
+  "jptitle": "あの話の続きを",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "——Hôm nay tôi có hẹn đi chơi cùng Buena Vista. Nơi chúng tôi tìm đến là......",
+      "jpname": "モノローグ",
+      "jptext": "――今日はブエナビスタと\n出かける約束をしていた。\n向かった先は……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Oa, náo nhiệt quá đi mất!",
+      "jpname": "ブエナビスタ",
+      "jptext": "わぁっ、とっても賑やか！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Cảm ơn anh vì đã thực hiện lời hứa hôm trước nhé. Hôm nay hai anh em mình chơi hết mình luôn nha.",
+      "jpname": "ブエナビスタ",
+      "jptext": "この前の約束、叶えてくれてありがとう。\n今日は、思い切り遊ぼうね。"
+    },
+    {
+      "name": "",
+      "text": "Hôm trước tôi mới chợt nhận ra chuyện \"thời gian riêng tư của cả hai đã ít đi\". Thế nên tôi thử đưa em ấy tới một công viên giải trí hơi xa thành phố chút, nhưng mà......",
+      "jpname": "モノローグ",
+      "jptext": "先日、『プライベートな時間が減った』\nということに気がついた。\nそれで少し遠い遊園地に来てみたのだが……。",
+      "choice_data_list": [
+        "(Ở đây thì cả một ngày trọn vẹn...... ủa?)"
+      ],
+      "jpchoice_data_list": [
+        "（ここなら丸一日……ん？）"
+      ]
+    },
+    {
+      "name": "Những người qua đường",
+      "text": "——Này, kia chẳng phải Buena-chan sao? ——Bố ơi nhìn kìa! Buena Vista kìa! ——Em là fan chị ạ! Cho em chụp chung một tấm được không ạ!?",
+      "jpname": "通行人たち",
+      "jptext": "――ねぇ、あれブエナちゃんじゃない？\n――パパ見て！　ぶえなびすたー！\n――ファンですっ！　写真いいですか！？"
+    },
+    {
+      "name": "",
+      "text": "Buena Vista trong nháy mắt đã bị đám đông người hâm mộ vây kín! Phải mất tới mấy chục phút tình hình mới lắng xuống được......",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタはあっという間に\nファンたちに取り囲まれてしまった！\n状況が落ち着くまでに、数十分を要した……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Tuyệt thật đấy anh nhỉ......! Không ngờ lại có nhiều người ủng hộ em đến thế này......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "すごいね……！\nこんなに応援してくれる人がいるなんて……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "À...... nhưng mà xin lỗi vì đã để anh phải chờ nhé? Dù anh đã cất công sắp xếp khoảng thời gian riêng tư cho hai đứa mình thế này rồi.",
+      "jpname": "ブエナビスタ",
+      "jptext": "あっ……でも、待たせちゃってごめんね？\nせっかくプライベートな時間をって\n用意してくれたのに。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Với lại...... mọi người đột ngột túm tụm lại đông quá như vậy, có khi sẽ cản trở lối đi mất......? Hơi nguy hiểm...... anh nhỉ?",
+      "jpname": "ブエナビスタ",
+      "jptext": "それに……あんまり急に人が集まると、\n通行の邪魔になるかも……？\nちょっと危ない……よね？"
+    },
+    {
+      "name": "",
+      "text": "Buena Vista trông có chút bối rối. Tuy nhiên, vừa nãy ở quầy đồ lưu niệm tôi đã tìm thấy một món rất hay ho.",
+      "jpname": "モノローグ",
+      "jptext": "少し困った様子のブエナビスタ。\nしかし、さきほどグッズ売り場で\nいいものを見つけていた。",
+      "choice_data_list": [
+        "Nếu được thì em đeo cái này vào đi......!"
+      ],
+      "jpchoice_data_list": [
+        "よかったら、これを……！"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Á, đây chẳng phải là......! ......",
+      "jpname": "ブエナビスタ",
+      "jptext": "えっ、これって……！\n…………。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Tưởng gì cơ chứ...... khúc khích......! Hoài niệm thật đấy. Hồi xưa anh em mình cũng từng làm \"Chiến dịch cải trang\" này rồi nhỉ.",
+      "jpname": "ブエナビスタ",
+      "jptext": "なにかと思ったら……くすっ……！\n懐かしいな。\n昔もやったよね、『変装作戦』。",
+      "choice_data_list": [
+        "À, đúng là từng có chuyện như thế thật——",
+        "Ừ, đúng là từng có chuyện như vậy đấy——"
+      ],
+      "jpchoice_data_list": [
+        "あぁ、そんなこともあったな――",
+        "あぁ、そんなこともあったね――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Hồi còn bé, lúc hai anh em đi dạo quanh khu phố cũng từng rơi vào tình cảnh y hệt bây giờ mà lâm vào thế khó——",
+      "jpname": "モノローグ",
+      "jptext": "幼い頃も、近所を歩いていたら\n今と同じような状況になって\n困ったことがあった――"
+    },
+    {
+      "name": "Buena lúc nhỏ",
+      "text": "A ha ha ha! Mọi người ơi, tạm biệt nhaa! Hì hì hì...... Ai cũng cười tươi hết trơn......! Nhưng mà...... phùuuuu......",
+      "jpname": "幼いブエナ",
+      "jptext": "あはははっ！　みんなっ、ばいばーい！\nふふふ……みんな、にこにこ……！\nでも……ふううぅ～～～……。",
+      "choice_data_list": [
+        "Buena...... em thấy hơi mệt rồi hả?"
+      ],
+      "jpchoice_data_list": [
+        "ブエナ……少し疲れちゃった？"
+      ]
+    },
+    {
+      "name": "Buena lúc nhỏ",
+      "text": "Vâng...... Buu-chan vui lắm á, cơ mà bên kia rồi lại bên này...... mắt quay mòng mòng luôn rồi......",
+      "jpname": "幼いブエナ",
+      "jptext": "うん……ぶぅちゃん、たのしかったけど、\nあっちも、こっちも……目がぐるぐる……。",
+      "choice_data_list": [
+        "Phải rồi...... Được, chúng ta cải trang thôi!"
+      ],
+      "jpchoice_data_list": [
+        "そうだ……よし、変装しよう！"
+      ]
+    },
+    {
+      "name": "Buena lúc nhỏ",
+      "text": "Cải trang ạ? Buu-chan biết nè......! Là cái trò biến thành bí mật đúng hông......!",
+      "jpname": "幼いブエナ",
+      "jptext": "へんそー？　しってる……！\nひみつになるやつ……！",
+      "choice_data_list": [
+        "Đúng rồi! Làm sao để chỉ có hai anh em ta nhận ra nhau thôi"
+      ],
+      "jpchoice_data_list": [
+        "そう！ふたりだけにしかわからなくする"
+      ]
+    },
+    {
+      "name": "Buena lúc nhỏ",
+      "text": "Siêu quá à......! Thế, thế thì...... ừm. Trên thế giới...... chỉ có hai đứa mình thui hả!?",
+      "jpname": "幼いブエナ",
+      "jptext": "すごいね……！\nじゃあ、じゃあ……えーと。\nせかいに……ふたりだけっ！？",
+      "choice_data_list": [
+        "\"Thế giới\" luôn cơ à......! A ha ha, nhưng đúng là thế đấy!"
+      ],
+      "jpchoice_data_list": [
+        "『世界』って……！あはは、でもそう！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế rồi, dù đã đeo lỉnh kỉnh đủ thứ kính đồ chơi, mặt nạ rồi chụp tai đi dạo, nhưng ngược lại còn nổi bật hơn nữa nên càng bị nhiều người bắt chuyện hơn......",
+      "jpname": "モノローグ",
+      "jptext": "そして、おもちゃの眼鏡やお面や耳カバーを\nごてごてつけて歩いたのだが、逆に目立って\nもっと話しかけられてしまい……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "——Hì hì hì hì! Hồi đó thất bại thảm hại luôn anh nhỉ. Em còn khóc òa lên nức nở nữa chứ......",
+      "jpname": "ブエナビスタ",
+      "jptext": "――ふふふふっ！\n大失敗しちゃったんだよね。\n私、わんわん泣いちゃって……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Nhưng mà, với món này thì chắc là ổn thỏa rồi. Giờ em đâu còn giống hồi đó nữa đâu.",
+      "jpname": "ブエナビスタ",
+      "jptext": "でも、これなら大丈夫そうだね。\nもうあの頃とは違うもの。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hì hì, \"Hôm nay trên thế giới chỉ có hai chúng ta\"...... anh nhỉ?",
+      "jpname": "ブエナビスタ",
+      "jptext": "ふふっ、\n『今日は世界にふたりだけ』……ね？"
+    },
+    {
+      "name": "",
+      "text": "Chiến dịch thành công mỹ mãn, sau đó không còn bị ai phát hiện ra nữa. Cả hai đã có thể tận hưởng khoảng thời gian bình yên bên nhau......",
+      "jpname": "モノローグ",
+      "jptext": "作戦は成功し、\nこのあとは誰にも見つからなかった。\n穏やかな時を過ごせたのだった……。"
+    },
+    {
+      "name": "",
+      "text": "Để tới một nhà hàng có cảnh đẹp, chúng tôi đang bắt nối chuyến xe buýt...... Thế nhưng......!",
+      "jpname": "モノローグ",
+      "jptext": "景色のいいレストランに行くため、\nバスを乗り継いでいた……。\nしかし……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "\"Tạm ngừng hoạt động do giải đua đường trường\"......? Ủa......! Có thông báo như vậy sao ạ?",
+      "jpname": "ブエナビスタ",
+      "jptext": "『ロードレース大会のため、運休』……？\nえ……！　そんなお知らせあった？",
+      "choice_data_list": [
+        "Không, trên mạng chẳng thấy thông tin gì về chuyện đó cả......"
+      ],
+      "jpchoice_data_list": [
+        "いや、ネットにはそんな情報は……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Xem ra thông báo chỉ có mỗi tờ giấy dán này thôi. Ở chỗ này chắc cũng khó mà bắt được taxi. Trong lúc tôi còn đang phân vân chưa biết tính sao thì......",
+      "jpname": "モノローグ",
+      "jptext": "どうやら告知はこの張り紙だけらしい。\nこの場所ではタクシーも拾えなそうだ。\nどうしたものか、と思っていると……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Được rồi, mình đi bộ tới đó nhé? Miễn là Trainer-san thấy ổn thôi ạ.",
+      "jpname": "ブエナビスタ",
+      "jptext": "よし、歩いていこうか？\nトレーナーさんさえよければ、だけど。",
+      "choice_data_list": [
+        "Tất nhiên là anh không sao rồi......! Nhưng mà, xin lỗi em nhé"
+      ],
+      "jpchoice_data_list": [
+        "もちろん大丈夫……！でも、ごめん"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hả? Có gì đâu mà anh phải xin lỗi chứ. Chuyện bất khả kháng mà. Nào, đi thôi anh——",
+      "jpname": "ブエナビスタ",
+      "jptext": "え？　謝ることじゃないよ。\n仕方ないことだもの。\nほら、行こう――"
+    },
+    {
+      "name": "",
+      "text": "Em ấy chẳng hề tỏ ra khó chịu dù chỉ một chút mà cất bước đi ngay. Phải rồi...... em ấy lúc nào cũng vậy, càng vào những lúc gian nan thế này lại càng mỉm cười——",
+      "jpname": "モノローグ",
+      "jptext": "彼女は嫌な顔ひとつせず、歩きだした。\nそうだ……彼女はいつも、\nこういう大変な時にこそ、微笑む――"
+    },
+    {
+      "name": "Mẹ của Buena",
+      "text": "Bài thi viết ngày mai con phải thật bình tĩnh mà làm đấy nhé......! Học Viện Tracen tuy lấy thi thực hành làm chính, nhưng cũng không được chủ quan đâu đấy......!",
+      "jpname": "ブエナの母親",
+      "jptext": "明日の筆記試験、落ち着いていくのよ……！\nトレセン学園は実技試験がメインだけど、\n油断できないんだから……！",
+      "choice_data_list": [
+        "Á á á, nhớ kiểm tra kỹ kẻo quên đồ đấy nhé......!?"
+      ],
+      "jpchoice_data_list": [
+        "わわわ、忘れ物しないようにね……！？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Cảm ơn hai người đã lo lắng nhé. Đồ đạc đã được kiểm tra kỹ mấy lần rồi nên không sao đâu ạ. Có mọi người cổ vũ nữa, nên chẳng thấy bất an chút nào cả.",
+      "jpname": "ブエナビスタ",
+      "jptext": "二人とも、心配してくれてありがとう。\n何度も確認したから大丈夫だよ。\nみんなの応援もあるし、不安はないの。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Nhất định sẽ làm được mà! Đã đi tới tận bước này rồi thì chỉ còn cách tin vào bản thân mình thôi.",
+      "jpname": "ブエナビスタ",
+      "jptext": "……私、やるよ！\nここまで来たら、自分を信じるだけだから。",
+      "choice_data_list": [
+        "Buena......!"
+      ],
+      "jpchoice_data_list": [
+        "ブエナ……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Giữa lúc mọi người xung quanh ai nấy đều cuống quýt cả lên thì em ấy vẫn giữ được vẻ điềm tĩnh. Chẳng hề có chuyện mất ngủ, em ấy dậy từ sớm...... rồi xuất sắc giành lấy tấm vé trúng tuyển!",
+      "jpname": "モノローグ",
+      "jptext": "周りが慌てふためくなか落ち着いていた彼女。\n眠れないなんてこともなく、早起きし……\nそして、見事に合格を勝ち取った！",
+      "choice_data_list": [
+        "Như anh đã nói trước đây rồi đấy, em có nội tâm rất kiên cường mà",
+        "Như anh từng nói trước đây đấy, em có nội tâm kiên cường thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "前にも言ったように、君は芯が強いよな",
+        "前にも言ったように、貴方は芯が強いよね"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hì hì...... Tự dưng sao anh lại nhắc chuyện đó thế?",
+      "jpname": "ブエナビスタ",
+      "jptext": "ふふっ……急に、どうしたの？",
+      "choice_data_list": [
+        "Tại đang đi bộ thì anh bất chợt nhớ ra thôi"
+      ],
+      "jpchoice_data_list": [
+        "歩いてたら、ふと思い出して"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Ra là vậy...... Nhưng mà, em cũng hiểu cảm giác đó đấy. Cứ đi bộ trên con đường yên tĩnh chẳng có gì thế này, tự nhiên lại nhớ ra đủ thứ chuyện anh nhỉ.",
+      "jpname": "ブエナビスタ",
+      "jptext": "そっか……でも、わかるかも。\nこうやって、なにもない静かな道を\n歩いていると、いろいろ思い出すよね。"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, hai anh em vừa rảo bước vừa ôn lại bao kỷ niệm xưa. Con dốc thoạt nhìn có vẻ vất vả hóa ra lại vui ngoài sức tưởng tượng, và cứ thế dẫn lối đến một nơi có khung cảnh tuyệt đẹp......",
+      "jpname": "モノローグ",
+      "jptext": "それから、思い出を話しながら歩いた。\n大変そうに見えた坂道は案外楽しく、\n景色のいい場所へと続いていた……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "——Oa......! Không ngờ quanh đây lại có một nơi như thế này......",
+      "jpname": "ブエナビスタ",
+      "jptext": "――わぁ……！\n近所にこんな場所があったなんて……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Đẹp quá. Bông hoa nào cũng tràn đầy sức sống...... trông cứ như đang mỉm cười với chúng ta vậy.",
+      "jpname": "ブエナビスタ",
+      "jptext": "………………綺麗。\nどの花も、生き生きしてて……\nなんだか微笑んでくれてるみたい。"
+    },
+    {
+      "name": "",
+      "text": "Nhìn dáng vẻ say sưa xúc động của em ấy, tôi lại nhớ về chuyện hôm trước. Quả nhiên em ấy thực sự có một tâm hồn trong sáng.",
+      "jpname": "モノローグ",
+      "jptext": "すっかり感動した様子の彼女を見て、\nこの前のことを思い出す。\nやはり彼女は、心が綺麗なのだと思う。",
+      "choice_data_list": [
+        "Em còn nhớ lần trước chúng ta nói về điểm mạnh của em không?",
+        "Em còn nhớ hôm trước hai anh em bàn về điểm mạnh của em không?"
+      ],
+      "jpchoice_data_list": [
+        "前に、君の長所の話をしたの覚えてる？",
+        "前に、貴方の長所の話をしたの覚えてる？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hửm? Hôm đó anh có tư vấn bài tập giúp em mà nhỉ. Em nộp bài xong xuôi rồi...... Chẳng lẽ anh cứ bận tâm chuyện đó suốt từ bấy đến giờ sao?",
+      "jpname": "ブエナビスタ",
+      "jptext": "うん？　課題の相談乗ってもらったよね。\nもう提出は済んだけど……\nまさか、ずっと心配してくれてたの？",
+      "choice_data_list": [
+        "Không, tự nhiên anh nhớ lại thôi"
+      ],
+      "jpchoice_data_list": [
+        "いや、急に思い出しちゃって"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hì hì, hồi đó rốt cuộc anh đâu có chịu nói cho em biết. Thật ra trong lòng em cũng hơi tò mò chút xíu đấy.",
+      "jpname": "ブエナビスタ",
+      "jptext": "ふふ、あの時は結局言ってくれなかったよね。\n実はちょっぴり気になってたんだ。",
+      "choice_data_list": [
+        "Em...... thực sự có tâm hồn rất trong sáng đấy",
+        "Em...... quả thật có một tâm hồn rất trong sáng"
+      ],
+      "jpchoice_data_list": [
+        "君は……本当に心が綺麗だよな",
+        "貴方は……本当に心が綺麗だよね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Khoảnh khắc khiến tôi nghĩ như vậy không chỉ có dáng vẻ vừa trông thấy lúc này. Chẳng hạn như ngay khi tôi vừa đặt chân đến học viện——",
+      "jpname": "モノローグ",
+      "jptext": "そう思わされた瞬間は、\n今見た姿だけじゃない。\nたとえば、自分が学園に赴いてすぐのこと――"
+    },
+    {
+      "name": "Các Mã Nương",
+      "text": "——Này, mau nhường đường chạy ra đi chứ! ——Cái gì cơ, tôi cũng sắp tới ngày thi đấu rồi đấy nhé!",
+      "jpname": "ウマ娘たち",
+      "jptext": "――ちょっと、早くコース空けてよ！\n――なによ、私だってレース近いんだから！"
+    },
+    {
+      "name": "",
+      "text": "Có lẽ vì môi trường khắc nghiệt nên chuyện một số Mã Nương trở nên căng thẳng gắt gỏng cũng chẳng hiếm gặp. Bởi vậy, tôi không khỏi lo lắng cho Buena Vista khi đang ở xa.",
+      "jpname": "モノローグ",
+      "jptext": "厳しい環境のせいか、ピリピリしている\nウマ娘も珍しくはなかった。ゆえに、\n離れていたブエナビスタが心配になった。",
+      "choice_data_list": [
+        "(Mong là em ấy không bị bầu không khí này cuốn theo......)"
+      ],
+      "jpchoice_data_list": [
+        "（この空気に呑まれてないといいけど……）"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "——Trận đua tập hôm nay, em sẽ cố gắng hết sức mình. Xin mọi người hãy giúp đỡ ạ!",
+      "jpname": "ブエナビスタ",
+      "jptext": "――今日の模擬レース、全力で頑張ります。\nみなさん、よろしくお願いいたします！"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Hừ, cái cô nàng được kỳ vọng số 1 xuất hiện rồi đấy à. Nhất định tao sẽ làm cho mày phải khóc thét. Trước khi mày tới đây thì tao mới là tâm điểm chú ý đấy nhé......!",
+      "jpname": "ウマ娘A",
+      "jptext": "はん、出たな1番人気。\nぜってー吠え面かかせてやらぁ。\nお前が来る前は私が注目株だったんだ……！",
+      "choice_data_list": [
+        "(Buena...... liệu có ổn không nhỉ?)"
+      ],
+      "jpchoice_data_list": [
+        "（ブエナ……大丈夫かな？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Và rồi cổng xuất phát bật mở. Buena Vista...... đã phải nhận thất bại đầy đáng tiếc.",
+      "jpname": "モノローグ",
+      "jptext": "そしてゲートが開いた。\nブエナビスタは……\n惜しくも敗れてしまった。"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Hà, thấy thế nào hả! Cái vẻ lấp lánh của mày cũng chẳng có gì ghê——",
+      "jpname": "ウマ娘A",
+      "jptext": "はっ、どうだっ！\nお前のキラキラなんか、大したこと――"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Tuyệt quá......! Em thua tâm phục khẩu phục luôn. Làm thế nào mà cậu chạy nhanh được như vậy thế ạ? À thì...... nếu được, cậu chỉ giáo cho mình thêm nhiều điều nhé.",
+      "jpname": "ブエナビスタ",
+      "jptext": "すごい……！　完敗です。\nどうしたらそんなに速くなれるんですか？\nあの……よければ、いろいろ聞かせて下さい。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Á...... Tự nhiên lại thế này, xin lỗi cậu nhé. Tại mình lỡ phấn khích quá đà mất rồi......",
+      "jpname": "ブエナビスタ",
+      "jptext": "あっ……急にごめんなさい。\nつい興奮しすぎてしまって……。"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "C-Cái gì thế hả......!? Mày bị làm sao vậy! Không thấy cay cú chút nào hay sao hả......",
+      "jpname": "ウマ娘A",
+      "jptext": "なっ……！？　なんだよお前！\n悔しくねーのかよ……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Tất nhiên là có cay cú chứ...... Nhưng hơn thế nữa, mình rất muốn được học hỏi theo. Bởi vì bước chạy vừa rồi của cậu thực sự quá tuyệt vời luôn......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "もちろん、悔しいです……。\nでも、それ以上に見習いたくて。\nあんまり素晴らしい走りだったから……！",
+      "choice_data_list": [
+        "(À, em ấy vẫn chẳng hề thay đổi chút nào cả......)"
+      ],
+      "jpchoice_data_list": [
+        "（あぁ、変わってないなぁ……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "——Nghĩ vậy, tôi cảm thấy nhẹ nhõm hẳn đi. Em ấy tuyệt đối sẽ chẳng bao giờ bị vấy bẩn. Từ ngày xưa, mỗi lần chứng kiến dáng vẻ ấy tôi đều thầm nghĩ như vậy.",
+      "jpname": "モノローグ",
+      "jptext": "――そう思って、安堵した。\n彼女は、決して汚れない。\n昔からこういう姿を見るたび思っていた。",
+      "choice_data_list": [
+        "Em thực sự rất thuần khiết và tỏa sáng",
+        "Em quả thật rất thuần khiết và chói lọi"
+      ],
+      "jpchoice_data_list": [
+        "君は本当に、純真で、眩しい",
+        "貴方は本当に、純真で、眩しい"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "っ…………！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Trainer-san...... Hóa ra anh vẫn luôn nghĩ về em như thế à. Em hơi bị bất ngờ đấy.",
+      "jpname": "ブエナビスタ",
+      "jptext": "トレーナーさん………。\n私のこと、そんなふうに思ってたんだ。\nちょっと、ビックリ。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Cảm ơn anh nhé. Sao tự dưng, cái đó...... e he he...... Hôm nay trời có vẻ hơi nóng chút nhỉ......?",
+      "jpname": "ブエナビスタ",
+      "jptext": "ありがとう。\nなんだか、その……えへへ……。\n今日はちょっと、暑いのかも……？"
+    }
+  ]
+}

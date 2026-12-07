@@ -1,0 +1,410 @@
+{
+  "title": "Valentine",
+  "jptitle": "バレンタイン",
+  "text_block_list": [
+    {
+      "name": "Satono Diamond",
+      "text": "Happy Valentine♪ Trainer-san!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "ハッピーバレンタイン♪\nトレーナーさん！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Nào, mình đi thôi ạ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "さあ、参りましょう！",
+      "choice_data_list": [
+        "Đi đâu cơ!?"
+      ],
+      "jpchoice_data_list": [
+        "どこへ！？"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Hì hì, tới nơi rồi anh sẽ biết ngay thôi ạ♪",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "うふふ、着いてからのお楽しみです♪"
+    },
+    {
+      "name": "",
+      "text": "Ngày lễ Valentine. Chẳng hiểu sao đột nhiên tôi lại bị Satono Diamond kéo đi đâu đó. Nơi chúng tôi đặt chân tới là......",
+      "jpname": "モノローグ",
+      "jptext": "バレンタインデー。なぜか突然、\nサトノダイヤモンドにどこかへ連れ出された。\n到着した場所は……。"
+    },
+    {
+      "name": "",
+      "text": "Chẳng đâu xa lạ, chính là trước cổng Ký túc xá Ritto. Thế nhưng, ngay trước cửa ra vào lại có một cỗ máy lạ hoắc sừng sững án ngữ ở đó.",
+      "jpname": "モノローグ",
+      "jptext": "なんてことはない、栗東寮の前だった。\nだが、玄関前に見慣れない機械が\nずどんと鎮座している。",
+      "choice_data_list": [
+        "Cái cần cẩu với đống hộp chất thành núi kia là gì vậy!?"
+      ],
+      "jpchoice_data_list": [
+        "あのクレーンや箱の山は何！？"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "E he, là bất ngờ dành cho ngày Valentine đấy ạ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "えへっ、バレンタインのサプライズです！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vì Trainer-san, em đã chuẩn bị hẳn một máy gắp thú khổng lồ luôn đấy ạ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "トレーナーさんのために、\n巨大クレーンゲームをご用意しました！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Luật chơi y hệt như máy gắp thú bình thường thôi. Anh sẽ được treo lên bằng chiếc cần cẩu kia để tự mình lấy phần thưởng ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "ルールは普通のクレーンゲームと同じです。\nあのクレーンでつるされながら、\nご自身で景品を取っていただきます。"
+    },
+    {
+      "name": "",
+      "text": "Nói cách khác, đây là kiểu trò chơi mà chính tôi phải đóng vai cánh tay gắp của máy gắp thú thì phải.",
+      "jpname": "モノローグ",
+      "jptext": "つまり、クレーンゲームのアーム役を\n自分がやるタイプのゲームらしい。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vì đây là ngày Valentine đặc biệt mà. Em nghĩ nếu có bất ngờ thì sẽ vui hơn nên đã tìm hiểu đủ thứ đấy ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "せっかくのバレンタインですから。\nサプライズがあると楽しいかなと思い、\n色々調べたんです。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Thế là em tìm thấy một bài viết về sự kiện sử dụng máy gắp thú khổng lồ tại công ty liên kết của Tập đoàn Satono!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "そうしたら、サトノグループの関連会社で\n巨大クレーンゲームを使ったイベントの\n記事を見つけまして！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Thấy thú vị quá chừng nên em đã mượn toàn bộ thiết bị lẫn nhân viên vận hành về đây luôn ạ♪",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "とても面白そうでしたので、\n機材とスタッフを借りて参りました♪"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Phần thưởng toàn là sô-cô-la Valentine đấy! Em đã chuẩn bị rất nhiều loại khác nhau nên anh thích món nào cứ việc lấy thoải mái nhé!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "景品はバレンタインチョコレートです！\n色んな種類をご用意いたしましたので、\nお好きなものをお取りくださいませ！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Từ sô-cô-la ăn vặt bình dân cho tới sô-cô-la phiên bản giới hạn của tiệm bánh nổi tiếng, đủ mọi chủng loại luôn đấy ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "駄菓子のチョコから有名ショコラトリーの\n限定チョコまで、さまざまございますよ。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Anh chỉ cần nói hướng muốn di chuyển thôi, nhân viên sẽ điều khiển cần cẩu theo ý anh ngay♪",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "動きたい方向を仰っていただければ、\nスタッフがクレーンを操作いたします♪",
+      "choice_data_list": [
+        "Khoan đã, chẳng lẽ người làm tay gắp là......"
+      ],
+      "jpchoice_data_list": [
+        "もしかして、アーム役は……"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vâng, chính là Trainer-san đấy ạ! Xin mời anh tận hưởng món quà Valentine đặc biệt từ Dia nhé!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "はい、トレーナーさんです！\nダイヤからのスペシャルバレンタイン、\n楽しんでくださいね！"
+    },
+    {
+      "name": "",
+      "text": "......Đúng là ý tưởng chỉ một Satono Diamond tràn đầy trí tò mò mới nghĩ ra nổi. Là Trainer của em ấy, tôi đành hạ quyết tâm chấp nhận thôi......!",
+      "jpname": "モノローグ",
+      "jptext": "……好奇心旺盛なサトノダイヤモンドらしい\n発想だ。彼女のトレーナーとして、\n覚悟を決めるしかない……！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Trainer-san ơi! Anh nhớ báo hướng muốn di chuyển nhé!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "トレーナーさ～ん！\n動きたい方向を仰ってくださいね～！",
+      "choice_data_list": [
+        "T-Tầm chỗ này đấy......!"
+      ],
+      "jpchoice_data_list": [
+        "こ、このあたりで……！"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vâaaang! Vậy nhờ mọi người hạ xuống từ từ nhé!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "は～～い！\nそれではゆっくり下げてくださーい！"
+    },
+    {
+      "name": "",
+      "text": "Đúng là đội ngũ nhân viên dày dạn kinh nghiệm điều khiển cần cẩu. Nhờ thao tác nhẹ nhàng chuẩn xác mà tôi đáp xuống giữa núi sô-cô-la chẳng chút lo âu nào.",
+      "jpname": "モノローグ",
+      "jptext": "さすがはクレーンの扱いに慣れたスタッフだ。\n丁寧な操作のおかげで、何の不安もなく\nチョコレートの山に降りることができた。"
+    },
+    {
+      "name": "",
+      "text": "Mà nói thật là, tôi cũng bắt đầu thấy cuốn rồi đây! Tôi gom nhanh mấy hộp sô-cô-la gần tầm tay rồi ôm trọn cả hai tay.",
+      "jpname": "モノローグ",
+      "jptext": "というか、かなり楽しくなってきた！\n手近なチョコレートをかき集めて\n両手いっぱいに抱える。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Oaaa! Trainer-san khéo tay quá đi mất! Khả năng giữ thăng bằng đó...... đúng là đỉnh thật đấy ạ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "わあっ！　トレーナーさんお上手です！\nあのバランス感覚……さすがですね！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Ôi, anh định lấy thêm một hộp nữa sao ạ!? Cố lên đừng để rơi nhé......!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "まあ、もう1個いきますか！？\n落とさないよう頑張って……！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Hì hì, trông anh say mê nhập cuộc hẳn luôn rồi kìa. Anh thấy vui là em mừng lắm rồi♪",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "ふふ、すっかり熱中していらっしゃいますね。\n楽しんでいただけてよかった♪"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Trainer-san, anh xuất sắc quá đi mất! Em bị mê hoặc hoàn toàn luôn rồi đấy ạ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "トレーナーさん、お見事でした！\n私、すっかり魅せられてしまいました！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Với lại...... hì hì hì, trông anh vui vẻ ghê cơ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "それに……ふふふ、とても楽しそうで。",
+      "choice_data_list": [
+        "Vui thật đấy!"
+      ],
+      "jpchoice_data_list": [
+        "楽しかったよ！"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "E he he, em vui quá ạ......♪",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "えへへ、嬉しいです……♪"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Không chỉ những chuyện đua tranh, cả những niềm vui ngoài đường đua nữa...... Nếu em và Trainer-san có thể cùng nhau chia sẻ thế này thì tuyệt biết mấy ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "レース以外の楽しいことも……\nトレーナーさんと一緒に\nこうやって分け合えるといいですね。",
+      "choice_data_list": [
+        "Đúng thế!",
+        "Phải đấy!"
+      ],
+      "jpchoice_data_list": [
+        "そうだな！",
+        "そうだね！"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "À, sô-cô-la này! Anh đừng ngại ngần gì mà hãy ăn thật ngon miệng nhé!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "あ、チョコレート！\n遠慮せず食べてくださいね！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Em cũng định khi về phòng sẽ vừa hồi tưởng lại chuyện hôm nay, vừa nhâm nhi sô-cô-la đấy ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "私も帰ったら今日のことを思い出しながら、\nチョコレートを食べようと思います。"
+    },
+    {
+      "name": "",
+      "text": "Biết bao nhiêu sô-cô-la tôi gắp được từ trò chơi cần cẩu. Chắc hẳn mỗi ngày ăn từng chút một, tôi sẽ lại nhớ tới nụ cười rạng rỡ của em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "クレーンゲームで獲得したたくさんのチョコ。\n毎日少しずつ食べるたびに、\nきっと彼女の笑顔を思い出すだろう。"
+    },
+    {
+      "name": "",
+      "text": "Mà nói thật là, tôi cũng bắt đầu thấy cuốn rồi đây! Tôi gom nhanh mấy hộp sô-cô-la gần tầm tay.",
+      "jpname": "モノローグ",
+      "jptext": "というか、かなり楽しくなってきた！\n手近なチョコレートをかき集める。",
+      "choice_data_list": [
+        "Cái này là......?"
+      ],
+      "jpchoice_data_list": [
+        "これは……？"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "A......! Hộp sô-cô-la đó là......!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "あ……！　あのチョコは……！"
+    },
+    {
+      "name": "",
+      "text": "Có duy nhất một hộp sô-cô-la được gói giấy hơi méo mó một chút. Thấy ở đó toát lên nét gì đó giống đồ tự tay làm, tôi bất chấp mất thăng bằng mà vươn tay với tới.",
+      "jpname": "モノローグ",
+      "jptext": "1つだけ包装が少し歪んだチョコがあった。\nどこか手作り感のあるそれに、\nバランスを崩しながら手を伸ばす。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "T-Trainer-san! Xin anh đừng gắng quá sức nguy hiểm lắm......!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "ト、トレーナーさん！\n無理はなさらないでください……！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Ái chà, bao nhiêu sô-cô-la anh vất vả gắp được nãy giờ rơi rớt hết cả rồi......",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "ああ、せっかく取った他のチョコを\n落としてしまって……。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "......Chẳng lẽ, anh đã nhận ra sao......?",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "……もしかして、気づいて……？"
+    },
+    {
+      "name": "",
+      "text": "Thành quả từ màn chơi máy gắp thú khổng lồ thật mỹ mãn. Quan trọng hơn cả là tôi đã gắp trúng được hộp sô-cô-la gói hơi méo kia!",
+      "jpname": "モノローグ",
+      "jptext": "巨大クレーンゲームの戦果は上々だった。\nなにより、あの少し包装が歪なチョコを\nゲットすることができた！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "......Hộp đó...... là sô-cô-la do chính tay em làm đấy ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "……それ……私が作ったチョコレートです。",
+      "choice_data_list": [
+        "Anh đoán ngay mà!"
+      ],
+      "jpchoice_data_list": [
+        "だと思った！"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Quả nhiên anh nhận ra đó là đồ tự làm nên mới cố gắp cho bằng được đúng không ạ......",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "やっぱり、手作りと気づいて\n取ってくださったのですね……。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Thiệt tình à......",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "もぅ……。",
+      "choice_data_list": [
+        "Anh ăn được chứ?"
+      ],
+      "jpchoice_data_list": [
+        "食べていい？"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "......Vâng, mời anh dùng ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "……はい、どうぞ。"
+    },
+    {
+      "name": "",
+      "text": "Tôi mở lớp giấy gói, nhặt lấy một viên sô-cô-la xếp ngay ngắn bên trong đưa vào miệng.",
+      "jpname": "モノローグ",
+      "jptext": "包みを開け、綺麗に並んだチョコを\n1粒口に運ぶ。"
+    },
+    {
+      "name": "",
+      "text": "......Sao nhỉ? Một hương vị thật kỳ lạ. Chắc vẫn xếp vào hàng ngon đấy, nhưng lại là cái vị khó mà ví von thành lời được.",
+      "jpname": "モノローグ",
+      "jptext": "……なんだろう？　不思議な味だ。\nたぶん美味しい部類に入るのだが、\n例えに困る味わいだ。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vị hơi kỳ quặc đúng không ạ......?",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "微妙な味ですよね……？",
+      "choice_data_list": [
+        "Ngon đấy chứ, nhưng mà vị hơi lạ thật......"
+      ],
+      "jpchoice_data_list": [
+        "美味しいけれど、不思議な味……"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Đúng vậy ạ. Em đã thử thách pha trộn một hương vị hiếm gặp, thế nhưng kết quả lại ra mùi vị kỳ lạ mất rồi......",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "そうなのです。\n珍しいフレーバーにチャレンジしたのですが、\n不思議な味になってしまって……。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Em cũng đã ăn thử và thấy không đến nỗi dở, nhưng thú thực em vẫn phân vân mãi không biết có nên đem tặng anh hay không......",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "私も試食をしてまずくはなかったものの、\nこれを差し上げていいものか、\n正直迷ったのですが……。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Cảm ơn anh đã thưởng thức giúp em ạ! Như thế là quá đủ rồi nên anh đừng......!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "召し上がってくださり、\nありがとうございます！\nもう充分ですので……！",
+      "choice_data_list": [
+        "Hay là thử tìm món gì ăn kèm hợp với vị sô-cô-la này xem sao?"
+      ],
+      "jpchoice_data_list": [
+        "このチョコに合う味を探してみない？"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Hở......?",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "え……？"
+    },
+    {
+      "name": "",
+      "text": "Tôi có cảm giác chỉ cần thêm một điểm nhấn hương vị nào đó, chỗ sô-cô-la này nhất định sẽ ngon hơn hẳn. Thế nên tôi liền đề xuất thử kết hợp thêm nguyên liệu khác.",
+      "jpname": "モノローグ",
+      "jptext": "何かがひと味加われば、チョコは\nもっと美味しくなりそうな気がした。\nゆえに、食材のちょい足しを提案する。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Ra vậy...... Ý anh là mình ăn kèm với trái cây hoặc bánh kẹo khác để tìm ra sự kết hợp ngon nhất đúng không ạ?",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "なるほど……\nフルーツやお菓子と一緒に食べて、\nおいしい組み合わせを探すのですね？"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Nghe thú vị quá đi! Mình làm ngay thôi ạ!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "楽しそうです！　やりましょう！"
+    },
+    {
+      "name": "",
+      "text": "Để tìm ra sự kết hợp giúp sô-cô-la ngon hơn nữa, chúng tôi đã thử nghiệm đủ kiểu phối món khác nhau.",
+      "jpname": "モノローグ",
+      "jptext": "チョコがもっと美味しくなる組み合わせを\n求め、さまざまなちょい足しを試す。"
+    },
+    {
+      "name": "",
+      "text": "Kết quả là, món sô-cô-la thủ công của Satono Diamond lại ăn ý tuyệt đối khi kết hợp cùng quả thanh long.",
+      "jpname": "モノローグ",
+      "jptext": "結果、サトノダイヤモンドの手作りチョコは\nドラゴンフルーツとベストマッチだった。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Hì hì, đây là hương vị sô-cô-la độc nhất vô nhị trên thế giới do em và Trainer-san cùng tạo nên đấy nhé.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "うふふ、私とトレーナーさんで作った\n世界で唯一のお味のチョコですね。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Dù ngon tuyệt vời thật đấy, nhưng...... công thức này em sẽ không tiết lộ cho ai khác đâu. Là bí mật của riêng hai chúng ta thôi ạ♪",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "とてもおいしいけれど……\nこのレシピは、誰にも教えません。\n2人だけの秘密です♪"
+    }
+  ]
+}

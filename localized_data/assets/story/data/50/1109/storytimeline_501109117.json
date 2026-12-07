@@ -1,0 +1,606 @@
+{
+  "title": "Mỗi người một con đường",
+  "jptitle": "ソレゾレノミチヘ",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Tháng 6. Vào một ngày sau buổi tập luyện khi tiết đầu hạ sắp tàn và không khí bắt đầu trở nên oi bức dần.",
+      "jpname": "モノローグ",
+      "jptext": "6月。初夏も終わりが近づき、\n徐々に蒸し暑くなり始めていた\nあるトレーニング後のこと。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Trainer-san! Anh có muốn thêm một ly cà phê đá nữa không ạ?",
+      "jpname": "ラインクラフト",
+      "jptext": "トレーナーさん！\nアイスコーヒー、おかわりいりませんか？",
+      "choice_data_list": [
+        "Cảm ơn em. Nhưng lúc này thì chưa cần đâu"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう。でも、今はいいかな"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Vậy sao ạ...... ưm ưm......",
+      "jpname": "ラインクラフト",
+      "jptext": "そうですか……むむむ……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "À! Tập tài liệu đó! Anh định cất lên kệ đúng không ạ? Để em làm cho!",
+      "jpname": "ラインクラフト",
+      "jptext": "あっ！　その書類！\n棚にしまいますか？　わたし、やります！",
+      "choice_data_list": [
+        "À, ừ, vậy nhờ em giúp nhé......",
+        "Ừ, ừm, may quá có em giúp......"
+      ],
+      "jpchoice_data_list": [
+        "あ、ああ、助かるよ……",
+        "う、うん、助かるよ……"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Không có chi đâu ạ, cứ giao cho em!",
+      "jpname": "ラインクラフト",
+      "jptext": "いえいえ、お任せください！"
+    },
+    {
+      "name": "",
+      "text": "......Mấy ngày gần đây, em ấy cứ luôn như vậy. Dù buổi tập đã kết thúc nhưng vẫn nán lại phòng Trainer, hễ thấy việc gì là lại xung phong làm giúp......",
+      "jpname": "モノローグ",
+      "jptext": "……ここ数日、彼女ときたらずっとこうだ。\nトレーニングが終わってもトレーナー室に\n残って、なにかというと手伝いを……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Xong xuôi rồi nè!",
+      "jpname": "ラインクラフト",
+      "jptext": "よし、おしま～い！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......À ừm......",
+      "jpname": "ラインクラフト",
+      "jptext": "……えーっと……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Trainer-san! Ngoài ra, còn chuyện gì —",
+      "jpname": "ラインクラフト",
+      "jptext": "トレーナーさん！\n他に、なにか――",
+      "choice_data_list": [
+        "À thì...... Kraft"
+      ],
+      "jpchoice_data_list": [
+        "えーっと……クラフト"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Dạ vâng?",
+      "jpname": "ラインクラフト",
+      "jptext": "はい？"
+    },
+    {
+      "name": "",
+      "text": "Trước vẻ mặt ngơ ngác của em ấy, tôi trầm ngâm suy nghĩ. Hành động của em ấy rõ ràng là có điều khác thường. Nếu đoán thử ý đồ của em ấy thì —",
+      "jpname": "モノローグ",
+      "jptext": "ぽかんとする彼女を前に、考える。\n明らかに奇妙な彼女の行動。\n意図を察するに――",
+      "choice_data_list": [
+        "......Quán bánh pancake mới mở trước nhà ga à?"
+      ],
+      "jpchoice_data_list": [
+        "……駅前の新しくできたパンケーキ屋？"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hả!?",
+      "jpname": "ラインクラフト",
+      "jptext": "へ！？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......Ơ, ủa!? Kh, không phải chuyện đó đâu ạ!!",
+      "jpname": "ラインクラフト",
+      "jptext": "……あっ、えっ！？\nそ、そういうんじゃないです～！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Em đâu có vòi vĩnh kiểu đó đâu! ......À không, vòi vĩnh thì...... đúng là có thật nhưng mà!",
+      "jpname": "ラインクラフト",
+      "jptext": "そういうおねだりじゃなくって！\n……いえ、おねだりは……あるんですが～！",
+      "choice_data_list": [
+        "Có thật à",
+        "Ra là có thật sao"
+      ],
+      "jpchoice_data_list": [
+        "あるのか",
+        "あるんだ"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Áu.",
+      "jpname": "ラインクラフト",
+      "jptext": "あぅ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "E he he...... vâng, thật ra thì.",
+      "jpname": "ラインクラフト",
+      "jptext": "えへへ……はい、実は～。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "À ừm, để em lấy lại bình tĩnh đã...... Trainer-san!",
+      "jpname": "ラインクラフト",
+      "jptext": "えっと、気を取り直してですね……\nトレーナーさん！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Em xin phép anh cho em tạm nghỉ thi đấu một thời gian ngắn được không ạ......!",
+      "jpname": "ラインクラフト",
+      "jptext": "ちょっとだけ、レース出走を\nお休みさせてもらえないでしょうか……！",
+      "choice_data_list": [
+        "Hả!? Không lẽ là —!"
+      ],
+      "jpchoice_data_list": [
+        "えっ！？まさか――！"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "À, không không không không! Không phải sức khỏe hay chấn thương gì đâu ạ, hoàn toàn không có chuyện đó!!",
+      "jpname": "ラインクラフト",
+      "jptext": "あ、いえいえいえいえ！\n体調とかケガとかじゃないんです、全然っ！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "X, xin lỗi anh, em nói dễ gây hiểu lầm quá. Chuyện là......",
+      "jpname": "ラインクラフト",
+      "jptext": "す、すみません、まぎらわしくって。\nその～……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Bằng mọi giá!! Em rất muốn đi xem trận đua của Sweep-san......!",
+      "jpname": "ラインクラフト",
+      "jptext": "どうしても！！　スイープさんのレース、\n観に行きたくって……！",
+      "choice_data_list": [
+        "Sweep Tosho sao? ......À!"
+      ],
+      "jpchoice_data_list": [
+        "スイープトウショウ？……ああ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nghe em ấy nhắc, tôi chợt nhớ ra ngay. Trận đua tiếp theo của Sweep Tosho — thần tượng tuyệt đối của Rhein Kraft chính là —",
+      "jpname": "モノローグ",
+      "jptext": "言われて、はたと思い出す。\nラインクラフトの絶対的な憧れ、\nスイープトウショウの次走といえば――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Đúng vậy ạ, chính là 'Takarazuka Kinen'!!",
+      "jpname": "ラインクラフト",
+      "jptext": "そうですっ、『宝塚記念』！！",
+      "color_text_info_list": [
+        "Takarazuka Kinen"
+      ],
+      "jpcolor_text_info_list": [
+        "宝塚記念"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Sweep-san đã từng tuyên bố rồi ạ! Rằng ở giải Grand Prix này, chị ấy sẽ đối đầu với các Mã Nương lộ trình Tam Miện, giành chiến thắng —!",
+      "jpname": "ラインクラフト",
+      "jptext": "スイープさん、言ってました！\nこのグランプリで、三冠路線のウマ娘たちと\nぶつかって、勝って――！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Đảo ngược hoàn toàn những lẽ thường nhàm chán! Dùng thứ 'phép thuật trên đường đua' như thế đấy ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "つまんない常識をひっくり返す！\nそんな『レースの魔法』を使うって！",
+      "choice_data_list": [
+        "Trận đó...... đúng là không thể bỏ lỡ thật",
+        "Đúng là...... không thể bỏ qua được thật nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "それは……確かに、見逃せないな",
+        "それは……確かに、見逃せないね"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Anh hiểu cho em sao ạ?!?!",
+      "jpname": "ラインクラフト",
+      "jptext": "わかってもらえますか！？！？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "V, vậy thì —!",
+      "jpname": "ラインクラフト",
+      "jptext": "じゃ、じゃあ――！",
+      "choice_data_list": [
+        "Được thôi. Tạm thời chúng ta nghỉ thi đấu một thời gian nhé"
+      ],
+      "jpchoice_data_list": [
+        "いいよ。レース出走はしばらく休もう"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "!!!!",
+      "jpname": "ラインクラフト",
+      "jptext": "！！！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Tuyệt quá......!! Tuyệt vời, tuyệt vời quá đi mất!!",
+      "jpname": "ラインクラフト",
+      "jptext": "やった……！！\nやった、やったやったやったぁ～！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "E he he......! Em cảm ơn anh rất nhiều ạ, Trainer-san!",
+      "jpname": "ラインクラフト",
+      "jptext": "えへへ……！\nありがとうございますっ、トレーナーさん！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Ra vậy, được Trainer đồng ý cho phép rồi à. Phì...... tốt quá rồi nhé, Kraft.",
+      "jpname": "シーザリオ",
+      "jptext": "そう、トレーナーに許可してもらえたんだ。\nふふ……よかったね、クラフト。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ừ! Thật sự thật sự, bây giờ tớ háo hức đến mức có khi mất ngủ luôn mất!!",
+      "jpname": "ラインクラフト",
+      "jptext": "うん！　もうもうもう、\n今から楽しみすぎて眠れないくらいだよ～！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "À, đúng rồi! Cesario cũng đi xem chung luôn không!?",
+      "jpname": "ラインクラフト",
+      "jptext": "って、そうだ！\nシーザリオも一緒に行かない！？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Nào, đi chung đi cậu! Nhất định sẽ được xem một cuộc đua cực kỳ —",
+      "jpname": "ラインクラフト",
+      "jptext": "ね、行こうよ！\nきっとすっごいレースが――"
+    },
+    {
+      "name": "Cesario",
+      "text": "......— Không.",
+      "jpname": "シーザリオ",
+      "jptext": "……――ううん。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Tôi sẽ không đi. ......Tôi không thể đi được.",
+      "jpname": "シーザリオ",
+      "jptext": "私は、行かない。……行けない。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hả? Ờ thì...... cậu có việc bận gì sao?",
+      "jpname": "ラインクラフト",
+      "jptext": "えっ？\nえっと……なにか用事？"
+    },
+    {
+      "name": "Cesario",
+      "text": "Ừ. Một việc rất, rất quan trọng.",
+      "jpname": "シーザリオ",
+      "jptext": "うん。とっても、大事な用事。"
+    },
+    {
+      "name": "Cesario",
+      "text": "......Tôi không thể đi xem 'Takarazuka Kinen' được. Chỉ vài ngày nữa thôi là tôi sẽ rời Nhật Bản rồi. Và chắc phải khoảng một tháng mới quay về.",
+      "jpname": "シーザリオ",
+      "jptext": "……『宝塚記念』には行けない。\n私は数日後にはもう、日本を発つ。\nそしてひと月ほど帰らない。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Tôi sẽ — xuất chiến tại giải G1 của Mỹ, American Oaks.",
+      "jpname": "シーザリオ",
+      "jptext": "私は、――アメリカのGⅠに出走する。",
+      "color_text_info_list": [
+        "American Oaks"
+      ],
+      "jpcolor_text_info_list": [
+        "アメリカンオークス"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hự......!? M...... Mỹ sao!?",
+      "jpname": "ラインクラフト",
+      "jptext": "っ……！？\nあ……アメリカ！？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "S, sao...... hả!? Nghĩa là sao hả Cesario......!?",
+      "jpname": "ラインクラフト",
+      "jptext": "ど、な……え！？\nどういうこと、シーザリオ……！？"
+    },
+    {
+      "name": "Cesario",
+      "text": "......Về phòng thôi, Kraft.",
+      "jpname": "シーザリオ",
+      "jptext": "……部屋に戻ろう、クラフト。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Có chuyện này tôi muốn nói rõ với cậu trước khi đi.",
+      "jpname": "シーザリオ",
+      "jptext": "お前に、話しておきたいことがある。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "C, Cesario! Này, thế rồi, chuyện ban nãy —",
+      "jpname": "ラインクラフト",
+      "jptext": "シ、シーザリオ！\nあの、それで、さっきの話――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Cậu bảo sẽ tham dự G1 của Mỹ là sao......!",
+      "jpname": "ラインクラフト",
+      "jptext": "アメリカのGⅠに、出るって……！"
+    },
+    {
+      "name": "Cesario",
+      "text": "......Này Kraft, cậu còn nhớ không?",
+      "jpname": "シーザリオ",
+      "jptext": "……ねえクラフト、覚えてる？"
+    },
+    {
+      "name": "Cesario",
+      "text": "Tôi và cậu. Đêm đầu tiên hai đứa cùng ở chung một phòng ký túc xá ấy.",
+      "jpname": "シーザリオ",
+      "jptext": "私と貴方。寮の同じお部屋で過ごした、\n最初の夜のこと。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hả...... đ, đầu tiên?",
+      "jpname": "ラインクラフト",
+      "jptext": "え……さ、最初？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Đêm ngày đầu tiên...... thì, hình như là —",
+      "jpname": "ラインクラフト",
+      "jptext": "最初の日の夜……は、確か――"
+    },
+    {
+      "name": "Cesario",
+      "text": "Lúc đó cậu cứ đứng ngồi không yên nhỉ, Kraft. Sau lễ nhập học...... ngay trong buổi tự giới thiệu đầu tiên ở giờ sinh hoạt lớp, vì tôi đã nói mình hướng tới lộ trình Tiara.",
+      "jpname": "シーザリオ",
+      "jptext": "うずうずしてたよね、クラフト。入学式の後\n……ホームルームの最初の自己紹介で、\nティアラ路線志望だって、私が言ったから。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Cậu bảo rằng suốt bấy lâu nay đã luôn muốn được trò chuyện về đề tài đó. Thế là hai đứa đã nói về những giải đua Triple Tiara yêu thích, các tiền bối ngưỡng mộ, và cả ước mơ đang ấp ủ nữa nhỉ.",
+      "jpname": "シーザリオ",
+      "jptext": "ずっとずーっと、その話がしたかったって。\n大好きなトリプルティアラのレース、\n憧れの先輩、抱いてる夢のこと……話したね。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Phì...... Lúc đó tôi cũng hào hứng theo, đến nỗi quên cả đi ăn tối, cứ thế nói chuyện rôm rả mãi.",
+      "jpname": "シーザリオ",
+      "jptext": "ふふ……私もはしゃいじゃって、\nお夕飯食べに行くのも忘れて、盛り上がって。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nhà ăn ký túc xá đóng cửa mất tiêu...... Thế là phải nhờ trưởng ký túc xá Fuji-san cho mượn nhà bếp, để hai đứa tự nấu bữa khuya với nhau đấy nhỉ.",
+      "jpname": "シーザリオ",
+      "jptext": "寮の食堂、閉まっちゃって……\n寮長のフジさんにお願いして、キッチン\n貸してもらって、2人でお夜食作ったっけ。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Sau đó hai đứa lại tiếp tục tâm sự nữa cơ mà. Rất nhiều...... về niềm khát khao dành cho lộ trình Tiara.",
+      "jpname": "シーザリオ",
+      "jptext": "その後もまた、語り合ったよね。\nティアラ路線への想いを……たくさん。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ừ...... Tớ cũng nhớ rõ lắm chứ.",
+      "jpname": "ラインクラフト",
+      "jptext": "うん……\n覚えてるよ、わたしも。"
+    },
+    {
+      "name": "Cesario",
+      "text": "......Lúc đó vui thật đấy. Tôi được tiếp thêm động lực rất nhiều...... và cảm thấy bản thân như được tiếp thêm khí thế nghiêm túc hẳn lên.",
+      "jpname": "シーザリオ",
+      "jptext": "……嬉しかったなぁ。\nすごく励まされて……\nそれから、背筋の伸びる想いだった。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hóa ra cũng có người tràn đầy nhiệt huyết và ước mơ đến thế này. Mình cũng phải cố gắng hết sức mới được, tôi đã nghĩ như vậy đấy.",
+      "jpname": "シーザリオ",
+      "jptext": "こんな情熱に、夢に溢れた子がいるんだ。\n私も頑張らなくちゃ、って。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Cesario......",
+      "jpname": "ラインクラフト",
+      "jptext": "シーザリオ……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Kể từ đó, hai đứa cùng được ấn định trận ra mắt đồng khóa...... rồi cùng nhau sải bước hướng về phía ước mơ.",
+      "jpname": "シーザリオ",
+      "jptext": "あれから、同期デビューが決まって……\n一緒に、夢に向かって走り出して。"
+    },
+    {
+      "name": "Cesario",
+      "text": "— Thế nhưng, cho đến hiện tại. Tôi lại chỉ toàn phải nhìn theo tấm lưng của cậu.",
+      "jpname": "シーザリオ",
+      "jptext": "――だが、今のところ。\n私は、お前の背中ばかり見つめている。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "!",
+      "jpname": "ラインクラフト",
+      "jptext": "！"
+    },
+    {
+      "name": "Cesario",
+      "text": "......Cậu ở giải 'NHK Mile Cup'. Quả thực là một màn chạy vô cùng xuất sắc.",
+      "jpname": "シーザリオ",
+      "jptext": "……『NHKマイルC』での、お前は。\n本当に、素晴らしい走りだった。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Đúng như những gì cậu từng nói về việc mở ra tương lai mới cho Tiara —",
+      "jpname": "シーザリオ",
+      "jptext": "ティアラの新たな未来を切り開く。\nそう語っていた通りの――"
+    },
+    {
+      "name": "Cesario",
+      "text": "Một màn trình diễn khiến người ta cảm nhận được tiềm năng. Ước mơ. Và cả hy vọng. ......Thực sự là như vậy.",
+      "jpname": "シーザリオ",
+      "jptext": "可能性を。夢を。希望を感じさせる。\n……まさしく。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Đó là một cuộc đua hoàn toàn xứng đáng với hai chữ 'khắc nên trang sử mới'.",
+      "jpname": "シーザリオ",
+      "jptext": "『新たな歴史を刻んだ』というに相応しい、\nそんなレースだった。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Lịch sử......",
+      "jpname": "ラインクラフト",
+      "jptext": "歴史……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "(Hình như, Cesario suốt bấy lâu nay vẫn luôn...... muốn trở thành nền móng cho trang sử mà lộ trình Tiara đã dệt nên —)",
+      "jpname": "ラインクラフト",
+      "jptext": "（確か、シーザリオはずっと……\nティアラ路線が、紡いできた歴史の。\n……その礎になりたい、って――）"
+    },
+    {
+      "name": "Cesario",
+      "text": "Rhein Kraft. Cậu thực sự đã...... trở thành một sự tồn tại chói lọi đến nhường ấy rồi.",
+      "jpname": "シーザリオ",
+      "jptext": "ラインクラフト。\nお前は本当に……眩しい存在になった。"
+    },
+    {
+      "name": "Cesario",
+      "text": "......Đến mức ngay cả tôi cũng phải sinh lòng ngưỡng mộ.",
+      "jpname": "シーザリオ",
+      "jptext": "……憧憬を、抱いてしまうほどに。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......!",
+      "jpname": "ラインクラフト",
+      "jptext": "……！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Thế nhưng, chính vì vậy! ......Chính vì vậy mà tôi cũng sẽ không chịu tụt lại phía sau đâu.",
+      "jpname": "シーザリオ",
+      "jptext": "しかし、だからこそ！\n……だからこそ、私も後れは取らない。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Cũng như cậu thôi, chúng ta từng thức trắng đêm để tâm sự cùng nhau. Niềm khát khao và ước mơ với lộ trình Tiara...... trong lồng ngực tôi đây cũng vẫn đang rực cháy hừng hực!",
+      "jpname": "シーザリオ",
+      "jptext": "他でもないお前と、ひと晩中でも語り合えた。\nティアラ路線への想いは、夢は、\n……私とてこの胸に、熱く掲げ続けている！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Như cậu đã biết — từ trước tới nay chưa từng có tiền lệ Mã Nương Nhật Bản nào giành chiến thắng ở G1 của Mỹ.",
+      "jpname": "シーザリオ",
+      "jptext": "知っての通り――アメリカGⅠを\n日本のウマ娘が勝利した前例は、ない。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Chính vì thế nên tôi mới đi. Chính vì thế nên tôi nhất định phải hoàn thành!",
+      "jpname": "シーザリオ",
+      "jptext": "ゆえにこそ行く。\nゆえにこそ果たす！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Tôi sẽ giành chiến thắng cho mà xem. Với tư cách là tôi của lộ trình Tiara! Và rồi —",
+      "jpname": "シーザリオ",
+      "jptext": "勝利してみせよう。ティアラ路線の私が！\nそして――"
+    },
+    {
+      "name": "Cesario",
+      "text": "Trang sử vĩ đại của lộ trình Tiara ấy. Lần này tôi sẽ tự tay tô điểm thêm sắc màu rực rỡ cho nó......!",
+      "jpname": "シーザリオ",
+      "jptext": "ティアラ路線、その偉大なる歴史を。\n今度は私の手で、鮮やかに彩ってみせる……！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......Hự, Cesario —!",
+      "jpname": "ラインクラフト",
+      "jptext": "……っ、シーザリオ――！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Kraft. ......Lúc này đây, tôi vẫn đang dõi theo tấm lưng cậu.",
+      "jpname": "シーザリオ",
+      "jptext": "クラフト。\n……今はまだ、私はお前の背中を見ている。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nhưng tôi sẽ không để cậu cứ thế bỏ xa đâu. Sở trường của tôi vốn là 'lối chạy từ phía sau' mà.",
+      "jpname": "シーザリオ",
+      "jptext": "だが、このまま行かせはしない。\n私は『後ろからのレース』が得意なんだ。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Tôi sẽ bắt kịp, rồi vượt qua cậu cho xem. Tôi xin thề như vậy đấy.",
+      "jpname": "シーザリオ",
+      "jptext": "並び、追い越してみせる。\nそう誓おう。"
+    },
+    {
+      "name": "Cesario",
+      "text": "— Với tư cách là một người đồng chí cùng ngưỡng mộ Tiara, và cùng sống trọn vẹn vì Tiara.",
+      "jpname": "シーザリオ",
+      "jptext": "――ティアラに憧れ、\nティアラに生きる、同志として。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "............Ừ.",
+      "jpname": "ラインクラフト",
+      "jptext": "…………うん。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ừ, tớ hiểu rồi. ......Vậy thì, tớ cũng sẽ dõi theo!",
+      "jpname": "ラインクラフト",
+      "jptext": "うん、わかった。\n……じゃあ、わたしも見てる！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Cả cuộc đua của cậu nữa. ......Và cả tương lai mới của lộ trình Tiara mà cậu sẽ cho mọi người chứng kiến nữa.",
+      "jpname": "ラインクラフト",
+      "jptext": "あなたのレースも。\n……あなたが見せてくれる、\n新しいティアラ路線の未来も。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Tớ sẽ háo hức chờ xem đấy. ......Cesario!",
+      "jpname": "ラインクラフト",
+      "jptext": "楽しみに、見てるよ。\n……シーザリオ！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Ừ, cứ chống mắt lên mà xem.",
+      "jpname": "シーザリオ",
+      "jptext": "ああ、見ていろ。"
+    },
+    {
+      "name": "Cesario",
+      "text": "— Tôi sẽ khiến cậu phải say đắm ngẩn ngơ cho mà xem.",
+      "jpname": "シーザリオ",
+      "jptext": "――見惚れさせてやる。"
+    }
+  ]
+}

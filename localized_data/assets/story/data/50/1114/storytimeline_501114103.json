@@ -1,0 +1,534 @@
+{
+  "title": "Trại hè (năm 2) bắt đầu!",
+  "jptitle": "夏合宿（2年目）スタート！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Kỳ trại hè nhằm nâng cao thực lực đã bắt đầu.",
+      "jpname": "モノローグ",
+      "jptext": "実力向上のための夏合宿が始まる。"
+    },
+    {
+      "name": "",
+      "text": "Các Mã Nương sẽ trưởng thành vượt bậc vào mùa hè. Chính vì thế, Học Viện Tracen tổ chức kỳ trại hè để tiến hành tập huấn chuyên sâu.",
+      "jpname": "モノローグ",
+      "jptext": "ウマ娘は夏に大きく成長する。\nそのためトレセン学園では合宿を設けて、\n集中トレーニングを行うのだ。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Trainer-san ơi! Trại hè lần này, xin nhờ anh chỉ giáo nhiều hơn nhé!",
+      "jpname": "ブエナビスタ",
+      "jptext": "トレーナーさん！\n合宿、よろしくお願いします！",
+      "choice_data_list": [
+        "Ừ, anh sẽ rèn nghiêm khắc đấy",
+        "Ừm, đợt này anh sẽ tập nghiêm khắc đấy nhé"
+      ],
+      "jpchoice_data_list": [
+        "ああ、厳しくいくぞ",
+        "うん、厳しくいくよ"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hì hì, đúng ý em luôn rồi ạ! Qua mùa hè này là \"Shuka Sho\" đã ở ngay trước mắt――",
+      "jpname": "ブエナビスタ",
+      "jptext": "ふふっ、望むところです！\n夏を越えたら、『秋華賞』は目前――"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Để có thể chiêm ngưỡng tuyệt cảnh ấy, em nhất định phải nắm chắc chiến thắng trong tay. Em sẽ cố gắng hết sức!",
+      "jpname": "ブエナビスタ",
+      "jptext": "絶景を見るために、勝利を確実にしなくちゃ。\n頑張るよっ！",
+      "choice_data_list": [
+        "(......Nhìn sơ qua thì có vẻ em ấy không thấy bất an nhỉ)",
+        "(......Trông nét mặt thì có vẻ chẳng có chút lo lắng nào nhỉ)"
+      ],
+      "jpchoice_data_list": [
+        "（……見た感じ、不安はなさそうだな）",
+        "（……見た感じ、不安はなさそうだね）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Ở Buena Vista đang hừng hực khí thế kia, chẳng hề thấy chút bất an nào mà tôi từng cảm nhận sau giải \"Oaks\" cả. ......Phải chăng đó chỉ là do tôi đa nghi quá thôi sao.",
+      "jpname": "モノローグ",
+      "jptext": "気合いを入れるブエナビスタに、\n『オークス』後に感じた心細さはない。\n……自分の気のせいだったのだろうか。"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Buena-san. Chúc cậu một ngày tốt lành♪",
+      "jpname": "レッドディザイア",
+      "jptext": "ブエナさん。\nごきげんよう♪"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Desire-chan, chúc cậu một ngày tốt lành!",
+      "jpname": "ブエナビスタ",
+      "jptext": "ディザイアちゃん、\nごきげんよう！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Này, không biết có phải không nhưng...... hôm nay tâm trạng cậu đang rất vui vẻ đúng không nè?",
+      "jpname": "ブエナビスタ",
+      "jptext": "ねえ、もしかして……\nとってもご機嫌さんかな？"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Phải! Nhờ ơn cậu cả đấy, hiện giờ thể trạng của mình đang cực kỳ tốt luôn.",
+      "jpname": "レッドディザイア",
+      "jptext": "ええ！\nおかげさまで、とても調子がよいの。"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Trong mùa hè này, mình dự định sẽ ép bản thân vào thế khắc nghiệt hơn nữa...... dấn thân vào gian khổ...... để mài giũa sức mạnh của chính mình.",
+      "jpname": "レッドディザイア",
+      "jptext": "この夏で、もっと己を追い込み……\n苦難に身を落とし……力を磨くつもりよ。"
+    },
+    {
+      "name": "Red Desire",
+      "text": "――Đến mức có thể chạm tới \"miền đất ấy\". Điều đó có nghĩa là mình sẽ hoàn thành sứ mệnh của vị Thánh Nữ......",
+      "jpname": "レッドディザイア",
+      "jptext": "――“かの地”に届くほどに。\nそれは、聖女として成ることを意味する……。"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Vượt qua cậu.",
+      "jpname": "レッドディザイア",
+      "jptext": "貴方を超えて。",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Red Desire",
+      "text": "......Thật vinh hạnh khi lại được so tài cùng cậu tại \"Shuka Sho\". Xin cậu hãy giữ gìn sức khỏe nhé.",
+      "jpname": "レッドディザイア",
+      "jptext": "……『秋華賞』でも競えること、光栄だわ。\nどうかお体にはお気をつけて。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Á......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "あ……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Desire-chan ấy. Trông cậu ấy...... khang khác thế nào ấy.",
+      "jpname": "ブエナビスタ",
+      "jptext": "……ディザイアちゃん。\nなんだか……違ってた。",
+      "choice_data_list": [
+        "Ừ...... bầu không khí quanh cậu ấy sắc bén hẳn lên nhỉ",
+        "Ừm...... cảm giác cậu ấy sắc sảo hơn hẳn rồi đấy"
+      ],
+      "jpchoice_data_list": [
+        "ああ……雰囲気が研ぎ澄まされてるな",
+        "うん……雰囲気が研ぎ澄まされてるね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thực tế, tôi cũng có nghe phong phanh rằng kể từ sau \"Oaks\", em ấy đã trải qua những buổi tập luyện khắc nghiệt đến kinh người.",
+      "jpname": "モノローグ",
+      "jptext": "実際、『オークス』後から\n凄まじいトレーニングを積んでいると\n噂で耳にしている。",
+      "choice_data_list": [
+        "......Có vẻ cô bé đó cũng sắp trưởng thành vượt bậc rồi đây",
+        "......Xem ra cậu ấy cũng sắp bứt phá mạnh mẽ lắm đây"
+      ],
+      "jpchoice_data_list": [
+        "……あの子も大きく成長しそうだな",
+        "……あの子も大きく成長しそうだね"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Vâng......",
+      "jpname": "ブエナビスタ",
+      "jptext": "うん……。"
+    },
+    {
+      "name": "Red Desire",
+      "text": "(――Vượt qua cậu)",
+      "jpname": "レッドディザイア",
+      "jptext": "（――貴方を超えて）"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Hự!!",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っっ！！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "――...... ......Phù. ......Phù......",
+      "jpname": "ブエナビスタ",
+      "jptext": "――……。……ふぅ。\n……ふぅ……。",
+      "choice_data_list": [
+        "......Buena?"
+      ],
+      "jpchoice_data_list": [
+        "……ブエナ？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......À, hành lý! Để em đi mang vào ạ!",
+      "jpname": "ブエナビスタ",
+      "jptext": "……あ、荷物！\n運んでくるね！"
+    },
+    {
+      "name": "",
+      "text": "Sau khi mang hết hành lý dùng cho trại hè vào xong. Trước hết, để khơi dậy tinh thần cho đợt tập huấn, chúng tôi quyết định đi dạo quanh khu vực xung quanh một chút.",
+      "jpname": "モノローグ",
+      "jptext": "合宿用の荷物を運び終えた後。\nまずは合宿へのモチベーションを高めるため、\n周囲を散策することにした。",
+      "choice_data_list": [
+        "Mà công nhận, trời nóng thật sự đấy nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "しかし、さすがに暑いなぁ"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Thật sự luôn ạ......! Không cẩn thận là say nắng mất thôi!",
+      "jpname": "ブエナビスタ",
+      "jptext": "本当に……！\n熱中症に気をつけないと！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Tới lúc diễn ra \"Shuka Sho\" chắc nhiệt độ cũng dịu xuống đôi chút rồi nhưng...... vẫn không thể chủ quan được đâu anh nhỉ.",
+      "jpname": "ブエナビスタ",
+      "jptext": "『秋華賞』ではもう少し気温も\n落ち着いているだろうけれど……\n油断はできないよね。",
+      "choice_data_list": [
+        "......? Ừ, đúng là vậy đấy",
+        "......? Ừm, đúng thế nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "……？ああ、そうだな",
+        "……？うん、そうだね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cách em ấy đối đáp có chút gì đó hơi gượng gạo...... nhưng vẻ mặt của Buena Vista vẫn giữ nguyên nét tươi tắn. Dù thấy hơi cấn, tôi vẫn tiếp tục trò chuyện phiếm với em.",
+      "jpname": "モノローグ",
+      "jptext": "受け答えになんとなく違和感があるが……\nブエナビスタの表情は明るいままだ。\n引っかかりながらも雑談を続ける。",
+      "choice_data_list": [
+        "Đến lúc đó chắc sắc biển cũng thay đổi khác bây giờ rồi nhỉ",
+        "Tới hôm đó chắc màu nước biển cũng sẽ khác hẳn bây giờ đấy"
+      ],
+      "jpchoice_data_list": [
+        "その頃には海の色合いも変わってそうだな",
+        "その頃には海の色合いも変わってそうだね"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Đúng thật ạ! Tùy vào từng đường đua mà chiến thuật cũng phải thay đổi theo nữa mà.",
+      "jpname": "ブエナビスタ",
+      "jptext": "確かに！\nコースによって戦略も変わるもんね。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Trường đua Kyoto có đoạn đường thẳng khá ngắn...... Với lối chạy bám đuổi sở trường của em, rất có thể sẽ bị đối thủ bứt lên dẫn trước rồi chạy thoát mất luôn anh nhỉ?",
+      "jpname": "ブエナビスタ",
+      "jptext": "京都レース場は直線も短い……\n私の得意な差し方だと、もしかすると\n逃げ切られちゃう可能性もあるよね？"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Giá mà em có thể linh hoạt chuyển đổi chiến thuật trong lúc chạy thì tốt biết mấy...... nếu vậy thì――",
+      "jpname": "ブエナビスタ",
+      "jptext": "作戦をうまく切り替えながら\n走れるといいんだろうけど……それなら――",
+      "choice_data_list": [
+        "......Này, Buena à",
+        "......Này em, Buena"
+      ],
+      "jpchoice_data_list": [
+        "……なあ、ブエナ",
+        "……ねえ、ブエナ"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Dạ?",
+      "jpname": "ブエナビスタ",
+      "jptext": "うん？",
+      "choice_data_list": [
+        "Hiện tại trong đầu em đang toàn nghĩ về chuyện đua thôi đúng không?"
+      ],
+      "jpchoice_data_list": [
+        "今はレースのことで頭がいっぱい？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......",
+      "jpname": "ブエナビスタ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hở? Ủa, em...... nãy giờ vẫn nói chuyện bình thường mà, đúng không anh?",
+      "jpname": "ブエナビスタ",
+      "jptext": "へっ？\nあれ、私……普通に話してた、よね？",
+      "choice_data_list": [
+        "(Ra là vậy...... chính em ấy cũng không tự nhận ra sao)"
+      ],
+      "jpchoice_data_list": [
+        "（なるほど……無自覚なのか）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Đầu óc chỉ toàn nghĩ đến chuyện thi đấu...... không, cảm giác như đang suy nghĩ quá đà thế này, có lẽ là biểu hiện cho sự biến chuyển trong tâm lý em ấy. Nguồn cơn bắt đầu từ――",
+      "jpname": "モノローグ",
+      "jptext": "レースのことばかり考えてしまう……いや、\n考えすぎているように感じるのは、\n気持ちの変化の表れだろうか。きっかけは――",
+      "choice_data_list": [
+        "(Lúc nãy...... em ấy vừa nói chuyện với Red Desire nhỉ)"
+      ],
+      "jpchoice_data_list": [
+        "（さっき……レッドディザイアと話したな）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau khi nói chuyện với cô bạn đó, Buena Vista thoáng lộ ra cử chỉ giống như lúc em ấy bất an. Thế nhưng...... tôi lắc đầu. Thật sự chỉ có thế thôi sao?",
+      "jpname": "モノローグ",
+      "jptext": "彼女と話した後、ブエナビスタは少し、\n心細い時のしぐさを見せていた。だが……\n首を捻る。本当に、それだろうか？",
+      "choice_data_list": [
+        "(Điều quan trọng là Buena đã cảm nhận được gì......)"
+      ],
+      "jpchoice_data_list": [
+        "（大事なのは、ブエナが何を感じたか……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Em ấy là một Mã Nương giàu lòng thấu cảm. Khi bị bầu không khí xung quanh tác động mạnh, cảm xúc của em sẽ rất dễ bị dao động dữ dội.",
+      "jpname": "モノローグ",
+      "jptext": "彼女は感受性豊かなウマ娘だ。\n周囲の空気に強くあてられると、\n気持ちを大きく揺り動かされてしまう。",
+      "choice_data_list": [
+        "......Này, Buena à",
+        "......Này em, Buena"
+      ],
+      "jpchoice_data_list": [
+        "……なあ、ブエナ",
+        "……ねえ、ブエナ"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "V-Vâng ạ?",
+      "jpname": "ブエナビスタ",
+      "jptext": "う、うんっ？",
+      "choice_data_list": [
+        "Em thấy Desire có gì khác trước?"
+      ],
+      "jpchoice_data_list": [
+        "ディザイアは、どう違って見えた？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hở? Khác thế nào ấy ạ......",
+      "jpname": "ブエナビスタ",
+      "jptext": "へ？\nどうって……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Bầu không khí sắc bén hơn...... thì đúng rồi, còn nữa thì――",
+      "jpname": "ブエナビスタ",
+      "jptext": "雰囲気が研ぎ澄まされている……\nっていうのもそうだし、あとは――"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "――Hừng hực sức nóng! ......Cảm giác kiểu như vậy đấy ạ.",
+      "jpname": "ブエナビスタ",
+      "jptext": "――熱い！　……って、感じかな。",
+      "choice_data_list": [
+        "Hừng hực sức nóng á?"
+      ],
+      "jpchoice_data_list": [
+        "熱い？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Khi tâm trạng \"mình nhất định không chịu thua đâu!\" của Desire-chan truyền sang phía em...... thì giống như có ngọn lửa bùng lên dữ dội trong lòng vậy.",
+      "jpname": "ブエナビスタ",
+      "jptext": "ディザイアちゃんの『負けないぞ！』って\n気持ちがこっちに伝わってくると……\n炎がぶわっと広がるみたいなの。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Á...... Hình như em cũng từng cảm thấy điều tương tự ở trường đua rồi thì phải.",
+      "jpname": "ブエナビスタ",
+      "jptext": "あ……\n同じことを、レース場でも感じた気がする。",
+      "choice_data_list": [
+        "Có phải là sau giải \"Oaks\" không?"
+      ],
+      "jpchoice_data_list": [
+        "もしかして、『オークス』の後？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Đúng rồi ạ! Lúc tiếng reo hò cuồng nhiệt của mọi người dồn lại vang dội tới chỗ em――",
+      "jpname": "ブエナビスタ",
+      "jptext": "そう！　みんなの盛り上がる声が、\n束になって聞こえてきた時――"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Bên trong lồng ngực em liền bùng lên dữ dội! Một ngọn lửa nóng rực......――",
+      "jpname": "ブエナビスタ",
+      "jptext": "心の中に、ぶわっと広がったの！\n熱い炎が……――"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Phải...... thế nên là......",
+      "jpname": "ブエナビスタ",
+      "jptext": "そう……だから……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Ở \"Shuka Sho\", em nghĩ mình nên chủ động tham gia vào diễn biến cuộc đua sớm hơn mới được. Không phải chờ đợi thời cơ nữa mà là――",
+      "jpname": "ブエナビスタ",
+      "jptext": "『秋華賞』では、もっと積極的に\n展開に絡んでいっていいと思うんだ。\n時機を待つのではなくて――",
+      "choice_data_list": [
+        "(......Ra vậy, tôi bắt đầu hiểu ra phần nào rồi)"
+      ],
+      "jpchoice_data_list": [
+        "（……なるほど、わかってきたかも）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thứ đang tác động lên Buena Vista. Đó chính là―― \"sự phấn khích tột độ\". Của khán giả, của các Mã Nương khác...... toàn bộ luồng nhiệt sục sôi ấy.",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタに影響を与えているもの。\nそれは――“強い興奮”だ。\n観客や、ウマ娘たち……全ての興奮。"
+    },
+    {
+      "name": "",
+      "text": "Sự cuồng nhiệt tại \"Oaks\" vừa qua ở một tầm vóc hoàn toàn khác trước đây. Chịu ảnh hưởng từ luồng khí thế đó, tâm trạng em đang bị chồm về phía trước quá mức――",
+      "jpname": "モノローグ",
+      "jptext": "『オークス』の熱狂はこれまでとは\n段違いだった。その影響を受けて、\n気持ちが前のめりになりすぎている――",
+      "choice_data_list": [
+        "(――Có lẽ là như vậy rồi)"
+      ],
+      "jpchoice_data_list": [
+        "（――の、かもしれない）"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Thế nên đó anh Trainer-san. Ở \"Shuka Sho\", em muốn chủ động tấn công quyết liệt hơn nữa! Đẩy vị trí lên cao hơn, thậm chí nếu cần thì chạy dẫn đầu luôn cũng――",
+      "jpname": "ブエナビスタ",
+      "jptext": "だからね、トレーナーさん。『秋華賞』は、\nもっと強気に仕掛けていきたいの！\nもっと前めに、いっそ逃げたって――",
+      "choice_data_list": [
+        "(Không, nói đúng hơn là...... chắc chắn không sai được!)"
+      ],
+      "jpchoice_data_list": [
+        "（というか……間違いない！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tinh thần chiến đấu mạnh mẽ vốn chẳng phải chuyện xấu, nhưng...... e rằng sức nóng trước thềm \"Shuka Sho\" sẽ còn vượt xa những gì đã qua.",
+      "jpname": "モノローグ",
+      "jptext": "闘争心が強いのは悪いことではないが……\n恐らく『秋華賞』前の盛り上がりは、\nこれまで以上のものとなるだろう。"
+    },
+    {
+      "name": "",
+      "text": "Nếu tiếp nhận luồng phấn khích dữ dội đó, Buena Vista chắc chắn sẽ...... đánh mất sự cân bằng trong tâm trí và không thể chạy đúng với phong độ của mình.",
+      "jpname": "モノローグ",
+      "jptext": "その強い興奮を受けたブエナビスタは\nきっと……心のバランスを崩し、\n思い通りに走れなくなってしまう。",
+      "choice_data_list": [
+        "(Phải tìm cách giúp em ấy thả lỏng bớt đôi vai mới được, nhưng mà......)"
+      ],
+      "jpchoice_data_list": [
+        "（なんとか肩の力を抜きたいけど……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chỉ hít thở sâu như mọi khi hẳn là chưa đủ. Cần một cách gì đó để em ấy giải tỏa hết luồng nhiệt đang tích tụ ứ đọng trong cơ thể ra ngoài――",
+      "jpname": "モノローグ",
+      "jptext": "いつもの深呼吸だけでは足りないだろう。\n体に溜まりに溜まった興奮を、\n思いきり逃がしてあげられるような――"
+    },
+    {
+      "name": "Special Week",
+      "text": "Á! Buena-san, Trainer-san!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "あ！\nブエナさん、トレーナーさん！"
+    },
+    {
+      "name": "Special Week",
+      "text": "Chào Buena-san và Trainer-san nhé!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "こんにちは！",
+      "choice_data_list": [
+        "Special Week......!"
+      ],
+      "jpchoice_data_list": [
+        "スペシャルウィーク……！"
+      ]
+    },
+    {
+      "name": "Special Week",
+      "text": "Năm nào cũng thế nhưng mà, ở đây công nhận nóng bức thật đấy nhé......",
+      "jpname": "スペシャルウィーク",
+      "jptext": "毎年のことですけど、\nこっちは本当に暑いですね～……。"
+    },
+    {
+      "name": "Special Week",
+      "text": "Chắc hẳn sẽ vất vả lắm đây, nhưng hai người hãy cố gắng tập luyện thật tốt nhé! Tớ sẽ mua quà đặc sản về cho hai người nha!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "大変だと思いますけど、\nトレーニングがんばってくださいね！\nお土産、買ってきますから！",
+      "choice_data_list": [
+        "Quà đặc sản...... Spe định đi đâu à?",
+        "Mua quà luôn...... bộ Spe sắp đi đâu sao?"
+      ],
+      "jpchoice_data_list": [
+        "お土産って……どこかに行くのか？",
+        "お土産って……どこかに行くの？"
+      ]
+    },
+    {
+      "name": "Special Week",
+      "text": "Vâng! Năm nay tớ xin kết thúc trại hè sớm giữa chừng để về thăm quê ở Hokkaido đấy♪",
+      "jpname": "スペシャルウィーク",
+      "jptext": "はい！　今年は合宿を途中で切り上げて、\n北海道へ帰省するんです♪"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......! Về Hokkaido sao ạ......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "……！\n北海道ですか……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Oa, thích thế ạ. Nghe mát mẻ quá đi mất......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "わあ、いいですね～。\n涼しそう……！"
+    },
+    {
+      "name": "Special Week",
+      "text": "Hì hì. Đây là phần thưởng cho bản thân vì suốt thời gian qua đã luôn chiến đấu ở tuyến đầu đấy! Tớ sẽ đi trốn cái nóng oi bức của mùa hè này luôn!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "えへへ～。今まで最前線でがんばってきた、\n自分へのご褒美です！\n蒸し暑い夏を、忘れてきちゃいます！",
+      "choice_data_list": [
+        "......Chính là nó!"
+      ],
+      "jpchoice_data_list": [
+        "………………それだ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "――Một kỳ trại hè rực lửa, không, một kỳ trại hè mát mẻ không chút nóng nực sắp sửa bắt đầu!",
+      "jpname": "モノローグ",
+      "jptext": "――熱い夏合宿、いや、\n暑くない夏合宿が始まる！"
+    }
+  ]
+}

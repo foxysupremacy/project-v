@@ -1,0 +1,386 @@
+{
+  "title": "Thiên thần muốn kết nối",
+  "jptitle": "天使さんは繋げたい",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Để giúp Victoire Pisa đổi gió, chúng tôi đã ghé thăm một công viên tự nhiên, thế nhưng......",
+      "jpname": "モノローグ",
+      "jptext": "ヴィクトワールピサの気分転換にと、\n自然公園を訪れたのだが……。"
+    },
+    {
+      "name": "???",
+      "text": "À ừm, phải làm sao đây......! Trước hết phải bình tĩnh lại đã——",
+      "jpname": "？？？",
+      "jptext": "えっと、どうしよう……！\nまずは、落ちついて――"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Buena-san, có chuyện gì xảy ra sao ạ......?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ブエナさん、どうされたのですか……？"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Á! ......Nguy rồi, chú chim nhỏ này——!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "！　……大変、この子は――！",
+      "choice_data_list": [
+        "Một chú chim non ở dưới đất......!"
+      ],
+      "jpchoice_data_list": [
+        "鳥の雛が、地面に……！"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Vâng, tôi vừa đi ngang qua thì thấy bé cứ kêu chiếp chiếp mãi......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "はい、通りかかったらこの子が\nピイピイって鳴いてて……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Tr-Trường hợp thế này thì...... mình nên nhặt bé lên giúp đỡ hay sao ạ? Hay là cứ để yên ở đó thì tốt hơn......?",
+      "jpname": "ブエナビスタ",
+      "jptext": "こ、こういう場合って……\n拾ってあげた方がいいんでしょうか？\nそれとも、放っておいた方が……？"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "......À, ra là nãy giờ Buena-san đang tìm hiểu xem làm thế nào thì tốt nhất cho bé chim này đấy ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "……ああ、それでブエナさんは\nこの子のためにどうするのが一番いいか、\n調べようとしていらしたのですね。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Không sao đâu ạ. ——Nhìn xem, bé còn nhỏ nhưng lông cánh đã mọc đầy đủ rồi này.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "大丈夫ですよ。\n――ほらこの子、まだ小さいけれど\nしっかり羽が生えています。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Chắc hẳn bé đang tập bay rời tổ đấy ạ. Vì thế, chim bố mẹ nhất định đang ở gần đây trông chừng bé rồi.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "きっと、巣立ちの練習中なんです。\nだから、お母さん鳥たちがちゃんと\n近くで見守っているはずです。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Tập bay rời tổ sao—— Ra là vậy, may quá đi mất......",
+      "jpname": "ブエナビスタ",
+      "jptext": "巣立ちの練習――\nそっかぁ、よかった……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hi hi...... Nếu không phiền, chúng ta cùng đứng đây dõi theo cho tới khi chim bố mẹ tới đón bé về nhé?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ふふ……よろしければ、\nこの子の親鳥たちが迎えにくるまで\n一緒に見守りませんか？",
+      "choice_data_list": [
+        "Được rồi, chúng ta cùng trông chừng nó nhé!"
+      ],
+      "jpchoice_data_list": [
+        "よし、みんなで見守ろう！"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hức......! May quá đi mất...... cuối cùng bé cũng về được tổ ấm của mình rồi......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "ぐすっ……！　よかったぁ……\nあの子が、ちゃんとおうちに帰れて……！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Vâng, thật sự mừng quá. Bố mẹ con quấn quýt bên nhau...... đó chính là sợi dây gắn kết đấy nhỉ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ええ、本当に。親子でしっかり寄り添って……\nあれが、絆、なのですね。",
+      "choice_data_list": [
+        "(Hai em ấy thật sự dịu dàng quá đi)"
+      ],
+      "jpchoice_data_list": [
+        "（本当に優しい子たちだなあ）"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "......Ủa—— cái này là......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "……あっ――これは……。"
+    },
+    {
+      "name": "",
+      "text": "Victoire Pisa nhặt lấy một đoạn hàng rào nằm lẻ loi bên đường. Hình như nó bị hỏng nên không còn gắn liền với các đoạn hàng rào khác nữa......",
+      "jpname": "モノローグ",
+      "jptext": "ヴィクトワールピサは、ぽつんと置かれた\n柵を拾う。どうやら壊れているようで、\n他の柵と連結していないようだ……。",
+      "choice_data_list": [
+        "Hay lát nữa anh báo lại cho người quản lý nhé"
+      ],
+      "jpchoice_data_list": [
+        "後で管理の人に伝えておこうか"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "......Đúng, là vậy ạ. ......Đúng ra để yên như vậy vẫn là tốt nhất, nhưng mà......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "……そう、ですね。\n……そっとしておくのが一番、ですが……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "......Không, vẫn là nên! Em sửa tạm chiếc hàng rào này lại có được không ạ......?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "……いえ、やはり！　この柵、\n応急修理をしてもよいでしょうか……？"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hở? Pisa-san định tự sửa luôn sao ạ......?",
+      "jpname": "ブエナビスタ",
+      "jptext": "えっ？　ピサさんが修理を……？"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Nhìn đoạn hàng rào này...... tôi thật sự không đành lòng bỏ mặc được.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "この子のこと……\nどうしても、放っておけないんです。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Xung quanh đều có đồng bạn, vậy mà...... chỉ riêng mình nó lại mang bộ dạng thế này...... ——hệt như đang cô độc một mình vậy.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "周りに仲間がいるのに……\nこの子だけ、こんな姿のまま……\n――まるで、ひとりぼっち。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Đ-Đúng thật...... nhìn nó cứ lẻ loi thế nào ấy...... Vậy để tôi cũng phụ một tay với!",
+      "jpname": "ブエナビスタ",
+      "jptext": "た、確かに……なんだかポツンとしていて……\nあの、私も手伝いますっ！",
+      "choice_data_list": [
+        "(Hai người tốt bụng quá mức đang đồng điệu với nhau sao......!?)"
+      ],
+      "jpchoice_data_list": [
+        "（優しすぎる同士で共鳴している……！？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "——Sau đó, khi đã sửa tạm chiếc hàng rào xong xuôi, nhóm Victoire Pisa liền đi tìm người quản lý để trình bày lại sự việc.",
+      "jpname": "モノローグ",
+      "jptext": "――それから、柵を応急修理し終えた\nヴィクトワールピサたちは、\n事情を説明するため管理人を探していた。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Theo lời nhân viên văn phòng thì chú ấy đang ở phía này...... Ủa——",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "事務所の方が言うには、こちらの方に……\nあっ――"
+    },
+    {
+      "name": "Quản lý công viên tự nhiên",
+      "text": "Gay go thật đấy. Thế này thì chắc một thời gian nữa chưa dùng lại được rồi......",
+      "jpname": "自然公園の管理人",
+      "jptext": "まいったな。\nこれじゃあ、しばらくは使えないか……。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Ôi trời ơi! Con đường leo núi bị tàn phá nặng quá......! Đã xảy ra chuyện gì vậy ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "まあ！　登山道が荒れ果てて……！\nどうかされたのですか？"
+    },
+    {
+      "name": "Quản lý công viên tự nhiên",
+      "text": "À, có một trận sạt lở đất nhỏ ấy mà. Khôi phục lại chỗ này chắc tốn công lắm đây...... Như các cháu thấy đấy, đường bị chặn đứt hoàn toàn rồi.",
+      "jpname": "自然公園の管理人",
+      "jptext": "ああ、ちょっと土砂崩れがあってね。\nこいつは復旧に骨が折れそうだ……\nご覧の通り、完全に遮断されてるしな。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "......",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "………………。",
+      "choice_data_list": [
+        "Pisa......?"
+      ],
+      "jpchoice_data_list": [
+        "ピサ……？"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Chú ơi...... việc khôi phục lại chỗ này, chú có thể cho cháu phụ một tay được không ạ?",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "あの……その復旧、お手伝いをさせて\nいただけないでしょうか。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Cháu muốn nối liền con đường leo núi này lại như ban đầu!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "この登山道を、\n元通りに繋げたいんです！",
+      "choice_data_list": [
+        "Hảaaa!?"
+      ],
+      "jpchoice_data_list": [
+        "えええっ！？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Ch-Chờ chút đã! Dù nói thế nào đi nữa thì việc này cũng quá sức quá rồi Pisa-san ơi......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "ま、待って下さい！　いくらなんでも、\nそれは頑張りすぎですよピサさん……！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Cảm ơn Buena-san đã lo lắng. Thế nhưng...... tôi vẫn không thể làm ngơ được.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ご心配ありがとうございます。\nそれでも……私は、放っておけない。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Con đường leo núi này chắc hẳn đã từng được rất nhiều người đặt chân qua.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "この登山道はきっと、\nたくさんの人に歩まれた道だと思うんです。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Vừa tận hưởng thiên nhiên tươi đẹp, vừa tràn ngập tiếng cười...... một con đường tuyệt vời như thế.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "美しい自然を楽しみながら、笑顔があふれる\n……そんな、素晴らしい道。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Nếu con đường này bị cắt đứt...... thì sự kết nối giữa mọi người cũng sẽ tan biến mất.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "もしこの道が断たれてしまえば……\nみなさんとの繋がりが、消えてしまいます。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Chính tôi cũng hiểu là mình đang đòi hỏi điều quá đáng. ......Thế nhưng——",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "無理を言っているのは、私もわかっています。\n……ですが――"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Tôi không muốn mối liên kết đáng quý này—— bị đứt đoạn đâu......!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "この愛しき繋がりが――\n途切れてしまうのは、嫌なんです……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Pisa-san...... tất cả vì nụ cười của mọi người......! Nhưng mà...... một mình nối lại cả con đường thì đúng là quá liều lĩnh rồi......",
+      "jpname": "ブエナビスタ",
+      "jptext": "ピサさん……みんなの笑顔のために……！\nっ、でも……\nひとりで道を繋ぐなんて、無茶です……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "——Chính vì thế, tôi cũng sẽ làm cùng cậu. Nếu cả hai cùng hợp sức, nhất định—— chúng ta sẽ nối liền được thôi!",
+      "jpname": "ブエナビスタ",
+      "jptext": "――だから、私もやります。\nふたりでやれば、きっと――繋げるはずです！",
+      "choice_data_list": [
+        "Hả, cả Buena nữa sao!?",
+        "Ớ, cả Buena cũng tham gia luôn à!?"
+      ],
+      "jpchoice_data_list": [
+        "ええっ、君まで！？",
+        "ええっ、貴方まで！？"
+      ]
+    },
+    {
+      "name": "Quản lý công viên tự nhiên",
+      "text": "Hai cháu đã nói tới mức đó rồi......! Ừ, chú hiểu rồi. Nhưng tuyệt đối không được làm quá sức đấy nhé!",
+      "jpname": "自然公園の管理人",
+      "jptext": "あんたら、そこまで……！\nああ、わかったよ。\nただし、無茶だけはするんじゃないぞ！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Chúng cháu cảm ơn chú nhiều lắm ạ! Nhất định chúng cháu sẽ nối lại được......!",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ありがとうございますっ。\n必ず、繋いでみせます……！"
+    },
+    {
+      "name": "Pisa & Buena",
+      "text": "——Hàaaaa! ——Yaaaaa!",
+      "jpname": "ピサ＆ブエナ",
+      "jptext": "――はぁあああああっ！\n――やぁあああああっ！"
+    },
+    {
+      "name": "Quản lý công viên tự nhiên",
+      "text": "K-Kinh ngạc thật...... Chỉ trong nháy mắt mà đã dọn dẹp san phẳng gần xong rồi......!",
+      "jpname": "自然公園の管理人",
+      "jptext": "す、すげえ……\nあっという間に整備されていく……！"
+    },
+    {
+      "name": "Quản lý công viên tự nhiên",
+      "text": "Đi lại được luôn rồi này......! Nhờ có hai cháu mà chú đỡ được bao nhiêu việc đấy! Thế này thì chẳng mấy chốc mà mở lại được ngay thôi!",
+      "jpname": "自然公園の管理人",
+      "jptext": "もう歩けるようになっちまった……！\nふたりとも、助かったよ！\nこれならすぐ使えるようになるぞ！"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Không có gì đâu ạ, tụi cháu mới phải cảm ơn chú. ......Có thể bảo vệ được mối liên kết này thật sự là điều tuyệt vời nhất rồi.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "いえ、こちらこそ。\n……この繋がりを守ることができて、\n本当によかったです。",
+      "choice_data_list": [
+        "Cả hai em đúng là có lòng tốt tầm cỡ thế giới đấy!",
+        "Cả hai em đều tốt bụng ở đẳng cấp thế giới luôn nhỉ!",
+        "Anh cũng thấy muốn kết nối điều gì đó rồi đấy......",
+        "Tự dưng anh cũng muốn thử gắn kết thứ gì đó quá......"
+      ],
+      "jpchoice_data_list": [
+        "ふたりとも、世界級の優しさだな！",
+        "ふたりとも、世界級の優しさだね！",
+        "俺も、何か繋げたくなってきたかも……",
+        "私も、何か繋げたくなってきたかも……"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Không có gì đâu ạ, tụi cháu mới phải cảm ơn chú. ......Có thể bảo vệ được mối liên kết này thật sự là điều tuyệt vời nhất rồi.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "いえ、こちらこそ。\n……この繋がりを守ることができて、\n本当によかったです。",
+      "choice_data_list": [
+        "Cả hai em đúng là có lòng tốt tầm cỡ thế giới đấy!",
+        "Cả hai em đều tốt bụng ở đẳng cấp thế giới luôn nhỉ!",
+        "Anh cũng thấy muốn kết nối điều gì đó rồi đấy......",
+        "Tự dưng anh cũng muốn thử gắn kết thứ gì đó quá......"
+      ],
+      "jpchoice_data_list": [
+        "ふたりとも、世界級の優しさだな！",
+        "ふたりとも、世界級の優しさだね！",
+        "俺も、何か繋げたくなってきたかも……",
+        "私も、何か繋げたくなってきたかも……"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Tầm cỡ thế giới, sao ạ......? Hi hi, đúng thật đấy. Buena-san quả là người luôn biết thấu hiểu và sẻ chia với người khác mà.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "世界級、ですか……？　ふふ、確かに。\nブエナさんはとても、\n他人に寄り添える方ですもの。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Đâu có, chính Pisa-san mới thế chứ. Tấm lòng ấm áp của cậu từng khiến tôi bật khóc bao nhiêu lần rồi đấy.",
+      "jpname": "ブエナビスタ",
+      "jptext": "いえ、ピサさんこそ。貴方の温かい思い遣り、\n何度も泣いちゃいましたから。",
+      "choice_data_list": [
+        "Thấy chưa, quả nhiên cả hai em đều đạt đẳng cấp thế giới mà"
+      ],
+      "jpchoice_data_list": [
+        "ほらね、やっぱりふたりとも世界級だ"
+      ]
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hi hi...... Nếu đã vậy thì lúc này em xin phép được tự hào một chút ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ふふ……\nそれならば、今は胸を張ろうと思います。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "E he he, hình như tôi hơi hiểu rồi đấy...... Cứ ở cạnh Pisa-san là tự nhiên tôi cũng muốn nối liền lại những gì trông cô đơn lẻ loi ấy.",
+      "jpname": "ブエナビスタ",
+      "jptext": "えへへ、ちょっとわかるかもしれません……。\nピサさんと一緒にいると、なんだか私も\n寂しそうなものは繋げてあげたいな～って。"
+    },
+    {
+      "name": "Victoire Pisa",
+      "text": "Hi hi. ......Đó chẳng phải vì cả hai người đều là những người dịu dàng sao ạ.",
+      "jpname": "ヴィクトワールピサ",
+      "jptext": "ふふ。……それは、おふたりが\n優しい方だからではないでしょうか。"
+    }
+  ]
+}

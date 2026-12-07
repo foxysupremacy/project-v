@@ -1,0 +1,384 @@
+{
+  "title": "Du ngoạn đường đua",
+  "jptitle": "レース遊山",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, Stay Gold đột ngột đòi đi cắm trại trên núi, thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "ある日、山でキャンプしたいと言い出した\nステイゴールドであったが――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Hửm? Tôi chẳng lên kế hoạch gì trước cả.",
+      "jpname": "ステイゴールド",
+      "jptext": "ん？　何の予定も決めてないぞ。",
+      "choice_data_list": [
+        "Quả nhiên đúng như anh nghĩ mà......"
+      ],
+      "jpchoice_data_list": [
+        "やっぱり、そうだったか～……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trong khi đó, vừa nghe tin đi cắm trại là tôi đã vội vàng đi mua từ dụng cụ cắm trại, lương thực cho tới cả hộp sơ cứu――",
+      "jpname": "モノローグ",
+      "jptext": "一方自分はキャンプと聞き、\nキャンプ道具に食料品、救急箱まで\n急いで買ってきたのだが――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Đừng lo. Không có vấn đề gì đâu.",
+      "jpname": "ステイゴールド",
+      "jptext": "心配するな。何も問題はないさ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Này, cây đó là nấm độc đấy. Dù có thấy sâu bọ gặm thì cũng không có nghĩa là an toàn đâu.",
+      "jpname": "ステイゴールド",
+      "jptext": "おい、それは毒キノコだぞ。\n虫が食ってるといっても安全なわけじゃない。"
+    },
+    {
+      "name": "",
+      "text": "Vì đây là khu cắm trại cho phép hái nấm nên tôi cùng em ấy đi hái nấm. ......Đến khi nhận ra thì có vẻ hai chúng tôi đã đi vào tận sâu trong núi.",
+      "jpname": "モノローグ",
+      "jptext": "キノコ狩りができるキャンプ場であったため、\n彼女とキノコを採っていく。\n……気がつくと、山奥まで来たようだった。",
+      "choice_data_list": [
+        "Liệu có quay lại khu cắm trại suôn sẻ được không em"
+      ],
+      "jpchoice_data_list": [
+        "ちゃんとキャンプ場に戻れるかな"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Không cần phải lo đâu. Trên áo tôi có gắn sẵn la bàn rồi mà.",
+      "jpname": "ステイゴールド",
+      "jptext": "心配はいらないさ。\n私の服には方位磁石がついてるからな。",
+      "choice_data_list": [
+        "(Trang phục thi đấu mà gắn...... cả la bàn sao......?)"
+      ],
+      "jpchoice_data_list": [
+        "（勝負服に……方位磁石……？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhắc mới nhớ, ngay từ đầu tôi cũng đã thắc mắc không hiểu tại sao em ấy lại mặc trang phục thi đấu để đi du lịch rồi――",
+      "jpname": "モノローグ",
+      "jptext": "それを言えば、そもそもなぜ勝負服を\n旅行時に着ているのかも疑問ではあったが――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "――Hửm? Gì thế? Gần đây có sông à?",
+      "jpname": "ステイゴールド",
+      "jptext": "――ん？　なんだ？　川が近いのか？"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "À nhắc mới nhớ, ở đây được phép câu cá đấy nhỉ. Mất công tới rồi, ra xem thử không anh? Bắt được cá sông là có bữa ngon thịnh soạn luôn.",
+      "jpname": "ステイゴールド",
+      "jptext": "そういえば釣りをしてもいいんだったな。\nせっかくだ、行ってみるか。\n川魚でも獲れたらごちそうになるしな。"
+    },
+    {
+      "name": "",
+      "text": "Nói là vậy nhưng làm gì có dụng cụ. Cần câu không có, mà xiên bắt cá cũng chẳng có nốt.",
+      "jpname": "モノローグ",
+      "jptext": "と言っても道具がない。\n釣り具もなければ、銛もないのである。",
+      "choice_data_list": [
+        "Thế làm sao em bắt được cá đây?",
+        "Em định bắt cá bằng cách nào thế?"
+      ],
+      "jpchoice_data_list": [
+        "どうやって魚を手にするんだ？",
+        "どうやって魚を手にするの？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Làm sao ấy hả――",
+      "jpname": "ステイゴールド",
+      "jptext": "どうってそりゃ――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Tự chế cần câu chứ sao.",
+      "jpname": "ステイゴールド",
+      "jptext": "釣り竿を作る。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Trên trang phục thi đấu của tôi có gắn sẵn cả dao lẫn đèn lồng mà. Vừa soi sáng chỗ làm vừa vót gỗ là xong ngay.",
+      "jpname": "ステイゴールド",
+      "jptext": "私の勝負服にはナイフに\nランタンもついてある。\n手元を照らしつつ、木を削ればいい。",
+      "choice_data_list": [
+        "Là trang phục thi đấu mà sao lại gắn mấy món đồ nghề đó chứ!?"
+      ],
+      "jpchoice_data_list": [
+        "勝負服なのに、なんでそんな道具たちが！？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Thì là để dùng vào những lúc như thế này chứ sao. Nào―― bắt đầu thôi!",
+      "jpname": "ステイゴールド",
+      "jptext": "そりゃ、こういうときのためさ。\nさて――始めるか！"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Ồ, cắn câu rồi kìa. Đớp mồi khỏe ra phết.",
+      "jpname": "ステイゴールド",
+      "jptext": "……おっ、引っかかったな。\nいい食いっぷりだ。",
+      "choice_data_list": [
+        "Ồ, làm được rồi kìa!",
+        "Hay lắm, bắt được rồi nhé!"
+      ],
+      "jpchoice_data_list": [
+        "お、やったな！",
+        "お、やったね！"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "............Được rồi.",
+      "jpname": "ステイゴールド",
+      "jptext": "…………よしっ。"
+    },
+    {
+      "name": "",
+      "text": "Đang mải nhìn thành quả câu cá của em ấy thì―― tôi cảm thấy một lực kéo giật mạnh từ cần câu của tôi.",
+      "jpname": "モノローグ",
+      "jptext": "彼女の釣果ばかり見ていると――\nぐいぐいと引っ張られる感触がした。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Này, cần của anh cũng đang cắn câu rồi kìa.",
+      "jpname": "ステイゴールド",
+      "jptext": "おい、あんたのも引いてるぞ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Con này to đấy! Hàng cực phẩm luôn rồi.",
+      "jpname": "ステイゴールド",
+      "jptext": "こいつはでかいな！　かなりの上物だ。",
+      "choice_data_list": [
+        "! ......N-Nặng quá!!"
+      ],
+      "jpchoice_data_list": [
+        "！……お、重い！！"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Này này, cố lên nào! Hôm nay có tiệc thịnh soạn rồi đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "おいおい、頑張れ！\n今日はごちそうだぞ。"
+    },
+    {
+      "name": "",
+      "text": "Tôi dồn hết sức lực giật mạnh cần câu lên. Theo làn nước bắn tung tóe, một thân cá cỡ lớn hiện ra ngay trước mắt.",
+      "jpname": "モノローグ",
+      "jptext": "力を振り絞り、勢いよく釣り竿をあげる。\n水しぶきと共に大きな魚体が目の前に現れた。",
+      "choice_data_list": [
+        "Câu được rồi!!"
+      ],
+      "jpchoice_data_list": [
+        "釣ったぞー！！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chúng tôi chế biến số nguyên liệu kiếm được hôm nay. Tối nay sẽ có món cá và nấm nướng giấy bạc.",
+      "jpname": "モノローグ",
+      "jptext": "今日獲った食料を調理する。\n今晩はキノコと魚のホイル焼きだ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "――Àa, hôm nay lại là một chuyến đi tuyệt vời nữa nhỉ.",
+      "jpname": "ステイゴールド",
+      "jptext": "――ああ、今日もいい旅だったな。"
+    },
+    {
+      "name": "",
+      "text": "Đi hái nấm, rồi lại câu cá. Xong xuôi còn nấu nướng nữa―― Đúng là một ngày mà tính đa năng của bộ trang phục thi đấu tỏa sáng rực rỡ.",
+      "jpname": "モノローグ",
+      "jptext": "キノコ採りに出向き、魚を釣る。\nそして料理と――\n勝負服の多機能性が目立った一日だった。",
+      "choice_data_list": [
+        "Bộ trang phục thi đấu đó ngoài đường đua ra cũng đắc lực phết nhỉ",
+        "Ngoài đường đua ra, bộ trang phục thi đấu đó cũng phát huy hết công năng nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "その勝負服、レース以外でも大活躍だな",
+        "その勝負服、レース以外でも大活躍だね"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Tôi đã bảo rồi mà? Chẳng có vấn đề gì đâu. ――Vì tôi có bộ trang phục thi đấu này rồi.",
+      "jpname": "ステイゴールド",
+      "jptext": "だから言ったろ？　何も問題はないって。\n――私には勝負服があるからな。",
+      "choice_data_list": [
+        "Công nhận, tính năng vượt trội thật đấy",
+        "Đúng thật, công năng quá đỉnh luôn mà"
+      ],
+      "jpchoice_data_list": [
+        "確かに、抜群の機能性だもんな",
+        "確かに、抜群の機能性だもんね"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ưm, để xem nào...... Thay vì nói là tính năng thì......",
+      "jpname": "ステイゴールド",
+      "jptext": "ん～、そうだなぁ。\n機能性というよりは……。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Là để tận hưởng hành trình nhiều hơn nữa. Nó là bộ trang phục được tạo ra vì mục đích đó đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "旅をより楽しむため。\nそういう服なんだ、こいつは。"
+    },
+    {
+      "name": "",
+      "text": "Trang phục thi đấu là vật dụng để tận hưởng chuyến đi. Thế nhưng em ấy lại mặc nó cả khi chạy đua.",
+      "jpname": "モノローグ",
+      "jptext": "勝負服は旅を楽しむための道具。\nでも彼女はそれを、レースでも着ている。",
+      "choice_data_list": [
+        "Thế còn lý do em mặc nó khi chạy đua thì sao?"
+      ],
+      "jpchoice_data_list": [
+        "だったら、レースでそれを着るのは？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Này, Trainer. Anh nghĩ giữa chuyến du ngoạn và cuộc đua có gì khác nhau không?",
+      "jpname": "ステイゴールド",
+      "jptext": "……なあ、トレーナー。\n旅とレースに何の違いがあると思う？"
+    },
+    {
+      "name": "",
+      "text": "Trước câu hỏi bất ngờ của em ấy, tôi dừng tay lại suy ngẫm.",
+      "jpname": "モノローグ",
+      "jptext": "突然の彼女の問いに、手を止めて考えてみる。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Du ngoạn là để tận hưởng, còn cuộc đua là chuyện thắng thua...... kiểu thế à?",
+      "jpname": "ステイゴールド",
+      "jptext": "旅は楽しむもので、\nレースは勝負事……とかか？",
+      "choice_data_list": [
+        "Ừ. Có lẽ là như vậy đấy"
+      ],
+      "jpchoice_data_list": [
+        "そう。それはあるかも"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Chắc thế nhỉ. Nhưng mà...... để xem nào.",
+      "jpname": "ステイゴールド",
+      "jptext": "だろうな。でも……そうだな。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Cả những chuyến đi thế này, lẫn các cuộc đua...... đều là một phần của hành trình dài, anh không nghĩ vậy sao?",
+      "jpname": "ステイゴールド",
+      "jptext": "こういった旅も、レースも……\n長旅のひとつ、そう思わないか？"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Bộ trang phục này là thứ dùng để tận hưởng hành trình dài ấy. Chỉ đơn giản thế thôi.",
+      "jpname": "ステイゴールド",
+      "jptext": "この服はそんな長旅を楽しむためのもの。\nそれだけさ。"
+    },
+    {
+      "name": "",
+      "text": "'Tận hưởng hành trình'―― Để hiểu em ấy hơn, tôi nghĩ bản thân cần phải trau dồi cảm quan nhiều hơn nữa.",
+      "jpname": "モノローグ",
+      "jptext": "『旅を楽しむ』――彼女を知るためにもっと\n感性を磨かなければならない。そう思った。",
+      "choice_data_list": [
+        "Hay là thử bắt chước theo em một lần xem sao nhỉ",
+        "Có khi nào anh thử học theo cách của em một lần nhỉ",
+        "Anh cũng muốn có một bộ đồ sinh tồn riêng quá"
+      ],
+      "jpchoice_data_list": [
+        "一度、君の真似をしてみようかな",
+        "一度、貴方の真似をしてみようかな",
+        "自分のサバイバル服が欲しいな"
+      ]
+    },
+    {
+      "name": "",
+      "text": "'Tận hưởng hành trình'―― Để hiểu em ấy hơn, tôi nghĩ bản thân cần phải trau dồi cảm quan nhiều hơn nữa.",
+      "jpname": "モノローグ",
+      "jptext": "『旅を楽しむ』――彼女を知るためにもっと\n感性を磨かなければならない。そう思った。",
+      "choice_data_list": [
+        "Hay là thử bắt chước theo em một lần xem sao nhỉ",
+        "Có khi nào anh thử học theo cách của em một lần nhỉ",
+        "Anh cũng muốn có một bộ đồ sinh tồn riêng quá"
+      ],
+      "jpchoice_data_list": [
+        "一度、君の真似をしてみようかな",
+        "一度、貴方の真似をしてみようかな",
+        "自分のサバイバル服が欲しいな"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Bắt chước làm gì...... Chuyện đó không cần thiết đâu. Giống hệt nhau thì chán chết đi được.",
+      "jpname": "ステイゴールド",
+      "jptext": "真似だなんて……そんなのは必要ない。\n同じだとつまらないじゃないか。",
+      "choice_data_list": [
+        "Ơ, nhưng mà......"
+      ],
+      "jpchoice_data_list": [
+        "え、でも……"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Có anh ở bên cũng giúp tôi nhớ lại nhiều điều lắm. Như ký ức lần đầu tiên đi cắm trại trên núi chẳng hạn.",
+      "jpname": "ステイゴールド",
+      "jptext": "あんたがいることで思い出すこともある。\n初めて山でキャンプしたときの記憶とかな。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Thế nên, anh cứ tận hưởng theo đúng con người thật của mình là được. Đúng không nào?",
+      "jpname": "ステイゴールド",
+      "jptext": "だから、あんたはありのままで\n楽しめばいい。そうだろ？"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ồ, vậy thì đi mua thử không anh?",
+      "jpname": "ステイゴールド",
+      "jptext": "お、なら買いに行ってみるか？"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Cái áo kia trông ổn áp phết đấy chứ! Có tận mấy chục cái túi luôn kìa.",
+      "jpname": "ステイゴールド",
+      "jptext": "あれとかいいじゃないか！\nポケットの数が何十個もあるぞ。"
+    },
+    {
+      "name": "",
+      "text": "Công nhận tính tiện dụng vượt trội thật. Đút vừa cả điện thoại, ô gấp lẫn sạc dự phòng luôn.",
+      "jpname": "モノローグ",
+      "jptext": "確かに機能性は抜群だ。スマホや折り畳み傘、\nモバイルバッテリーだって入れられる。",
+      "choice_data_list": [
+        "Bộ đồ này trông khiến chuyến đi thú vị hơn hẳn nhỉ",
+        "Mặc bộ đồ này đi du ngoạn chắc vui lắm đây"
+      ],
+      "jpchoice_data_list": [
+        "旅が面白くなりそうな服だな",
+        "旅が面白くなりそうな服だね"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ồ, anh bắt đầu hiểu ra rồi đấy. Điều quan trọng nhất là mình có tận hưởng được nó hay không...... chỉ thế thôi.",
+      "jpname": "ステイゴールド",
+      "jptext": "おっ、わかってきたな。\n一番重要なのは楽しめるか……それだけさ。"
+    }
+  ]
+}

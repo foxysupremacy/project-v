@@ -1,0 +1,532 @@
+{
+  "title": "Viếng đền đầu năm",
+  "jptitle": "初詣",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Cuối cùng cũng bước sang năm Cấp Senior của Stay Gold......",
+      "jpname": "モノローグ",
+      "jptext": "ついに迎えた、\nステイゴールドのシニア級の年――"
+    },
+    {
+      "name": "",
+      "text": "......Hiếm hoi lắm mới được chính Stay Gold mở lời rủ 'đi viếng đền đầu năm không', nên tôi đã cùng em ấy ra ngoài từ tận đêm khuya, cơ mà......",
+      "jpname": "モノローグ",
+      "jptext": "……珍しくステイゴールドのほうから\n『初詣に行かないか』と誘われたので、\n夜のうちから彼女と出かけていたのだが――",
+      "choice_data_list": [
+        "(Lại đi xa tít mù khơi thế này rồi......)"
+      ],
+      "jpchoice_data_list": [
+        "（また随分と遠くに来たなぁ……）"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Phù...... Không khí trong lành, dễ chịu thật đấy......",
+      "jpname": "ステイゴールド",
+      "jptext": "ふ～……\n空気が澄んでて、気持ちいいなぁ……。",
+      "choice_data_list": [
+        "Thế hôm nay nơi hai ta định tới là chỗ nào vậy em?",
+        "Nơi hai ta sắp tới hôm nay là địa điểm thế nào thế em?"
+      ],
+      "jpchoice_data_list": [
+        "それで、今日行く場所はどんな所なんだ？",
+        "それで、今日行く場所はどんな所なの？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Tôi cũng chẳng rõ nữa.",
+      "jpname": "ステイゴールド",
+      "jptext": "私もよくわからん。",
+      "choice_data_list": [
+        "Hả"
+      ],
+      "jpchoice_data_list": [
+        "えっ"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Nghe đồn sâu trong dãy núi quanh đây có một ngôi đền huyền ảo nào đó.",
+      "jpname": "ステイゴールド",
+      "jptext": "ここらへんの山奥に、\nなんでも幻の神社があるらしい。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Nếu mà viếng được nơi đó thì chẳng phải thú vị lắm sao?",
+      "jpname": "ステイゴールド",
+      "jptext": "そこを詣でられたら、面白そうじゃないか？",
+      "choice_data_list": [
+        "Chà, nghe cũng hấp dẫn thật đấy, nhưng mà......"
+      ],
+      "jpchoice_data_list": [
+        "まぁ、それはそうだけど――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Quả thực thông tin ít ỏi quá mức rồi. Xem ra ngay từ đầu năm mới đã sắp thành một chuyến phiêu lưu nhỏ đây......!",
+      "jpname": "モノローグ",
+      "jptext": "さすがに情報が少ない気もする。\nこれは年始から、\nちょっとした冒険になりそうだ……！"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ôi dào, nếu không tìm thấy thì coi như đi lễ ngắm bình minh tuyệt đẹp là xong chứ gì. Trước mắt cứ thử đi xem sao đã.",
+      "jpname": "ステイゴールド",
+      "jptext": "なぁに、見つからなかったら\n綺麗な朝日を詣でたってことにすりゃいいさ。\nとりあえず、行ってみよう。"
+    },
+    {
+      "name": "",
+      "text": "Thế rồi khi hai người tiến vào đường núi, mặt trời vừa ló rạng lên một chút thì......",
+      "jpname": "モノローグ",
+      "jptext": "そうして山道に入り、\n少し日が昇ってくると――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Hừm. Sương mù dày đặc thật đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "……ふむ。随分と霧が深いな。",
+      "choice_data_list": [
+        "Điện thoại cũng mất sóng rồi. Không xác định được vị trí hiện tại luôn......"
+      ],
+      "jpchoice_data_list": [
+        "スマホも圏外だ。現在地がわからない……"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Thôi thì cứ nhắm tới chỗ nào thoáng đãng mà đi vậy. Tới đó rồi kiểu gì cũng biết được gì đó thôi.",
+      "jpname": "ステイゴールド",
+      "jptext": "ま、見晴らしのいい場所を目指してみるか。\nそうすれば、何かわかるさ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Sương dày lắm đấy, đừng có đi tách xa quá nhé. Bị lạc lúc này thì rắc rối to thật đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "霧が深いから、あまり離れるなよ。\nはぐれると、さすがにまずい。",
+      "choice_data_list": [
+        "Anh biết rồi......!"
+      ],
+      "jpchoice_data_list": [
+        "わかった……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế là tôi cùng Stay Gold cẩn thận dò đường tiến xuyên qua khu rừng phủ đầy sương mù......",
+      "jpname": "モノローグ",
+      "jptext": "そうしてステイゴールドと、\n霧深い森を注意深く進み――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Được rồi, sương bắt đầu tan dần rồi kia......",
+      "jpname": "ステイゴールド",
+      "jptext": "……よし、霧が晴れてきたぞ――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Đây là......",
+      "jpname": "ステイゴールド",
+      "jptext": "ここは……――"
+    },
+    {
+      "name": "",
+      "text": "Chúng tôi bước ra được một khoảng đất trống, nhưng...... nơi đây tĩnh mịch đến lạ thường. Và chẳng hiểu sao, lòng bỗng dâng lên cảm giác muốn chỉnh đốn lại tư thế cho ngay ngắn.",
+      "jpname": "モノローグ",
+      "jptext": "開けた場所に出たのだが……妙に静かだ。\nそして何故か、背筋を正したい心持ちになる。",
+      "choice_data_list": [
+        "Đây chính là ngôi đền huyền ảo sao......?"
+      ],
+      "jpchoice_data_list": [
+        "ここが、幻の神社……？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Không. Xem ra không phải rồi. Cảm giác này là......",
+      "jpname": "ステイゴールド",
+      "jptext": "…………いや。どうも違うみたいだ。\nこの感じは――"
+    },
+    {
+      "name": "???",
+      "text": "......Vốn dĩ, nơi này là vùng đất cấm.",
+      "jpname": "？？？",
+      "jptext": "――――本来であれば、此処は禁足地です。"
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "Thế nhưng thỉnh thoảng, những vị như hai người đây lại được duyên phận dẫn lối mà hiện diện nơi này......",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "しかし時折、貴方たちのような方々が、\n縁に引き寄せられ、現れる……。"
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "......Có lẽ nên nói một tiếng chào mừng nhỉ.",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "……ようこそ、と言うべきなのでしょうね。"
+    },
+    {
+      "name": "",
+      "text": "......Không biết bà ấy đã đứng ở đó từ lúc nào? Một cụ bà Mã Nương khoác trên mình bộ kimono đang đứng sừng sững tại đó. Phong thái uy nghiêm thanh tao ấy khiến tôi bất giác thấy căng thẳng......",
+      "jpname": "モノローグ",
+      "jptext": "……いつからそこにいたのだろうか？\n着物に身を包んだ高齢のウマ娘が立っていた。\nその凜とした佇まいに、妙に緊張する……。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Xin lỗi nhé. Tại tôi không biết đây là đất cấm. ......Hay là chúng tôi nên rời đi ngay bây giờ?",
+      "jpname": "ステイゴールド",
+      "jptext": "すまない。禁足地だとは知らなくてね。\n……すぐに立ち去った方がいいかい？"
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "Không đâu. Không cần phải làm thế. Đây âu cũng là một sự tất nhiên. Cứ cầu nguyện rồi hẵng về cũng được mà.",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "いいえ。その必要はありませんよ。\nこれも何かの必然。\n祈っていかれるといいでしょう。",
+      "choice_data_list": [
+        "À, vâng...... Vậy chúng cháu nên cầu điều gì bây giờ ạ?"
+      ],
+      "jpchoice_data_list": [
+        "えっと……何を祈ればいいんでしょうか？"
+      ]
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "Ví dụ như, về chuyến hành trình sắp tới chẳng hạn.",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "たとえば、これからの旅路について。",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Trainer. Đã được bà ấy có nhã ý như vậy thì chúng ta cứ xin phép cầu nguyện một phen đi chứ.",
+      "jpname": "ステイゴールド",
+      "jptext": "……トレーナー。ここはお言葉に甘えて、\n祈らせてもらおうじゃないか。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Một buổi viếng đền đầu năm thế này, cả đời hiếm có dịp trải nghiệm lắm đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "こんな初詣、滅多に味わえないぞ。",
+      "choice_data_list": [
+        "Chuyện đó...... cũng đúng thật, cơ mà......"
+      ],
+      "jpchoice_data_list": [
+        "それは……そうだろうけど――"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Nào, giờ tôi nên cầu điều gì đây nhỉ......",
+      "jpname": "ステイゴールド",
+      "jptext": "さて、私は何を祈るか……――"
+    },
+    {
+      "name": "",
+      "text": "......Noi theo Stay Gold, tôi bình tâm lại và thử cầu nguyện cho chặng đường phía trước của hành trình. Điều đầu tiên thoáng hiện trong đầu tôi là......",
+      "jpname": "モノローグ",
+      "jptext": "……ステイゴールドに倣い、落ち着いて\n自分も旅のこれからについて祈願してみよう。\nパッと思いついたのは――",
+      "choice_data_list": [
+        "Một cơ thể dẻo dai không ngừng bước",
+        "Sức mạnh và kỹ năng vượt qua gian khó",
+        "Tâm thế tận hưởng trọn vẹn mọi điều"
+      ],
+      "jpchoice_data_list": [
+        "歩みを止めない強い体",
+        "困難を乗り越える力と技",
+        "全てを楽しめる心持ち"
+      ]
+    },
+    {
+      "name": "",
+      "text": "......Để từ nay về sau vẫn có thể sải bước trên hành trình mà không bị đứt quãng.",
+      "jpname": "モノローグ",
+      "jptext": "……この先も、途切れることなく\n旅路を往けるように。"
+    },
+    {
+      "name": "",
+      "text": "Tôi thành tâm cầu nguyện cho thân thể của Stay Gold sẽ mãi luôn khỏe mạnh và vững vàng.",
+      "jpname": "モノローグ",
+      "jptext": "ステイゴールドの体が\n丈夫であり続けることを、強く祈願した。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Haha. Anh cầu khẩn kỹ càng quá nhỉ.",
+      "jpname": "ステイゴールド",
+      "jptext": "……ハハッ。\n随分と念入りな祈りだな。",
+      "choice_data_list": [
+        "Stego, em đã cầu nguyện gì thế?",
+        "Stego này, em cầu điều gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "ステゴは、何を祈ったんだ？",
+        "ステゴは、何を祈ったの？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Bí mật.",
+      "jpname": "ステイゴールド",
+      "jptext": "内緒。"
+    },
+    {
+      "name": "",
+      "text": "......Để mai sau dù có đối diện với bất kỳ nghịch cảnh nào, em ấy vẫn có thể vượt qua tất thảy.",
+      "jpname": "モノローグ",
+      "jptext": "……この先、どのような困難を前にしても、\n彼女がそれを乗り越えていけるように。"
+    },
+    {
+      "name": "",
+      "text": "Tôi cầu mong cho Stay Gold ngày càng trưởng thành mạnh mẽ hơn nữa, và bản thân tôi cũng đủ sức giúp em ấy vươn tới tầm cao ấy.",
+      "jpname": "モノローグ",
+      "jptext": "ステイゴールドがより強く成長することを、\n自分が彼女を成長させられることを、願った。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Haha. Anh cầu khẩn kỹ càng quá nhỉ.",
+      "jpname": "ステイゴールド",
+      "jptext": "……ハハッ。\n随分と念入りな祈りだな。",
+      "choice_data_list": [
+        "Stego, em đã cầu nguyện gì thế?",
+        "Stego này, em cầu điều gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "ステゴは、何を祈ったんだ？",
+        "ステゴは、何を祈ったの？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Bí mật.",
+      "jpname": "ステイゴールド",
+      "jptext": "内緒。"
+    },
+    {
+      "name": "",
+      "text": "......Để từ nay về sau dù có chuyện gì xảy ra, Stay Gold vẫn có thể tận hưởng hết mình.",
+      "jpname": "モノローグ",
+      "jptext": "……この先、何があっても\nステイゴールドが楽しめるように。"
+    },
+    {
+      "name": "",
+      "text": "Tôi cầu nguyện cho tâm hồn em mãi giữ nguyên sắc vàng rực rỡ không đổi, và bản thân tôi cũng có thể giữ vững tâm thế ấy cùng em.",
+      "jpname": "モノローグ",
+      "jptext": "彼女の心持ちが黄金のまま変わらないことと、\n自分もそうあり続けられることを、祈願した。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Haha. Anh cầu khẩn kỹ càng quá nhỉ.",
+      "jpname": "ステイゴールド",
+      "jptext": "……ハハッ。\n随分と念入りな祈りだな。",
+      "choice_data_list": [
+        "Stego, em đã cầu nguyện gì thế?",
+        "Stego này, em cầu điều gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "ステゴは、何を祈ったんだ？",
+        "ステゴは、何を祈ったの？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Bí mật.",
+      "jpname": "ステイゴールド",
+      "jptext": "内緒。"
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "......Nhân tiện, vị Mã Nương đây. Tôi có thể hỏi quý danh của cô được không?",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "……時に、ウマ娘の貴方。お名前を伺っても？"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Stay Gold.",
+      "jpname": "ステイゴールド",
+      "jptext": "……ステイゴールド。"
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "Stay Gold-san. ......Xem ra cô đang kết nối với vô số mối nhân duyên nhỉ.",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "ステイゴールドさん。……貴方は、\n随分多くの縁と繋がっているようですね。"
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "Và ngay lúc này, những mối nhân duyên ấy đang cuộn thành một vòng xoáy khổng lồ, hóa thành hỗn mang.",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "そして今、その縁は巨大な渦を成し、\n混沌と化している。"
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "......Đến mức làm xáo trộn cả lẽ thường của thế gian.",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "――――世の理を乱すほどに。"
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "......Với tấm lòng của một người già lắm chuyện, tôi xin mạn phép hỏi một câu.",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "……老婆心から、お尋ねしましょう。"
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "Cô vẫn định cứ thế mà tiếp tục bước đi sao?",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "貴方は、このまま往くつもりですか？"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Phải. Tôi định sẽ vừa tận hưởng vừa bước tiếp đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "……ああ。\n楽しんで往くつもりだよ。"
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "......Vậy sao.",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "……………………そうですか。"
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "......Nếu hai vị muốn trở về, xin hãy cứ đi thẳng về hướng đằng kia. Sẽ xuống được tới chân núi đấy.",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "……お帰りになるのであれば、\nあちらの方角へ、真っ直ぐ歩いてください。\n麓に下りられるでしょう。",
+      "choice_data_list": [
+        "C-Chúng cháu xin cảm ơn ạ"
+      ],
+      "jpchoice_data_list": [
+        "あ、ありがとうございます"
+      ]
+    },
+    {
+      "name": "Cụ bà Mã Nương mặc kimono",
+      "text": "Chúc hai vị có một chuyến hành trình tốt đẹp. Mong cho mọi nhân duyên xoay vần đều gặp nhiều may mắn......",
+      "jpname": "着物姿の老ウマ娘",
+      "jptext": "よい旅となりますように。\n巡る縁に、幸あらんことを――"
+    },
+    {
+      "name": "",
+      "text": "Ngay khoảnh khắc tiếp theo, một cơn gió dữ dội đến mức không thể mở nổi mắt bất ngờ thổi qua......!",
+      "jpname": "モノローグ",
+      "jptext": "次の瞬間、目を開けていられないほどの\n凄まじい風が吹いた……！"
+    },
+    {
+      "name": "",
+      "text": "Tôi đưa tay che mặt chống chọi lại cơn gió ấy, rồi đợi đến khi cảm thấy gió đã lặng mới mở mắt ra nhìn thì......",
+      "jpname": "モノローグ",
+      "jptext": "腕で顔を覆ってその風を凌ぎ、\nおさまったのを感じてから目を開けると――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Không thấy đâu nữa rồi.",
+      "jpname": "ステイゴールド",
+      "jptext": "……いないな。",
+      "choice_data_list": [
+        "Biến mất rồi sao......!?"
+      ],
+      "jpchoice_data_list": [
+        "消えた……！？"
+      ]
+    },
+    {
+      "name": "Stay Gold",
+      "text": "......Chà, trong núi rừng thế này thì chuyện đó xảy ra như cơm bữa ấy mà. Tốt hơn hết là đừng nghĩ ngợi sâu xa quá.",
+      "jpname": "ステイゴールド",
+      "jptext": "……ま、山の中じゃよくあることさ。\nあまり深く考えない方がいい。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Được rồi, thế ta cứ theo lời bà ấy chỉ mà xuống núi thôi. Làm ồn ào quá lại có lỗi với chốn này.",
+      "jpname": "ステイゴールド",
+      "jptext": "よし、そんじゃ言われた通りに帰るか。\nあんまり騒がしくしちゃ、此処に悪いしな。",
+      "choice_data_list": [
+        "......À, ừ",
+        "......Ừ, đúng thế"
+      ],
+      "jpchoice_data_list": [
+        "……あ、ああ",
+        "……う、うん"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau đó, chúng tôi bước trở lại vào khu rừng mù sương, cứ thẳng tiến theo phương hướng mà cụ bà Mã Nương đã chỉ dẫn......",
+      "jpname": "モノローグ",
+      "jptext": "その後、霧深い森に再び入って、\n老ウマ娘に示された方角へ、真っ直ぐ進み――"
+    },
+    {
+      "name": "",
+      "text": "......Không biết đã đi bộ bao lâu nữa. Đến lúc sực nhận ra thì chúng tôi đã thoát khỏi rừng và đặt chân xuống tận chân núi rồi......",
+      "jpname": "モノローグ",
+      "jptext": "――どれほど歩いただろうか。\n気づけば森を抜け、麓にまで下りていた……。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Phù, về được rồi, về được rồi.",
+      "jpname": "ステイゴールド",
+      "jptext": "ふ～、戻れた戻れた。",
+      "choice_data_list": [
+        "Chốn lúc nãy rốt cuộc là nơi nào vậy nhỉ......?"
+      ],
+      "jpchoice_data_list": [
+        "あそこはいったい、何だったんだろう……？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Hơn nữa, cụ bà Mã Nương kia rốt cuộc cũng là thần thánh phương nào vậy......",
+      "jpname": "モノローグ",
+      "jptext": "それに、あの老ウマ娘も\nいったい何者だったのか――"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ai biết được. Cơ mà chắc chắn việc cầu nguyện ở đó rất đáng giá đấy.",
+      "jpname": "ステイゴールド",
+      "jptext": "さぁね。まぁでも、\nあそこで祈る価値はきっとあったさ。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Hôm nay cứ coi như vậy là đủ rồi không phải sao. Dù gì cũng có được một trải nghiệm thú vị ra trò còn gì.",
+      "jpname": "ステイゴールド",
+      "jptext": "今日のところは、それでいいんじゃないか。\n面白い体験もできたわけだしな。",
+      "choice_data_list": [
+        "Chà...... kể ra cũng đúng nhỉ",
+        "Ừm...... kể ra cũng đúng thật"
+      ],
+      "jpchoice_data_list": [
+        "まぁ……それもそうか",
+        "まぁ……それもそうだね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "......Từ ngày gặp Stay Gold tới nay, tôi âm thầm nhận ra bản thân mình đang trở nên thích nghi rất nhanh với đủ thứ chuyện kỳ lạ.",
+      "jpname": "モノローグ",
+      "jptext": "……ステイゴールドと出会ってから、\n不思議なことに対してすぐに順応してしまう\n自分がいることを、密かに認識する。"
+    },
+    {
+      "name": "Stay Gold",
+      "text": "Ài, cơ mà đói bụng quá đi mất. Kiếm đại gì đó quanh đây ăn lót dạ thôi.",
+      "jpname": "ステイゴールド",
+      "jptext": "あ～、にしても腹減ったな～。\nなんか近くで食べていこう。",
+      "choice_data_list": [
+        "Không biết quanh đây có hàng quán nào không nữa......"
+      ],
+      "jpchoice_data_list": [
+        "食べるところ、あるかなぁ……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "......Rốt cuộc sau đó, tôi lại cùng Stay Gold lang thang thêm một hồi lâu chỉ để tìm chỗ ăn uống......",
+      "jpname": "モノローグ",
+      "jptext": "……結局その後、食事処を探して\nしばらくまたステイゴールドと\nさまようことになるのだった――"
+    }
+  ]
+}

@@ -1,0 +1,662 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, khi tôi cùng Buena Vista đi mua sắm dụng cụ tập luyện......",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタとトレーニング用具の\n買い出しをしたある日……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Ủa? ......Chỗ kia là......",
+      "jpname": "ブエナビスタ",
+      "jptext": "あら？\n……あれって……。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, đại lễ hội bốc thăm trúng thưởng đầu xuân đang diễn ra đây! Giải đặc biệt chính là \"Phiếu du lịch suối nước nóng\"!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Phiếu du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải nhất là \"Thịt băm cà rốt thượng hạng\", giải nhì là \"Một núi cà rốt\", giải ba là \"Một củ cà rốt\"!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, trò bốc thăm vui nhộn hết sảy đây! Ai tham gia cũng hoan nghênh hết nhé!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Oa, du lịch suối nước nóng kìa......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "わあ、温泉旅行だって……！",
+      "choice_data_list": [
+        "Ồ, tuyệt đấy chứ!",
+        "Ồ, thích thật đấy nhỉ!"
+      ],
+      "jpchoice_data_list": [
+        "おお、いいな！",
+        "おお、いいね！"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hồi xưa hai gia đình mình cũng từng đi du lịch cùng nhau rồi anh nhỉ.",
+      "jpname": "ブエナビスタ",
+      "jptext": "昔、家族ぐるみで\n一緒に旅行したこともあったよね。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Nếu trúng giải thì liệu cả nhà mình có thể cùng đi lại lần nữa không anh?",
+      "jpname": "ブエナビスタ",
+      "jptext": "……当てたら、\nまたみんなで行けるかな？",
+      "choice_data_list": [
+        "Thử vận may xem sao nhé"
+      ],
+      "jpchoice_data_list": [
+        "挑戦してみようか"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Lúc nãy mua đồ tôi có nhận được một tấm phiếu bốc thăm. Khi tôi định đưa cho Buena Vista thì —",
+      "jpname": "モノローグ",
+      "jptext": "先ほどの買い物で、福引券をもらっていた。\nブエナビスタに渡そうとすると――"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Vậy thì...... Trainer-san cũng quay chung với em luôn được không ạ?",
+      "jpname": "ブエナビスタ",
+      "jptext": "なら……トレーナーさんも、\n一緒に回してくれないかな？",
+      "choice_data_list": [
+        "Quay chung hả?"
+      ],
+      "jpchoice_data_list": [
+        "一緒に？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Vâng. Nếu hợp sức cùng anh thì......",
+      "jpname": "ブエナビスタ",
+      "jptext": "うん。\n貴方と力を合わせたら……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Em tin chắc rằng dù là thứ gì đi nữa, em cũng có thể giành được hết.",
+      "jpname": "ブエナビスタ",
+      "jptext": "私、きっとなんだって手に入れられるよ。"
+    },
+    {
+      "name": "",
+      "text": "Buena Vista đặt tay chồng lên tay tôi...... cả hai hăng hái cùng nhau xoay tay quay của lồng bốc thăm!",
+      "jpname": "モノローグ",
+      "jptext": "ブエナビスタに手を重ねられ……\nふたりで勇んで抽選器のレバーを回した！"
+    },
+    {
+      "name": "",
+      "text": "Kết quả là —",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Trời ơi là trời! Xin chúc mừng nồng nhiệt!! Giải đặc biệt \"Phiếu du lịch suối nước nóng\" đã nổ rồi đây!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Hự!",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っ！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Trainer-san ơi......! Trúng rồi anh ạ!",
+      "jpname": "ブエナビスタ",
+      "jptext": "トレーナーさん……！\n当たったよ！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Du lịch suối nước nóng! ......Hức!",
+      "jpname": "ブエナビスタ",
+      "jptext": "温泉旅行！\n……っっ！",
+      "choice_data_list": [
+        "Buena......?"
+      ],
+      "jpchoice_data_list": [
+        "ブエナ……？"
+      ]
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "K, khóc luôn rồi à!? Cháu muốn trúng đến thế cơ sao? Nhưng mà tại sao lại......",
+      "jpname": "商店街の人",
+      "jptext": "な、涙！？　そんなに当てたかったのかい？\nでも、どうして……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hức...... tại cháu nghĩ rằng những người quan trọng nhất của mình...... có lẽ sẽ vui lắm nên......!",
+      "jpname": "ブエナビスタ",
+      "jptext": "うぅ……大切な人たちが……\n喜んでくれるかもって思ったら……！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Trời đất ơi...... những giọt nước mắt đó là...... vì những người thân yêu sao...... hu hu, oa oa!",
+      "jpname": "商店街の人",
+      "jptext": "なんてこった……その涙は……\n大切な人たちのために……ううっ、ウオオ！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Hự, bác lại khóc...... vì cháu luôn sao ạ......?",
+      "jpname": "ブエナビスタ",
+      "jptext": "……っ、私のために……\n泣いて下さるんですか……？"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Sao bác lại tốt bụng đến thế chứ...... ......Hức.",
+      "jpname": "ブエナビスタ",
+      "jptext": "なんてお優しい……。\n……っ。",
+      "choice_data_list": [
+        "(Một hiệu ứng cộng hưởng kỳ lạ đang hình thành......)"
+      ],
+      "jpchoice_data_list": [
+        "（謎の相乗効果が生まれてる……）"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Lúc nãy cho em xin lỗi anh nhé......",
+      "jpname": "ブエナビスタ",
+      "jptext": "さっきはごめんなさい……。",
+      "choice_data_list": [
+        "Em bình tĩnh lại là tốt rồi. Mình về thôi nào"
+      ],
+      "jpchoice_data_list": [
+        "落ち着いてよかった。行こうか"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Trainer-san không thấy kỳ lạ sao ạ?",
+      "jpname": "ブエナビスタ",
+      "jptext": "……トレーナーさんは、\n気にならないの？"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Cảm xúc của em dễ dàng dâng trào đến mức này cơ mà. Anh không thấy em giống trẻ con sao?",
+      "jpname": "ブエナビスタ",
+      "jptext": "こんなに簡単に、感情が動いちゃうの。\n子どもみたいって思わない？",
+      "choice_data_list": [
+        "Vì như thế mới chính là em mà",
+        "Bởi như vậy mới đúng là em chứ"
+      ],
+      "jpchoice_data_list": [
+        "それが君だからな",
+        "それが貴方だからね"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Cũng phải nhỉ. Cơ mà, em cứ thấy hình như hơi thái quá một chút hay sao ấy.",
+      "jpname": "ブエナビスタ",
+      "jptext": "……そうだけど。\nでも、ちょっぴり過剰なのかなぁって。",
+      "choice_data_list": [
+        "Đó chẳng phải bằng chứng cho thấy tâm hồn em giàu cảm xúc sao. Không kỳ lạ chút nào đâu",
+        "Đó là minh chứng cho tâm hồn giàu cảm xúc của em đấy chứ. Chẳng có gì kỳ cục đâu"
+      ],
+      "jpchoice_data_list": [
+        "感性が豊かな証じゃないか。変じゃないぞ",
+        "感性が豊かな証じゃない。変じゃないよ"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Trainer-san......",
+      "jpname": "ブエナビスタ",
+      "jptext": "トレーナーさん……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Nhưng mà, thật ra không phải thế......",
+      "jpname": "ブエナビスタ",
+      "jptext": "……でも、そうじゃなくて……。",
+      "choice_data_list": [
+        "......Buena?"
+      ],
+      "jpchoice_data_list": [
+        "……ブエナ？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Không có gì đâu ạ. Em ổn mà, chẳng có chuyện gì đâu.",
+      "jpname": "ブエナビスタ",
+      "jptext": "ううんっ。\n大丈夫、なんでもないよ。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Mà chuyện đi du lịch suối nước nóng ấy...... xét theo lịch trình thì trước mắt hơi khó đi ngay anh nhỉ.",
+      "jpname": "ブエナビスタ",
+      "jptext": "それより、温泉旅行だけど……\nスケジュール的に、すぐには厳しいよね。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Tạm thời em cũng muốn tập trung vào việc chạy đua đã...... Trainer-san giữ giúp em tấm phiếu nhé?",
+      "jpname": "ブエナビスタ",
+      "jptext": "しばらくは集中したいし……。\nトレーナーさん、預かってくれないかな？"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Bao giờ tới lúc thong thả hơn, anh nhớ gọi em...... rồi cả nhà mình cùng đi nhé. Giống như ngày xưa ấy!",
+      "jpname": "ブエナビスタ",
+      "jptext": "ゆっくりできるタイミングで、\n声をかけてもらって……みんなで行こうよ。\n昔みたいに！",
+      "choice_data_list": [
+        "Ừ, anh nhớ rồi",
+        "Ừm, anh biết rồi"
+      ],
+      "jpchoice_data_list": [
+        "ああ、わかった",
+        "うん、わかった"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hì hì, háo hức quá đi! ......Từ giờ đến lúc đó, mình cùng cố gắng anh nhé.",
+      "jpname": "ブエナビスタ",
+      "jptext": "ふふ、楽しみ！\n……それまで、頑張ろうねっ。"
+    },
+    {
+      "name": "",
+      "text": "Thầm nghĩ tới lúc lịch đua lắng xuống sẽ rủ em ấy và gia đình cùng đi...... tôi cẩn thận cất kỹ tấm phiếu du lịch suối nước nóng vào túi.",
+      "jpname": "モノローグ",
+      "jptext": "レースが落ち着いた頃、彼女やご家族に\n声をかけようと考えながら……\n温泉旅行券を預かり、大切にしまった。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Xin chúc mừng, giải nhất đây!! Phần thưởng là \"Thịt băm cà rốt thượng hạng\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Giải nhất luôn nè, giải nhất đấy! Quả nhiên sức mạnh của Trainer-san lợi hại thật sự anh nhỉ!",
+      "jpname": "ブエナビスタ",
+      "jptext": "1等賞だよ、1等賞！\nやっぱり、トレーナーさんの力ってすごいね♪",
+      "choice_data_list": [
+        "Đâu có, là do vận may của em đấy chứ",
+        "Không đâu, là nhờ vận may của em cả đấy"
+      ],
+      "jpchoice_data_list": [
+        "いやいや、君の運だよ",
+        "いやいや、貴方の運だよ"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Không đâu ạ, chắc chắn là nhờ sức mạnh của Trainer-san mà!",
+      "jpname": "ブエナビスタ",
+      "jptext": "ううんっ、絶対トレーナーさんの力！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "A ha ha, cháu thân thiết với Trainer-san thật đấy nhỉ. Cứ như anh em ruột thịt vậy.",
+      "jpname": "商店街の人",
+      "jptext": "あはは、トレーナーさんと仲がいいんだねぇ。\nまるできょうだいだ。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "!",
+      "jpname": "ブエナビスタ",
+      "jptext": "！",
+      "choice_data_list": [
+        "Mọi người cũng hay nói thế lắm ạ"
+      ],
+      "jpchoice_data_list": [
+        "よく言われます"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......À mà, nói vậy thì tất nhiên...... em là em gái, đúng không ạ?",
+      "jpname": "ブエナビスタ",
+      "jptext": "……あの、それってやっぱり……\n私が妹、ですよね？"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Ờ, đương nhiên rồi! Chà chà, ngoài đời mà có một cô em gái xinh xắn thế này thì cuộc sống hẳn cũng có thêm động lực lắm đây.",
+      "jpname": "商店街の人",
+      "jptext": "ああ、もちろん！　いやぁ、\n実際にこんなかわいらしい妹さんがいたら、\n生活も張り合いが出そうなもんだ。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Đúng rồi, nhỉ. Em gái......",
+      "jpname": "ブエナビスタ",
+      "jptext": "……そう、だよね。\n妹……。"
+    },
+    {
+      "name": "",
+      "text": "Bữa trưa ngày hôm sau. Nghe Buena Vista bảo đã tự tay nấu cơm trưa nên tôi đang ngồi đợi thì......",
+      "jpname": "モノローグ",
+      "jptext": "次の日のランチ。ブエナビスタが、\nお昼を作ってくれたというので\n待っていたところ……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "— Tada, thịt băm thượng hạng biến tấu! \"Suất cơm người lớn\" đây ạ!",
+      "jpname": "ブエナビスタ",
+      "jptext": "――じゃん、特上ハンバーグアレンジ！\n“大人さまランチ”です！",
+      "choice_data_list": [
+        "Suất cơm người lớn......?"
+      ],
+      "jpchoice_data_list": [
+        "大人さま……？"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Chẳng phải có món \"Suất cơm trẻ em\" hay sao ạ? Em thử tưởng tượng ra phiên bản dành cho người lớn của nó đấy!",
+      "jpname": "ブエナビスタ",
+      "jptext": "お子様ランチって、あるでしょう？\nそれの大人版をイメージしてみたの！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Từ cách chọn món ăn kèm cho tới nêm nếm gia vị...... em đều làm theo kiểu thanh lịch, trưởng thành hết rồi nhé.",
+      "jpname": "ブエナビスタ",
+      "jptext": "副菜の選び方とか、味つけとか……\n上品で、大人っぽいものにしてあるよ。",
+      "choice_data_list": [
+        "Ồ, nghe hấp dẫn thế...... Cảm ơn em nhé!"
+      ],
+      "jpchoice_data_list": [
+        "へえ～……ありがとう！"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Chắc chắn sẽ hợp khẩu vị của Trainer-san thôi! ......Em cũng ăn chung phần giống anh nhé?",
+      "jpname": "ブエナビスタ",
+      "jptext": "トレーナーさんのお口にも合うはず！\n……私も同じもの、いただくね？"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "— Nhăm...... ưm, ngon quá! ......Cảm giác người lớn thế này, đúng là tuyệt nhất anh nhỉ!",
+      "jpname": "ブエナビスタ",
+      "jptext": "――もぐ……うんっ。おいしい♪\n……大人っぽい感じが、最高だね！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải nhì đây!! Phần thưởng là \"Một núi cà rốt\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Được tặng nhiều đến thế này luôn sao ạ! Cô bác ở khu phố mua sắm hào phóng quá đi mất!",
+      "jpname": "ブエナビスタ",
+      "jptext": "こんなにたっぷりいただけるなんて！\n商店街のみなさん、太っ腹ですね！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Ấy dà, tại bác muốn mọi người cùng vui mà. Buena-chan cũng nhớ thưởng thức cho thật đã nhé!",
+      "jpname": "商店街の人",
+      "jptext": "いやぁ、みんなに楽しんでほしいからさ。\nブエナちゃんもぜひ、\nたっぷり楽しんでちょうだいな！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Vâng ạ! Cháu sẽ chia sẻ cùng bạn bè ăn cho thật ngon lành!",
+      "jpname": "ブエナビスタ",
+      "jptext": "はいっ！\nお友だちとおいしくいただきます♪",
+      "choice_data_list": [
+        "(Bạn bè của Buena à......)"
+      ],
+      "jpchoice_data_list": [
+        "（ブエナの友だちかぁ……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Em ấy vốn có rất nhiều bạn. Đang mải miết hình dung đủ mọi gương mặt thân quen thì sang đến ngày hôm sau —",
+      "jpname": "モノローグ",
+      "jptext": "彼女には友だちが多い。\n色々な顔を思い浮かべながら、\n迎えた翌日――"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Mọi người ơi. Cảm ơn mọi người hôm nay đã đến dự tiệc cà rốt của mình nhé!",
+      "jpname": "ブエナビスタ",
+      "jptext": "みなさんっ。今日はにんじんパーティーに\n集まっていただき、ありがとうございます♪"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Mình đã nấu rất nhiều món rồi đấy, nên mọi người cứ tự nhiên thưởng thức thật vui vẻ nha!",
+      "jpname": "ブエナビスタ",
+      "jptext": "たくさんお料理しましたので、\nぜひ楽しんでいって下さいね♪"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Thật vinh hạnh khi được mời đến đây. Được dùng bữa cùng những vị khách vĩ đại như thế này — đúng không nào?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "お招きいただき、光栄ですわ。\nこのような、偉大なゲストの方々と\nお食事をともにできるなんて――ねぇ？"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Vâng, quả thật vậy. Uy tín của Buena-san đúng là đáng nể thật đấy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ええ、本当に。ブエナさんの人望は、\n素晴らしいですね。"
+    },
+    {
+      "name": "Transcend",
+      "text": "Úi chà...... Cháy quá trời luôn.",
+      "jpname": "トランセンド",
+      "jptext": "うはぁ～……。\n激アツぅ。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Nào, mọi người hãy cùng quây quần bên bàn ăn...... và trò chuyện thật rôm rả nhé!",
+      "jpname": "ブエナビスタ",
+      "jptext": "さあ、みなさんで食卓を囲んで……\nたくさんお喋りしましょうっ♪"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải ba đây! Phần thưởng là \"Một củ cà rốt\" nhé!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Xin lỗi cháu nha, Buena-chan...... Lại chỉ tặng được có 1 củ thế này thôi.",
+      "jpname": "商店街の人",
+      "jptext": "すまねぇなぁ、ブエナちゃん……。\n1本しかあげられなくてよぅ。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Dạ không sao đâu ạ, đây cũng là bốc thăm trúng thưởng mà! Với lại trông nó bóng bẩy ngon lành quá trời luôn ạ!",
+      "jpname": "ブエナビスタ",
+      "jptext": "いえいえっ、これも福引ですから！\nそれに、とってもツヤツヤでおいしそうです♪"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Trainer-san ơi, hai đứa mình chia đôi ăn chung nha!",
+      "jpname": "ブエナビスタ",
+      "jptext": "トレーナーさん、\n半分こしよっか！",
+      "choice_data_list": [
+        "Cảm ơn em nhé"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう"
+      ]
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Khoan đã nào! Nếu vậy thì để ông chú đây trổ tài biến tấu một loáng là xong ngay cho hai đứa!",
+      "jpname": "商店街の人",
+      "jptext": "待ってくれ！　それならちょちょちょっと、\nおっちゃんがアレンジしてやるよ！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Hì hì, trông càng ngon lành hơn rồi anh nhỉ!",
+      "jpname": "ブエナビスタ",
+      "jptext": "ふふ、もっとおいしそうになったね！",
+      "choice_data_list": [
+        "Tự dưng anh thấy nhớ lễ hội mùa hè hồi xưa quá"
+      ],
+      "jpchoice_data_list": [
+        "なんだか、昔の夏祭りを思い出すなぁ"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Đúng thật! Này anh, anh có còn nhớ chuyện đó không? Cái hôm chuối phủ socola ngay trước mắt mình vừa bán hết sạch ấy......",
+      "jpname": "ブエナビスタ",
+      "jptext": "たしかに！　ねえ、覚えてるかな？\nほら、目の前でチョコバナナが\n売り切れちゃって……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Thế là chú chủ quầy liền làm ngay món dứa phủ socola tại chỗ cho tụi mình. Hồi đó hai đứa mình cũng chia đôi ăn chung anh nhỉ.",
+      "jpname": "ブエナビスタ",
+      "jptext": "そしたら、屋台のおじさんが即席で、\nチョコパインを作ってくれて。\nあれも、ふたりでわけあったよね。",
+      "choice_data_list": [
+        "Ừ, hoài niệm thật đấy......",
+        "Ừm, nhớ lại thấy bồi hồi ghê......"
+      ],
+      "jpchoice_data_list": [
+        "ああ、懐かしいな……",
+        "うん、懐かしいね……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế là, vừa cùng nhau chia sẻ một củ cà rốt...... hai anh em tôi vừa rôm rả ôn lại bao kỷ niệm xưa.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、1本のにんじんをふたりで\n分け合いながら……思い出話に、\n花を咲かせたのだった。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Tiếc quá, trật mất rồi! Giải khuyến khích là \"Khăn giấy\" nha!",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Ơ ơ ơ!! Sao lại thế này chứ......!!",
+      "jpname": "ブエナビスタ",
+      "jptext": "ええ～～っ！\nそんなぁ～……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Dù Trainer-san đã ra tay giúp sức rồi vậy mà......",
+      "jpname": "ブエナビスタ",
+      "jptext": "…………トレーナーさんが、\n力を貸してくれたのに……。",
+      "choice_data_list": [
+        "......Chắc là hơi thiếu chút lực rồi nhỉ",
+        "......Chắc tại chưa đủ lực rồi nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "……力、足りなかったな",
+        "……力、足りなかったね"
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Á không phải đâu! Trainer-san có sức mạnh mà!",
+      "jpname": "ブエナビスタ",
+      "jptext": "ああっ！　違うの！\nトレーナーさんには力があるもの！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Cho nên thứ còn thiếu...... chính là sức mạnh của em......",
+      "jpname": "ブエナビスタ",
+      "jptext": "だから、足りないのは……\n私の力が……。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "......Hức. Biết đâu em lại chẳng có nổi vận may xứng tầm với anh rồi.",
+      "jpname": "ブエナビスタ",
+      "jptext": "……うぅ。\n私、貴方に相応しい運、持ってないのかも。",
+      "choice_data_list": [
+        "(Vận may kiểu gì mới được chứ......?)"
+      ],
+      "jpchoice_data_list": [
+        "（どんな運……？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế là Buena Vista bốc trúng giải hụt, trông em ấy cứ tiu nghỉu buồn thiu suốt.",
+      "jpname": "モノローグ",
+      "jptext": "はずれを引いてしまい、\nとてもがっかりしてしまう\nブエナビスタだった。"
+    }
+  ]
+}
