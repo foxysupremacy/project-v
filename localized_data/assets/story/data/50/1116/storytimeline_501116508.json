@@ -1,0 +1,36 @@
+{
+  "title": "Mệt mỏi sau trận đua",
+  "jptitle": "レース疲れ",
+  "text_block_list": [
+    {
+      "name": "Gentildonna",
+      "text": "Hừ......! Hừ......!",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ふっ……！　ふっ……！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "......Phù. Mới vượt qua mốc 400 cái thôi mà đã thấy mệt thế này rồi sao......",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……ふぅ。400を超えたところなのに、\nこの疲労感……。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Không ổn rồi. Nếu cứ tiếp tục một cách hời hợt thế này thì chẳng ra sao cả.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ダメね。\nこのまま漫然と続けても。",
+      "choice_data_list": [
+        "(Bình thường cô ấy làm tới 1000 cái cơ mà......)"
+      ],
+      "jpchoice_data_list": [
+        "（いつもなら1000回はこなすのに……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Xem ra Gentildonna đang thấm mệt vì các trận đua rồi. Có lẽ tôi nên xem xét lại lịch trình sắp tới thì hơn.",
+      "jpname": "モノローグ",
+      "jptext": "どうやらジェンティルドンナは、\nレースで疲れているようだ。今後の予定を\n見直したほうがいいかもしれない。"
+    }
+  ]
+}

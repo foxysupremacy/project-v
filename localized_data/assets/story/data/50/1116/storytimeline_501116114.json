@@ -1,0 +1,522 @@
+{
+  "title": "Hướng về ngai vàng hoàng kim",
+  "jptitle": "見据えるは黄金の玉座",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nghỉ vào mùa thu, khi chúng tôi đang tiến hành tập luyện hướng tới Shinzan Kinen――",
+      "jpname": "モノローグ",
+      "jptext": "『シンザン記念』に向けて、\nトレーニングを進めていた\nある秋の休養日――"
+    },
+    {
+      "name": "",
+      "text": "Hiếm hoi thay, Gentildonna lại ghé thăm phòng Trainer.",
+      "jpname": "モノローグ",
+      "jptext": "珍しく、ジェンティルドンナが\nトレーナー室を訪ねてきた。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Chào buổi chiều.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "こんにちは。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Tôi có thể hỏi lịch trình sau đây của cậu được không?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "この後のご予定を、\n伺ってもよろしいかしら？",
+      "choice_data_list": [
+        "Chỉ có công việc thôi, nhưng mà"
+      ],
+      "jpchoice_data_list": [
+        "仕事だけ、だけど"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vậy à.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "そう。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nếu thế thì vừa khéo cũng đến giờ rồi...... hay là nghỉ giải lao một chút đi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "であれば、よい時間ですし……\n少し休憩でもいかが。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vừa nhâm nhi trà thảo mộc hoa cúc chẳng hạn.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "菊のハーブティーでも、\n嗜みながら。",
+      "choice_data_list": [
+        "Nhắc đến \"cúc\" thì......"
+      ],
+      "jpchoice_data_list": [
+        "“菊”っていうと……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nghe đến từ đó, điều lập tức hiện lên trong đầu tôi chính là...... cuộc đua cuối cùng của chuỗi Tam Miện Classic diễn ra vào hôm nay――",
+      "jpname": "モノローグ",
+      "jptext": "その単語からすぐに思い浮かぶのは……\n今日行われる、クラシック三冠\n最後のレース――"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Làm bạn nhâm nhi cùng trà, hẳn sẽ được xem một màn tiêu khiển thú vị lắm đấy?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "お茶のお供に、面白い\n余興が見られそうでしょう？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "――Kikuka Sho năm nay, chắc chắn sẽ lưu danh sử sách đấy nhé.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "――今年の『菊花賞』は、\n歴史に残るわよ。"
+    },
+    {
+      "name": "",
+      "text": "Theo nguyện vọng của Gentildonna, chúng tôi chuyển sang một phòng chờ trông rất sang trọng mà cô ấy thường lui tới――",
+      "jpname": "モノローグ",
+      "jptext": "ジェンティルドンナの希望で、\n彼女が贔屓にしているという\n高級そうなラウンジに場所を移し――"
+    },
+    {
+      "name": "Nhân viên",
+      "text": "――Thưa Gentil-sama, Trainer-sama. Trà và màn hình đã được chuẩn bị xong rồi ạ.",
+      "jpname": "スタッフ",
+      "jptext": "――ジェンティル様、トレーナー様。\nお茶と、モニターのご用意ができました。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Xin cảm ơn.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ありがとうございます。",
+      "choice_data_list": [
+        "À, vâng, xin cảm ơn......"
+      ],
+      "jpchoice_data_list": [
+        "あ、ありがとうございます……"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Căng thẳng kìa. Cậu chẳng giấu nổi đâu.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "緊張。\n隠せていないわよ。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Phơi bày điểm yếu là nước cờ dở tệ đấy. Nếu không thể thay đổi tâm thế, thì ít nhất hãy khoác lên mình vẻ cứng cỏi đi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "弱みを晒すのは悪手ね。\n心構えを変えられないのならば、\nせめて虚勢を纏いなさいまし。",
+      "choice_data_list": [
+        "(Khoác lên vẻ cứng cỏi, sao......)"
+      ],
+      "jpchoice_data_list": [
+        "（虚勢を纏う、か……）"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vậy thì, chúng ta mời trà nhé.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "では、お茶を淹れていただきましょう。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Món này thú vị lắm đấy. Nào, nhìn xem......",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "こちら、面白いわよ。\nほぅら……。"
+    },
+    {
+      "name": "",
+      "text": "Nước nóng được rót vào chiếc ấm trà trong suốt. Ngay lập tức, đóa hoa vàng rực bên trong―― bung nở tuyệt đẹp.",
+      "jpname": "モノローグ",
+      "jptext": "透明な急須に、お湯が注がれる。\nすると中に入っていた、\n金色の花が――美しく開いた。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hì. Cánh hoa xếp đều tăm tắp, chẳng khác nào một chiếc vương miện.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "くす。花びらも揃って、\nまるで冠のよう。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Không biết liệu có thể chiêm ngưỡng chiếc vương miện nào hoàn mỹ hơn thế này nữa không đây――",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "これよりも完全無欠な、\n冠を見られるのかしら――"
+    },
+    {
+      "name": "",
+      "text": "Trên màn hình của phòng chờ hiện lên khung cảnh Trường đua Kyoto. Tiếng hò reo vang dội như xé toạc mặt đất...... cho thấy sự kỳ vọng vào sự ra đời của một Tam Miện Mã Nương.",
+      "jpname": "モノローグ",
+      "jptext": "ラウンジのモニターに、京都レース場が映る。\n地を割るような大歓声……\n三冠ウマ娘誕生への期待が窺える。"
+    },
+    {
+      "name": "",
+      "text": "――Khi bầu không khí cuồng nhiệt tại trường đua lên đến đỉnh điểm, cổng xuất phát bật mở.",
+      "jpname": "モノローグ",
+      "jptext": "――場内の興奮が最高潮になったところで、\nゲートは開かれた。"
+    },
+    {
+      "name": "",
+      "text": "Tâm điểm chú ý Orfevre chiếm được vị trí thuận lợi, lặng lẽ ẩn mình trong đoàn đua một cách đầy rùng rợn, thế nhưng...... vừa bước vào đoạn thẳng cuối, mọi chuyện đã ngã ngũ trong chớp mắt.",
+      "jpname": "モノローグ",
+      "jptext": "注目のオルフェーヴルは好位につけると、\n不気味なほど静かにバ群の中に紛れたが……\n直線に向いてからは、あっという間だった。"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Orfevre!! Orfevre đã bứt phá rồi!! Đang bỏ xa các đối thủ với tốc độ chóng mặt......!",
+      "jpname": "実況",
+      "jptext": "オルフェーヴルだ！！\nオルフェーヴルが抜け出した！！\nぐんぐん突き放していく……！",
+      "choice_data_list": [
+        "(......! M-Mạnh quá......!!)"
+      ],
+      "jpchoice_data_list": [
+        "（……！つ……強い……！！）"
+      ]
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Orfevre! Là Orfevre!! ――Không một ai có thể đuổi kịp cô ấy nữa!!",
+      "jpname": "実況",
+      "jptext": "オルフェーヴル！\nオルフェーヴルだ！！\n――これを追う者はなし！！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Người chiến thắng là Orfevre!! Chiến tích Tam Miện đã được xác lập......!",
+      "jpname": "実況",
+      "jptext": "勝者はオルフェーヴルっっ！！\n三冠達成です……！"
+    },
+    {
+      "name": "",
+      "text": "(Ô ô ô ô ô ô ô......!)",
+      "jpname": "モノローグ",
+      "jptext": "（おおおおおおおおお……！）",
+      "choice_data_list": [
+        "(Tuyệt vời quá...... Cô ấy thật sự đã làm được!)"
+      ],
+      "jpchoice_data_list": [
+        "（すごい……本当に、成し遂げた！）"
+      ]
+    },
+    {
+      "name": "Orfevre",
+      "text": "......――",
+      "jpname": "オルフェーヴル",
+      "jptext": "……――"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Ồn ào.",
+      "jpname": "オルフェーヴル",
+      "jptext": "煩い。"
+    },
+    {
+      "name": "",
+      "text": "(Rầm!)",
+      "jpname": "モノローグ",
+      "jptext": "（ドカッ！）"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "K-Không thể tin nổi, Orfevre! Cô ấy vừa tung cú đá vào hàng rào trong sao?!",
+      "jpname": "実況",
+      "jptext": "な、なんとオルフェーヴル！\n内ラチを蹴り上げたー！？"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Đừng có làm ầm ĩ chỉ vì bấy nhiêu đây.",
+      "jpname": "オルフェーヴル",
+      "jptext": "これしきで騒ぐな。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Ngay từ đầu, Tam Miện vốn dĩ đã là của ta. Nay chẳng qua chỉ là kết tinh thành hình mà thôi. Bởi vậy......",
+      "jpname": "オルフェーヴル",
+      "jptext": "初めから、三冠は私のものである。\nそれが形を成しただけのこと。故に……。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Mau quỳ xuống. Trước vương miện của ta.",
+      "jpname": "オルフェーヴル",
+      "jptext": "疾く、跪け。\n余の冠の前に。"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Thật là một sự ngạo nghễ, một uy nghiêm kinh người......!",
+      "jpname": "実況",
+      "jptext": "なんたる横暴、\nなんたる威厳……！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Chưa từng thấy một Tam Miện Mã Nương nào như thế này trong lịch sử......!",
+      "jpname": "実況",
+      "jptext": "こんな三冠ウマ娘、\n見たことがありません……！"
+    },
+    {
+      "name": "",
+      "text": "――Tôi thả lỏng người, ngả sâu lưng vào ghế. Tiếng ồn ào tại trường đua dường như xa dần, thay vào đó vang vọng bên tai chỉ còn là......",
+      "jpname": "モノローグ",
+      "jptext": "――脱力し、背もたれに深く寄りかかる。\n場内のざわめきが遠のき、\n代わりに響いてくるのは……。"
+    },
+    {
+      "name": "",
+      "text": "Tiếng gầm vang ở đoạn thẳng cuối cùng. Màn trình diễn hoàn hảo và áp đảo tuyệt đối mà Orfevre vừa phô diễn......――",
+      "jpname": "モノローグ",
+      "jptext": "最後の直線の、轟音。\nオルフェーヴルが見せた、\n完璧で圧倒的な走り……――",
+      "choice_data_list": [
+        "(Kiểu như thế thì làm sao mà đánh bại được chứ......!)",
+        "(Đối thủ như vậy thì làm sao để đánh bại được đây......!)"
+      ],
+      "jpchoice_data_list": [
+        "（あんなの、どうやって倒すんだ……！）",
+        "（あんなの、どうやって倒すの……！）"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "――Hừ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "――ふ。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hì hì......!",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ふふっ……！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hô hô hô hô!",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ほーっほっほっほ！",
+      "choice_data_list": [
+        "Gentil......?"
+      ],
+      "jpchoice_data_list": [
+        "ジェンティル……？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Can đảm đó, cùng sức mạnh đó...... quả thực xứng danh kẻ mạnh nhất \"hiện tại\" nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "あの胆力、そして強さ……\nまさしく“今”の最強ね。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ôi, thật sự tuyệt vời làm sao...... Vượt xa cả sức tưởng tượng đấy, Orfevre-san.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ああ、本当に素晴らしい……\n想像以上ですわ、オルフェーヴルさん。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Thế này thì mọi chuyện lại trở nên vô cùng đơn giản rồi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "これで物事は、\n実にシンプルになった。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Chỉ cần thắng được cô ấy, tôi sẽ là kẻ mạnh nhất. ――Đúng không nào?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "あの方に勝てば、私が最強。\n――そうでしょう？",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sống lưng tôi bỗng lạnh toát. Chứng kiến màn chạy áp đảo kinh hồn của Orfevre mà...... Gentildonna vẫn không hề dao động dù chỉ một milimet.",
+      "jpname": "モノローグ",
+      "jptext": "背筋が、粟立った。オルフェーヴルの、\n圧巻の走りを見てなお……\nジェンティルドンナは、微塵も揺るがない。"
+    },
+    {
+      "name": "",
+      "text": "Cứ như thể Tam Miện của Orfevre được tạo ra chỉ để làm bàn đạp cho cô ấy vậy――",
+      "jpname": "モノローグ",
+      "jptext": "オルフェーヴルの三冠は、\n彼女の糧となるために成ったのだと――",
+      "choice_data_list": [
+        "(Đúng là một Mã Nương đáng sợ......)"
+      ],
+      "jpchoice_data_list": [
+        "（なんて子だ……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Ngay khoảnh khắc đó, một viễn cảnh hiện ra trước mắt tôi. Orfevre vừa trở thành Tam Miện Mã Nương Classic hôm nay, và――",
+      "jpname": "モノローグ",
+      "jptext": "その瞬間、あるビジョンが見えた。\n今日クラシック三冠ウマ娘となった\nオルフェーヴルと――"
+    },
+    {
+      "name": "",
+      "text": "Hình ảnh Gentildonna mang theo những \"chiếc vương miện\" sánh ngang tầm vóc, hiên ngang đứng đối diện trước vị vua ấy......",
+      "jpname": "モノローグ",
+      "jptext": "並び立つ“冠”を引っ提げて、\n王の前に立つジェンティルドンナの姿……。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hì hì. Kẻ mạnh nhất...... thật là một âm thanh khiến lòng người rộn ràng.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ふふ。\n最強……なんて心の躍る響き。",
+      "choice_data_list": [
+        "Tại sao cô lại khao khát sức mạnh đến mức đó?",
+        "Sao cô lại khao khát sức mạnh đến thế chứ?"
+      ],
+      "jpchoice_data_list": [
+        "なんで君はそこまで、力を求めるんだ？",
+        "なんで貴方はそこまで、力を求めるの？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Chẳng cần hỏi cũng rõ rồi chứ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "聞くまでもないでしょう。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Trên thế gian này tồn tại những nguồn sức mạnh bất bình đẳng, và bản thân tôi có đủ cả phương tiện lẫn tài năng để đoạt lấy nó.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "この世には不均衡な力が存在し、\n己にはそれを得る手段も才覚もある。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vậy thì hà cớ gì lại cam chịu yếu đuối? Sao có thể dung thứ cho kẻ mạnh hơn mình tồn tại cơ chứ?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "なのになぜ、無力でいられて？\n己より力ある存在を許せて？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Một quý cô đích thực ấy mà, ngay cả đức vua cũng phải \"bắt\" ngài ấy hộ tống cho mình đấy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "真の淑女はね、王にも\nエスコートを“させる”のよ。"
+    },
+    {
+      "name": "",
+      "text": "――Sự tự tin và ý chí chiến đấu của Gentildonna như châm ngòi ngọn lửa trong tôi. Đưa cô ấy đến trước mặt vị vua kia và dẫn lối tới chiến thắng chính là việc tôi phải làm.",
+      "jpname": "モノローグ",
+      "jptext": "――ジェンティルドンナの自信と闘志に、\n火をつけられる。彼女を王の前に誘い、\n勝利へと導くのが自分のすべきことだ。",
+      "choice_data_list": [
+        "Vậy thì sân khấu đó, tôi sẽ chuẩn bị cho cô",
+        "Nếu vậy, tôi sẽ chuẩn bị sân khấu đó cho cô"
+      ],
+      "jpchoice_data_list": [
+        "ならその場は、俺が整えるよ",
+        "ならその場は、私が整えるよ"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "......Hừ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……ふ。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Xem ra không chỉ là vẻ cứng cỏi giả vờ nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "虚勢を纏ったわけでは、\nなさそうね。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Trà cũng nguội mất rồi. Chúng ta về thôi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "お茶も冷めたわ。\n帰りましょう。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "――À, phải rồi. Về trận đua hôm nay ấy mà......",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "――ああ、そうだ。\n今日のレースだけれど……。",
+      "choice_data_list": [
+        "Tôi đã gửi dữ liệu phân tích cho cô rồi đấy"
+      ],
+      "jpchoice_data_list": [
+        "もう分析データは送ったよ"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hừ...... vậy à. Mong rằng cậu không vì hấp tấp mà phân tích bừa bãi đấy nhé.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ふ……そう。焦って、\nデタラメになっていなければよいのだけれど。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ngày lôi vị vua ngạo mạn bất kham kia xuống bệ thật đáng mong chờ làm sao.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "傲岸不遜な王を引きずり下ろす日が、\n待ち遠しいですわね。"
+    },
+    {
+      "name": "Verxina",
+      "text": "......Vua ư?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……王？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Chẳng phải đang nói Orfe-san sao? Đỉnh thật đấy nha, Tam Miện Classic luôn kìa!",
+      "jpname": "ヴィブロス",
+      "jptext": "オルフェさんのことじゃない？\nすごいよねー、クラシック三冠！",
+      "color_text_info_list": [
+        "Orfe"
+      ],
+      "jpcolor_text_info_list": [
+        "オルフェ"
+      ]
+    },
+    {
+      "name": "Verxina",
+      "text": "Nhưng mà, kéo xuống bệ là sao...... Khoan nói chuyện đó, hiện tại thì――",
+      "jpname": "ヴィルシーナ",
+      "jptext": "けれど、引きずり下ろす、って……\nそれよりも、今は――"
+    },
+    {
+      "name": "Verxina",
+      "text": "......!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……！"
+    },
+    {
+      "name": "Verxina",
+      "text": "......À, ra là vậy. Hóa ra là thế......",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……ああ、なるほど。\nそういう……。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ủa, chị hai ơi?",
+      "jpname": "ヴィブロス",
+      "jptext": "んえ、お姉ちゃん？"
+    },
+    {
+      "name": "Verxina",
+      "text": "Người đó...... đã hướng tầm mắt tới tận chặng đường phía sau tuyến Tiara rồi. Nói cách khác――",
+      "jpname": "ヴィルシーナ",
+      "jptext": "あの方は……ティアラ路線の先を、\nもう見据えている。つまり――"
+    },
+    {
+      "name": "Verxina",
+      "text": "Tuyến Tiara chẳng qua chỉ là chuyện nhỏ như trở bàn tay đối với cô ta.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ティアラ路線など、\n余裕というわけね。"
+    },
+    {
+      "name": "Verxina",
+      "text": "......Tôi sẽ khiến cô phải hối hận. Cô sẽ không bao giờ đứng trước mặt vị vua nào đâu―― bởi vì!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……後悔させてあげるわ。\n貴方は王の前に立つことはない――なぜなら！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Trước khi chuyện đó xảy ra, chính tay tôi sẽ kéo cô ngã nhào xuống đất!",
+      "jpname": "ヴィルシーナ",
+      "jptext": "その前に私が、\n引きずり落としてしまうのだから！"
+    }
+  ]
+}

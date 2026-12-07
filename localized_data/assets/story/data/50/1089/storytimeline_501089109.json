@@ -1,0 +1,584 @@
+{
+  "title": "Giáng sinh",
+  "jptitle": "クリスマス",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Sắp đến Giáng sinh rồi. Tôi muốn động viên Cheval Grand luôn nỗ lực hết mình, nên đã thử rủ em đi chơi thì......",
+      "jpname": "モノローグ",
+      "jptext": "もうすぐクリスマス。\nいつも頑張っているシュヴァルグランを\n労いたいと思いお出かけに誘ってみると……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hảaa!? Kh-không phiền anh đâu ạ...... Đi chơi với một người như em thì――",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ええっ！？　わ、悪いですよ……\n僕なんかと、過ごすなん――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": ".................. À...... không......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "………………。\nあ……いえ…………。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "N-nếu Trainer-san thấy ổn thì, em rất sẵn lòng ạ......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ト、トレーナーさんがよければ、ぜひ……。",
+      "choice_data_list": [
+        "May quá, vậy mình đi nhé"
+      ],
+      "jpchoice_data_list": [
+        "よかった、じゃあ行こう"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "À...... anh ơi! Thật ra em có một nơi muốn đến...... Mình đi chỗ đó có được không ạ......?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "あ……あのっ！\n行きたいところが、あるんですけど……。\nそこでもいいですか……？",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thú thật là tôi có hơi bất ngờ. Cứ tưởng em sẽ ngại ngùng từ chối khéo, nào ngờ em lại chịu nói ra mong muốn của mình thế này......",
+      "jpname": "モノローグ",
+      "jptext": "正直、少し驚いた。\nてっきり遠慮されてしまうかと思いきや、\n希望を言ってくれるとは……。"
+    },
+    {
+      "name": "",
+      "text": "――Và rồi, vào ngày hẹn. Dù tôi đã cố tình đến sớm hơn một chút, thế mà em đã có mặt ở đó rồi......",
+      "jpname": "モノローグ",
+      "jptext": "――そして、待ち合わせ当日。\n少し早めに着いたというのに、\n彼女はもう来ていて……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Trainer-san......! Anh đến sớm quá ạ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "トレーナーさん……！　早かったですね。",
+      "choice_data_list": [
+        "Cheval cũng đến sớm đấy thôi"
+      ],
+      "jpchoice_data_list": [
+        "シュヴァルこそ"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Dạ không, chỉ là em muốn đến trước một chút thôi...... Với lại em cũng muốn kiểm tra trước lộ trình nữa......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "いえ、先に着いておきたかっただけで……。\nルートとか、確認したいし……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Ừm...... đèn trang trí ở đây năm nào cũng đẹp lắm đấy ạ. Chắc vì gần biển nên mùa đông vẫn ấm áp nữa.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "えと……\nここのイルミネーション毎年すごいんですよ。\n海の近くだからか、冬でも暖かいですし。",
+      "choice_data_list": [
+        "Là địa điểm em muốn giới thiệu cho anh nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "おすすめスポットなんだ"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Đại loại là vậy ạ. Ngoài ra còn nhiều thứ lắm...... nào là quầy hàng rong, rồi biểu diễn nhạc đường phố nữa, nhiều thứ thú vị lắm......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "そんな感じです。他にもたくさん……\n屋台とか、路上ライブとか、\n面白いものがあって……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Để em dẫn đường cho anh nhé!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "案内、します！"
+    },
+    {
+      "name": "",
+      "text": "Thế là chúng tôi vừa ghé thăm các gian hàng khác nhau, vừa thong thả dạo bước ngắm ánh đèn trang trí lung linh.",
+      "jpname": "モノローグ",
+      "jptext": "そして、様々なブースを覗きながら、\nゆっくりとイルミネーションを眺め歩いた。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "............",
+      "jpname": "シュヴァルグラン",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......Anh thấy...... sao ạ......?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……どう……ですか……？",
+      "choice_data_list": [
+        "Đẹp thật đấy!",
+        "Đẹp thật đấy!"
+      ],
+      "jpchoice_data_list": [
+        "すごく綺麗だ！",
+        "すごく綺麗！"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......! Vâng ạ......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……っ！　はい……！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "――À, còn từ chỗ này nhìn ra cảnh đêm......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "――で、ここから、夜景がっ……！",
+      "choice_data_list": [
+        "Ồooo!",
+        "Oaaa!"
+      ],
+      "jpchoice_data_list": [
+        "おお～！",
+        "わあ～！"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Cảnh này cũng đẹp lắm nên em rất muốn cho Trainer-san xem ạ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "これもすごくキレイだから\nトレーナーさんに見せたかったんです。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "............ Anh có đang, thấy vui...... không ạ......?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "…………。\n楽しんで、くれてます……？",
+      "choice_data_list": [
+        "Tất nhiên rồi!"
+      ],
+      "jpchoice_data_list": [
+        "もちろん！"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "May quá ạ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "よかった。"
+    },
+    {
+      "name": "",
+      "text": "Hôm nay em ấy có vẻ hơi khác mọi ngày một chút. Chẳng lẽ là do hào hứng khi được đến nơi mình thích sao? Không......",
+      "jpname": "モノローグ",
+      "jptext": "今日の彼女はなんだかいつもと少し違う。\n好きな場所にテンションが上がっているの\nだろうか？　いや……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Tiếp theo là lối này ạ! Cảnh nhìn từ cầu thang cũng là góc ít người biết lắm đấy. Vừa vắng vẻ lại dễ ngắm nữa......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "次はこっちです！\n階段からの景色も、けっこう穴場なんですよ。\n空いてて、見やすくて……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Toàn dẫn anh đi mấy chỗ em thích thế này thật ngại――",
+      "jpname": "シュヴァルグラン",
+      "jptext": "僕の好きな場所ばかりで悪いんですけ――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Không...... không phải thế......! Chỗ này cũng đáng xem lắm ạ......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "いや……じゃなくて……！\nこれもオススメ、です……！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hà...... Hôm nay em đã tự nhủ sẽ không nói mấy câu như vậy nữa rồi thế mà......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "はぁ……今日は、こういうこと\n言わないって決めてたのに……。",
+      "choice_data_list": [
+        "Mấy câu như vậy là sao......?"
+      ],
+      "jpchoice_data_list": [
+        "こういうことって……？"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Ư...... Thì...... em nghĩ thế này ạ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "う……。\nその……思ったんです。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Việc cứ ngại ngần hay khiêm tốn thái quá như vậy, liệu có ổn không......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "遠慮とか、謙遜しすぎるのって、\nどうなんだろう……って。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Rốt cuộc chuyện đó chẳng phải chỉ là vì sợ không được chấp nhận, nên mới tự thu mình để bảo vệ bản thân thôi sao......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "それって結局、受け入れられないのが恐くて、\n自分を守ってるだけなんじゃ……って。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Trong khi Trainer-san lại...... dịu dàng với em đến thế này.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "トレーナーさんは……こんなに優しいのに。",
+      "choice_data_list": [
+        "Cheval......"
+      ],
+      "jpchoice_data_list": [
+        "シュヴァル……"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Đã ở bên nhau suốt 3 năm rồi, nếu em vẫn cứ sợ sệt mãi thì...... chẳng phải giống như em không tin tưởng anh sao ạ......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "3年も一緒にいるのに、\n恐がり続けてると、その……\n信じてないみたいじゃないですか……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Vậy nên...... em muốn nói rõ với anh rằng không phải như thế......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "だから……そうじゃないって、\nちゃんと伝えたくて……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Cái này......! Món quà mọn...... không phải!!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "これ……！\nつまらないも……いやっ！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Em đã chọn nó vì nghĩ chắc chắn anh sẽ thích đấy ạ! Chúc anh Giáng sinh vui vẻ ạ!!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "きっと喜んでくれると思って、選びましたっ！\nメリークリスマス！　ですっ！！"
+    },
+    {
+      "name": "",
+      "text": "Em đã thẳng thắn bày tỏ tấm lòng mình với tôi. Nếu là hồi mới quen nhau, chắc chắn em chẳng thể nào nói ra được những lời như thế.",
+      "jpname": "モノローグ",
+      "jptext": "彼女は真っ直ぐに伝えてくれた。\n出会ったばかりの頃だったら、\nとてもこんな言葉は出てこなかっただろう。"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng, đôi tay em đang run rẩy. Sự gắng sức hết mình ấy truyền sang tôi đến nhói lòng. Vậy nên, tôi bất giác......",
+      "jpname": "モノローグ",
+      "jptext": "だが、その手は震えていた。\n必死さが、痛いほど伝わってくる。\nそれで、つい……。"
+    },
+    {
+      "name": "",
+      "text": "(Nắm chặt――)",
+      "jpname": "モノローグ",
+      "jptext": "（ぎゅっ――）"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......!? Á, tay......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……っ！？　あっ、手……！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Trời ơi, em...... run bần bật thế này......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "うわ、僕……\nこんな、がくがく……で……。"
+    },
+    {
+      "name": "",
+      "text": "Tôi lỡ nắm lấy tay em, nhưng chỉ một lát sau, cơn run của bàn tay lạnh ngắt ấy dần lắng xuống, rồi lấy lại sắc hồng ấm áp.",
+      "jpname": "モノローグ",
+      "jptext": "思わず握ってしまったが、しばらくすると\n冷たい手の震えは治まり、血色を取り戻した。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hu hu...... thảm hại quá đi mất......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ううぅ……情けな……！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Em xin lỗi anh...... Có lẽ em không thể thay đổi ngay lập tức được rồi.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "すみません……\nそんな急には、変われない、みたいです。",
+      "choice_data_list": [
+        "Từ từ từng chút một thôi là được rồi mà",
+        "Từ từ từng chút một thôi là được rồi mà"
+      ],
+      "jpchoice_data_list": [
+        "少しずつでいいんじゃないか",
+        "少しずつでいいんじゃないかな"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......Phù. Vâng ạ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……ふ。はいっ。",
+      "choice_data_list": [
+        "Cảm ơn em vì món quà nhé!"
+      ],
+      "jpchoice_data_list": [
+        "プレゼントありがとう！"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Vâng...... Xin cho em cũng được nói lời cảm ơn anh ạ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "はい……僕からもお礼を言わせてください。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Cảm ơn, anh nhiều lắm ạ. Bàn tay của Trainer-san ấm áp lắm luôn ấy ạ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ありがとう、ございます。\nトレーナーさんの手、すごく温かかったです。"
+    },
+    {
+      "name": "",
+      "text": "Bên trong hộp quà là một đôi găng tay. Tôi đeo vào ngay lập tức, rồi cùng em bước xuống khỏi đài quan sát.",
+      "jpname": "モノローグ",
+      "jptext": "プレゼントの中身は手袋だった。\nさっそくはめて、展望台を降りる。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Tiếp theo...... mình làm gì bây giờ ạ? Chắc cũng sắp đến giờ ăn tối rồi nhỉ......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "次は……どうしましょうか？\nそろそろ晩ごはん、でも……。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ủaaa! Chị Shuva kìa♪",
+      "jpname": "ヴィブロス",
+      "jptext": "あれ～！　シュヴァちじゃん♪"
+    },
+    {
+      "name": "Verxina",
+      "text": "Ôi chà, hóa ra chuyến đi chơi với Trainer-san là ở đây à? Hì hì, trùng hợp ghê nhỉ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "まぁ、トレーナーさんとのお出かけって、\nここだったの？　ふふ、奇遇ね。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "H-hai người......!?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ふ、2人とも……！？"
+    },
+    {
+      "name": "Verxina",
+      "text": "Cảm ơn anh vì đã luôn quan tâm chăm sóc em gái tôi. Ôi chà, đôi găng tay đó của Trainer-san......",
+      "jpname": "ヴィルシーナ",
+      "jptext": "いつも妹がお世話になっております。\nあら、トレーナーさんの、その手袋……。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Cái mẫu hôm bữa chị Shuva mở trang bán hàng trên mạng cho em xem nè!",
+      "jpname": "ヴィブロス",
+      "jptext": "この前シュヴァちがネットショップの\nページ見せてきたやつだっ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Cứ hỏi em suốt \"Cái này được không?\" \"Có thời trang không?\" quá trời luôn......",
+      "jpname": "ヴィブロス",
+      "jptext": "『これどう？』『おしゃれ？』って\nちょ～～聞いてきた……。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Á! ......Ra là thế á!? Không phải chị Shuva muốn mua cho mình, mà là mua tặng cho――",
+      "jpname": "ヴィブロス",
+      "jptext": "あっ！　……そゆこと！？\nシュヴァちが欲しかったんじゃなくて～。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Hì hì hì, chị đã thấy là lạ rồi mà. Quả nhiên là quà dành tặng cho Trainer-san nhỉ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ふふふっ、おかしいと思った。\nやっぱりトレーナーさんへの\nプレゼントだったのね。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Khoan......! Đừng có nói nữa mà!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ちょ……！　やめてよ！",
+      "choice_data_list": [
+        "Thì ra là có chuyện đó......"
+      ],
+      "jpchoice_data_list": [
+        "そんなことが……"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "T...... tại vì...... Hu hu............!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "だ……だって……。\nうぅ…………！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Mình đi thôi anh!! Trainer-san ơi!!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "行きましょうっ！　トレーナーさんっ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Áaaa! Ngại rồi kìaaa! Đợi bọn em vớiii!",
+      "jpname": "ヴィブロス",
+      "jptext": "あ～！　照れてる～！　待ってよーーー！"
+    },
+    {
+      "name": "",
+      "text": "Cheval bỏ chạy khỏi chỗ đó. Nhưng rồi thế nào cũng bị hai chị em kia đuổi kịp, để rồi sau đó cả bốn người cùng rộn ràng quay về học viện.",
+      "jpname": "モノローグ",
+      "jptext": "走ってその場を逃げだしたシュヴァル。\nなんやかんやで姉妹に追いつかれ、\nその後は4人で賑やかに学園へ帰った。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Anh có muốn ăn món gì không ạ?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "何か食べたいもの、ありますか？",
+      "choice_data_list": [
+        "Nếu thế thì anh biết một chỗ rất tuyệt đấy!"
+      ],
+      "jpchoice_data_list": [
+        "それならいいところがある！"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hả?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "え？"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "――Hảaaaa......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "――えぇぇ……！"
+    },
+    {
+      "name": "",
+      "text": "Thật ra tôi đã tìm hiểu trước vài nhà hàng và quán cà phê có thể vào thẳng không cần đặt bàn. Để tùy theo chỗ đi chơi mà dễ dàng xoay xở.",
+      "jpname": "モノローグ",
+      "jptext": "実は、予約なしで入れそうなレストランや\nカフェをいくつか調べておいたのだ。\n行く場所によって、融通が利くように。",
+      "choice_data_list": [
+        "Món quà Giáng sinh từ anh đấy",
+        "Món quà Giáng sinh từ anh đấy"
+      ],
+      "jpchoice_data_list": [
+        "俺からのクリスマスプレゼント",
+        "私からのクリスマスプレゼント"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......Em cảm ơn anh nhiều lắm ạ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……ありがとうございます。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Tuyệt quá...... Thực đơn trên tường món nào trông cũng ngon hết trơn......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "すごい……壁のメニュー、\nどれもおいしそう……！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Chọn món gì đây nhỉ? À, có nhiều bánh kem Giáng sinh quá trời luôn......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "何にしようかな？\nあ、クリスマスケーキもたくさん……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Bánh dâu tây cũng ngon...... mà bánh khúc cây Buche de Noel cũng hấp dẫn...... Cái nào cũng thích hết ạ......!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "苺のやつも……ブッシュドノエルも……\nどっちもいいなぁ……！",
+      "choice_data_list": [
+        "Em cứ gọi cả hai luôn cũng được mà"
+      ],
+      "jpchoice_data_list": [
+        "どっちも頼んでいいよ"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Không...... thế thì quá đáng lắm ạ......! Như thế là ỷ lại anh quá rồi......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "いや……それはさすがに……！\n甘えすぎじゃ……。",
+      "choice_data_list": [
+        "Em lại đang ngại đấy à......?"
+      ],
+      "jpchoice_data_list": [
+        "遠慮してる……？"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Anh đ-đừng nhìn em bằng ánh mắt đó mà......! Không phải ngại đâu...... mà là......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "そ、そんな顔しないでくださいっ……！\n遠慮っていうか……その……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Anh biết đấy, em dễ tăng cân mà, nên cũng phải chú ý quản lý cân nặng nữa chứ......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ほら、僕、太りやすいから、\n体重管理も気をつけないとですし……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Nhưng mà, ừm............",
+      "jpname": "シュヴァルグラン",
+      "jptext": "でも、あの…………。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "............",
+      "jpname": "シュヴァルグラン",
+      "jptext": "…………。",
+      "choice_data_list": [
+        "Sao thế? Em nói anh nghe đi"
+      ],
+      "jpchoice_data_list": [
+        "なに？言って"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Thật ra là...... em muốn cùng anh ăn bánh kem...... Dù sao cũng là Giáng sinh mà......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "本当は……一緒にケーキ、食べたい……です。\nクリスマス、ですし……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Vậy nên, hai anh em mình chia đôi mỗi loại một nửa được không ạ? Làm thế thì cả hai đều nếm thử được cả hai vị luôn......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "だから、半分こずつしませんか？\nそうすれば、どっちも味見できますし……。",
+      "choice_data_list": [
+        "Quá được luôn chứ!"
+      ],
+      "jpchoice_data_list": [
+        "いいとも！"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "..................",
+      "jpname": "シュヴァルグラン",
+      "jptext": "………………。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Phì...... Em cũng hơi nghĩ...... biết đâu anh sẽ đồng ý như thế......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ふっ……\nそう言ってくれるかなって、\n少し、思ってました……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hì hì...... Một lần nữa, chúc anh Giáng sinh vui vẻ ạ......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "えへへ……改めまして、\nメリークリスマス……。"
+    }
+  ]
+}

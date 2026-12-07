@@ -1,0 +1,536 @@
+{
+  "title": "Chuyến du lịch suối nước nóng",
+  "jptitle": "温泉旅行",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, khi quãng thời gian ba năm đồng hành hết mình cùng Vivlos cuối cùng cũng tạm lắng xuống......",
+      "jpname": "モノローグ",
+      "jptext": "ヴィブロスと駆け抜けた3年間も、\nようやく落ち着いたある日のこと……。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tore-cchiii!",
+      "jpname": "ヴィブロス",
+      "jptext": "トレっち～！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Chẳng phải chính là lúc này sao ạ!? Nè nè anh!",
+      "jpname": "ヴィブロス",
+      "jptext": "今なんじゃない！？\nねえねえ！",
+      "choice_data_list": [
+        "Chuyện gì thế?"
+      ],
+      "jpchoice_data_list": [
+        "何が？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Phần thưởng đấy anh, phần thưởng đó!",
+      "jpname": "ヴィブロス",
+      "jptext": "ごほうびだよ、\nごほうび！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ngày nhận phần thưởng chẳng phải chỉ có hôm nay thôi sao? Mình đi du lịch suối nước nóng đi anh!",
+      "jpname": "ヴィブロス",
+      "jptext": "ごほうびの日、今しかなくないっ？\n温泉旅行、行こ～？",
+      "choice_data_list": [
+        "Du lịch suối nước nóng......"
+      ],
+      "jpchoice_data_list": [
+        "温泉旅行……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhắc mới nhớ, hồi mới bước vào Cấp Senior, Vivlos từng quay xổ số trúng thưởng một chuyến du lịch suối nước nóng. Hồi đó hình như em ấy có nói――",
+      "jpname": "モノローグ",
+      "jptext": "そういえば、シニア級に入った頃、\nヴィブロスは福引で温泉旅行を当てていた。\n確かあの時――"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vậy nên chuyến suối nước nóng này, mình để dành làm phần thưởng cho em...... và cả Tore-cchi nhé?",
+      "jpname": "ヴィブロス",
+      "jptext": "だから温泉は、\n私と……トレっちのごほうびにしよ？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tore-cchi cũng đã nỗ lực nhiều lắm rồi mà. Em muốn anh nhận được phần thưởng đích thực cơ!",
+      "jpname": "ヴィブロス",
+      "jptext": "トレっちも、いっぱいがんばってるし。\nほんとのごほうび、もらってほしい！"
+    },
+    {
+      "name": "",
+      "text": "――Nhận được tấm lòng chu đáo ấy từ em, tôi đã khẽ kẹp tấm phiếu du lịch suối nước nóng vào cuốn sổ lịch trình.",
+      "jpname": "モノローグ",
+      "jptext": "――そんな思いやりを彼女からもらい、\nスケジュール帳に温泉旅行券を\nそっと挟んだのだった。",
+      "choice_data_list": [
+        "(Đáng lẽ tôi mới là người phải tặng em mới đúng)",
+        "(Đáng ra tôi mới phải là người tặng em ấy chứ)"
+      ],
+      "jpchoice_data_list": [
+        "（俺があげたいくらいなのに）",
+        "（私があげたいくらいなのに）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dẫu trải qua biết bao thăng trầm, Vivlos vẫn luôn nỗ lực hết mình. Chỉ khen ngợi thôi là chưa đủ.",
+      "jpname": "モノローグ",
+      "jptext": "色んなことがあっても、\nヴィブロスはよく頑張ってくれた。\n褒めるだけでは足りない。",
+      "choice_data_list": [
+        "(Tôi muốn dành tặng em ấy một phần thưởng riêng nào đó)"
+      ],
+      "jpchoice_data_list": [
+        "（何か別でご褒美をあげたいな）"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tore-cchi?",
+      "jpname": "ヴィブロス",
+      "jptext": "トレっち？",
+      "choice_data_list": [
+        "!"
+      ],
+      "jpchoice_data_list": [
+        "！"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vậy nên kỳ nghỉ tới đây! Mình cùng đi suối nước nóng nha.",
+      "jpname": "ヴィブロス",
+      "jptext": "だから、次のお休み！\n温泉に行こうねっ。",
+      "choice_data_list": [
+        "Ừ",
+        "Được thôi"
+      ],
+      "jpchoice_data_list": [
+        "ああ",
+        "うん"
+      ]
+    },
+    {
+      "name": "",
+      "text": "......À phải rồi, hay là mời cả gia đình em ấy đi cùng cho vui nhỉ. Em ấy vốn rất thương gia đình, hẳn sẽ bất ngờ và mừng rỡ lắm.",
+      "jpname": "モノローグ",
+      "jptext": "……そうだ、旅行にご家族を招くのは\nどうだろうか。彼女は家族が大好きだし、\nサプライズで喜んでくれそうだ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Em đã báo trước với bố mẹ là lần này chỉ đi cùng Tore-cchi thôi rồi nhé!",
+      "jpname": "ヴィブロス",
+      "jptext": "パパたちには、\nもうトレっちと行くこと伝えてあるから！",
+      "choice_data_list": [
+        "Thế cơ à?",
+        "Thật vậy sao?"
+      ],
+      "jpchoice_data_list": [
+        "そうなのか？",
+        "そうなの？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vâng ạ!",
+      "jpname": "ヴィブロス",
+      "jptext": "うん！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tại em muốn trò chuyện riêng với Tore-cchi nên không mời bố mẹ được đâu, mà hai người bảo tụi mình cứ đi chơi vui vẻ nhé♪",
+      "jpname": "ヴィブロス",
+      "jptext": "トレっちとお話したいから、\nパパたちは呼べないけど、楽しんでくるって♪",
+      "choice_data_list": [
+        "Th-Thế à......"
+      ],
+      "jpchoice_data_list": [
+        "そ、そう……"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hửm? Sao thế ạ?",
+      "jpname": "ヴィブロス",
+      "jptext": "ん？\nどしたの？",
+      "choice_data_list": [
+        "Không có gì đâu......"
+      ],
+      "jpchoice_data_list": [
+        "いや……"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Thế ạ? Vậy nhờ cả vào anh nha♡",
+      "jpname": "ヴィブロス",
+      "jptext": "そ？\nじゃあ、よろしくねっ♡"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Anh nhớ phải...... mong chờ lắm đấy nhé!",
+      "jpname": "ヴィブロス",
+      "jptext": "ちょ～～～……\n楽しみに、しててね！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "......Quyết tâm nào. Triển thôi!",
+      "jpname": "ヴィブロス",
+      "jptext": "……よしっ。\nやるぞ～！"
+    },
+    {
+      "name": "",
+      "text": "Tôi phải nghĩ một phần thưởng khác để dành tặng cho em ấy. Nếu suy luận theo lẽ thường, hẳn phải là thứ gì đó sang chảnh đúng gu quý tộc của em ấy――",
+      "jpname": "モノローグ",
+      "jptext": "別のことで、彼女へのご褒美を\n考えなければ。普通に発想すれば、\n彼女の大好きなセレブなものになる――"
+    },
+    {
+      "name": "Vivlos",
+      "text": "\"Ế, thật hả Tore-cchi!? Cái túi xách này......\"",
+      "jpname": "ヴィブロス",
+      "jptext": "『えーっ、いいのトレっち！？\nこのカバン……』"
+    },
+    {
+      "name": "Vivlos",
+      "text": "\"Trị giá tới tận XXX vạn yên luôn mà♡ Cảm ơn anh nhiều lắm\"",
+      "jpname": "ヴィブロス",
+      "jptext": "『XXX万もするのに♡\nありがと～っ』",
+      "choice_data_list": [
+        "(......Chắc chắn không phải thế rồi)",
+        "(......Chắc chắn là không phải rồi)"
+      ],
+      "jpchoice_data_list": [
+        "（……絶対違うよな）",
+        "（……絶対違うよね）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chắc chắn là em ấy sẽ vui thật đấy. Nhưng xét theo vị trí của tôi thì đó là hành động không phù hợp. ......Đúng lúc ấy, tôi chợt nhớ ra――",
+      "jpname": "モノローグ",
+      "jptext": "確かに喜ばれるだろう。\nだが、自分の立場では不適切な行動だ。\n……その時、ふと思い出した――"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vậy thì ôm em đi!",
+      "jpname": "ヴィブロス",
+      "jptext": "じゃあ、ハグして！"
+    },
+    {
+      "name": "",
+      "text": "\"Nghe theo một đòi hỏi duy nhất\"...... Đáp lại câu nói đó, em ấy đã chọn một cái ôm. Dĩ nhiên lúc này tôi cũng chẳng thể làm thế được, nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "『1つだけおねだりを聞く』……\nその答えに、彼女はハグを選んだ。\nもちろん今もできないが――",
+      "choice_data_list": [
+        "(Nếu là cái đòi hỏi còn lại thì......)"
+      ],
+      "jpchoice_data_list": [
+        "（もう1つのほうなら……）"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tới nơi rồi nèe!",
+      "jpname": "ヴィブロス",
+      "jptext": "ついた～っ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ôi, không gian ở đây chill hết nấc luôn♡ Nghe bảo chỗ này trên UmaSta cũng nổi rần rần luôn đó!",
+      "jpname": "ヴィブロス",
+      "jptext": "えー、なんかちょー雰囲気いい♡\nウマスタでも人気だったんだよ、ここ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Nè nè, Tore-cchi! Chụp cho em thật xinh――",
+      "jpname": "ヴィブロス",
+      "jptext": "ねね、トレっち！\nかわいく撮って――"
+    },
+    {
+      "name": "Vivlos",
+      "text": "À nhầm mất tiêu. Để em chụp cho anh!",
+      "jpname": "ヴィブロス",
+      "jptext": "じゃなくてっ。\n撮ってあげる！",
+      "choice_data_list": [
+        "Chỉ mình anh thôi à?",
+        "Chỉ chụp mỗi anh thôi sao?"
+      ],
+      "jpchoice_data_list": [
+        "俺だけ？",
+        "私だけ？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vâng ạ. Em dùng hẳn app chỉnh ảnh đàng hoàng luôn nhé.",
+      "jpname": "ヴィブロス",
+      "jptext": "うんっ。\nアプリちゃんと使うし～。",
+      "choice_data_list": [
+        "Thế thì mình chụp chung đi em"
+      ],
+      "jpchoice_data_list": [
+        "それなら一緒に撮ろうよ"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Thế ạ? Nếu Tore-cchi muốn vậy thì em chiều luôn♡",
+      "jpname": "ヴィブロス",
+      "jptext": "そう？\nトレっちがそうしたいなら♡"
+    },
+    {
+      "name": "",
+      "text": "Thế rồi, sau khi chụp chán chê đủ kiểu ảnh kỷ niệm, hai anh em mỗi người một ngả đi ngâm suối nước nóng――",
+      "jpname": "モノローグ",
+      "jptext": "こうして、ひとしきり写真を撮った後、\nそれぞれ温泉へと向かった――"
+    },
+    {
+      "name": "",
+      "text": "Trong lúc tắm suối nước nóng......",
+      "jpname": "モノローグ",
+      "jptext": "入浴中……。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Khoan khoái quá đi mất......",
+      "jpname": "ヴィブロス",
+      "jptext": "はにゃ～……。",
+      "choice_data_list": [
+        "Nước ấm thích chứ em?"
+      ],
+      "jpchoice_data_list": [
+        "いい湯だった？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vâng ạ...... Thích cực kỳ luôn!",
+      "jpname": "ヴィブロス",
+      "jptext": "うん～……。\nちょーよかった！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tore-cchi ơi, sấy tóc cho em đi? Phần đuôi tóc vẫn còn hơi――",
+      "jpname": "ヴィブロス",
+      "jptext": "トレっち、髪の毛乾かして？\nまだ毛先がちょっと――"
+    },
+    {
+      "name": "Vivlos",
+      "text": "......À không, nói nhầm!",
+      "jpname": "ヴィブロス",
+      "jptext": "……じゃなかった！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tore-cchi, để em sấy tóc cho anh nha!",
+      "jpname": "ヴィブロス",
+      "jptext": "トレっち、\n髪乾かしてあげる！",
+      "choice_data_list": [
+        "Ủa, tóc anh khô rồi mà......"
+      ],
+      "jpchoice_data_list": [
+        "え、もう乾いてるけど……"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vậy vậy, để em thoa dầu dưỡng tóc cho anh nhé?",
+      "jpname": "ヴィブロス",
+      "jptext": "じゃあじゃあ、\nヘアオイルつけてあげよっか？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Nghe bảo thoa sau khi sấy sẽ giúp bảo vệ sợi tóc tốt lắm đấy ạ!",
+      "jpname": "ヴィブロス",
+      "jptext": "ドライヤーのあとにつけると、\n髪の毛守ってくれるんだって！",
+      "choice_data_list": [
+        "Vậy để anh tự――"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ自分で――"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Không được! Để em làm cho anh đi mà?",
+      "jpname": "ヴィブロス",
+      "jptext": "ダメっ！\n私にやらせて？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hôm nay em đã hạ quyết tâm là sẽ chiều chuộng Tore-cchi tới bến luôn rồi cơ mà!",
+      "jpname": "ヴィブロス",
+      "jptext": "今日はトレっちのこと、\nとことん甘やかすって決めたんだもん！",
+      "choice_data_list": [
+        "Hả?"
+      ],
+      "jpchoice_data_list": [
+        "え？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Á, lỡ miệng nói toẹt ra mất rồi! Rõ ràng định giữ bí mật cơ mà!",
+      "jpname": "ヴィブロス",
+      "jptext": "あっ、言っちゃった！\nヒミツのつもりだったのに～！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Là phần thưởng đấy, phần thưởng mà. Chẳng phải em từng nói muốn tặng phần thưởng cho cả Tore-cchi rồi sao?",
+      "jpname": "ヴィブロス",
+      "jptext": "ごほうびだよ、ごほうびっ。\nトレっちにもあげたいって言ったでしょ？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Em nghĩ đằng nào cũng đi suối nước nóng rồi thì tự tay em cũng muốn thưởng cho anh một món gì đó.",
+      "jpname": "ヴィブロス",
+      "jptext": "どうせなら温泉だけじゃなくて、\n私からもあげたいなって。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tại vì Tore-cchi đã cố gắng thật nhiều vì em suốt thời gian qua mà.",
+      "jpname": "ヴィブロス",
+      "jptext": "トレっちはほんとに、\n私のこといっぱいがんばってくれたもん。",
+      "choice_data_list": [
+        "Vivlos......"
+      ],
+      "jpchoice_data_list": [
+        "ヴィブロス……"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vậy nên...... cứ thoải mái đi nhé, Tore-cchi?",
+      "jpname": "ヴィブロス",
+      "jptext": "だから……\nいいよ、トレっち？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Anh cứ làm nũng với em thật nhiều vào nhé?",
+      "jpname": "ヴィブロス",
+      "jptext": "いっぱい甘えて？",
+      "choice_data_list": [
+        "......Em cướp mất lời anh rồi!"
+      ],
+      "jpchoice_data_list": [
+        "……先を越された！"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hở?",
+      "jpname": "ヴィブロス",
+      "jptext": "へ？",
+      "choice_data_list": [
+        "Anh cũng muốn tặng phần thưởng cho em mà",
+        "Anh cũng muốn trao phần thưởng cho em đấy"
+      ],
+      "jpchoice_data_list": [
+        "俺も君にご褒美をあげたいんだ",
+        "私も貴方にご褒美をあげたいの"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "!",
+      "jpname": "ヴィブロス",
+      "jptext": "！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Cho em ấy ạ......?",
+      "jpname": "ヴィブロス",
+      "jptext": "私に……？",
+      "choice_data_list": [
+        "......Anh chạm vào đầu em chút nhé?"
+      ],
+      "jpchoice_data_list": [
+        "……頭、触ってもいい？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hở.",
+      "jpname": "ヴィブロス",
+      "jptext": "へっ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "......Vâng. Được thôi ạ......?",
+      "jpname": "ヴィブロス",
+      "jptext": "……うん。\nいいよ……？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "――Hí.",
+      "jpname": "ヴィブロス",
+      "jptext": "――ひゃっ。"
+    },
+    {
+      "name": "",
+      "text": "Tôi khẽ vỗ nhẹ và xoa đầu em ấy. \"Xoa đầu\"...... Đó chính là một đòi hỏi khác của em ấy ngày nào.",
+      "jpname": "モノローグ",
+      "jptext": "ぽんぽんと頭を撫でる。\n『なでなで』……それは彼女の、\nもう1つのおねだりだった。",
+      "choice_data_list": [
+        "Em đã cố gắng nhiều rồi",
+        "Em làm tốt lắm rồi đấy"
+      ],
+      "jpchoice_data_list": [
+        "よく頑張ったな",
+        "よく頑張ったね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chiều chuộng nhau...... Thật trùng hợp làm sao khi cả hai lại cùng nghĩ tới một phần thưởng giống hệt nhau.",
+      "jpname": "モノローグ",
+      "jptext": "甘やかすこと……奇しくも同じご褒美を、\n考えていたのだった。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "......",
+      "jpname": "ヴィブロス",
+      "jptext": "……。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "......T-Tự dưng...... tim em đập thình thịch quá...... nhưng mà.",
+      "jpname": "ヴィブロス",
+      "jptext": "……な、なんか……\nドキドキする……でも。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Em cảm ơn anh, Trainer-san. ――Em vui lắm......",
+      "jpname": "ヴィブロス",
+      "jptext": "ありがとう、トレーナーさん。\n――うれしい……。",
+      "choice_data_list": [
+        "Tuy chẳng có vẻ gì sang chảnh kiểu quý tộc cả nhưng......"
+      ],
+      "jpchoice_data_list": [
+        "全然セレブっぽくはないけど……"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Sao lại không chứ? Siêu cấp quý tộc luôn ấy chứ!",
+      "jpname": "ヴィブロス",
+      "jptext": "なんで？\nちょーセレブじゃん！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Bởi vì thứ cảm xúc tuyệt vời thế này...... đâu có ai khác trên đời được nếm trải đâu chứ?",
+      "jpname": "ヴィブロス",
+      "jptext": "だってこんな気持ち……\n他の誰も、味わえないでしょ？"
+    },
+    {
+      "name": "",
+      "text": "Đó là khoảnh khắc quý giá khiến tôi cảm nhận được sợi dây gắn kết không gì thay thế nổi giữa mình và Vivlos......",
+      "jpname": "モノローグ",
+      "jptext": "ヴィブロスとの間に、\nかけがえのない絆を感じた\nひとときだった……。"
+    }
+  ]
+}

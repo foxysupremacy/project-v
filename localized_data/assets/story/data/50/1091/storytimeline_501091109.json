@@ -1,0 +1,522 @@
+{
+  "title": "Giáng sinh",
+  "jptitle": "クリスマス",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm nay là lễ Giáng sinh. Nhận lời mời từ gia đình Vivlos――",
+      "jpname": "モノローグ",
+      "jptext": "今日はクリスマス。\nヴィブロスのご家族に招かれて――"
+    },
+    {
+      "name": "",
+      "text": "Tôi đang tham dự bữa tiệc riêng tư của gia đình tại căn biệt thự mà nhà em ấy sở hữu.",
+      "jpname": "モノローグ",
+      "jptext": "所有している別荘で、\n家族だけのパーティーに参加していた。",
+      "choice_data_list": [
+        "Xin phép làm phiền gia đình mình thế này, thật ngại quá ạ......"
+      ],
+      "jpchoice_data_list": [
+        "すみません、ご家族の中に……"
+      ]
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Có sao đâu nào, chính gia đình cô mời tới mà. Phải cảm ơn Trainer-san vì đã tới chung vui mới đúng chứ?",
+      "jpname": "姉妹の母親",
+      "jptext": "いいのよ、誘ったのはこっちだもの。\nむしろ来てくれてありがとね？"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Mọi năm Giáng sinh nhà tôi hay làm linh đình lắm, nhưng năm nay theo nguyện vọng của Vivlos nên chỉ tổ chức ấm cúng gọn nhẹ thôi!",
+      "jpname": "姉妹の父親",
+      "jptext": "クリスマスは毎年豪勢にやるんですが、\n今年はヴィブロスのお願いでこぢんまりと！"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Tuy chỉ là chút đồ ăn đạm bạc thôi, nhưng gia đình cũng có chuẩn bị sẵn rồi! Xin anh cứ tự nhiên thưởng thức nhé!",
+      "jpname": "姉妹の父親",
+      "jptext": "ささやかですが、\n料理も用意してありますので！\nぜひ召し上がってください！",
+      "choice_data_list": [
+        "Tôi xin cảm ơn ạ"
+      ],
+      "jpchoice_data_list": [
+        "ありがとうございます"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi nhìn xuống bàn tiệc bày biện trước mắt. Một con gà tây quay cỡ lớn, đĩa salad chất cao như núi, nồi súp khổng lồ cùng hàng loạt món nhỏ bày theo kiểu buffet――",
+      "jpname": "モノローグ",
+      "jptext": "目の前に並べられた料理を見る。\n大きな七面鳥に、山盛りのサラダ、\n大鍋のスープ、ビュッフェスタイルの小皿――",
+      "choice_data_list": [
+        "......Đạm bạc cơ ạ?"
+      ],
+      "jpchoice_data_list": [
+        "……ささやか？"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Hả? À, ừm...... Với nhà em thì là gọn nhẹ rồi đấy ạ......?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "え？　あ、ええと……\nささやか、ですけど……？"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Mà khoan...... Sao chị cả lại mặc đồng phục thế?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ていうか……\n姉さん、なんで制服なの？"
+    },
+    {
+      "name": "Verxina",
+      "text": "Lát nữa chị còn có việc ở học viện nữa mà.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "この後、\n学園の用事があるのよ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "......Chị đang xúc tiến chuẩn bị cho trận đua tiếp theo. Chính bản thân chị cũng phải tự mình phục thù nữa chứ.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……次のレースの準備を進めているの。\n私自身でも、リベンジをしなくちゃね。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "!",
+      "jpname": "シュヴァルグラン",
+      "jptext": "！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......Em cũng thế. Phải đi tập luyện nữa mới được.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……僕も。\nトレーニング、しなくちゃ。"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Ừ nhỉ, ai cũng nhiều việc bận rộn cả mà...... Chắc trước khi trời tối là giải tán thôi ha?",
+      "jpname": "姉妹の母親",
+      "jptext": "そうね、みんなやることも多いし……\n夜になる前に解散かな？",
+      "choice_data_list": [
+        "(Chuyện cũng đành chịu thôi nhưng mà......)"
+      ],
+      "jpchoice_data_list": [
+        "（仕方ないことだけど……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vivlos vốn rất yêu gia đình và đã mong chờ buổi tụ họp đông đủ này biết bao. Liệu em ấy có thấy cô đơn không đây――",
+      "jpname": "モノローグ",
+      "jptext": "家族のことが大好きで、みんなが\n集まれることを喜んでいたヴィブロス。\n彼女が寂しがってしまうのではないか――",
+      "choice_data_list": [
+        "À đúng rồi, Vivlos đâu rồi nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "そういえば、ヴィブロスは？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Happy Holiday♪ Happy Happy Holiday♪",
+      "jpname": "ヴィブロス",
+      "jptext": "ハッピーホリデー♪\nはっぴはっぴホリデ～♪"
+    },
+    {
+      "name": "",
+      "text": "Bỗng nhiên cả căn phòng tối sầm lại. Ngay sau đó, cùng với tiếng hát của Vivlos, một ánh sáng dịu nhẹ dần tiến lại gần......",
+      "jpname": "モノローグ",
+      "jptext": "突然、部屋が真っ暗になる。\nするとヴィブロスの歌声とともに、\nほのかな光が近づいてくる……。",
+      "choice_data_list": [
+        "Bánh kem......?"
+      ],
+      "jpchoice_data_list": [
+        "ケーキ……？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Khi ánh đèn bật sáng trở lại, một chiếc bánh kem Giáng sinh trông hơi méo mó đã được đặt trên bàn. Xếp ngay ngắn trên lớp kem trắng muốt chính là――",
+      "jpname": "モノローグ",
+      "jptext": "照明がつくと、どこか不格好な\nクリスマスケーキがテーブルに置かれていた。\n真っ白いクリームの上に並べられたのは――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Mấy hình người nặn này...... chẳng lẽ là cả nhà mình......?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "この人形みたいなの……\nもしかして、僕たち……？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vâng ạ!",
+      "jpname": "ヴィブロス",
+      "jptext": "うんっ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "To nhất là bố nè, thứ hai là chị Shuva, thứ ba là chị cả, thứ tư là mẹ!",
+      "jpname": "ヴィブロス",
+      "jptext": "1番おっきいのがパパ、2番目がシュヴァち、\n3番目がお姉ちゃん、4番目がママ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Còn hình nhỏ xíu ở chính giữa là em!",
+      "jpname": "ヴィブロス",
+      "jptext": "で、真ん中の小さいのが私！",
+      "choice_data_list": [
+        "Vậy còn hình đứng ngay cạnh đó là......?"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ、その隣は……？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Dĩ nhiên là Tore-cchi rồi! Đặt tên cho nó là \"Chiếc bánh Yêu Thương\" nha!",
+      "jpname": "ヴィブロス",
+      "jptext": "もちろん、トレっちだよ！\n名づけて、『大好きケーキ』！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Em tự tay làm đấy à? Một mình em làm hết tất cả sao......?",
+      "jpname": "ヴィルシーナ",
+      "jptext": "貴方が作ったの？\n全部、1人で……？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Đúng rồi ạ! Em hỏi công thức từ bạn thân ấy.",
+      "jpname": "ヴィブロス",
+      "jptext": "そうだよ！\nお友だちからレシピ聞いてー。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Xong xuôi là em tự tay làm hết trơn luôn! Dù cũng làm hỏng mất mấy lần cơ mà.",
+      "jpname": "ヴィブロス",
+      "jptext": "あとは全部、自分でやった！\n何回か失敗しちゃったけどねっ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tự dưng em...... cảm thấy dâng trào lắm luôn ấy. Rằng em yêu tất cả mọi người nhiều tới nhường nào!",
+      "jpname": "ヴィブロス",
+      "jptext": "なんかね、私……すっごい思ったの。\nみんなのこと、大好きだなって！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Chỉ cần có thật nhiều kỷ niệm yêu thương thì dù có ở xa nhau cũng chẳng thấy cô đơn nữa đúng không ạ?",
+      "jpname": "ヴィブロス",
+      "jptext": "大好きの思い出がいっぱいあれば、\n離ればなれでも寂しくないでしょ？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Em mong hôm nay sẽ trở thành một ngày như thế đấy! Nên là em không sao hết đâu.",
+      "jpname": "ヴィブロス",
+      "jptext": "今日がそんな日になればいいなって！\nだから私、大丈夫だよ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Bởi vì lúc nào em cũng ở bên mọi người hết mà♡",
+      "jpname": "ヴィブロス",
+      "jptext": "だってみんなと、いつもいっしょだもん♡"
+    },
+    {
+      "name": "Verxina",
+      "text": "Vivlos......",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ヴィブロス……。"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Huhuhu, Vivlos-chan ơi. Con lớn thật sự rồi đấy nhỉ.",
+      "jpname": "姉妹の母親",
+      "jptext": "うううっ、ヴィブロスちゃんっ。\nほんとーーーにおっきくなったねぇ～。"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Biết là ích kỷ lắm, bố biết mình ích kỷ lắm chứ! Nhưng mà bố vẫn thấy hụt hẫng......!",
+      "jpname": "姉妹の父親",
+      "jptext": "勝手なんだが、すごく勝手なんだが！\n寂しさもある……っっ！"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Con cứ vòi vĩnh, cứ làm nũng với bố thêm nữa đi chứ! Vivlos ơiii!!",
+      "jpname": "姉妹の父親",
+      "jptext": "おねだりもわがままも、まだまだしてくれ！\nヴィブロス～っ！！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Thật tình, bố này. Đáng lẽ phải mừng vì Vivlos đã trưởng thành......――",
+      "jpname": "ヴィルシーナ",
+      "jptext": "もう、パパったら。\nヴィブロスの成長を……――"
+    },
+    {
+      "name": "Verxina",
+      "text": "......Hức.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "……ぐす。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Ch-Chị cả......!?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ね、姉さん……！？"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......À mà...... em cũng hiểu tâm trạng đó.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……まあ……わかる、けど。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ơ kìa, sao mọi người lại thế hết rồi!? Em có thay đổi chút nào đâu chứ!",
+      "jpname": "ヴィブロス",
+      "jptext": "もーっ、みんなどーしたの！？\n私はなーんにも変わってないよ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Chỉ là số người để em làm nũng với vòi vĩnh tăng thêm thôi mà!",
+      "jpname": "ヴィブロス",
+      "jptext": "おねだりもわがままも、\nできる人が増えただけ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Nên không có gì phải lo hết! Đúng không Tore-cchi♡",
+      "jpname": "ヴィブロス",
+      "jptext": "だから大丈夫なの！\nねートレっち♡",
+      "choice_data_list": [
+        "......Anh á!?",
+        "......Anh sao!?"
+      ],
+      "jpchoice_data_list": [
+        "……俺！？",
+        "……私！？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tore-cchi sẽ luôn đồng hành bên em mà đúng không? Là Trainer và Mã Nương cơ mà!",
+      "jpname": "ヴィブロス",
+      "jptext": "トレっちがずっといっしょにいてくれるし？\nトレーナーとウマ娘だもん！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Thế nên mọi người cứ yên tâm nhé♡",
+      "jpname": "ヴィブロス",
+      "jptext": "だからみんな、\n安心してね♡"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......C-Cảm giác này là sao đây...... Tuy cảm thấy yên tâm thật nhưng mà......",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……な、なんだろう……この気持ち。\n安心、できるのに……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Trainer-san...... ......Trăm sự xin nhờ cả vào anh đấy nhé......",
+      "jpname": "ヴィルシーナ",
+      "jptext": "トレーナーさん……。\n……よろしく、お願いしますね……っ。",
+      "choice_data_list": [
+        "V-Vâng ạ......!"
+      ],
+      "jpchoice_data_list": [
+        "は、はい……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế là bữa tiệc Giáng sinh riêng tư rộn rã tiếng cười của gia đình vẫn tiếp tục diễn ra――",
+      "jpname": "モノローグ",
+      "jptext": "こうして、賑やかに家族だけの\nクリスマスパーティーは進み――"
+    },
+    {
+      "name": "Vivlos",
+      "text": "――Mọi người ơi! Hẹn gặp lại sau nhé!!",
+      "jpname": "ヴィブロス",
+      "jptext": "――みんなー！\nまたねー！！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hàa, vui quá trời luôn♡",
+      "jpname": "ヴィブロス",
+      "jptext": "はー、\n楽しかった♡",
+      "choice_data_list": [
+        "......Em không thấy buồn à?"
+      ],
+      "jpchoice_data_list": [
+        "……寂しくない？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ủa, dĩ nhiên là buồn chứ! Em muốn ở bên cả nhà thêm nữa cơ nhưng mà......",
+      "jpname": "ヴィブロス",
+      "jptext": "えー、もちろん寂しいよ！\nもっといっしょにいたかったけど……。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Em đã nói rồi mà, có Tore-cchi ở bên nên không sao hết!",
+      "jpname": "ヴィブロス",
+      "jptext": "言ったじゃん、\nトレっちがいっしょだから大丈夫って！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Nè nè, vẫn còn sớm đúng không anh? Mình đi chơi thêm chút nữa đi!",
+      "jpname": "ヴィブロス",
+      "jptext": "ねね、まだ時間あるでしょ？\nもーちょっと遊んでこ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Dịp đặc biệt thế này, em muốn đi chơi cho thật sang chảnh kiểu quý tộc cơ!",
+      "jpname": "ヴィブロス",
+      "jptext": "せっかくだから、\nちょーセレブに遊びたいし！",
+      "choice_data_list": [
+        "Hôm nay bảo là tổ chức \"gọn nhẹ\" cơ mà?",
+        "Hôm nay chẳng phải bảo là \"gọn nhẹ\" thôi sao?"
+      ],
+      "jpchoice_data_list": [
+        "今日は“こぢんまり”じゃないのか？",
+        "今日は“こぢんまり”じゃないの？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ừmm, tự dưng em lại đổi ý rồi♡",
+      "jpname": "ヴィブロス",
+      "jptext": "んー、\nやっぱり気分変わっちゃった♡"
+    },
+    {
+      "name": "Vivlos",
+      "text": "À nè, có món này đang hot trong giới quý tộc lắm đấy!",
+      "jpname": "ヴィブロス",
+      "jptext": "あのね、\nセレブの間で流行ってるのがあって！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Cái gọi là áo len Ugly Sweater ấy? Em có chuẩn bị cả phần của Tore-cchi nữa, mình mặc chung đi♡",
+      "jpname": "ヴィブロス",
+      "jptext": "アグリーセーターってやつ？\nトレっちの分もあるから、いっしょに着よ♡"
+    },
+    {
+      "name": "Vivlos",
+      "text": "――Kyahahaha! Tore-cchi mặc vào y như cây thông Noel luôn!",
+      "jpname": "ヴィブロス",
+      "jptext": "――きゃはははっ！\nトレっち、ちょーツリー！"
+    },
+    {
+      "name": "",
+      "text": "Và thế là tôi đã trải qua một buổi chiều vui vẻ bên Vivlos cho tới tận xẩm tối.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、夕方まで\nヴィブロスと楽しく過ごしたのだった。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Nè nè, nhân dịp này mình đi chơi dạo phố luôn đi anh!",
+      "jpname": "ヴィブロス",
+      "jptext": "ねね、せっかくだし、\nおでかけしよーよ！"
+    },
+    {
+      "name": "",
+      "text": "Thế nên từ biệt thự, chúng tôi chuyển qua đi ô tô rồi tàu điện để thẳng tiến tới――",
+      "jpname": "モノローグ",
+      "jptext": "というわけで、別荘から車や電車を乗り継ぎ、\n向かったのは……。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Kyaaa, không khí náo nhiệt quá trời luôn♪",
+      "jpname": "ヴィブロス",
+      "jptext": "きゃーっ、\n盛り上がってる～♪"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tore-cchi! Chợ Giáng sinh đang mở kìa!",
+      "jpname": "ヴィブロス",
+      "jptext": "トレっち！\nクリスマスマーケット、やってるよ！",
+      "choice_data_list": [
+        "Ồ, bày bán đủ thứ ghê nhỉ",
+        "Chà, có nhiều gian hàng phết nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "へえ、色々出てるんだな",
+        "へえ、色々出てるんだね"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Thích quá đi mất.",
+      "jpname": "ヴィブロス",
+      "jptext": "ねーっ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ở Dubai, Giáng sinh cũng nhộn nhịp lắm đấy anh!",
+      "jpname": "ヴィブロス",
+      "jptext": "ドバイでもね、\nクリスマスは盛り上がるんだよ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Bên đó tầm này trời vẫn ấm áp, nên còn có thể mặc áo cộc tay gặp ông già Noel nữa cơ♪",
+      "jpname": "ヴィブロス",
+      "jptext": "あっちは今の時期もあったかいから、\n半袖でサンタと会えたりするんだって♪",
+      "choice_data_list": [
+        "Ồ......!"
+      ],
+      "jpchoice_data_list": [
+        "へえ……！"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Anh thấy hứng thú rồi hả? Hứng thú thật rồi đúng không?",
+      "jpname": "ヴィブロス",
+      "jptext": "興味出た？\n出ちゃった？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Sau này anh có muốn cùng em đón Giáng sinh ở Dubai một lần không?",
+      "jpname": "ヴィブロス",
+      "jptext": "いつか、いっしょに\nドバイでクリスマスを過ごしたい？",
+      "choice_data_list": [
+        "Nghe hơi khó nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "難しそうだなぁ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Giải đua ở Dubai diễn ra vào tháng Ba. Dịp Giáng sinh thì vẫn còn quá sớm cho chuyến viễn chinh.",
+      "jpname": "モノローグ",
+      "jptext": "ドバイのレースは3月にある。\nクリスマスの時期は、遠征にはまだ早い。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vậy thì mình chuyển sang đó sống luôn là được chứ gì♡",
+      "jpname": "ヴィブロス",
+      "jptext": "じゃあ、住んじゃえばいいじゃん♡",
+      "choice_data_list": [
+        "Sống luôn á?"
+      ],
+      "jpchoice_data_list": [
+        "住む？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Giấc mơ được sống ở Dubai ấy, em vẫn chưa hề từ bỏ đâu nhé.",
+      "jpname": "ヴィブロス",
+      "jptext": "ドバイに住みたいって夢も、\nまだ諦めてないからねっ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Bảo cả nhà cùng sang có khi hơi khó...... nhưng nếu là cùng gia đình mới thì chắc chắn thành hiện thực được đúng không?",
+      "jpname": "ヴィブロス",
+      "jptext": "みんなで、は難しいかもだけど……\n新しい家族となら、叶いそうでしょ？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "......Nhỉ♡ Tore-cchi?",
+      "jpname": "ヴィブロス",
+      "jptext": "……ねっ♡\nトレっち～？"
+    }
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "title": "Viếng đền đầu năm",
+  "jptitle": "初詣",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Sang năm mới, tại URA sẽ tổ chức lễ trao giải vinh danh những Mã Nương đã tỏa sáng trong năm vừa qua.",
+      "jpname": "モノローグ",
+      "jptext": "年が明けると、URAでは\n前年活躍したウマ娘たちへの\n表彰式が行われる。",
+      "color_text_info_list": [
+        "URA"
+      ],
+      "jpcolor_text_info_list": [
+        "URA"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Từ các đại diện của từng thế hệ và từng lộ trình, những Mã Nương xứng đáng làm gương mặt tiêu biểu của năm ngoái sẽ được xướng tên. Vậy thì lẽ dĩ nhiên —",
+      "jpname": "モノローグ",
+      "jptext": "各世代、路線の代表者から、\n昨年の顔に相応しいウマ娘が選ばれる。\nであれば、当然――"
+    },
+    {
+      "name": "MC",
+      "text": "Và sau đây là giải thưởng cuối cùng! Xin chúc mừng người đã giành cú đúp giải Nữ hoàng Mã Nương xuất sắc nhất Cấp Classic cùng —",
+      "jpname": "司会",
+      "jptext": "それでは最後に！\n最優秀クラシック級クイーンウマ娘並びに――",
+      "color_text_info_list": [
+        "Nữ hoàng Mã Nương xuất sắc nhất Cấp Classic"
+      ],
+      "jpcolor_text_info_list": [
+        "最優秀クラシック級クイーンウマ娘"
+      ]
+    },
+    {
+      "name": "MC",
+      "text": "Danh hiệu Mã Nương đại diện của năm, Gentildonna-san! Xin mời cô bước lên bục vinh danh!",
+      "jpname": "司会",
+      "jptext": "年度代表ウマ娘をダブル受賞された、\nジェンティルドンナさん！\n壇上へおあがりください！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vâng.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "はい。"
+    },
+    {
+      "name": "MC",
+      "text": "Bên cạnh thành tích rực rỡ tại lộ trình Tiara năm ngoái, cô còn xuất sắc vượt qua Orfevre-san để giành chiến thắng tại Japan Cup!",
+      "jpname": "司会",
+      "jptext": "昨年のティアラ路線での大活躍にくわえ、\n『ジャパンC』ではオルフェーヴルさんを\nしのぎ勝利されました。"
+    },
+    {
+      "name": "MC",
+      "text": "Là Mã Nương lộ trình Tiara đầu tiên trong lịch sử chinh phục Japan Cup ngay từ năm Cấp Classic! Cô đã cho thấy sức mạnh vượt qua ranh giới thế hệ.",
+      "jpname": "司会",
+      "jptext": "ティアラウマ娘がクラシック級時点で、\n『ジャパンC』を制覇するのは史上初！\n世代を超えた強さを見せてくれました。"
+    },
+    {
+      "name": "MC",
+      "text": "Nhờ chiến công ấy, danh hiệu Nữ hoàng Mã Nương xuất sắc nhất Cấp Classic đã thuộc về cô với số phiếu tuyệt đối!",
+      "jpname": "司会",
+      "jptext": "その功績から、なんと\n最優秀クラシック級クイーンウマ娘は\n満票での選出となります！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "......'Hả'.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……“は”。"
+    },
+    {
+      "name": "MC",
+      "text": "? À ờm......?",
+      "jpname": "司会",
+      "jptext": "？\nあのー……？",
+      "choice_data_list": [
+        "(Không phục rồi đây mà)"
+      ],
+      "jpchoice_data_list": [
+        "（納得いかない、か）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi hiểu suy nghĩ của Gentildonna. Ở hạng mục Mã Nương đại diện của năm, cô ấy không giành được toàn bộ số phiếu bầu — hẳn điều đó khiến cô ấy không hài lòng.",
+      "jpname": "モノローグ",
+      "jptext": "ジェンティルドンナの考えはわかる。\n年度代表ウマ娘では、満票での選出と\nならなかった――それが不満なのだろう。",
+      "choice_data_list": [
+        "......Gentil"
+      ],
+      "jpchoice_data_list": [
+        "……ジェンティル"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ừ, tôi hiểu mà.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ええ、わかっている。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Lần này được ban tặng giải thưởng vinh dự như vậy, tôi vô cùng lấy làm hân hạnh.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "この度は、\n栄誉ある賞を賜り大変嬉しく思います。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Năm nay tôi sẽ càng nỗ lực hơn nữa, để bất cứ vị nào cũng phải — tận mắt chứng kiến một kết quả rõ ràng không chút nghi ngờ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "今年はより一層励み、どなた様の目にも――\n明らかな結果をご覧に入れましょう。"
+    },
+    {
+      "name": "Chị gái của Gentil",
+      "text": "Xem ra Gentil đã nắm trong tay...... một thứ sức mạnh to lớn rồi nhỉ.",
+      "jpname": "ジェンティルの姉",
+      "jptext": "ジェンティルはどうやら、1つ……\n大きな力を手に入れたようですね。"
+    },
+    {
+      "name": "Em trai của Gentil",
+      "text": "......Thành tích trên đường đua quả thực có sức ảnh hưởng. Nhưng thế vẫn chưa thể gọi là kẻ mạnh nhất được. Đúng không ạ, thưa cha?",
+      "jpname": "ジェンティルの弟",
+      "jptext": "……レースの功績は、影響力があるようだ。\nですがまだ、最も強き者とは言えない。\nそうでしょう、お父様？"
+    },
+    {
+      "name": "Cha của Gentil",
+      "text": "............ Nhưng nếu là con bé ấy thì —",
+      "jpname": "ジェンティルの父親",
+      "jptext": "…………。\nしかし、あの娘ならば――"
+    },
+    {
+      "name": "MC",
+      "text": "Vậy, buổi lễ trao giải đến đây xin phép kết thúc —",
+      "jpname": "司会",
+      "jptext": "それでは、\nこちらで表彰式を終了――"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Uôoooaáaaaa!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ウオオオアアアアア！！",
+      "choice_data_list": [
+        "!?"
+      ],
+      "jpchoice_data_list": [
+        "！？"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ngư ngoaaaa! Paradeene!! Cá ngừ của ta đâu rồi hảaaa!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ヌグワァ！　パラデーヌ！！\nアタシのマグロはどこだーっっ！！"
+    },
+    {
+      "name": "MC",
+      "text": "Ơ!? Gold Ship-san!? Ủa? Mới nãy vẫn còn...... ủa!?",
+      "jpname": "司会",
+      "jptext": "あれ！？　ゴールドシップさん！？\nあれ？　さっきまで……あれ！？"
+    },
+    {
+      "name": "",
+      "text": "Gold Ship hôm nay cũng được vinh danh là Mã Nương xuất sắc nhất Cấp Classic. Rõ ràng lúc nãy cô ấy vẫn mặc đồng phục tham dự bình thường mà......",
+      "jpname": "モノローグ",
+      "jptext": "ゴールドシップも今日、\n最優秀クラシック級ウマ娘として表彰された。\n制服で普通に参加していたはずだが……。",
+      "color_text_info_list": [
+        "Mã Nương xuất sắc nhất Cấp Classic"
+      ],
+      "jpcolor_text_info_list": [
+        "最優秀クラシック級ウマ娘"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "......!",
+      "jpname": "ゴールドシップ",
+      "jptext": "……！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Gentil, là ngươi à......",
+      "jpname": "ゴールドシップ",
+      "jptext": "ジェンティル、\nテメーか……。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Chính ngươi đã phá đám cái!! Lễ hội cá Nodoguro của ta......!",
+      "jpname": "ゴールドシップ",
+      "jptext": "テメーがアタシのッ！！\nノドグロ祭りを……！",
+      "choice_data_list": [
+        "(Thế còn con cá ngừ thì sao......!?)"
+      ],
+      "jpchoice_data_list": [
+        "（マグロは……！？）"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "......Thế thì sao nào?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……それが、何か？"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "......Biết rồi, biết rồi. Lần này ta chịu thua ngươi đấy.",
+      "jpname": "ゴールドシップ",
+      "jptext": "……わぁったよ。\nわぁった、今回はアタシが負けてやらぁ。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ta đã câu được cá ngừ. Chuyện đó không sai vào đâu được. Đúng là nặng thật đấy.",
+      "jpname": "ゴールドシップ",
+      "jptext": "アタシはマグロを釣った。\nそれは間違いねぇ。確かに重かったさ。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nhưng sản lượng đánh bắt của ngươi vẫn nhỉnh hơn...... đến cả hàm trên của cá kiếm mà ngươi cũng tóm gọn luôn được.",
+      "jpname": "ゴールドシップ",
+      "jptext": "だが漁獲量はテメーのが上……\nカジキの上あごだって掴みやがった。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Là sashimi, là đĩa đại tiệc đấy. — Vậy lần tới sẽ là bạch tuộc khổng lồ nhé!!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "刺身だ、大皿だ。\n――だったら次は大ダコだいっ！！！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Tuyệt vờiiii!! Tam giác Bermuda đang vẫy gọi ta kìa!",
+      "jpname": "ゴールドシップ",
+      "jptext": "よっしゃああああ！！\nバミューダがアタシを呼んでいる！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "......",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……。"
+    },
+    {
+      "name": "",
+      "text": "Gold Ship lao đi như một cơn bão. Tôi cứ tưởng ngay cả Gentildonna cũng phải ngẩn người ra chứ......",
+      "jpname": "モノローグ",
+      "jptext": "嵐のように走り去るゴールドシップ。\nさすがのジェンティルドンナも、\n面食らっているのではと思ったが……。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hô hô hô...... Lại có thêm chuyện thú vị rồi nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ほほほ……。\n楽しみが増えたわね。",
+      "choice_data_list": [
+        "(Cười rồi kìa......)"
+      ],
+      "jpchoice_data_list": [
+        "（笑ってる……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau khi lễ trao giải khép lại, trong lúc trả lời phỏng vấn về triển vọng tại Cấp Senior —",
+      "jpname": "モノローグ",
+      "jptext": "表彰式が終わり、シニア級での\n展望などを語る取材中……――"
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "Xin hỏi Trainer-san! Một trong những lý do giúp cô ấy đoạt giải Mã Nương đại diện của năm là chiến thắng tại Japan Cup, vậy —",
+      "jpname": "記者A",
+      "jptext": "トレーナーさんにお聞きします！\n年度代表ウマ娘受賞は、『ジャパンC』での\n勝利が要因の1つでしたが――"
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "Bạn phân tích thế nào về nguyên nhân chiến thắng đó? Có yếu tố điều kiện nào thuận lợi cho cô ấy không?",
+      "jpname": "記者A",
+      "jptext": "勝てた理由をどう分析されますか？\n有利に働いた条件などがあれば！",
+      "choice_data_list": [
+        "(Vẫn chưa được công nhận là thắng áp đảo à)"
+      ],
+      "jpchoice_data_list": [
+        "（完勝とまでは思われてない、か）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vì đây là lần đầu tiên một Mã Nương lộ trình Tiara Cấp Classic làm được điều đó, lại còn thắng trước Mã Nương mạnh nhất Orfevre nữa. Có người nghĩ vậy cũng dễ hiểu. Nhưng mà......",
+      "jpname": "モノローグ",
+      "jptext": "クラシック級ティアラウマ娘として初、更に\nあの最強ウマ娘オルフェーヴルからの勝利だ。\nそう考える人もいるだろう。だが……。",
+      "choice_data_list": [
+        "Điều kiện không hề liên quan"
+      ],
+      "jpchoice_data_list": [
+        "条件は関係ありません"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vừa thốt lên lời ấy, tôi càng củng cố quyết tâm hơn nữa. Năm nay nhất định phải chứng minh cho tất cả thấy. Không liên quan tới điều kiện hay đối thủ —",
+      "jpname": "モノローグ",
+      "jptext": "口にしながら、改めて目標を固める。\n今年、必ず証明しなければならない。\nそれは条件も、相手も関係などなく――",
+      "choice_data_list": [
+        "Cô ấy thắng đơn giản vì cô ấy mạnh hơn bất kỳ ai"
+      ],
+      "jpchoice_data_list": [
+        "彼女が誰よりも強いから勝つだけです"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "......",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……。",
+      "choice_data_list": [
+        "Tôi xin khẳng định luôn —"
+      ],
+      "jpchoice_data_list": [
+        "断言します――"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Năm sau, Gentildonna sẽ được bầu chọn làm Mã Nương đại diện của năm với số phiếu tuyệt đối. Cùng thành tích mạnh nhất lịch sử —",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "『来年、ジェンティルドンナは満票で\n年度代表ウマ娘に選出される。\n歴代最強の結果を残して』――"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Khẩu khí cũng ra trò phết đấy nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "随分と、\n威勢のよろしいこと。",
+      "choice_data_list": [
+        "Nói ra thành lời thì sẽ thành sự thật"
+      ],
+      "jpchoice_data_list": [
+        "口に出せば事実になる"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Đúng vậy. Ngôn từ cũng là sức mạnh...... khi kết hợp với niềm kiêu hãnh, nó sẽ càng tiến gần tới hiện thực hơn.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "そう。言葉も力……\n誇りと掛け合わされば、より現実に近づく。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Xem ra cậu cũng học được chút phong thái của kẻ mạnh rồi đấy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "貴方も少しは、\n強者の流儀を学んだようね。"
+    },
+    {
+      "name": "",
+      "text": "Đúng lúc đó, từ đằng kia —",
+      "jpname": "モノローグ",
+      "jptext": "と、そこへ――"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Gentil-saaan!",
+      "jpname": "カレンチャン",
+      "jptext": "ジェンティルさ～んっ。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Xin chào buổi trưa nha♪ Chúc mừng cô đã nhận giải Mã Nương đại diện của năm nha!",
+      "jpname": "カレンチャン",
+      "jptext": "こんにちはー♪\n年度代表ウマ娘、おめでとうございますっ。"
+    },
+    {
+      "name": "",
+      "text": "Cô ấy là Curren Chan. Một tay đua thực lực đang tung hoành ở cự ly ngắn, và lúc nãy cũng vừa được trao giải Nữ hoàng Mã Nương xuất sắc nhất Cấp Senior.",
+      "jpname": "モノローグ",
+      "jptext": "彼女はカレンチャン。短距離で活躍中で、\n最優秀シニア級クイーンウマ娘として\n先ほど表彰も受けていた実力者だ。",
+      "color_text_info_list": [
+        "Curren Chan",
+        "Nữ hoàng Mã Nương xuất sắc nhất Cấp Senior"
+      ],
+      "jpcolor_text_info_list": [
+        "カレンチャン",
+        "最優秀シニア級クイーンウマ娘"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Cảm ơn nhiều nhé. Xin chúc mừng cậu nữa.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "どうもありがとう。\n貴方もおめでとうございます。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Cảm ơn cô nhiều lắmmm♪",
+      "jpname": "カレンチャン",
+      "jptext": "ありがとうございまーすっ♪"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Thực ra Curren cũng nhắm tới giải đó đấy nhaaa. Mã Nương đại diện của năm ấy! Đó là bằng chứng cho việc cực kỳ nổi tiếng mà.",
+      "jpname": "カレンチャン",
+      "jptext": "カレンも狙ってたんですけどね～。\n年度代表ウマ娘！　バズった証ですし。",
+      "choice_data_list": [
+        "Nổi tiếng......?"
+      ],
+      "jpchoice_data_list": [
+        "バズ……？"
+      ],
+      "color_text_info_list": [
+        "Curren"
+      ],
+      "jpcolor_text_info_list": [
+        "カレン"
+      ]
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Curren có chơi Umasta đấy! Cậu lấy điện thoại ra được không?",
+      "jpname": "カレンチャン",
+      "jptext": "カレン、ウマスタやってるんです！\nスマホ、出してもらえますか？",
+      "color_text_info_list": [
+        "Umasta"
+      ],
+      "jpcolor_text_info_list": [
+        "ウマスタ"
+      ]
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Đúng rồi, chính là tài khoản đó đấy!",
+      "jpname": "カレンチャン",
+      "jptext": "そう、そのアカウントです！"
+    },
+    {
+      "name": "",
+      "text": "Tôi nhìn tài khoản mạng xã hội của Curren Chan mà không khỏi bất ngờ. Lượng người theo dõi đông đảo cho thấy sức ảnh hưởng rất lớn của cô ấy.",
+      "jpname": "モノローグ",
+      "jptext": "カレンチャンのSNSアカウントを見て驚く。\nかなりの数のフォロワーがおり、\n彼女の影響力の高さが窺い知れる。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Nhớ bấm theo dõi luôn nha♪",
+      "jpname": "カレンチャン",
+      "jptext": "ぜひそのまま、\nフォローしてくださいね♪",
+      "choice_data_list": [
+        "À, ừ"
+      ],
+      "jpchoice_data_list": [
+        "あ、うん"
+      ]
+    },
+    {
+      "name": "Curren Chan",
+      "text": "À phải rồi!",
+      "jpname": "カレンチャン",
+      "jptext": "そうだ！"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Lát nữa mọi người có rảnh không? Curren muốn đi chơi với Gentil-san lắm luôn♪",
+      "jpname": "カレンチャン",
+      "jptext": "この後ってお時間ありますか？\nカレン、ジェンティルさんと遊びたいです♪"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ôi...... cậu muốn đi chơi với tôi sao.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "あら……私と、遊びたい。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Không nhân dịp thế này thì chẳng mấy khi được gặp gỡ giao lưu đâu mà.",
+      "jpname": "カレンチャン",
+      "jptext": "こういう機会でもないと、\nあんまり絡めないですもんっ。",
+      "choice_data_list": [
+        "Thời gian thì vẫn còn đấy nhưng......"
+      ],
+      "jpchoice_data_list": [
+        "時間はまだあるけど……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi hướng ánh mắt về phía Gentildonna. Không biết cô ấy sẽ quyết định thế nào...... Tôi cứ nghĩ kiểu gì cô cũng sẽ từ chối —",
+      "jpname": "モノローグ",
+      "jptext": "ジェンティルドンナに視線を向ける。\n彼女はどう判断するのか……。\nなんとなく、断るのだろうと思ったが――"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Tôi không ngại đâu.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "構いませんわ。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Ồô? Được thật sao ạ?",
+      "jpname": "カレンチャン",
+      "jptext": "おお～っ？\nいいんですか？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ôi chà, đừng nói là cậu chỉ xã giao cho có, đinh ninh tôi sẽ từ chối đấy nhé.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "あら、断られる前提の、\n社交辞令だったかしら。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Không hề đâu ạ? Chỉ là......",
+      "jpname": "カレンチャン",
+      "jptext": "いいえっ？\nただ……。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Dù có bị từ chối thì Curren cũng tuyệt đối thuyết phục được cô mà!",
+      "jpname": "カレンチャン",
+      "jptext": "断られても、\nぜーったい説得できたので！"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Nên thấy hơi tiếc vì không có dịp thể hiện 'sức mạnh' của Curren thôi à♪",
+      "jpname": "カレンチャン",
+      "jptext": "カレンの“力”を見せられなくて、\n残念だなーって♪"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hô hô hô hô. Nếu là cậu thì chắc chắn là thế rồi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ほほほほ。\n貴方なら、そうでしょうね。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vậy thì sao nào? Cậu định dùng sức mạnh của mình để giúp tôi giải trí kiểu gì đây?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "それで？　貴方の力を使って、\n私をどう楽しませてくださるの？"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Về chuyện đó thì! Trên Umasta có mấy chỗ này đang làm Curren tò mò lắm luôn!",
+      "jpname": "カレンチャン",
+      "jptext": "それなんですけど！\nウマスタで見た\nこの辺が気になってて！"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Chúng ta cùng thử một trong số này đi không?",
+      "jpname": "カレンチャン",
+      "jptext": "どれかいっしょに、\n試してみません？"
+    },
+    {
+      "name": "",
+      "text": "Curren Chan đưa ra 3 gợi ý. Trong số đó, thứ khiến tôi tò mò nhất là —",
+      "jpname": "モノローグ",
+      "jptext": "カレンチャンが見せてくれた候補は3つ。\nその中で、自分が1番気になったのは――",
+      "choice_data_list": [
+        "#NạpNăngLượngVớiMónVặtSiêuCứng",
+        "#TăngSứcMạnhTạiĐềnThờQuyềnNăng",
+        "#ThửTháchKỹNăngSiêuĂnẢnh"
+      ],
+      "jpchoice_data_list": [
+        "#激かたおやつで元気チャージ",
+        "#強力神社でパワーアップ",
+        "#超映えスキルチャレンジ"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Cứng, à...... Trước tiên cứ đi xem thử xem sao nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "堅い、ね……。\nひとまず、見てみましょうか。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Rồi, đây là món đang gây sốt đó sao?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "で、これが話題の？"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Đúng vậy ạ! Nghe nói nó đông cứng nhờ công nghệ bí ẩn nào đó, phải dùng thìa dẫn nhiệt chuyên dụng thì mới làm tan chảy được!",
+      "jpname": "カレンチャン",
+      "jptext": "そうなんです！　謎の技術で固まってて、\n専用の熱伝導スプーンを使わないと\n溶けないらしくて！"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Trên Umatok đang rộ trào lưu quay xem mất bao nhiêu giây để ăn được miếng đầu tiên đó —",
+      "jpname": "カレンチャン",
+      "jptext": "何秒でひとくちめを食べられるか、\nウマトックに載せるのが流行ってて――"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "......",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……――"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "À ờm, Gentil-san ơi?",
+      "jpname": "カレンチャン",
+      "jptext": "あの、ジェンティルさん？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nhiệt lượng là thứ sinh ra từ cơ bắp.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "熱は、\n筋肉から生まれるもの。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nói cách khác, chỉ cần nắm được cách sử dụng cơ bắp và tập trung lực thật tinh tế là —",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "つまり、筋肉の使い方を覚え、\n繊細に力を集中させれば――"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ngọt ngào thật. ......Hô hô.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "甘い。\n……ふふ。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "......Wao.",
+      "jpname": "カレンチャン",
+      "jptext": "……わお。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "......À, quên bấm giờ mất tiêu! Gentil-san ơi, làm thêm lần nữa cho phần của Curren điii!",
+      "jpname": "カレンチャン",
+      "jptext": "……あ、計り忘れた！\nジェンティルさん、カレンの分でもう1回～！"
+    },
+    {
+      "name": "",
+      "text": "Có vẻ như Gentildonna đã được thư giãn nhờ món kem thượng hạng.",
+      "jpname": "モノローグ",
+      "jptext": "ジェンティルドンナは極上のアイスで、\nリラックスできたようだ。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Trainer-san! Tinh mắt ghê luôn♪",
+      "jpname": "カレンチャン",
+      "jptext": "トレーナーさん！\nお目が高ーい♪"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Ngôi đền đó nằm tít sâu trong ngọn núi hiểm trở lắm, nghe bảo đường lên gian nan cực kỳ luôn!",
+      "jpname": "カレンチャン",
+      "jptext": "その神社、すっごい厳しい山の深くにあって、\n行くのが超大変らしいんです！",
+      "choice_data_list": [
+        "Chắc vì vậy mà càng linh thiêng hơn nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "その分、ご利益があるってことなのかな"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "......Vậy thì chúng ta thử ghé qua xem sao nhé.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……では、伺ってみましょうか。"
+    },
+    {
+      "name": "",
+      "text": "Thế là để đi viếng đền đầu năm, chúng tôi tiến sâu vào trong núi — nhưng con đường đó quả thực vô cùng khắc nghiệt.",
+      "jpname": "モノローグ",
+      "jptext": "というわけで、初詣するため\n山の奥深くへ向かっていったのだが――\nその道はすさまじく困難を極めた。",
+      "choice_data_list": [
+        "(— Chỉ đối với riêng mình tôi!)",
+        "(— Chỉ với một mình tôi thôi!)"
+      ],
+      "jpchoice_data_list": [
+        "（――俺だけが！）",
+        "（――私だけが！）"
+      ]
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Ồ, tiếp theo là đi qua mấy tảng đá bắc ngang suối nhỉ? Vượt qua cái vèo luôn nhé!",
+      "jpname": "カレンチャン",
+      "jptext": "お、次は飛び石を渡る感じですね？\nサクッといきましょうか！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "— Hự!!",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "――フンッッ！！"
+    },
+    {
+      "name": "",
+      "text": "(RẦM M M M......)",
+      "jpname": "モノローグ",
+      "jptext": "（ズドォォォォン……）",
+      "choice_data_list": [
+        "(C-Cô ấy lấy tảng đá khổng lồ bắc thành cầu luôn......!)"
+      ],
+      "jpchoice_data_list": [
+        "（きょ、巨石で橋を架けた……！）"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nhảy nhót qua mấy phiến đá thì thật thiếu ý tứ quá. Hai người cứ đi qua bên đó đi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "飛び跳ねるだなんて、はしたないですわ。\nそちらをお渡りなさい。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Kyaa, đúng là đẳng cấp♪ Cảm ơn cô nhiều lắm ạ!",
+      "jpname": "カレンチャン",
+      "jptext": "きゃ～っ、さすが♪\nありがとうございまーす！"
+    },
+    {
+      "name": "",
+      "text": "Sau đó hai Mã Nương vẫn băng băng tiến bước nhẹ tênh qua những lối đi chẳng có đường mòn, còn tôi thì phải bám theo đến trối chết —",
+      "jpname": "モノローグ",
+      "jptext": "その後も軽々と道なき道をゆく\nウマ娘2人に、必死についていき――"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Chà, đây chính là......! Trông cổ kính thật đấy. Cảm giác cũng linh thiêng ghê♪",
+      "jpname": "カレンチャン",
+      "jptext": "わあ、ここが……！\n風情がありますねぇ。ご利益もありそう♪",
+      "choice_data_list": [
+        "(Cuối cùng...... cũng tới nơi......!)"
+      ],
+      "jpchoice_data_list": [
+        "（やっと……ついた……！）"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vậy thì chúng ta về thôi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "では、私たちはこれで。",
+      "choice_data_list": [
+        "Hả, còn việc viếng đền thì sao......!?"
+      ],
+      "jpchoice_data_list": [
+        "え゛っ、お詣りは……！？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vô ích thôi. Bởi vì —",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "無駄だもの。だって――"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Phước lành có được từ con đường dễ dàng thế này thì tôi đâu cần tới.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "こんなに楽な道のりで、\n得られるご利益など不要でしょう。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ăn ảnh......",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "映え……。",
+      "choice_data_list": [
+        "Nghe cũng thú vị đấy chứ?",
+        "Nghe cũng hay ho đấy chứ?"
+      ],
+      "jpchoice_data_list": [
+        "ちょっと面白そうじゃないか？",
+        "ちょっと面白そうじゃない？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vậy thì cậu hãy thử thách xem sao đi. Chính cậu ấy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "では、挑戦なさるといいわ。\n貴方が。"
+    },
+    {
+      "name": "",
+      "text": "Thế là...... dưới ánh mắt dõi theo của Gentildonna, chẳng hiểu sao tôi lại cùng Curren Chan thực hiện thử thách chụp hình ăn ảnh.",
+      "jpname": "モノローグ",
+      "jptext": "というわけで……ジェンティルドンナが\n見守るなか、なぜかカレンチャンと\n一緒に映えチャレンジをすることになった。"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Vì đang dịp năm mới nên cả hai cùng nhau làm bánh giầy Kagami Mochi nhé!",
+      "jpname": "カレンチャン",
+      "jptext": "お正月なので、2人でいっしょに\n鏡餅を作りましょう！"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "— Đúng rồi đó! Phồng má lên tạo thành hình tròn thật to nèee.",
+      "jpname": "カレンチャン",
+      "jptext": "――そうです！\nほっぺでおっきな丸を作ってー。",
+      "choice_data_list": [
+        "Th-Thế này à......?",
+        "Th-Thế này sao......?"
+      ],
+      "jpchoice_data_list": [
+        "こ、こうか……？",
+        "こ、こう……？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "......Phì.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……くす。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ôi, thứ lỗi cho tôi nhé. Xin mời cứ tiếp tục đi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ああ、ごめんあそばせ。\nどうぞ、続けて。",
+      "choice_data_list": [
+        "......Cô cũng thử làm xem sao?",
+        "......Hay cô cũng thử một chút đi?"
+      ],
+      "jpchoice_data_list": [
+        "……君もやってみたら？",
+        "……貴方もやってみたら？"
+      ]
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Đúng đó nha! Chắc chắn là siêu dễ thương luôn cho xem!",
+      "jpname": "カレンチャン",
+      "jptext": "そうですよー！\n絶対、カワイイのに！"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Nè, không cần giả làm bánh giầy cũng được...... chỉ cần làm thế này thôi♪",
+      "jpname": "カレンチャン",
+      "jptext": "ほら、お餅じゃなくても……\nこうやって♪"
+    },
+    {
+      "name": "Curren Chan",
+      "text": "Nè, dễ thương đúng không ạ?",
+      "jpname": "カレンチャン",
+      "jptext": "ね、カワイイでしょ？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Phải, vô cùng dễ thương đấy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ええ、大変に\nおかわいらしい。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nhưng mà, hai người hãy...... nhìn kỹ tôi xem nào.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "けれど、私を……\nよぅくご覧になって。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "— Chẳng cần làm gì cả, bản thân tôi chẳng phải đã đủ khả ái lắm rồi sao?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "――何もせずとも、\n十分、愛らしいでしょう？"
+    }
+  ]
+}

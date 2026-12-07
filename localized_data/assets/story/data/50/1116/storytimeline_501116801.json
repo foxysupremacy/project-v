@@ -1,0 +1,488 @@
+{
+  "title": "Nàng công chúa duy nhất",
+  "jptitle": "ただひとりのプリンセス",
+  "text_block_list": [
+    {
+      "name": "Phóng viên tạp chí",
+      "text": "Ồ ồ! Có ngần này các Mã Nương diện váy dạ hội tụ họp lại, trông thật hoành tráng quá đi!",
+      "jpname": "雑誌記者",
+      "jptext": "おおお！　ドレス姿のウマ娘さんがこれだけ\n揃うと、壮観ですね！",
+      "choice_data_list": [
+        "Đúng thật đấy ạ!"
+      ],
+      "jpchoice_data_list": [
+        "本当ですね！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Hôm nay là ngày chụp hình cho tạp chí Mã Nương. Nghe nói số đặc biệt lần trước về Gentildonna được đón nhận nồng nhiệt lắm, nên đây là phần tiếp theo.",
+      "jpname": "モノローグ",
+      "jptext": "今日はウマ娘雑誌の撮影日。\n前回のジェンティルドンナの特集が\n好評だったらしく、その第二弾だ。"
+    },
+    {
+      "name": "Phóng viên tạp chí",
+      "text": "À, có điện thoại... xin lỗi, thất lễ một chút―― Hả!!? Người mẫu không đến được sao!!?",
+      "jpname": "雑誌記者",
+      "jptext": "あ、電話……すみません、失礼して――\nえっ！！？　モデルが来られない！！？"
+    },
+    {
+      "name": "Phóng viên tạp chí",
+      "text": "X, xin lỗi! Người lẽ ra hôm nay sẽ đảm nhận vai trò hộ tống cho mọi người, hình như vừa bị ốm đột xuất mất rồi ạ!",
+      "jpname": "雑誌記者",
+      "jptext": "すす、すみません！　今日、みなさんの\nエスコート役をしていただく予定の方が、\n体調不良になってしまったようで！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hừm... Cậu kìa. Hay là cậu làm giúp người ta đi?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ふぅん……貴方。\nやってさしあげたら？",
+      "choice_data_list": [
+        "Hả, tôi á?",
+        "Hả, tôi sao?"
+      ],
+      "jpchoice_data_list": [
+        "え、俺？",
+        "え、私？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Phải. Đằng nào cậu đứng trơ ra đó cũng rảnh rỗi mà, đúng không?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ええ。\nただ突っ立っていても暇でしょう？",
+      "choice_data_list": [
+        "... Tôi hiểu rồi. Để tôi đi thay đồ!"
+      ],
+      "jpchoice_data_list": [
+        "……わかった。着替えてくる！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Khoác lên mình bộ lễ phục trang trọng, tôi đứng chờ các Mã Nương khác tới. ... Quả nhiên là hơi căng thẳng một chút, đúng lúc đó―― tôi cảm thấy có ánh mắt đang nhìn mình.",
+      "jpname": "モノローグ",
+      "jptext": "正装に身を包み、他のウマ娘の到着を待つ。\n……さすがに、少しばかり緊張感を\n持っていたら――視線を感じた。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "......",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "…………。",
+      "choice_data_list": [
+        "(Gentil...)"
+      ],
+      "jpchoice_data_list": [
+        "（ジェンティル……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Ánh nhìn ấy khiến tôi chợt nhớ lại những tháng ngày đã trải qua cùng cô ấy――",
+      "jpname": "モノローグ",
+      "jptext": "その視線で、ふと思い出す。\n彼女と過ごした日々を――"
+    },
+    {
+      "name": "",
+      "text": "Một ngày nọ, khi tôi được mời tham dự buổi tiệc giới thượng lưu cùng Gentildonna. Cô ấy cứ chăm chú nhìn một \"vị quý bà đang được hộ tống\". Ánh mắt đó ngầm ám chỉ rằng――",
+      "jpname": "モノローグ",
+      "jptext": "ジェンティルドンナと社交界に招かれた、\nある日。彼女は『エスコートされている婦人』\nをじっと見つめていた。それは暗に――",
+      "choice_data_list": [
+        "Xin mời đưa tay cho tôi!"
+      ],
+      "jpchoice_data_list": [
+        "お手をどうぞ！"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ôi chà, cuối cùng cũng hiểu ra rồi à? Cảm ơn nhé.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "あら、ようやく？\nどうも。"
+    },
+    {
+      "name": "",
+      "text": "Từ đó trở đi, tôi luôn dõi theo từng cử chỉ hành động của cô ấy. Chỉ cần thấy cô ấy có vẻ hơi nóng là――",
+      "jpname": "モノローグ",
+      "jptext": "それからは、彼女の一挙手一投足を追った。\n彼女が暑がる様子を見せれば――",
+      "choice_data_list": [
+        "Tôi vừa lấy đồ uống về đây. Nếu cô dùng được thì mời."
+      ],
+      "jpchoice_data_list": [
+        "ドリンクもらってきた。よければ"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Cảm ơn. Cậu cũng bắt đầu hiểu chút ít về cách đối đãi với quý cô rồi đấy nhỉ?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ありがとう。\n少しは淑女の扱い方がわかって？",
+      "choice_data_list": [
+        "Tôi vẫn còn đang học hỏi nhiều lắm.",
+        "Tôi vẫn còn đang học hỏi thêm nhiều lắm."
+      ],
+      "jpchoice_data_list": [
+        "まだまだ勉強中だけどな",
+        "まだまだ勉強中だけどね"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Phải, hãy tiếp tục rèn giũa đi. Một cách nghiêm túc, để hướng tới cơ hội lần sau.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ええ、研鑽を続けなさい。\n粛々と。次の機会に向けて。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Tôi không có ý định giao phó bàn tay này cho kẻ vô lực đâu.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "力なき者に、この手を預ける気はなくてよ。"
+    },
+    {
+      "name": "",
+      "text": "Đến lúc đó tôi mới nhận ra. Chẳng việc gì phải căng thẳng cả. Bởi vì――",
+      "jpname": "モノローグ",
+      "jptext": "そこで気づいた。何も緊張する必要はないと。\n何故なら――",
+      "choice_data_list": [
+        "(Tôi... hẳn là đã có \"kinh nghiệm\" rồi chứ.)",
+        "(Tôi... chắc chắn đã có \"kinh nghiệm\" rồi mà.)"
+      ],
+      "jpchoice_data_list": [
+        "（俺には……“経験”があるはずだ）",
+        "（私には……“経験”があるはずだ）"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Trainer chính là người đảm nhận vai trò đóng thế phải không ạ. Hãy cùng phối hợp để có một buổi chụp thật tốt đẹp nhé.",
+      "jpname": "シーザリオ",
+      "jptext": "貴方が代役を担って下さるのですね。\nよき撮影となるよう、協力し合いましょう。",
+      "choice_data_list": [
+        "Ừ, rất mong được hợp tác!",
+        "Ừm, rất mong được hợp tác!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、よろしく！",
+        "うん、よろしく！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cesario đang bật chế độ làm việc hết công suất. Tuy nhiên, vì nhận thấy có điều cần lưu ý nên――",
+      "jpname": "モノローグ",
+      "jptext": "仕事モード全開のシーザリオ。しかし、\nそれに対して思うところがあったため――",
+      "choice_data_list": [
+        "Tự dưng thấy căng thẳng quá... Hay là cùng hít thở sâu một chút nhé?",
+        "Tự dưng thấy căng thẳng quá nhỉ... Mình cùng hít thở sâu nhé?"
+      ],
+      "jpchoice_data_list": [
+        "なんか緊張するな……一緒に深呼吸しない？",
+        "なんか緊張するね……一緒に深呼吸しない？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Hít thở sâu sao ạ? Vâng, cũng được thôi nhưng...",
+      "jpname": "シーザリオ",
+      "jptext": "深呼吸ですか？\nはあ。構いませんが……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hít vào, thở ra... Hít vào, thở ra...",
+      "jpname": "シーザリオ",
+      "jptext": "すぅー、はぁー……。\nすぅー、はぁー……。",
+      "choice_data_list": [
+        "Hít vào, thở ra. Được rồi, cứ \"thoải mái\" lên nào!"
+      ],
+      "jpchoice_data_list": [
+        "すぅー、はぁー。よし、“気楽に”いこう！"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "... À. Ra là vậy sao. Hừm.",
+      "jpname": "シーザリオ",
+      "jptext": "……ああ。\nそういうことか。ふっ。"
+    },
+    {
+      "name": "Cesario",
+      "text": "―― Vậy xin nhờ Trainer dẫn dắt nhé. Tôi sẽ trông cậy vào bạn đấy, fufu.",
+      "jpname": "シーザリオ",
+      "jptext": "――リードをお願いしますね、トレーナー。\n頼りにしちゃいますよ、ふふっ。"
+    },
+    {
+      "name": "",
+      "text": "Trong lúc chụp hình cùng Air Groove. Cô ấy bất chợt nheo mắt lại―― xem ra ánh nắng hơi chói rồi.",
+      "jpname": "モノローグ",
+      "jptext": "エアグルーヴとの撮影中。彼女がふいに\n目を細めた――どうやら太陽が眩しいらしい。",
+      "choice_data_list": [
+        "Mời cô đứng sang bên này."
+      ],
+      "jpchoice_data_list": [
+        "こちらにどうぞ"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Hửm? Sao thế, đổi vị trí đứng à? Thôi tôi cũng chẳng sao――",
+      "jpname": "エアグルーヴ",
+      "jptext": "ん？　なんだ、立ち位置を変えるのか？\nまあ私は構わんが――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "... À. Ra là thế.",
+      "jpname": "エアグルーヴ",
+      "jptext": "……ああ。なるほど。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "―― Đúng là kẻ khéo léo thật đấy.",
+      "jpname": "エアグルーヴ",
+      "jptext": "――如才のないやつめ。"
+    },
+    {
+      "name": "",
+      "text": "Theo nguyện vọng của Mejiro Ramonu, buổi chụp chuyển ra bãi cỏ. Đúng lúc đó tôi chợt nhận ra một điều――",
+      "jpname": "モノローグ",
+      "jptext": "メジロラモーヌの要望もあって、\nターフでの撮影中。あることに気づいた――",
+      "choice_data_list": [
+        "Trên lưng cô có dính cọng cỏ kìa. Tôi phủi giúp được không?"
+      ],
+      "jpchoice_data_list": [
+        "背中に芝がついてる。取ってもいい？"
+      ]
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Ôi. Mời cậu, nhờ cậu nhé.",
+      "jpname": "メジロラモーヌ",
+      "jptext": "あら。どうぞ、よろしく。",
+      "choice_data_list": [
+        "Cảm ơn. Vậy thì, xin thất lễ một chút――"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう。それじゃあ、失礼して――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi rút khăn tay ra rồi nhẹ nhàng phủi cọng cỏ đi. Để tránh thất lễ, tôi tuyệt đối không chạm tay trực tiếp.",
+      "jpname": "モノローグ",
+      "jptext": "ハンカチを取り出し、それで芝を払う。\n失礼のないよう、直接は触れない。"
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "―― Thao tác khéo léo lắm. Cảm ơn cậu nhiều nhé.",
+      "jpname": "メジロラモーヌ",
+      "jptext": "――手際のよろしいこと。\nどうも、ありがとう。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "... Fufu.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……くす。"
+    },
+    {
+      "name": "",
+      "text": "Ở nơi không có ai nhìn thấy, tôi vươn vai một cái thật đã. Khớp vai kêu lên rắc rắc.",
+      "jpname": "モノローグ",
+      "jptext": "誰にも見られない場所で、大きく伸びをする。\nこきっ、こきっ、と肩の関節が音を立てた。",
+      "choice_data_list": [
+        "Haa......!"
+      ],
+      "jpchoice_data_list": [
+        "はぁ～～～～～……！"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Xem ra cậu cũng đã có khoảng thời gian vui vẻ nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "楽しい時間を過ごせたようね。",
+      "choice_data_list": [
+        "... Trông tôi giống đang vui thật sao?"
+      ],
+      "jpchoice_data_list": [
+        "……そんなふうに見えた？本当に？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hô hô hô... Thú vị lắm đấy. Cái dáng vẻ nỗ lực hết mình của cậu ấy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ほほほ……。\n愉快だったわ。貴方の健闘ぶり。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Chắc cũng đạt được điểm qua môn rồi chứ nhỉ? ―― Vất vả cho cậu rồi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "及第点は取れたのではなくて？\n――お疲れ様。",
+      "choice_data_list": [
+        "...! Vậy thì tốt quá rồi!"
+      ],
+      "jpchoice_data_list": [
+        "……！それならよかった！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Được cô ấy đánh giá như vậy thì quả là quá mỹ mãn rồi. Bởi vì―― với tư cách là Trainer của Gentildonna,",
+      "jpname": "モノローグ",
+      "jptext": "彼女からそう評価してもらえたなら\n上々と言えた。何故なら――自分は、\nジェンティルドンナのトレーナーとして。",
+      "choice_data_list": [
+        "Tôi muốn đáp lại kỳ vọng của cô.",
+        "Tôi muốn đáp lại sự kỳ vọng của cô."
+      ],
+      "jpchoice_data_list": [
+        "君の期待に応えたかったから",
+        "貴方の期待に応えたかったから"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Chà, thật biết điều quá nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "まあ、健気だこと。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nhưng mà, tâm thế tốt đấy. Sau này cũng hãy tiếp tục cố gắng nhé.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "けれど、いい心がけよ。\nこれからも、引き続き励みなさいな。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ở ngay bên cạnh tôi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "私の隣で。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nào, chúng ta bắt đầu thôi chứ?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "さて、始めましょうか。",
+      "choice_data_list": [
+        "Xin mời đưa tay cho tôi, thưa quý cô.",
+        "Được hộ tống cô quả là niềm vinh hạnh lớn đối với tôi.",
+        "Được hộ tống cô thật sự là vinh hạnh của tôi."
+      ],
+      "jpchoice_data_list": [
+        "お手をどうぞ、レディ",
+        "君をエスコートできるなんて、光栄だよ",
+        "貴方をエスコートできるなんて、光栄だよ"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nào, chúng ta bắt đầu thôi chứ?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "さて、始めましょうか。",
+      "choice_data_list": [
+        "Xin mời đưa tay cho tôi, thưa quý cô.",
+        "Được hộ tống cô quả là niềm vinh hạnh lớn đối với tôi.",
+        "Được hộ tống cô thật sự là vinh hạnh của tôi."
+      ],
+      "jpchoice_data_list": [
+        "お手をどうぞ、レディ",
+        "君をエスコートできるなんて、光栄だよ",
+        "貴方をエスコートできるなんて、光栄だよ"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ừ, cảm ơn.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ええ、ありがとう。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "... Rồi sao nữa? Chỉ thế thôi à?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……それで？\nそれだけ？",
+      "choice_data_list": [
+        "Tôi xin hứa sẽ mang đến màn hộ tống tuyệt vời nhất hôm nay."
+      ],
+      "jpchoice_data_list": [
+        "今日一番のエスコートを約束するよ"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Được lắm. Vậy thì hãy chứng minh bằng hành động đi chứ nhỉ?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "よろしい。\nでは、行動でも示して下さる？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "... Rồi sao nữa? Chỉ thế thôi à?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……それで？\nそれだけ？",
+      "choice_data_list": [
+        "À, tôi suýt quên mất chưa nói.",
+        "Á, tôi quên khuấy chưa nói."
+      ],
+      "jpchoice_data_list": [
+        "ああ、言い忘れてた",
+        "あ、言い忘れてた"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi nhìn thẳng vào đôi mắt của Gentildonna, rồi cất lời khen ngợi xứng tầm với cô ấy.",
+      "jpname": "モノローグ",
+      "jptext": "ジェンティルドンナの瞳を見つめる。\n彼女に相応しい賞賛を口にした。",
+      "choice_data_list": [
+        "Cô là người đẹp nhất.",
+        "Cô là người xinh đẹp nhất đấy."
+      ],
+      "jpchoice_data_list": [
+        "君が一番きれいだ",
+        "貴方が一番きれいだよ"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "... Fufu. Tôi biết rồi mà.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……くす。\n知っているわ。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Fufu... Liệu cậu có thể hiện được phong thái xứng đáng không đây?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "くす……相応しい働きを\nしてくれるかしら？",
+      "choice_data_list": [
+        "Tất nhiên rồi!"
+      ],
+      "jpchoice_data_list": [
+        "もちろん！"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Fufu. Mong là không chỉ nói suông thôi nhé.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ふふ。\n口だけにならないとよろしいけど。"
+    },
+    {
+      "name": "",
+      "text": "Tôi nhìn sâu vào đôi mắt cô ấy. Chỉ riêng điều này thôi, tôi có thể tự tin nói thành lời.",
+      "jpname": "モノローグ",
+      "jptext": "彼女の瞳を見つめる。これだけは、\n自信を持って口にできた。",
+      "choice_data_list": [
+        "Vì tôi là Trainer do chính cô lựa chọn mà.",
+        "Bởi tôi là Trainer được chính cô chọn mà."
+      ],
+      "jpchoice_data_list": [
+        "君が選んだトレーナーだからな",
+        "貴方が選んだトレーナーだからね"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "... Hô hô hô. Cũng phải nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……ほほほ。\nそれもそうね。"
+    }
+  ]
+}

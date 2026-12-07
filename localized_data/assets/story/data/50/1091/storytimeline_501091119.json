@@ -1,0 +1,482 @@
+{
+  "title": "Luôn ở bên nhau♡",
+  "jptitle": "I'm With You♡",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hướng tới Takarazuka Kinen, Vivlos càng tích cực rèn luyện nhiều hơn nữa.",
+      "jpname": "モノローグ",
+      "jptext": "『宝塚記念』に向けて、\nヴィブロスは更にトレーニングを積んでいた。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Này Tore-cchi, anh thấy sao ạ?",
+      "jpname": "ヴィブロス",
+      "jptext": "ねえ、トレっち、\nどうかな？",
+      "choice_data_list": [
+        "Để xem nào...",
+        "Ừ nhỉ..."
+      ],
+      "jpchoice_data_list": [
+        "そうだな……",
+        "そうだね……"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hồi hộp quá.",
+      "jpname": "ヴィブロス",
+      "jptext": "どきどき。",
+      "choice_data_list": [
+        "Tăng thêm mức tạ nhé!"
+      ],
+      "jpchoice_data_list": [
+        "負荷を上げようか！"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hoan hô!",
+      "jpname": "ヴィブロス",
+      "jptext": "やった～！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Em đi lắp thêm tạ cho bài đẩy ngực đây ạ♡",
+      "jpname": "ヴィブロス",
+      "jptext": "ベンチプレス、\n重量足してきまーす♡"
+    },
+    {
+      "name": "",
+      "text": "Tinh thần của Vivlos đã ổn định, thể chất cũng phát triển rõ rệt. Tuy vẫn còn phải để ý kỹ tới sức khỏe nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "ヴィブロスはメンタル的にも安定し、\n体も成長してきた。体調にはまだまだ\n気をつけなければならないが……。"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Ồ! Con gái nhà tôi tập tành trông ổn quá nhỉ.",
+      "jpname": "姉妹の母親",
+      "jptext": "――あら！\nうちの子、いい感じなんですね～。",
+      "choice_data_list": [
+        "!?"
+      ],
+      "jpchoice_data_list": [
+        "！？"
+      ]
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Chào Trainer-san! Xin lỗi vì làm phiền lúc hai đứa đang tập luyện nhé!",
+      "jpname": "姉妹の父親",
+      "jptext": "こんにちは、トレーナーさん！\nトレーニング中、お邪魔します！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ủa!? Mẹ với bố à!? Sao hai người lại tới đây thế?",
+      "jpname": "ヴィブロス",
+      "jptext": "あれぇっ！　ママとパパ～！？\nどうしたの？"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Lâu rồi không gặp, Vivlos! ...Bố mẹ mang đồ tiếp tế tới cho con đây!",
+      "jpname": "姉妹の父親",
+      "jptext": "久しぶりだな、ヴィブロス！\n――差し入れ、持ってきたぞ！"
+    },
+    {
+      "name": "Verxina",
+      "text": "Vivlos, bên này nữa nè.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ヴィブロス、\nこっちよ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Cả chị cả cũng tới luôn!",
+      "jpname": "ヴィブロス",
+      "jptext": "お姉ちゃんまで！"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Nào là bánh đậu đỏ với cơm nắm để ăn dặm bổ sung năng lượng... Bố hỏi kinh nghiệm từ huấn luyện viên đội bóng bên bố rồi chọn toàn món hợp đấy!",
+      "jpname": "姉妹の父親",
+      "jptext": "補食用の、あんパンやおにぎり……\nうちの球団のトレーナーから教わって、\nよさそうなのを持ってきたぞ！"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Thêm cả đặc sản nổi tiếng ở sân vận động nhà mình nữa!",
+      "jpname": "姉妹の父親",
+      "jptext": "あとうちのスタジアムの、\n名物グルメも！"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Mẹ cũng mang theo mấy món con thích nhất đây. Mẹ nghĩ ăn vào con sẽ có thêm sức lực!",
+      "jpname": "姉妹の母親",
+      "jptext": "私も、貴方の大好きなお料理を持ってきたの。\n食べたら元気が出ると思って！"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Trainer-san, chọn món nào cho hợp thì mẹ giao toàn quyền cho Vivlos-chan và anh quyết định đấy nhé.",
+      "jpname": "姉妹の母親",
+      "jptext": "トレーナーさん、どれを選ぶかは\nヴィブロスちゃんと貴方の判断に任せるね。",
+      "choice_data_list": [
+        "Vâng, cảm ơn hai bác nhiều ạ"
+      ],
+      "jpchoice_data_list": [
+        "はい、ありがとうございます"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Nè nè, con vui muốn xỉu luôn ấy!",
+      "jpname": "ヴィブロス",
+      "jptext": "ねえねえ、\nちょーうれしい！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vui thì vui thật... nhưng sao tự dưng cả nhà lại kéo tới đông đủ thế ạ?",
+      "jpname": "ヴィブロス",
+      "jptext": "うれしいんだけど……\n急にどうしたの？"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Bố mẹ cũng muốn làm gì đó cho các con mà. Từ hôm xem màn so tài của hai đứa ở Victoria Mile ấy...",
+      "jpname": "姉妹の母親",
+      "jptext": "ママたちも何かしたいって思ったの～。\n貴方たちの『ヴィクトリアマイル』を見て――"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Cả hai đứa đã cho thấy một cuộc đua nơi hai chị em cùng nâng đỡ nhau vươn lên đúng không nào.",
+      "jpname": "姉妹の母親",
+      "jptext": "2人とも、お互いがお互いを高め合う\nレースを見せてくれたでしょう。"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Mẹ đây dù sao cũng từng thi đấu rồi... nên mẹ hiểu hai đứa xuất sắc tới mức nào. Cũng hiểu các con đã cố gắng đến nhường nào nữa...",
+      "jpname": "姉妹の母親",
+      "jptext": "ママもね、一応レースに出てたから……\n2人がどれほどすごいのかわかるよ。\nどれほど頑張ったのかも……。"
+    },
+    {
+      "name": "Mẹ của ba chị em",
+      "text": "Vậy mà bố mẹ cứ mải mê công việc suốt...",
+      "jpname": "姉妹の母親",
+      "jptext": "なのにママたちったら、\nお仕事ばっかりで……。"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "...Các con trưởng thành vượt bậc thế này mà bố mẹ lại chẳng thể ở bên dõi theo sát sao thì thật đáng tiếc quá!",
+      "jpname": "姉妹の父親",
+      "jptext": "――子どもたちがこれほど成長してるのに、\n近くで見守れないなんてもったいない！"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Giống như hồi Shuka Sho ấy, bố muốn được ở gần hơn để dõi theo các con!",
+      "jpname": "姉妹の父親",
+      "jptext": "『秋華賞』の時みたいに、\n君たちをもっと近くで見ていたい！"
+    },
+    {
+      "name": "Bố của ba chị em",
+      "text": "Xin lỗi vì đã tới muộn! Nhưng... hãy để bố mẹ tiếp sức cho các con đang nỗ lực hết mình nhé!",
+      "jpname": "姉妹の父親",
+      "jptext": "遅くなってすまない！　だが……\n頑張る君たちの力にならせてくれ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Mẹ, bố...",
+      "jpname": "ヴィブロス",
+      "jptext": "ママ、パパ……。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Bố mẹ bảo từ giờ sẽ tranh thủ lúc rảnh việc để ghé thăm xem tình hình tụi mình thường xuyên hơn đấy.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "2人とも、これからお仕事の合間を\n縫ってなるべく様子を見に来てくれるって。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Chị sau đợt này cũng chưa có mục tiêu cụ thể nào... nên chị sẽ hỗ trợ em và mọi người.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "私も、この後の目標は特にないし……\n貴方たちのサポートをするわ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "...Thế nghĩa là.",
+      "jpname": "ヴィブロス",
+      "jptext": "……それって。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Sắp tới cả gia đình mình sẽ được ở bên nhau một thời gian luôn sao!?",
+      "jpname": "ヴィブロス",
+      "jptext": "しばらく家族みんなで、\nいっしょにいられるってこと！？"
+    },
+    {
+      "name": "Verxina",
+      "text": "Ừ, đúng rồi đấy.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "ええ、そうよ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "...Hức.",
+      "jpname": "ヴィブロス",
+      "jptext": "……～～～～っ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Thế còn chị Shuva!? Chị ấy không có ở đây à?",
+      "jpname": "ヴィブロス",
+      "jptext": "シュヴァちは！？\nここにいないの？"
+    },
+    {
+      "name": "Verxina",
+      "text": "Con bé bảo muốn đi riêng cho tiện. Nhưng mà không sao đâu.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "あの子は別々がいいって。\nでもね、大丈夫よ。"
+    },
+    {
+      "name": "Verxina",
+      "text": "Chị đang giữ thứ này hộ con bé đây.",
+      "jpname": "ヴィルシーナ",
+      "jptext": "これ、預かってるもの。"
+    },
+    {
+      "name": "",
+      "text": "Thứ Verxina trao cho Vivlos là một chiếc móc khóa vô cùng dễ thương mang hình chú cá vừa câu lên.",
+      "jpname": "モノローグ",
+      "jptext": "ヴィルシーナがヴィブロスに渡したのは、\n釣り上げた魚がモチーフになっている、\nかわいらしいチャームだった。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Cái này là...",
+      "jpname": "ヴィブロス",
+      "jptext": "これって……――"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Nè nè, chiếc móc khóa kia dễ thương quá trời không? Mình mua đồ đôi đi, chị Shuva♡",
+      "jpname": "ヴィブロス",
+      "jptext": "ねえねえ、あのチャームかわいくない？\nおそろしよーよ、シュヴァち♡"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Không mua đâu...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "しない……。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "...Hihi. Thì ra là thế!",
+      "jpname": "ヴィブロス",
+      "jptext": "……えへへ。\nそっか！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Mọi người ơi, cảm ơn tất cả vì đã làm thế vì con!",
+      "jpname": "ヴィブロス",
+      "jptext": "みんな、\n私のためにありがとう！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Con nhất định sẽ khiến cả nhà mình phải nở nụ cười rạng rỡ luôn!",
+      "jpname": "ヴィブロス",
+      "jptext": "私、絶対にみんなのこと、\n笑顔にするからね！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "...Này Tore-cchi, em có một chuyện muốn nhờ anh nè!",
+      "jpname": "ヴィブロス",
+      "jptext": "……ねぇトレっち、\nお願いがあるんだけど！"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Phàa.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "――……ぷはぁ。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "À, món này ngon ghê...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "あ、これおいしい……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Mẹ với bố chuẩn bị cho cả phần của con nữa... thật tình.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……母さんたち、\n僕の分まで……いいのに。",
+      "choice_data_list": [
+        "Cheval Grand"
+      ],
+      "jpchoice_data_list": [
+        "シュヴァルグラン"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Ực.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "っ。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "À, anh là Trainer của Vivlos... Ừm, c-có chuyện gì thế ạ...?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "あ、ヴィブロスの……。\n……えっと、な、何か……？",
+      "choice_data_list": [
+        "Vivlos có nhờ anh chuyển đồ tiếp tế cho em"
+      ],
+      "jpchoice_data_list": [
+        "ヴィブロスから差し入れを預かってる"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Từ Vivlos à...?",
+      "jpname": "シュヴァルグラン",
+      "jptext": "ヴィブロスから……？"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Anh đưa cái này cho chị Shuva giúp em nhé!",
+      "jpname": "ヴィブロス",
+      "jptext": "これ、シュヴァちに渡しておいて！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Đây là vé du thuyền siêu hiếm luôn đấy! Em phải chật vật lắm mới săn được đó!",
+      "jpname": "ヴィブロス",
+      "jptext": "これね、激レアクルーズのチケットなの！\nちょーがんばってとったんだ！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Không khí trên đó đi một mình cũng tận hưởng được, nên em nghĩ chắc chị Shuva sẽ thư giãn được chút ít!",
+      "jpname": "ヴィブロス",
+      "jptext": "1人でも楽しめる雰囲気だから、\nシュヴァちも息抜きできるかなって！",
+      "choice_data_list": [
+        "Sao em không tự đưa rồi đi cùng chị ấy?",
+        "Em không tự đưa rồi cùng đi với chị ấy à?"
+      ],
+      "jpchoice_data_list": [
+        "自分で渡して一緒に行かないのか？",
+        "自分で渡して一緒に行かないの？"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Em đoán chắc chị Shuva đang muốn ở một mình để tập trung ấy mà.",
+      "jpname": "ヴィブロス",
+      "jptext": "多分ね、シュヴァち、\n1人で集中したい感じなんだと思うの。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Chị Shuva đang cố gắng như vậy, em không muốn làm phiền chị ấy đâu!",
+      "jpname": "ヴィブロス",
+      "jptext": "がんばってるシュヴァちの、\n邪魔したくないし！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Nếu em cứ bám dính rồi bày tỏ thương chị ấy quá đà, khéo chị ấy lại thấy phiền mất...",
+      "jpname": "ヴィブロス",
+      "jptext": "あんまり大好きしたら、\nイヤなのかもだから……――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Bình thường cứ sấn sổ lao vào người ta. Vậy mà lại đi chùn bước ở mấy chỗ kỳ quặc thế.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……普段、ぐいぐい来るくせに。\n変なところで引くんだ。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Không... là lỗi của chị mà nhỉ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "いや……僕のせい、か。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Nhưng mà...",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……でも――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "À... ừm.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "あ……あのっ。",
+      "choice_data_list": [
+        "Hửm?"
+      ],
+      "jpchoice_data_list": [
+        "ん？"
+      ]
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Cái này, ban đầu em định kèm theo chiếc móc khóa... nhưng rồi lại thôi.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……これ、本当は、\nチャームに添えようと思って……\nでも、やめて。"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "Nhưng mà... Cái này... vẫn nhờ anh chuyển cho con bé giúp em nhé.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "でも……。\nこれ……やっぱり、渡しておいてください。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Cái này là từ chị Shuva gửi ạ?",
+      "jpname": "ヴィブロス",
+      "jptext": "――これ、シュヴァちから？",
+      "choice_data_list": [
+        "Ừ",
+        "Ừm"
+      ],
+      "jpchoice_data_list": [
+        "ああ",
+        "うん"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "...",
+      "jpname": "ヴィブロス",
+      "jptext": "……。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Này, Tore-cchi!",
+      "jpname": "ヴィブロス",
+      "jptext": "ねえ、トレっち！",
+      "choice_data_list": [
+        "Chị ấy vẫn còn ở ngoài đường chạy đấy",
+        "Cheval vẫn còn đang ở trên đường chạy đấy"
+      ],
+      "jpchoice_data_list": [
+        "あの子はまだコースにいるぞ",
+        "あの子はまだコースにいるよ"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "!",
+      "jpname": "ヴィブロス",
+      "jptext": "！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Vâng, cảm ơn anh nhiềuuu!",
+      "jpname": "ヴィブロス",
+      "jptext": "うん、ありがとう～～！"
+    },
+    {
+      "name": "",
+      "text": "Trong bức thư Cheval Grand nhờ chuyển lại chỉ vỏn vẹn một câu \"Hai chị em cùng cố gắng nhé\"... thế nhưng, bấy nhiêu thôi cũng đủ để gắn kết tình cảm giữa họ rồi.",
+      "jpname": "モノローグ",
+      "jptext": "シュヴァルグランから渡された手紙には、\n『お互い頑張ろう』とたった一言……\nしかし、姉妹を結ぶには十分なようだった。"
+    }
+  ]
+}

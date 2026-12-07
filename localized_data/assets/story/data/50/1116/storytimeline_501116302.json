@@ -1,0 +1,750 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Sau khi mua sắm xong dụng cụ tập luyện, lúc đang cùng Gentildonna dạo bước trên khu phố mua sắm --",
+      "jpname": "モノローグ",
+      "jptext": "トレーニング用品の買い出しを済ませ、\nジェンティルドンナと\n商店街を歩いていると――"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ồn ào quá nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "騒がしいわね。"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Nào nào, lễ hội rút thăm trúng thưởng lớn đầu xuân đang diễn ra đây! Giải đặc biệt chính là Vé du lịch suối nước nóng đó nha!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Vé du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Giải nhất là Bít tết cà rốt thượng hạng! Giải nhì là Núi cà rốt! Giải ba là Một củ cà rốt!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Nào nào, trò rút thăm siêu vui đây! Ai cũng tham gia được hết nha!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ồ, nghe có vẻ thú vị đấy chứ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "へぇ、面白そうじゃない。",
+      "choice_data_list": [
+        "Cô có hứng thú sao?",
+        "Cô thấy hứng thú à?"
+      ],
+      "jpchoice_data_list": [
+        "興味があるのか？",
+        "興味があるの？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ngạc nhiên lắm sao. Tôi vốn không ghét chuyện thử vận may đâu nhé.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "意外そうね。\n私、運試しは嫌いでなくってよ。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Biết kéo vận may về phía mình cũng là một minh chứng của kẻ mạnh mà.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "運を味方につけるのもまた、\n強者の証明だもの。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Từ xưa, giữa anh chị em trong nhà tôi vẫn thường bày ra đủ thứ trò thử vận may.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "昔から、きょうだいの間で\n様々な運試しをしたものですわ。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Chẳng hạn như với con cá sấu được nuôi ở nhà một người quen... À, chuyện này hình như phải giữ bí mật nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "たとえば、知人の家で飼われていた\nワニと……ああ、これは秘密だったかしら。",
+      "choice_data_list": [
+        "(...Coi như chưa nghe thấy gì đi)"
+      ],
+      "jpchoice_data_list": [
+        "（……聞かなかったことにしよう）"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Chỉ có điều, trò quay xổ số kiểu này thì tôi không rành lắm.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ただ、福引というものは、\nあまり馴染みがないわね。",
+      "choice_data_list": [
+        "Vậy thì thử chơi một lần xem sao?",
+        "Vậy hay là chơi thử xem?"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ、やってみるか？",
+        "じゃあ、やってみる？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trong lần mua đồ lúc nãy, người ta vừa khéo tặng kèm cho chúng tôi một tấm vé quay thưởng.",
+      "jpname": "モノローグ",
+      "jptext": "先ほどの買い物で、\nちょうど1枚福引券をつけてもらっていた。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Phải. Thử sức một phen vậy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ええ。\n挑みましょう。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Thế nhưng... cái cần quay này sao trông mỏng manh thế nhỉ. Dùng mỗi ngón út là quá đủ rồi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "しかし……なんとも頼りないレバーですこと。\n小指だけで十分ね。"
+    },
+    {
+      "name": "",
+      "text": "Gentildonna từ tốn xoay chiếc cần của lồng quay thưởng!",
+      "jpname": "モノローグ",
+      "jptext": "ジェンティルドンナがゆっくり、\n抽選器のレバーを回した！"
+    },
+    {
+      "name": "",
+      "text": "Và kết quả là --",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Trời ơi! Xin chúc mừngggggg!! Giải đặc biệt Vé du lịch suối nước nóng đã ra lò rồi đâyyyyy!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được <itemname>",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hô hô hô...",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ほほほ……。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Đây chính là sức mạnh của kẻ mạnh đấy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "これぞ強者の力よ。",
+      "choice_data_list": [
+        "Mà khoan, chúc mừng cô nhé!"
+      ],
+      "jpchoice_data_list": [
+        "というか、おめでとう！"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...À, giải đặc biệt là vé du lịch suối nước nóng nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……ああ、特賞は\n温泉旅行券だったかしら。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Tôi tặng lại cho cậu đấy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "貴方に差し上げる。",
+      "choice_data_list": [
+        "Ơ, sao vậy?"
+      ],
+      "jpchoice_data_list": [
+        "え、どうして？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Suối nước nóng, chắc hẳn cậu thích lắm đúng không?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "温泉、\nきっとお好きでしょう？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Còn tôi thì lúc nào muốn đi đâu chẳng được.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "私はいつでも、\n好きなところへ行けますから。",
+      "choice_data_list": [
+        "Nhưng... chắc cô cũng chẳng chịu đi đâu nhỉ",
+        "Nhưng... cô cũng chẳng định đi đâu phải không"
+      ],
+      "jpchoice_data_list": [
+        "でも……君は行かないだろう",
+        "でも……貴方は行かないでしょう"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Gentildonna là người cực kỳ kỷ luật. Dù biết cách thư giãn, nhưng nếu không có ai ép thì chắc cô ấy chẳng bao giờ chịu nghỉ dài hơi đâu.",
+      "jpname": "モノローグ",
+      "jptext": "ジェンティルドンナはとてもストイックだ。\n息抜きの仕方は心得ていても、大きな休みは\n無理やりでもないととる気はないだろう。",
+      "choice_data_list": [
+        "...Thử nghĩ xem vì sao cô lại trúng tấm vé này đi"
+      ],
+      "jpchoice_data_list": [
+        "……この券が当たった理由を考えてみよう"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vì tôi thắng trong trò thử vận may. Chỉ thế thôi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "運試しに勝ったから。\nそれだけよ。",
+      "choice_data_list": [
+        "Không, biết đâu là ý trời bảo cô hãy nghỉ ngơi đấy"
+      ],
+      "jpchoice_data_list": [
+        "いや、神様が休めって言ってるのかも"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Phụt! Lại còn ý trời nữa chứ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ふふっ！\n神などと。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Tôi đã bảo là chính tay tôi kéo vận may đó lại mà.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "私が自分で引き寄せたのだと、\n言っているのに。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...À, nếu nói theo hướng đó thì. Ý cậu là thời điểm thích hợp, đúng không nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……ああ、であれば。\nタイミング、というわけかしら。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Tôi hiểu tấm lòng của cậu rồi. Nếu vậy, đừng mượn danh nghĩa của kẻ khác nữa --",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "貴方の気持ちは承知したわ。\nだったら、他者の名前は借りないで――"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hãy đứng trên lập trường của chính mình mà nói xem nào.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ご自身の立場で言ったらどう。"
+    },
+    {
+      "name": "",
+      "text": "Nói cách khác, nếu là lời đề nghị với tư cách \"Trainer\"... thì biết đâu Gentildonna sẽ chịu lắng nghe.",
+      "jpname": "モノローグ",
+      "jptext": "つまりジェンティルドンナは……\n“トレーナー”としての言葉なら、\n聞いてくれるかもしれない……というわけだ。",
+      "choice_data_list": [
+        "Hãy nghỉ ngơi đi, Gentil",
+        "Hãy nghỉ ngơi nhé, Gentil"
+      ],
+      "jpchoice_data_list": [
+        "休んでくれ、ジェンティル",
+        "休んでね、ジェンティル"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Tôi xin ghi nhận. Khi thời cơ chín muồi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "かしこまりました。\nその時機がくれば。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vậy thì cậu cũng hãy chuẩn bị cho thật chu đáo vào đấy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "では貴方も、\nよくご準備なさって。",
+      "choice_data_list": [
+        "Cả tôi nữa à?",
+        "Cả tôi nữa sao?"
+      ],
+      "jpchoice_data_list": [
+        "俺も？",
+        "私も？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Phải. Với tư cách Trainer... chẳng phải cậu sẽ cho tôi nghỉ ngơi thật thỏa thích hay sao?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "ええ。トレーナーとして……\n大いに休ませてくださるのでしょう？"
+    },
+    {
+      "name": "",
+      "text": "...Khi thời điểm ấy đến, xem ra tôi sẽ phải gánh vác một trách nhiệm khá nặng nề đây.",
+      "jpname": "モノローグ",
+      "jptext": "……その時機がくれば、\n大きな責任を担うことになりそうだ。"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Xin chúc mừng, giải nhất đây! Phần thưởng là Bít tết cà rốt thượng hạng nha!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được <itemname>",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Giải nhất sao... Coi như thử vận may thành công nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "1等賞……\n運試しは成功かしら。"
+    },
+    {
+      "name": "",
+      "text": "Món trúng được là Bít tết cà rốt thượng hạng... Tôi từng nghe đồn món này rất được các Mã Nương yêu thích. Giờ tận mắt nhìn thử mới thấy --",
+      "jpname": "モノローグ",
+      "jptext": "当たったのは特上にんじんハンバーグ……\nウマ娘に大人気だと、噂では聞いていた。\n実際に見てみると――",
+      "choice_data_list": [
+        "Trông ngon quá...!"
+      ],
+      "jpchoice_data_list": [
+        "美味しそう……！"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...Phần nhìn cũng khá ấn tượng đấy chứ. Cậu cũng thích mấy món kiểu này sao.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……ビジュアルにインパクトはあるけれど。\n貴方もこういったものが好きなのね。",
+      "choice_data_list": [
+        "Cô không thấy hấp dẫn à?",
+        "Cô không thấy thích sao?"
+      ],
+      "jpchoice_data_list": [
+        "君は惹かれない？",
+        "貴方は惹かれない？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Xét về mặt tạo hình thì đúng là rất thú vị.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "造形物としては、\nとても面白いと思うわ。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Làm mãn nhãn thực khách cũng là một yếu tố quan trọng của ẩm thực mà. Thế nhưng...",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "目を喜ばせるのも、\n料理の大切な要素だもの。けれど……。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nếu chỉ được mỗi cái mã thôi thì tôi xin kiếu.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "もし見た目だけであれば、\n私は結構よ。"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Tiểu thư có vẻ sành ăn lắm nhỉ... nhưng cứ yên tâm, món bít tết này đỉnh của chóp luôn!",
+      "jpname": "商店街の人",
+      "jptext": "お嬢ちゃん、なかなかグルメなようだが……\n安心しな、このハンバーグは最高だ！"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Bao nhiêu Mã Nương ở đây đều được món bít tết này tiếp thêm sinh lực cả đấy! Ăn thử là biết liền!",
+      "jpname": "商店街の人",
+      "jptext": "ウマ娘の子たちをみーんな、\nこのハンバーグで元気にしてきたんだ！\n食えばわかる！"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...Ông nói thật lòng đấy chứ?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……本気で、仰っているのね？"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "...Hự!! T-Tất nhiên rồi! Tôi nói thật lòng đấy...!",
+      "jpname": "商店街の人",
+      "jptext": "……っ！！\nも……もちろん！　本気だ……！",
+      "choice_data_list": [
+        "(Sao tự dưng lại căng thẳng thế này...!)"
+      ],
+      "jpchoice_data_list": [
+        "（なんだろう、この緊張感……！）"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...Tôi hiểu rồi. Vậy thì xin phép được thưởng thức.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……わかりました。\nでは、頂きましょう。"
+    },
+    {
+      "name": "",
+      "text": "Thế là... chúng tôi quay về Học viện và hâm nóng lại phần Bít tết cà rốt thượng hạng.",
+      "jpname": "モノローグ",
+      "jptext": "というわけで……学園へ戻り、\n特上にんじんハンバーグを温め直した。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Xin phép được dùng bữa.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "いただきます。",
+      "choice_data_list": [
+        "(Hồi hộp quá...)"
+      ],
+      "jpchoice_data_list": [
+        "（ドキドキ……）"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "--Cảm ơn vì bữa ăn.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "――ご馳走様でした。",
+      "choice_data_list": [
+        "Thế nào rồi...?"
+      ],
+      "jpchoice_data_list": [
+        "どうだった……？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Gọi đầu bếp tới đây cho tôi được chứ? Tôi muốn gửi lời cảm ơn vì hương vị tuyệt vời này.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "シェフを呼んでくださる？\n素敵な味わいへの感謝を伝えたいの。",
+      "choice_data_list": [
+        "...! Ngay lập tức luôn!"
+      ],
+      "jpchoice_data_list": [
+        "……！今すぐに！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau đó, tôi gọi điện truyền đạt lại cảm nhận của Gentildonna cho người ở khu mua sắm... Hai bên cùng nhau vui mừng khôn xiết, mang lại một cảm xúc dâng trào kỳ lạ.",
+      "jpname": "モノローグ",
+      "jptext": "その後、電話口で商店街の人に\nジェンティルドンナの感想を伝え……\n一緒に大喜びして、謎の感動を味わった。"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Giải nhì đây!! Phần thưởng là Núi cà rốt nha!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được <itemname>",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Ôi chà, nhiều thế. Vận may xem ra cũng không tệ nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "あら、たくさん。\n運は悪くはなさそうね。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Trong một thời gian nữa chắc chẳng phải lo thiếu nguồn dinh dưỡng cần thiết rồi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "しばらくは、必要な栄養を摂るのに\n困らなさそうだわ。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hay là gọi đầu bếp ở nhà tới chế biến vài món xem sao.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "家のシェフを呼んで、\n何品か作っていただこうかしら。",
+      "choice_data_list": [
+        "Nhắc mới nhớ, cô có biết nấu ăn không?",
+        "À mà này, cô có hay nấu ăn không?"
+      ],
+      "jpchoice_data_list": [
+        "そういえば、君は料理するのか？",
+        "そういえば、貴方は料理するの？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Đó là câu hỏi theo nghĩa nào?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "それは、\nどちらの問い？"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nếu hỏi có nấu được không thì câu trả lời là có, còn nếu hỏi có tự nấu không thì là không.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "料理はできるのか、で言えばyes、\nするのかで言えばno。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Sống giữa môi trường toàn các chuyên gia, tự mình vào bếp chẳng có ý nghĩa gì cả.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "プロフェッショナルに囲まれた環境で、\n自分でやる意味はないわ。",
+      "choice_data_list": [
+        "Ra là vậy..."
+      ],
+      "jpchoice_data_list": [
+        "なるほど……"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Còn cậu thì sao? Cậu có nấu ăn không?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "貴方は？\n料理はなさるの？",
+      "choice_data_list": [
+        "Mấy món đơn giản thì có"
+      ],
+      "jpchoice_data_list": [
+        "簡単なものなら"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...Vậy thì, cậu cầm lấy vài củ cà rốt này về được chứ?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……では、こちらのにんじん、\n数本持っていっていただける？",
+      "choice_data_list": [
+        "...Hả?"
+      ],
+      "jpchoice_data_list": [
+        "……ん？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Là một Trainer, hẳn cậu cũng có kiến thức về dinh dưỡng học quản lý nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "トレーナーとして、管理栄養学の\n知識も持ち合わせていらっしゃるはずね。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Hãy cho tôi thấy một bữa ăn chuẩn chuyên nghiệp xem nào?",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "プロフェッショナルな食事を、\n私に教えてくれる？"
+    },
+    {
+      "name": "",
+      "text": "...Bị nói đến mức ấy, lòng tự tôn của một Trainer bị kích thích khiến tôi chẳng thể nào từ chối nổi.",
+      "jpname": "モノローグ",
+      "jptext": "……そう言われてしまえば、\nトレーナーとしてのプライドが刺激され、\n断るわけにはいかなかった。"
+    },
+    {
+      "name": "",
+      "text": "--Thế là ngày hôm sau. Sau khi tự tìm hiểu và suy nghĩ kỹ lưỡng... tôi mang đến vài món tự tay chế biến.",
+      "jpname": "モノローグ",
+      "jptext": "――というわけで翌日。\n自分なりに調べ、考えて……\nいくつか料理を持っていった。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...Hàm lượng dinh dưỡng thì có vẻ hoàn hảo đấy. Thế nhưng cậu lại quá đặt nặng vào mỗi điều đó.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……栄養素は完璧のようね。\nけれど、そればかりが先行している。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nếu bỏ rơi hương vị thì không thể gọi là nấu ăn được. Chưa thể coi là chuyên nghiệp đâu nhé.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "味を置き去りにするようでは、\n料理ではない。\nプロフェッショナルとは言えないわね。",
+      "choice_data_list": [
+        "Huhu, tôi sẽ cố gắng rèn luyện thêm...!"
+      ],
+      "jpchoice_data_list": [
+        "ううっ、精進します……！"
+      ]
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "...Nhà phê bình ẩm thực với đầu bếp à?",
+      "jpname": "ウマ娘A",
+      "jptext": "……料理評論家と料理人？"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Giải ba đây! Phần thưởng là Một củ cà rốt nha!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được <itemname>",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Gì thế này, chỉ có bấy nhiêu thôi sao.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "なんだ、この程度。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vận may của tôi chỉ đáng giá một củ cà rốt... thế đấy.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "私の運は、\nにんじん1本……というわけ。",
+      "choice_data_list": [
+        "Nhưng mà trông nó ngon lắm đấy nhé",
+        "Nhưng trông ngon thật đấy chứ"
+      ],
+      "jpchoice_data_list": [
+        "でも、すごく美味しそうだぞ",
+        "でも、すごく美味しそうだよ"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Nếu vậy thì --",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "であれば――"
+    },
+    {
+      "name": "",
+      "text": "(Rắc!)",
+      "jpname": "モノローグ",
+      "jptext": "（バキッ！）"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Cậu cũng ăn đi.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "貴方もどうぞ。",
+      "choice_data_list": [
+        "À, cảm ơn cô..."
+      ],
+      "jpchoice_data_list": [
+        "あ、ありがとう……"
+      ]
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "K-Kinh thật sự... Củ cà rốt bị bẻ đôi đều tăm tắp...",
+      "jpname": "商店街の人",
+      "jptext": "す、すっげぇ……\nにんじんが、キレイに真っ二つ……。"
+    },
+    {
+      "name": "",
+      "text": "Nhìn củ cà rốt tách làm đôi hoàn hảo với mặt cắt đẹp như dùng dao thái... tôi và người ở khu mua sắm chỉ biết quay sang nhìn nhau.",
+      "jpname": "モノローグ",
+      "jptext": "完全に均等に割れ、包丁で切ったような\n美しい断面を見せるにんじんを見て……\n商店街の人と、顔を見合わせたのだった。"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Tiếc quá, trật rồi! Quà tham gia là Khăn giấy nha.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được <itemname>",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...Ôi chà, trật rồi à.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……あら、はずれ。",
+      "choice_data_list": [
+        "Tiếc thật đấy nhỉ",
+        "Tiếc quá nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "残念だったな",
+        "残念だったね"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "............",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "…………。",
+      "choice_data_list": [
+        "...Gentil?"
+      ],
+      "jpchoice_data_list": [
+        "……ジェンティル？"
+      ]
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Chỉ là trò tiêu khiển thôi mà. Thế nhưng...",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "余興ですわ。\nけれど……。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "Vận may cũng là một phần của sức mạnh -- đã để vuột mất nó thì...",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "運も力の1つ――\nそれを逸したとあれば。"
+    },
+    {
+      "name": "Gentildonna",
+      "text": "...Quả thật hơi khó chịu trong lòng nhỉ.",
+      "jpname": "ジェンティルドンナ",
+      "jptext": "……おさまりは悪いわね。"
+    },
+    {
+      "name": "",
+      "text": "...Xem ra Gentildonna cũng có chút -- hay đúng hơn là khá bực bội vì thua cuộc đấy.",
+      "jpname": "モノローグ",
+      "jptext": "……どうやら少し――そこそこ、\n悔しかったらしいジェンティルドンナだった。"
+    }
+  ]
+}
