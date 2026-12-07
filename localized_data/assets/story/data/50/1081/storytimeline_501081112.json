@@ -1,0 +1,690 @@
+{
+  "title": "Chuyến du lịch suối nước nóng",
+  "jptitle": "温泉旅行",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Ngày tổng vệ sinh cuối năm học. Trước khi học kỳ mới bắt đầu, chúng tôi dọn dẹp lại phòng Trainer.",
+      "jpname": "モノローグ",
+      "jptext": "年度末の大掃除の日。\n新学期が始まる前に、\nトレーナー室を片付けていく。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Có rác thì đưa đây. Tôi mang đi đổ một lượt cho!",
+      "jpname": "エスポワールシチー",
+      "jptext": "ゴミあんなら寄こせ。\nまとめて持ってくから！",
+      "choice_data_list": [
+        "Hiểu rồi, đợi tôi một chút nhé"
+      ],
+      "jpchoice_data_list": [
+        "わかった、ちょっと待って"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ừ.",
+      "jpname": "エスポワールシチー",
+      "jptext": "おう。"
+    },
+    {
+      "name": "",
+      "text": "Để không bắt cô ấy chờ lâu, tôi vội vàng rà soát xem tài liệu nào cần bỏ hay không. Thế rồi——",
+      "jpname": "モノローグ",
+      "jptext": "彼女を待たせないよう、\n急いで不要な書類か否かを精査する。\nすると――"
+    },
+    {
+      "name": "",
+      "text": "(Bay lả tả......)",
+      "jpname": "モノローグ",
+      "jptext": "（ヒラリ……）"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hửm?",
+      "jpname": "エスポワールシチー",
+      "jptext": "ん？"
+    },
+    {
+      "name": "",
+      "text": "Thứ rơi xuống sàn là một mẩu giấy. Tôi nhặt nó lên.",
+      "jpname": "モノローグ",
+      "jptext": "床に落ちたのは、1枚の紙きれだった。\nそれを拾い上げる。",
+      "choice_data_list": [
+        "'Vé du lịch suối nước nóng'......"
+      ],
+      "jpchoice_data_list": [
+        "『温泉旅行券』……"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ớ!? Cái thứ hồi trước trúng bốc thăm trúng thưởng ấy hả!? Ngươi vẫn chưa dùng tới luôn à!?",
+      "jpname": "エスポワールシチー",
+      "jptext": "えっ！？　前、福引で引いたヤツ！？\nテメェ、まだ使ってなかったのかよ！？",
+      "choice_data_list": [
+        "À thì, cũng chẳng có dịp nào để dùng mà......!"
+      ],
+      "jpchoice_data_list": [
+        "その、使う機会もなかったし……！"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Cái gì cơ......!?",
+      "jpname": "エスポワールシチー",
+      "jptext": "ええ～……！？"
+    },
+    {
+      "name": "Espoir City",
+      "text": "............ Mà, dạo gần đây đúng là bận tối mắt tối mũi thật.",
+      "jpname": "エスポワールシチー",
+      "jptext": "…………。まあ、ここんところは\n忙しなかったか。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Được rồi! Dọn xong là đi ngay! Rồi kỳ cọ cho sảng khoái luôn!",
+      "jpname": "エスポワールシチー",
+      "jptext": "うし！　掃除終わったら行くぞ！\nそんで体もさっぱりだ！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Cứ thế gột rửa sạch sẽ mọi thứ——rồi khép lại cho trọn vẹn nào.",
+      "jpname": "エスポワールシチー",
+      "jptext": "そうして全部キレイに洗い流して\n――終わろうぜ。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ồ, không khí ở đây tuyệt phết nhỉ! Mà rộng kinh khủng luôn!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "ほ～～、雰囲気いいじゃねぇか！\nしかもデケェ！！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Chắc chắn khu nhà tắm cũng to đùng cho xem!! Nào, Trainer!",
+      "jpname": "エスポワールシチー",
+      "jptext": "きっと風呂場もデケェぞ！！\nオラ、トレーナー！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đưa hành lý đây. Để tôi xách còn nhanh hơn ngươi xách đấy.",
+      "jpname": "エスポワールシチー",
+      "jptext": "荷物貸せ。\nテメェが運ぶよりもあーしが運んだ方が早ぇ。",
+      "choice_data_list": [
+        "......! Vậy thì nhờ cậu nhé"
+      ],
+      "jpchoice_data_list": [
+        "……！じゃあ、お願いします"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Ừm.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……ん。"
+    },
+    {
+      "name": "",
+      "text": "Đang ngâm mình trong bồn tắm......",
+      "jpname": "モノローグ",
+      "jptext": "入浴中……。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ồ, ngươi cũng tắm xong rồi à.",
+      "jpname": "エスポワールシチー",
+      "jptext": "おっ、テメェも上がったか。",
+      "choice_data_list": [
+        "Ừ, tôi ngâm hơi lâu một chút",
+        "Ừ, tôi ngâm hơi lâu một chút"
+      ],
+      "jpchoice_data_list": [
+        "ああ、つい長湯しちゃったよ",
+        "うん、つい長湯しちゃった"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Đoán ngay mà, nên tôi mua sẵn rồi đây. Này.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……だと思って買っといた。\nオラ。",
+      "choice_data_list": [
+        "Ơ......"
+      ],
+      "jpchoice_data_list": [
+        "えっ……"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Tại nước tắm cũng không nóng lắm mà. Nếu là ngươi thì kiểu gì chẳng ngâm thẫn thờ ra đấy chứ gì?",
+      "jpname": "エスポワールシチー",
+      "jptext": "あんま熱くねーお湯だったからな。\nテメェなら、ぼーっと入るだろ？"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Tôi nhìn thấu hết hành động của ngươi rồi nhé. Thế sau đây thì......",
+      "jpname": "エスポワールシチー",
+      "jptext": "テメェの行動はお見通しなんだよ。\nんで、このあとは……。"
+    },
+    {
+      "name": "",
+      "text": "Sau đây tôi cũng chưa lên lịch trình cụ thể gì. Nghỉ hóng mát một chút rồi quay về học viện cũng được, nhưng——",
+      "jpname": "モノローグ",
+      "jptext": "この後は特に予定を決めていなかった。\n少し涼んだら、学園に戻ってもいいが――"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ừm...... được rồi.",
+      "jpname": "エスポワールシチー",
+      "jptext": "うん……よし。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Ngồi yên đó chờ đi, Trainer! Để tôi chạy ra hỏi người đằng kia chút!",
+      "jpname": "エスポワールシチー",
+      "jptext": "……そこで待っとけ、トレーナー！\nちょっと、そこの人に聞いてくっから！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Quanh đây kiểu gì chẳng có chỗ chơi! Làm gì có chuyện chẳng có gì hết được!",
+      "jpname": "エスポワールシチー",
+      "jptext": "近くで遊ぶとこくらいはあんだろ！\nなんもねーってことは、ねーって！",
+      "choice_data_list": [
+        "Ơ!? Espo ơi!?"
+      ],
+      "jpchoice_data_list": [
+        "え！？エスポ！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Và nơi mà Espoir City tìm ra chính là một lễ hội gần đó.",
+      "jpname": "モノローグ",
+      "jptext": "そしてエスポワールシチーが\n見つけてきたのは、近所のお祭りだった。",
+      "choice_data_list": [
+        "Hơn nữa, không biết từ lúc nào cậu ấy đã thay sang bộ yukata khác......"
+      ],
+      "jpchoice_data_list": [
+        "しかも、いつの間にか別の浴衣に……"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hừ, là dịch vụ của lữ quán đấy! Đã mất công tới đây thì phải tận hưởng cho tới bến chứ!",
+      "jpname": "エスポワールシチー",
+      "jptext": "ハンッ、旅館のサービスであったんだよ！\nせっかくなら楽しみ尽くさねーとな！",
+      "choice_data_list": [
+        "Ra là vậy......!"
+      ],
+      "jpchoice_data_list": [
+        "なるほど……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi không khỏi thán phục tài xoay xở từ nãy tới giờ của Espoir City. Không ngờ cô ấy lại thu thập thông tin nhanh nhạy và tận dụng khéo léo đến thế......",
+      "jpname": "モノローグ",
+      "jptext": "先ほどからのエスポワールシチーの手腕に\n唸ってしまう。こんなにも手際よく\n情報を集め、うまく活用するとは……。",
+      "choice_data_list": [
+        "Có lẽ tôi chẳng còn gì để dạy cho cậu nữa rồi nhỉ",
+        "Có lẽ tôi chẳng còn gì để dạy cho cậu nữa rồi nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "もう俺から教えることはないのかもな",
+        "もう私から教えることはないのかもね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhìn Espoir City trưởng thành cả trong đời sống thường nhật thế này, lòng tôi bất giác dâng lên bao cảm xúc.",
+      "jpname": "モノローグ",
+      "jptext": "私生活でもすっかり成長した\nエスポワールシチーに、ふと思いがあふれる。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "...... ............",
+      "jpname": "エスポワールシチー",
+      "jptext": "……。\n…………。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Cũng đúng thôi. Tôi hoàn hảo mà.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……まーな。\nあーし、完璧だし。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "...... Mà thôi, đi dạo mấy gian hàng nhanh lên nào. Đầu tiên là trò vớt bóng nhé!",
+      "jpname": "エスポワールシチー",
+      "jptext": "……。つか、さっさと店回ろうぜ。\nまずは、ボールすくいな！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hyaaa!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "おりゃーーー！"
+    },
+    {
+      "name": "",
+      "text": "Espoir City vung mạnh chiếc vợt giấy trên tay, chọc thẳng xuống mặt nước nơi những quả bóng cao su nhỏ đang nổi lềnh bềnh!",
+      "jpname": "モノローグ",
+      "jptext": "エスポワールシチーは、\n小さなゴムボールが浮かぶ水面に、\n手にしたポイを勢いよく突っ込んだ！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hảảả!? Chưa vớt được quả nào mà......!",
+      "jpname": "エスポワールシチー",
+      "jptext": "げええーーー！？\nボールが一個も……！"
+    },
+    {
+      "name": "",
+      "text": "Espoir City trân trân nhìn chiếc vợt giấy đã thủng toang hoác. Đó là một thất bại...... ngoạn mục không chê vào đâu được!",
+      "jpname": "モノローグ",
+      "jptext": "エスポワールシチーは、\n穴の開いたポイをまじまじと見つめる。\nそれは見事なほどの……失敗だった！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Khự......",
+      "jpname": "エスポワールシチー",
+      "jptext": "ぐっ……。",
+      "choice_data_list": [
+        "Ha ha......",
+        "Ha ha......"
+      ],
+      "jpchoice_data_list": [
+        "ははっ……",
+        "ふふっ……"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Cấm cười đấy nhé!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "笑うなし！！"
+    },
+    {
+      "name": "",
+      "text": "Nguyên nhân thất bại lớn nhất hẳn là do cô ấy dùng sức quá mạnh khi di chuyển vợt. Nếu là những trò thế này...... có lẽ tôi vẫn khéo tay hơn một chút.",
+      "jpname": "モノローグ",
+      "jptext": "力任せにポイを動かしたことが\n一番の失敗の原因だろう。こういうこと\nなら……まだ自分のほうが上手かもしれない。",
+      "choice_data_list": [
+        "Vậy lần này đến lượt tôi phục thù cho!",
+        "Vậy lần này đến lượt tôi phục thù cho!"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ今度は俺がリベンジするよ！",
+        "じゃあ今度は私がリベンジする！"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "!",
+      "jpname": "エスポワールシチー",
+      "jptext": "！"
+    },
+    {
+      "name": "Chú bán hàng",
+      "text": "Ồ, được đấy được đấy! Máu lửa ghê ha, bạn trẻ. Được thôi, cảm ơn đã ủng hộ nhé!",
+      "jpname": "屋台のおじさん",
+      "jptext": "おおっ、そうかいそうかい！\nやる気だね～、あんた。よっしゃ毎度あり！"
+    },
+    {
+      "name": "",
+      "text": "Mang theo nỗi ấm ức của cô ấy trong lòng, tôi cẩn thận cầm vợt vào thế. Đây chính là——trận phục thù.",
+      "jpname": "モノローグ",
+      "jptext": "彼女の悔しさを胸に、慎重にポイを構える。\nこれは――リベンジ戦だ。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Ngươi cầm chiếc vợt sát tận gốc cán thế kia à.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……テメェはポイを、\nすげー根本から持つんだな。",
+      "choice_data_list": [
+        "Đó là bí quyết để vớt khéo đấy"
+      ],
+      "jpchoice_data_list": [
+        "うまくすくうためのコツだよ"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ồ thế à......",
+      "jpname": "エスポワールシチー",
+      "jptext": "ほーん……。"
+    },
+    {
+      "name": "",
+      "text": "Vừa quan sát dòng chảy mặt nước, tôi vừa đưa vợt lại gần quả bóng. ......Cứ thế này!",
+      "jpname": "モノローグ",
+      "jptext": "水面の流れを見ながら、\nポイをボールへ近づける。……このまま！",
+      "choice_data_list": [
+        "Hây da!"
+      ],
+      "jpchoice_data_list": [
+        "よいしょ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Cạch!)",
+      "jpname": "モノローグ",
+      "jptext": "（コロン！）"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ồ......!",
+      "jpname": "エスポワールシチー",
+      "jptext": "おお～……！"
+    },
+    {
+      "name": "Chú bán hàng",
+      "text": "Tuyệt vời, bạn trẻ khéo tay ghê! Cô bé đi cùng cũng bất ngờ lắm nhỉ.",
+      "jpname": "屋台のおじさん",
+      "jptext": "お見事、あんたうまいね～！\nお嬢ちゃんも、たまげただろっ。",
+      "choice_data_list": [
+        "Lần này Espo thử chơi lại xem sao?"
+      ],
+      "jpchoice_data_list": [
+        "今度はもう一度、エスポもやってみる？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "! Hả...... hảả!? Cái bộ mặt đó là sao hả! Chơi thì chơi! Lần này chắc chắn sẽ thành công cho coi!",
+      "jpname": "エスポワールシチー",
+      "jptext": "！　は……は～～っ！？　んだその顔！\nやってやる！　次はぜってーうまくいくし！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Mà ngươi cũng đứng bên cạnh chơi cùng đi! Cả cái tuyệt chiêu lúc nãy nữa! Làm lại thêm lần nữa xem nào!",
+      "jpname": "エスポワールシチー",
+      "jptext": "つか、テメェも隣でやれ！\nあとさっきの技も！　もう一回やってみろ！"
+    },
+    {
+      "name": "",
+      "text": "(Lách cách lách cách!)",
+      "jpname": "モノローグ",
+      "jptext": "（コロンコロン！）"
+    },
+    {
+      "name": "Chú bán hàng",
+      "text": "Ồ, cô bé đây cũng khéo tay lên hẳn rồi đấy nhỉ!",
+      "jpname": "屋台のおじさん",
+      "jptext": "おっ、ウマ娘のお嬢ちゃんも\n随分とうまくなったねー！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "He he, chuyện đương nhiên rồi! Bởi vì......",
+      "jpname": "エスポワールシチー",
+      "jptext": "へへっ、ったりめーだ！\nだって……。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......",
+      "jpname": "エスポワールシチー",
+      "jptext": "……。",
+      "choice_data_list": [
+        "......?"
+      ],
+      "jpchoice_data_list": [
+        "……？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ngươi chắc hẳn còn nhiều trò khác sở trường nữa đúng không?",
+      "jpname": "エスポワールシチー",
+      "jptext": "テメェ、\nほかにも得意なもんあんじゃねーのか？"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ném vòng hay câu bóng nước? Nào, tung tuyệt chiêu ra xem thử đi!",
+      "jpname": "エスポワールシチー",
+      "jptext": "輪投げか、ヨーヨー釣りか？\nオラ、技出してみろ！",
+      "choice_data_list": [
+        "Hảả!?"
+      ],
+      "jpchoice_data_list": [
+        "ええっ！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chẳng biết từ lúc nào, tôi cứ thế bị cô ấy nắm tay kéo đi hết gian hàng này đến gian hàng khác. Hệt như những đứa trẻ chơi mãi vẫn chưa thỏa.",
+      "jpname": "モノローグ",
+      "jptext": "気づけば彼女の手に引かれるまま、\n次から次へと屋台を巡っていた。\nまるで、遊び足りない子どもたちのように。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Rồi sao nữa!? Lúc ném vòng thì phải nhìn vào đâu!",
+      "jpname": "エスポワールシチー",
+      "jptext": "で！？\n輪っか投げるときはどこ見んだよ！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Chơi xong trò này thì qua bắn súng nhé! Phải bắn trúng ngay phát đầu tiên đấy!",
+      "jpname": "エスポワールシチー",
+      "jptext": "これが終わったら射的な！\n1発で当てろよ！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Được rồi, tiếp theo qua đằng kia! Trainer! Lần này thì......",
+      "jpname": "エスポワールシチー",
+      "jptext": "よし、次はあっちだ！\nトレーナー！　今度は……。"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng kim đồng hồ đã chỉ sang thời khắc muộn hơn dự tính. ——Hôm nay dừng ở đây thôi.",
+      "jpname": "モノローグ",
+      "jptext": "だが時計の針は、\n想定よりも遅い時間を指している。\n――今日はこれでおしまいだ。",
+      "choice_data_list": [
+        "Espo, sắp tới giờ về lữ quán rồi"
+      ],
+      "jpchoice_data_list": [
+        "エスポ、そろそろ旅館に戻ろう"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......! ............",
+      "jpname": "エスポワールシチー",
+      "jptext": "……！\n…………。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......——Không.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……――だ。",
+      "choice_data_list": [
+        "Hả?"
+      ],
+      "jpchoice_data_list": [
+        "え？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Không chịu!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "嫌だ！！",
+      "choice_data_list": [
+        "Hảả!?"
+      ],
+      "jpchoice_data_list": [
+        "ええ！？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Không chịu! Đừng có đùa! Tôi không về đâu!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "嫌だ！　ふざけんな！　戻んねーから！！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Tại vẫn còn chỗ chưa đi hết mà! Với lại lễ hội cũng đã kết thúc đâu!",
+      "jpname": "エスポワールシチー",
+      "jptext": "だってまだ回ってないとこあるじゃん！\nつか祭りもまだ終わってねーじゃん！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hơn nữa hôm nay tôi đã quyết định là sẽ học từ ngươi rồi! Học sạch bí quyết của mọi gian hàng luôn!",
+      "jpname": "エスポワールシチー",
+      "jptext": "それに今日はテメェに教わるって\n決めたの！　屋台のコツを全部教わるって！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Cho nên...... không chịu!! Tôi vẫn chưa chơi thỏa thích đâu mà!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "だから……嫌！！\nあーし、満足してねーから！！",
+      "choice_data_list": [
+        "Ơ, Espo......!?"
+      ],
+      "jpchoice_data_list": [
+        "え、エスポ……！？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Không chịu.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……嫌だ。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Dạy cho tới nơi tới chốn tới phút cuối đi chứ. Vẫn còn những thứ tôi chưa được học mà.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……最後までキッチリ教えろ。\n教わってないこと、まだあんじゃんか。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Vậy nên...... đừng có kết thúc chứ. ......Đừng kết thúc mà.",
+      "jpname": "エスポワールシチー",
+      "jptext": "だから……終わんじゃねーよ。\n……終わんなって。",
+      "choice_data_list": [
+        "............"
+      ],
+      "jpchoice_data_list": [
+        "…………"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Tôi không muốn kết thúc đâu.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……嫌なんだ。"
+    },
+    {
+      "name": "",
+      "text": "......Sau đó cô ấy cũng nhất quyết không chịu nhúc nhích nửa bước.",
+      "jpname": "モノローグ",
+      "jptext": "……それからも彼女は\nまったく動こうとしない。"
+    },
+    {
+      "name": "",
+      "text": "Có lẽ mấy gian hàng lễ hội này thật sự hợp gu cô ấy đến thế chăng. ......Cứng đầu cũng vừa phải thôi chứ.",
+      "jpname": "モノローグ",
+      "jptext": "よっぽどこのお祭りの屋台が、\n彼女のツボに入ったのだろうか。\n……頑固にもほどがある。"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng chính vì có một Espoir City cứng đầu và chẳng chịu nhún nhường như thế...... cô ấy mới đạt được những kỳ tích từ trước tới nay.",
+      "jpname": "モノローグ",
+      "jptext": "だがそんな頑固で自分を譲らない、\nエスポワールシチーだったから……\n今までの偉業を成し遂げてきたのだ。",
+      "choice_data_list": [
+        "......Thiệt tình, đành chịu cậu thôi"
+      ],
+      "jpchoice_data_list": [
+        "……まったく、仕方ないな"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "! Câu đó nghĩa là——",
+      "jpname": "エスポワールシチー",
+      "jptext": "！　それって――",
+      "choice_data_list": [
+        "Chỉ thêm một chút nữa thôi đấy",
+        "Chỉ thêm một chút nữa thôi đấy"
+      ],
+      "jpchoice_data_list": [
+        "あと少しだけだぞ",
+        "あと少しだけだよ"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Ừ! Chơi cùng tôi thêm một chút nữa thôi!",
+      "jpname": "エスポワールシチー",
+      "jptext": "……おう！\nあと少しだけ、付き合え！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Nào! Ngươi cũng mau lại đây đi!! Cùng chơi cho đã đời nào!",
+      "jpname": "エスポワールシチー",
+      "jptext": "ほらっ！　テメェも早く来いよ！！\n一緒に遊び倒すぞ！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Chỉ thêm một chút nữa thôi cũng được.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……もうちょっとだけでも。"
+    },
+    {
+      "name": "",
+      "text": "Và rồi sau đó, rốt cuộc hai chúng tôi cứ đi dạo khắp các gian hàng cho tới tận khi ánh đèn lồng của lễ hội tắt lịm.",
+      "jpname": "モノローグ",
+      "jptext": "そしてその後、\n結局、祭りの提灯の明かりが消えるまで、\n彼女とふたり、屋台を巡り続けた。"
+    },
+    {
+      "name": "",
+      "text": "Thật sự phải quay về lữ quán chuẩn bị hành lý ra về thôi. Phải gọi Espoir City mới được——",
+      "jpname": "モノローグ",
+      "jptext": "さすがに旅館に戻って、\n帰りの支度を始めなければならない。\nエスポワールシチーにも声をかけなくては――",
+      "choice_data_list": [
+        "......Espo!"
+      ],
+      "jpchoice_data_list": [
+        "……エスポ！"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "............——",
+      "jpname": "エスポワールシチー",
+      "jptext": "…………――"
+    },
+    {
+      "name": "Espoir City",
+      "text": "——Kết thúc mất rồi.",
+      "jpname": "エスポワールシチー",
+      "jptext": "――終わっちまった。",
+      "choice_data_list": [
+        "Về thôi, Espo",
+        "Về thôi, Espo"
+      ],
+      "jpchoice_data_list": [
+        "帰ろう、エスポ",
+        "帰るよ、エスポ"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......——Ừ.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……――ああ。"
+    },
+    {
+      "name": "",
+      "text": "Espoir City ngoái nhìn lại khu vực tổ chức lễ hội với vẻ đầy lưu luyến. Tôi đứng đợi cô ấy thêm một lát.",
+      "jpname": "モノローグ",
+      "jptext": "エスポワールシチーは、\n名残惜しそうにお祭りの会場を振り返る。\nそんな彼女を、少しだけ待つ。"
+    },
+    {
+      "name": "",
+      "text": "Đó là một khoảng thời gian quý giá khiến tôi cảm nhận được sợi dây gắn kết không gì thay thế được giữa tôi và Espoir City......",
+      "jpname": "モノローグ",
+      "jptext": "エスポワールシチーとの間に、\nかけがえのない絆を感じた\nひとときだった……。"
+    }
+  ]
+}

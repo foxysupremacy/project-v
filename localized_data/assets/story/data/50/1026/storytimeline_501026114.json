@@ -1,0 +1,614 @@
+{
+  "title": "Lỗi / Xao động",
+  "jptitle": "エラー／ざわつき",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Sau khi kết thúc 'Kikuka Sho', một ngày nọ trong lúc vẫn đang tiếp tục tập luyện hướng tới 'Tenno Sho Mùa Xuân'.",
+      "jpname": "モノローグ",
+      "jptext": "『菊花賞』を終え、『天皇賞（春）』に\n向けてトレーニングを続けていた、ある日。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Hộc, hộc......! Hộc, hộc......!",
+      "jpname": "ミホノブルボン",
+      "jptext": "はぁっ、はぁっ……！\nはぁっ、はぁっ……！"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "......Hộc...... hộc......",
+      "jpname": "ミホノブルボン",
+      "jptext": "……はぁ……はぁ……。",
+      "choice_data_list": [
+        "......Em ổn chứ?"
+      ],
+      "jpchoice_data_list": [
+        "……大丈夫？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhịp thời gian mỗi vòng chạy vốn luôn chuẩn xác của em ấy, chẳng hiểu sao hôm nay lại bị rối loạn.",
+      "jpname": "モノローグ",
+      "jptext": "普段は正確なラップタイムが、\nどういうわけか乱れていた。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "......Ư, không sao cả. Ngay khi hồi phục, tôi sẽ chuyển sang bài tập tiếp theo.",
+      "jpname": "ミホノブルボン",
+      "jptext": "……っ、問題、ありません。\n回復次第、次のトレーニングへ移行します。"
+    },
+    {
+      "name": "",
+      "text": "――Thế nhưng, sau đó phong độ của em ấy vẫn không trở lại...... nên hôm ấy chúng tôi đành kết thúc buổi tập sớm.",
+      "jpname": "モノローグ",
+      "jptext": "――しかし、その後も調子は戻らず……\nその日は早めにトレーニングを切り上げた。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "......Xác nhận lỗi 'xao động'.",
+      "jpname": "ミホノブルボン",
+      "jptext": "……エラー『ざわつき』を確認。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Lỗi phát sinh không định kỳ kể từ sau 'Kikuka Sho'. Có xu hướng xuất hiện nhiều trong lúc tự động phát lại ký ức về 'Kikuka Sho'.",
+      "jpname": "ミホノブルボン",
+      "jptext": "『菊花賞』から不定期に発生するエラー。\n『菊花賞』の記憶自動再生中に多い傾向。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Kết quả phân tích: không rõ nguyên nhân. ............",
+      "jpname": "ミホノブルボン",
+      "jptext": "解析結果、原因不明。\n…………。"
+    },
+    {
+      "name": "",
+      "text": "Mihono Bourbon mang vẻ mặt có phần trầm tư. Đúng lúc em ấy đang như vậy――",
+      "jpname": "モノローグ",
+      "jptext": "どこか神妙な表情のミホノブルボン。\nそんな彼女のもとに――"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "À ừm...... Bourbon-san ơi?",
+      "jpname": "ニシノフラワー",
+      "jptext": "あの……ブルボンさん？"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Flower-san. Chào buổi tối. Có chuyện gì sao?",
+      "jpname": "ミホノブルボン",
+      "jptext": "フラワーさん。こんばんは。\nどうしましたか？",
+      "color_text_info_list": [
+        "Flower"
+      ],
+      "jpcolor_text_info_list": [
+        "フラワー"
+      ]
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Nếu tớ xen vào chuyện riêng thì cho tớ xin lỗi nhé. Cơ mà...... sức khỏe của cậu đang không ổn à?",
+      "jpname": "ニシノフラワー",
+      "jptext": "おせっかいだったらごめんなさい。\nその……体調、悪いですか？"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Không, vẫn bình thường. Sao bạn lại hỏi vậy?",
+      "jpname": "ミホノブルボン",
+      "jptext": "いえ、良好です。\nなぜですか？"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Theo những gì tớ quan sát thôi nhé. Gần đây trông Bourbon-san cứ như đang thẫn thờ vậy.",
+      "jpname": "ニシノフラワー",
+      "jptext": "私が見る限り、なんですけど。最近の\nブルボンさん、ぼんやりしてるっていうか。"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Ở nhà ăn nữa, bình thường cậu ăn uống rất điều độ, nhưng dạo này tớ cảm giác cậu ăn ít hẳn đi nên có hơi lo.",
+      "jpname": "ニシノフラワー",
+      "jptext": "食堂でも、いつもはしっかり食べてるのに、\n最近あんまりな気がして、気になっちゃって。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Truy xuất nhật ký dữ liệu. Đúng là lượng thức ăn trung bình tuần này đã giảm 20% so với trước đây.",
+      "jpname": "ミホノブルボン",
+      "jptext": "データログ参照。確かに、今週の平均\n食事量は以前と比べ20％減っています。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Tuy nhiên, thân nhiệt bình thường, cơ thể không đau nhức. Trạng thái tốt. Không có vấn đề gì.",
+      "jpname": "ミホノブルボン",
+      "jptext": "しかし、体温通常、体に痛みなし。\n良好です。問題ありません。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Nói cách khác...... 'Xin cảm ơn vì sự quan tâm của bạn'",
+      "jpname": "ミホノブルボン",
+      "jptext": "つまり……『ご心配ありがとうございます』"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Không có gì, nếu ổn thì tốt rồi nhưng mà...... À, cậu đừng cố quá sức nhé?",
+      "jpname": "ニシノフラワー",
+      "jptext": "いえ、それならいいんですけど……。\nあの、無理はしないでくださいね？"
+    },
+    {
+      "name": "",
+      "text": "Ngày hôm sau của sự việc đó――",
+      "jpname": "モノローグ",
+      "jptext": "そんなことがあった日の、翌日――"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "(――12 giây 33, qua mốc 200m. Quy trình duy trì nhịp độ)",
+      "jpname": "ミホノブルボン",
+      "jptext": "（――12秒33、200m通過。\nオペレーション、テンポキープ）"
+    },
+    {
+      "name": "",
+      "text": "Như thể màn chạy hôm qua chưa từng tồn tại, Mihono Bourbon lại đều đặn khắc từng mốc thời gian chuẩn xác như thường lệ, thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "昨日の走りは嘘だったかのように\n普段通り、淡々と正確なタイムを刻んで\n走っていたミホノブルボンだったが――"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Hộc, hộc......!",
+      "jpname": "ミホノブルボン",
+      "jptext": "はっ、はっ……！"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "(――Phát sinh 'xao động' sâu trong lồng ngực)",
+      "jpname": "ミホノブルボン",
+      "jptext": "（――胸の奥に『ざわつき』発生）"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "'――Hôm nay Rice sẽ thắng......!'",
+      "jpname": "ライスシャワー",
+      "jptext": "『――今日はライスが、勝つよ……！』"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "......Ư!",
+      "jpname": "ミホノブルボン",
+      "jptext": "……っ！"
+    },
+    {
+      "name": "",
+      "text": "Ở mốc cách đích 1000m, em ấy đột ngột tăng tốc rồi cán đích với những thông số vòng chạy hỗn loạn hoàn toàn.",
+      "jpname": "モノローグ",
+      "jptext": "ゴール手前1000mで、突如加速し\nめちゃくちゃなラップタイムでゴールした。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Hộc, hộc, hộc......!",
+      "jpname": "ミホノブルボン",
+      "jptext": "はぁっ、はぁっ、はぁっ……！"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "......Ư!",
+      "jpname": "ミホノブルボン",
+      "jptext": "……っ！",
+      "choice_data_list": [
+        "Bourbon!?"
+      ],
+      "jpchoice_data_list": [
+        "ブルボン！？"
+      ]
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": ".......Phát sinh lỗi. Trong lúc chạy đã xảy ra sự nhiễu loạn không rõ nguyên nhân.",
+      "jpname": "ミホノブルボン",
+      "jptext": "……。エラー発生。\n走行中、原因不明の混乱が生じました。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Tạm thời đã chạm ngưỡng giới hạn mỏi cơ thể. Tuy nhiên, không gây ảnh hưởng đến việc tập luyện.",
+      "jpname": "ミホノブルボン",
+      "jptext": "一時的に、肉体疲労の限界値に到達。\nしかし、トレーニングに支障はありません。"
+    },
+    {
+      "name": "",
+      "text": "Nhìn kiểu gì cũng không thấy giống như 'không có vấn đề' chút nào. Khi tôi đưa em ấy tới phòng y tế――",
+      "jpname": "モノローグ",
+      "jptext": "どう見ても問題がないようには見えない。\n保健室へ連れて行くと――"
+    },
+    {
+      "name": "Cô giáo phòng y tế",
+      "text": "Đúng là về mặt thể chất thì không có gì bất thường cả. Cũng không phải thiếu ngủ, thiếu dinh dưỡng hay thiếu máu.",
+      "jpname": "保健室の先生",
+      "jptext": "確かに、体は特に異常はありませんね。\n寝不足、栄養不足、貧血でもないようですし。"
+    },
+    {
+      "name": "Cô giáo phòng y tế",
+      "text": "Biết đâu đây lại là vấn đề về tinh thần. Em ấy nên nghỉ ngơi một chút thì hơn.",
+      "jpname": "保健室の先生",
+      "jptext": "もしかすると、精神的なものかもしれません。\n少し休みを取ってみたほうがいいでしょう。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Nhưng để hướng tới 'Tenno Sho Mùa Xuân', việc điều chỉnh phong độ hằng ngày là điều thiết yếu.",
+      "jpname": "ミホノブルボン",
+      "jptext": "しかし、『天皇賞（春）』に向けて、\n日々の調整が必要不可欠です。",
+      "choice_data_list": [
+        "Anh hiểu tâm trạng của em, nhưng hãy nghỉ ngơi một chút đi"
+      ],
+      "jpchoice_data_list": [
+        "気持ちはわかるけど、少し休もう"
+      ]
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "...... Tiếp nhận chỉ thị.",
+      "jpname": "ミホノブルボン",
+      "jptext": "……。\nオーダーを受理。"
+    },
+    {
+      "name": "",
+      "text": "Vì vậy, chúng tôi quyết định đột xuất sắp xếp cho em ấy vài ngày nghỉ ngơi.",
+      "jpname": "モノローグ",
+      "jptext": "というわけで、急遽数日間の\n休日を設けることにした。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Tiếng chim hót...... Tiếng sóng lăn tăn trên mặt sông......",
+      "jpname": "ミホノブルボン",
+      "jptext": "小鳥のさえずり……\n川面のさざなみ……。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "............ Xác nhận trạng thái 'nhàn rỗi'.",
+      "jpname": "ミホノブルボン",
+      "jptext": "…………。\nステータス『暇』を確認。"
+    },
+    {
+      "name": "",
+      "text": "Mihono Bourbon thẫn thờ ngắm nhìn mặt nước. Bỗng ngay lúc ấy――",
+      "jpname": "モノローグ",
+      "jptext": "ぼんやりと水面を見つめるミホノブルボン。\nと、そこへ――"
+    },
+    {
+      "name": "",
+      "text": "(Rầm rầm rầm rầm!)",
+      "jpname": "モノローグ",
+      "jptext": "（ダダダダダーッ！）"
+    },
+    {
+      "name": "",
+      "text": "Trên bãi bồi ven sông có một bóng dáng nhỏ bé đang lao đi với khí thế kinh người.",
+      "jpname": "モノローグ",
+      "jptext": "堤外地をすさまじい勢いで\n走る小さな影があった。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Hộc, hộc, hộc, hộc! ――Th, thêm một lượt nữa......!",
+      "jpname": "ライスシャワー",
+      "jptext": "はぁっ、はぁっ、はぁっ、はぁっ！\n――も、もう1本……っ！"
+    },
+    {
+      "name": "",
+      "text": "(Bịch!)",
+      "jpname": "モノローグ",
+      "jptext": "（ベシャッ！）"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "......! Rice-san bị ngã. Lập tức tiến hành cứu hộ――",
+      "jpname": "ミホノブルボン",
+      "jptext": "……！\nライスさんが転倒。直ちに救護を――"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ư......!",
+      "jpname": "ライスシャワー",
+      "jptext": "くっ……！"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng, Rice Shower ngay lập tức bật dậy và lại tiếp tục chạy.",
+      "jpname": "モノローグ",
+      "jptext": "しかし、ライスシャワーはすぐさま\n飛び起きると、また走り出した。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "(......Phát hiện đôi giày cũ bị tháo bỏ bên vệ đường. Dựa vào màu sắc và kiểu dáng, xác định là của Rice-san.)",
+      "jpname": "ミホノブルボン",
+      "jptext": "（……道の脇に、履き捨てた古いシューズを\n確認。色形から、ライスさんのものと断定。）"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Taaaaaaa――!!",
+      "jpname": "ライスシャワー",
+      "jptext": "たあああああーっ！！"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "............",
+      "jpname": "ミホノブルボン",
+      "jptext": "…………。"
+    },
+    {
+      "name": "",
+      "text": "Suốt mấy tiếng đồng hồ sau đó, Mihono Bourbon cứ đứng lặng nhìn buổi tự tập của Rice Shower.",
+      "jpname": "モノローグ",
+      "jptext": "ミホノブルボンは、その後数時間に渡って\nライスシャワーの自主トレを見続けていた。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Phù......",
+      "jpname": "ライスシャワー",
+      "jptext": "ふぅ……。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Rice-san, bạn có sao không? Ban nãy lúc ngã hình như đầu gối của bạn bị va đập xuống đất.",
+      "jpname": "ミホノブルボン",
+      "jptext": "ライスさん、大丈夫ですか？　先ほどの\n転倒で膝を打っていたように見えましたが。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ể, Bourbon-san......!?",
+      "jpname": "ライスシャワー",
+      "jptext": "えっ、ブルボンさん……っ！？"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "À, đúng thật......! Chỉ bị trầy xước chảy máu một chút thôi......",
+      "jpname": "ライスシャワー",
+      "jptext": "あ、ほんとだ……！\nちょっとだけ、血が……。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Tuy là vết thương nhỏ nhưng không được chủ quan. Hãy rửa sạch rồi dán băng cá nhân vào nhé.",
+      "jpname": "ミホノブルボン",
+      "jptext": "小さい傷ですが油断はいけません。\n洗って絆創膏を貼りましょう。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "――Xử lý hoàn tất. Hãy giữ cho vết thương luôn được giữ ẩm và thay băng cá nhân định kỳ nhé.",
+      "jpname": "ミホノブルボン",
+      "jptext": "――治療完了。保湿されている状態を保ち、\n定期的に絆創膏を貼り替えてください。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "C, cảm ơn bạn......",
+      "jpname": "ライスシャワー",
+      "jptext": "あ、ありがとう……。"
+    },
+    {
+      "name": "",
+      "text": "Thu dọn đồ đạc xong, Mihono Bourbon chăm chú nhìn thẳng vào gương mặt của Rice Shower.",
+      "jpname": "モノローグ",
+      "jptext": "道具を片付けたミホノブルボンは、\nじっとライスシャワーの顔を見た。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "......Có đôi chút 'ngoài dự đoán'.",
+      "jpname": "ミホノブルボン",
+      "jptext": "……少々『意外』でした。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Bởi theo dữ liệu được lưu trong nhật ký, bạn không phải kiểu người mang 'tính cách' ngã xong liền bật dậy chạy tiếp ngay như vậy.",
+      "jpname": "ミホノブルボン",
+      "jptext": "ログに保存されているあなたは、転んだ後\nすぐに駆けだすような『性分』ではないので。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "A...... bị nhìn thấy mất rồi...... Chuyện đó...... là tại vì......",
+      "jpname": "ライスシャワー",
+      "jptext": "あ……見られちゃって、たんだ……。\nあれは……その……。"
+    },
+    {
+      "name": "",
+      "text": "Rice Shower như hạ quyết tâm, ngước mắt nhìn lên Mihono Bourbon.",
+      "jpname": "モノローグ",
+      "jptext": "ライスシャワーは、意を決したように\nミホノブルボンの顔を見上げる。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Tại vì Rice nghĩ mình phải cố gắng cho 'Tenno Sho Mùa Xuân'...... Tất cả là nhờ có B-Bourbon-san đấy.",
+      "jpname": "ライスシャワー",
+      "jptext": "『天皇賞（春）』がんばろうと思って……。\nブ、ブルボンさんの、お陰、なんだよ。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Tôi sao?",
+      "jpname": "ミホノブルボン",
+      "jptext": "私、ですか？"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "......Kể từ sau khi được chạy hết sức cùng Bourbon-san ở 'Kikuka Sho', tim Rice cứ...... đập thình thịch mãi thôi.",
+      "jpname": "ライスシャワー",
+      "jptext": "……『菊花賞』をブルボンさんと全力で\n走れてから、ずっと……ドキドキしてるんだ。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Cứ nhớ lại ngày hôm đó là ngực lại đập thình thịch, rạo rực không sao yên được......",
+      "jpname": "ライスシャワー",
+      "jptext": "あの日を思い出すと、ドキドキして、\nザワザワして、しょうがなくなって……。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Trong đầu chỉ toàn ngập tràn cảm giác muốn thắng hơn nữa, nhất định phải giành chiến thắng......!",
+      "jpname": "ライスシャワー",
+      "jptext": "もっと勝ちたい、絶対に勝ちたいって\nそんな気持ちで、いっぱいになるの……！"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "............!",
+      "jpname": "ミホノブルボン",
+      "jptext": "…………！"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "......Những lúc như thế, một Rice yếu đuối lại thu mình lại một chút.",
+      "jpname": "ライスシャワー",
+      "jptext": "……そしたらね、弱気なライスが、\nちょっとだけ引っ込むんだ。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Rice thấy rằng...... biết đâu mình cũng có thể cố gắng hơn nữa.",
+      "jpname": "ライスシャワー",
+      "jptext": "ライスも……\nもっとがんばれるのかもって。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Biết đâu ở 'Tenno Sho Mùa Xuân', mình có thể về nhất...... Không, là Rice muốn giành lấy hạng nhất......!",
+      "jpname": "ライスシャワー",
+      "jptext": "『天皇賞（春）』、1着取れるかも……\nううん、1着を、獲りたいって……！"
+    },
+    {
+      "name": "",
+      "text": "Mihono Bourbon chăm chú nhìn gương mặt của Rice Shower khi cô bạn nói những lời ấy.",
+      "jpname": "モノローグ",
+      "jptext": "そう話すライスシャワーの顔を、\nミホノブルボンはじっと見つめていた。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "À, mùi thơm quá...... Hôm nay bữa cơm có cà ri cà rốt không nhỉ?",
+      "jpname": "ライスシャワー",
+      "jptext": "あ、いい匂い……。\n今日のご飯、にんじんカレーかなぁ？"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "(――Cảm giác 'đập thình thịch' của Rice-san cũng có xu hướng xuất hiện nhiều khi tự động phát lại ký ức về 'Kikuka Sho')",
+      "jpname": "ミホノブルボン",
+      "jptext": "（――ライスさんの『ドキドキ』も、\n『菊花賞』の記憶自動再生中に多い傾向）"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "(Và theo lời chứng của Rice-san, điều đó tương ứng với 'muốn thắng'. Nói cách khác――)",
+      "jpname": "ミホノブルボン",
+      "jptext": "（そしてそれは『勝ちたい』に当たると、\nライスさんは証言。つまり――）"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "......Ơ kìa? Bourbon-san......?",
+      "jpname": "ライスシャワー",
+      "jptext": "……あれ？\nブルボンさん……？"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Rice-san. Vậy thì, tôi xin phép đi trước tại đây.",
+      "jpname": "ミホノブルボン",
+      "jptext": "ライスさん。それでは、私はここで。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Hả? C-có chuyện gì thế......?",
+      "jpname": "ライスシャワー",
+      "jptext": "えっ。\nど、どうしたの……？"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Đã phát sinh nội dung cần báo cáo với Master.",
+      "jpname": "ミホノブルボン",
+      "jptext": "マスターに報告すべき事項が生じました。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Master, tôi 'muốn thắng'.",
+      "jpname": "ミホノブルボン",
+      "jptext": "マスター、私は『勝ちたい』です。"
+    },
+    {
+      "name": "",
+      "text": "Mihono Bourbon bất ngờ chạy xộc vào phòng Trainer, vừa mở lời đã nói ngay câu ấy.",
+      "jpname": "モノローグ",
+      "jptext": "急にトレーナー室に走りこんできた\nミホノブルボンが、開口一番そう言った。",
+      "choice_data_list": [
+        "Sao thế, tự nhiên lại vậy?",
+        "Có chuyện gì thế, đột ngột vậy em?"
+      ],
+      "jpchoice_data_list": [
+        "どうした、急に",
+        "どうしたの、急に"
+      ]
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "――Dữ liệu âm thanh, phát lại.",
+      "jpname": "ミホノブルボン",
+      "jptext": "――音声データ、再生。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "'Trong đầu chỉ toàn ngập tràn cảm giác muốn thắng hơn nữa, nhất định phải giành chiến thắng......!'",
+      "jpname": "ミホノブルボン",
+      "jptext": "『もっと勝ちたい、絶対に勝ちたいって\nそんな気持ちで、いっぱいになるの……！』"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Tôi cũng chính là cảm giác này.",
+      "jpname": "ミホノブルボン",
+      "jptext": "私も、これです。",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Về cơ bản, em ấy vốn không phải mẫu người bùng cháy vì khát khao chiến thắng. Vậy mà――",
+      "jpname": "モノローグ",
+      "jptext": "基本的には、勝利に燃えるタイプでは\nなかったはずだ。それが――"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Giống như khi so kè cùng Rice-san tại 'Kikuka Sho', tôi 'muốn thắng' trong cuộc tranh tài với đối thủ.",
+      "jpname": "ミホノブルボン",
+      "jptext": "『菊花賞』でライスさんと競り合ったように、\n私は誰かと競り合い、『勝ちたい』のです。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Tôi muốn thực hiện điều đó nhiều hết mức có thể. Tôi muốn một lần nữa cảm nhận 'xúc động' lúc ấy――",
+      "jpname": "ミホノブルボン",
+      "jptext": "それを、可能な限り行いたい。\nあの時の『情動』をまた感じたい――"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Trong tôi đang tồn tại khát khao như vậy......!",
+      "jpname": "ミホノブルボン",
+      "jptext": "そんな欲望が、あります……！"
+    },
+    {
+      "name": "",
+      "text": "Mihono Bourbon khi nói những lời ấy trông rạng rỡ hơn bao giờ hết.",
+      "jpname": "モノローグ",
+      "jptext": "そう語るミホノブルボンは、\n今まで見たことがないほどキラキラしていた。"
+    },
+    {
+      "name": "",
+      "text": "So với cô bé có tình trạng bất ổn cách đây ba ngày, trông em ấy cứ như một người hoàn toàn khác.",
+      "jpname": "モノローグ",
+      "jptext": "3日前の、調子の悪かった彼女とは\n別人のようだ。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Vì thế, thưa Master. Tôi sẽ giành chiến thắng tại 'Tenno Sho Mùa Xuân'.",
+      "jpname": "ミホノブルボン",
+      "jptext": "ですから、マスター。\n私は『天皇賞（春）』で、勝ちます。",
+      "choice_data_list": [
+        "......Cùng thắng nào!!"
+      ],
+      "jpchoice_data_list": [
+        "……勝とう！！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nghe tôi nói vậy, Mihono Bourbon khẽ mỉm cười thật rạng rỡ.",
+      "jpname": "モノローグ",
+      "jptext": "そう言うと、ミホノブルボンは\n嬉しそうに微笑んだのだった。"
+    }
+  ]
+}

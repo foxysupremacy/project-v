@@ -1,0 +1,432 @@
+{
+  "title": "Mission for Valentine",
+  "jptitle": "Mission for バレンタイン",
+  "text_block_list": [
+    {
+      "name": "Mihono Bourbon",
+      "text": "Quý khách đã chọn được loại sô-cô-la muốn mua chưa ạ? Nếu được, tôi xin phép giới thiệu những loại sô-cô-la phù hợp theo sở thích của quý khách.",
+      "jpname": "ミホノブルボン",
+      "jptext": "お求めのチョコレートはお決まりですか？\nよろしければ、お好みに応じておすすめの\nチョコレートをご案内します。"
+    },
+    {
+      "name": "",
+      "text": "Vào ngày nghỉ, khi tôi đang dạo xem hội chợ Valentine thì được Mihono Bourbon bắt chuyện.",
+      "jpname": "モノローグ",
+      "jptext": "休日、バレンタインの催事をのぞいていたら、\nミホノブルボンに声をかけられた。",
+      "choice_data_list": [
+        "Em đang làm gì thế?",
+        "Em đang làm gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "何をしているんだ？",
+        "何をしているの？"
+      ]
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "......Xin lỗi Master. Tôi đã sơ suất quên báo cáo với Master.",
+      "jpname": "ミホノブルボン",
+      "jptext": "……申し訳ございません。\nマスターへの報告を失念していました。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Hiện tại, tôi đang thực thi chiến dịch 'Nhân viên hướng dẫn' tại hội chợ này.",
+      "jpname": "ミホノブルボン",
+      "jptext": "現在、こちらの催事にて\nオペレーション『案内係』を実行中。",
+      "choice_data_list": [
+        "Ý em là làm thêm à?"
+      ],
+      "jpchoice_data_list": [
+        "アルバイトってこと？"
+      ]
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Về mặt hợp đồng thì đúng là như vậy. Nếu giải thích chi tiết thì......",
+      "jpname": "ミホノブルボン",
+      "jptext": "契約的にはそうなります。\n詳細に説明しますと――"
+    },
+    {
+      "name": "",
+      "text": "Nghe đâu vì kẹt xe khiến nhân viên đến muộn nên Eishin Flash đang phụ giúp cửa hàng của người quen.",
+      "jpname": "モノローグ",
+      "jptext": "なんでも、交通渋滞でスタッフの到着が\n遅れているため、エイシンフラッシュが\n知人の店を手伝っているのだそうだ。"
+    },
+    {
+      "name": "",
+      "text": "Mihono Bourbon tình cờ gặp cô ấy ở đây và được nhờ làm thêm tạm thời. Vì bình thường cũng hay được cô ấy giúp đỡ nên em đã nhận lời.",
+      "jpname": "モノローグ",
+      "jptext": "ミホノブルボンは、ここで偶然彼女に会って\n臨時バイトを頼まれた。彼女には日頃から\n世話になっているので引き受けたらしい。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Đây là một nhiệm vụ quý giá giúp thu thập kiến thức hữu ích cho dịp Valentine cùng ngân sách hoạt động.",
+      "jpname": "ミホノブルボン",
+      "jptext": "バレンタインに有用な知識と軍資金を\n得られる貴重なミッションです。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Master, liệu tôi có thể xin phép được làm thêm chỉ trong hôm nay không ạ?",
+      "jpname": "ミホノブルボン",
+      "jptext": "マスター、今日1日だけアルバイトを\n認めていただけないでしょうか。",
+      "choice_data_list": [
+        "Anh hiểu rồi. Để anh báo cáo với Học viện luôn cho"
+      ],
+      "jpchoice_data_list": [
+        "わかった。学園にも報告しておくよ"
+      ]
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "! Xin cảm ơn Master.",
+      "jpname": "ミホノブルボン",
+      "jptext": "！　ありがとうございます。"
+    },
+    {
+      "name": "Phụ nữ A",
+      "text": "Xin lỗi cho hỏi, ở đây có sô-cô-la truffle bản giới hạn Valentine không ạ?",
+      "jpname": "女性A",
+      "jptext": "すみませ～ん、バレンタイン限定のチョコで\nトリュフってありますか～？"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Vâng, có ạ. Xin quý khách hãy cho biết hương vị yêu thích.",
+      "jpname": "ミホノブルボン",
+      "jptext": "はい。お好みの味をお知らせください。"
+    },
+    {
+      "name": "Phụ nữ A",
+      "text": "Mình muốn loại ngọt một chút và thưởng thức được nhiều hương vị khác nhau ấy.",
+      "jpname": "女性A",
+      "jptext": "甘めでいろんな味が楽しめる方がいいかな～。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "......Tìm kiếm hoàn tất. Tôi xin đề xuất cửa hàng đằng kia. Lớp nhân ganache mịn màng, khi tan ra sẽ lan tỏa hương vị sữa ngập tràn khoang miệng.",
+      "jpname": "ミホノブルボン",
+      "jptext": "……サーチ完了。あちらのお店を提案します。\nガナッシュがなめらかで、溶けた際に\nミルクの風味が口いっぱいに広がります。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Cửa hàng bên cạnh thì có hương vị vô cùng đa dạng. Loại truffle mọng nước và thơm lừng làm từ nước ép trái cây chỉ có duy nhất tại đó thôi.",
+      "jpname": "ミホノブルボン",
+      "jptext": "その隣のお店はフレーバーが多彩です。\nフルーツ果汁を使ったジューシーで\n香り高いトリュフはここだけです。"
+    },
+    {
+      "name": "Phụ nữ A",
+      "text": "Ôi trời, chị rành quá đi mất!! Vậy để em ghé qua cửa hàng đó xem thử nha!",
+      "jpname": "女性A",
+      "jptext": "え～、お姉さん詳し～い！！\nじゃあそのお店に行ってみま～す！"
+    },
+    {
+      "name": "",
+      "text": "Không ngờ Mihono Bourbon lại giỏi bình luận ẩm thực đến thế. Đúng là một phát hiện bất ngờ. Không lẽ em ấy đã ăn thử hết tất cả các tiệm rồi sao? Tôi cảm nhận được nhiệt huyết của em dành cho ngày Valentine đấy.",
+      "jpname": "モノローグ",
+      "jptext": "ミホノブルボンは食レポが得意だったとは。\n意外な発見だ。全店試食したのだろうか？\nなんだかバレンタインへの熱意を感じる。"
+    },
+    {
+      "name": "Nhân viên cửa hàng A",
+      "text": "Xin lỗi vì đã đến trễ! Cảm ơn các bạn đã giúp đỡ! Phần còn lại để tôi lo cho, mọi người tan ca được rồi ạ!",
+      "jpname": "お店のスタッフA",
+      "jptext": "遅くなってすみません！\nお手伝いありがとうございました！\nあとは自分がやりますので上がってください！"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Đã rõ. Nhiệm vụ hoàn thành. Bạn đã vất vả rồi.",
+      "jpname": "ミホノブルボン",
+      "jptext": "了解です。ミッションコンプリート。\nお疲れ様でした。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Bourbon-san đã vất vả rồi ạ. Hôm nay thật sự cảm ơn Bourbon-san rất nhiều.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ブルボンさん、お疲れ様です。\n今日は本当にありがとうございました。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nhân tiện, sau đây Bourbon-san có thời gian không ạ? Hãy để tôi mời một bữa bánh ngọt để cảm ơn chuyện hôm nay nhé. Mong Trainer-san cũng đi cùng luôn ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ところで、このあとお時間はございますか？\n今日のお礼にケーキをご馳走させてください。\nぜひ、トレーナーさんもご一緒に。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Bánh ngọt......? ......Không cần đâu, tôi không cần cảm ơn đâu ạ. Tôi đã nhận tiền lương làm thêm rồi mà......",
+      "jpname": "ミホノブルボン",
+      "jptext": "ケーキ……？　……いえ、お礼は不要です。\nアルバイト代はもういただきましたから……。",
+      "choice_data_list": [
+        "Không tính chuyện cảm tạ gì đâu, cùng đi ăn chút nhé"
+      ],
+      "jpchoice_data_list": [
+        "お礼は抜きで、一緒に食べようか"
+      ]
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "! Nếu vậy thì không thành vấn đề......! Tôi xin tiếp nhận yêu cầu cùng ăn bánh ngọt ba người.",
+      "jpname": "ミホノブルボン",
+      "jptext": "！　それなら問題ありません……！\n3人でケーキのオーダー、承りました。"
+    },
+    {
+      "name": "",
+      "text": "Cả ba người chúng tôi ghé vào một quán cà phê gần đó. Mihono Bourbon và Eishin Flash gọi món bánh sô-cô-la giới hạn dịp Valentine.",
+      "jpname": "モノローグ",
+      "jptext": "3人で近くのカフェへやって来た。\nミホノブルボンとエイシンフラッシュは、\nバレンタイン限定チョコケーキを頼んでいる。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Mới tháng Một thôi mà đâu đâu cũng ngập tràn không khí Valentine rồi nhỉ. Dù được thưởng thức đủ loại sô-cô-la thế này cũng vui thật đấy.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "1月なのに、どこもバレンタイン一色ですね。\n色んなチョコレートが味わえて嬉しいですが。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Cứ đến tầm này là bạn bè lại tìm đến chỗ tôi để nhờ chỉ cách làm đồ ngọt từ sô-cô-la đấy ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "この時期になると私のところにも、\nチョコスイーツの作り方を教えてほしいと\n友人たちがやってきます。",
+      "choice_data_list": [
+        "Mọi người đã chuẩn bị cho Valentine sớm thế rồi sao",
+        "Ra là mọi người đã chuẩn bị cho Valentine rồi à"
+      ],
+      "jpchoice_data_list": [
+        "もうバレンタインの準備をしているのか",
+        "もうバレンタインの準備をしているんだ"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đúng vậy ạ. Những bạn chưa quen làm bánh dường như phải luyện tập trước vài lần.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "そうですね。お菓子を作り慣れていない方は\n何度か練習をされるようです。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "......Trong mục 'làm thủ công' có hạng mục cần kiểm chứng. Flash-san, tôi có câu hỏi.",
+      "jpname": "ミホノブルボン",
+      "jptext": "……『手作り』に要検証の項目あり。\nフラッシュさん、質問です。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Nếu tự tay làm, xét về hương vị sẽ không thể thắng được sô-cô-la do các thợ làm bánh chuyên nghiệp chế biến.",
+      "jpname": "ミホノブルボン",
+      "jptext": "手作りの場合、プロのパティシエが\n作ったチョコに、味では勝てません。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Tôi cho rằng yếu tố giá trị gia tăng mà đồ bán sẵn không có là rất quan trọng. Thêm vào thứ gì thì sẽ phù hợp ạ?",
+      "jpname": "ミホノブルボン",
+      "jptext": "市販にはないプラスアルファの\n要素が重要と思われます。\nなにを加えるのが適切でしょうか？"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Yếu tố cộng thêm đó...... chẳng phải là việc gửi gắm tấm lòng khi làm bánh sao?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "プラスアルファは……気持ちを込めて\n作ることではないでしょうか。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Truy vấn...... không có kết quả khớp. Vậy 'tấm lòng' phải thể hiện thành hình thái cụ thể như thế nào đây?",
+      "jpname": "ミホノブルボン",
+      "jptext": "検索――……ヒットなし。\n『気持ち』はどのようにして\n形にすればよいのでしょう。",
+      "choice_data_list": [
+        "Khoảng thời gian đắn đo suy nghĩ cũng là biểu hiện của tấm lòng đó em"
+      ],
+      "jpchoice_data_list": [
+        "悩んだ時間も気持ちの表れじゃないかな"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi giải thích rằng khoảng thời gian băn khoăn suy nghĩ xem nên tặng loại sô-cô-la nào vì nghĩ cho đối phương, đó cũng là một biểu hiện của 'tấm lòng'.",
+      "jpname": "モノローグ",
+      "jptext": "どんなチョコを贈ろうかと迷ったり悩んだり、\n相手を思ってかけた時間。それもひとつの\n『気持ち』の表れではないかと説明する。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Làm bánh ngọt tốn rất nhiều công sức. Vì đã không tiếc công sức để làm nên chắc chắn tấm lòng sẽ truyền đạt được tới đối phương thôi ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "お菓子作りは手間がかかります。\nその手間を惜しまず作るのですから、\nきっと気持ちは相手に伝わると思いますよ。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "......Tôi xin tái cấu trúc ý chính. Yếu tố cộng thêm của đồ tự làm là 'tấm lòng', và điều đó đồng nghĩa với việc bỏ công sức ra thực hiện.",
+      "jpname": "ミホノブルボン",
+      "jptext": "……主旨を再構築します。\n手作りのプラスアルファ要素は『気持ち』で、\nそれは手間をかけることであると。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Vâng. Món bánh tự tay làm vì nghĩ cho đối phương tự thân nó đã mang giá trị mà đồ bán sẵn không thể có được.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "はい。相手を思い手作りしたお菓子は、\nそれだけで市販品にはない価値があります。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Ra vậy...... Tôi đã học hỏi được rất nhiều điều bổ ích.",
+      "jpname": "ミホノブルボン",
+      "jptext": "なるほど……大変勉強になりました。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Hôm trước khi đọc một bài viết về đồ thủ công, tôi đã nảy sinh nghi vấn về mặt luận cứ. Tuy nhiên, hiện tại đã giải đáp thành công nghi vấn đó.",
+      "jpname": "ミホノブルボン",
+      "jptext": "先日、手作り品に関する記事を読んだところ、\n論拠に疑問が生じました。\nですが、疑問の解消に成功。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Nhận thức về ngày Valentine đã được đào sâu hơn. Xin chân thành cảm ơn lời khuyên của mọi người.",
+      "jpname": "ミホノブルボン",
+      "jptext": "バレンタインに関する認識が深まりました。\nアドバイスに感謝いたします。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Vất vả rồi nha, Bourbon. Chắc cậu cũng tan ca rồi hén? Tớ cũng mua sắm xong xuôi rồi nè.",
+      "jpname": "トーセンジョーダン",
+      "jptext": "おつー、ブルボン。もー上がりっしょ？\nあたしも買い物終わったし～。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Vậy tôi xin chuyển sang quy trình 'di chuyển sau khi hội quân'. Tôi đi thay đồ một lát, xin vui lòng đợi trong giây lát.",
+      "jpname": "ミホノブルボン",
+      "jptext": "では『合流後移動』のフローへ移行します。\n着替えてきますので少々お待ちを。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "À đúng rồi. Này, Trainer-san có đang rảnh không?",
+      "jpname": "トーセンジョーダン",
+      "jptext": "そだ。あんさー、トレーナーさん暇？",
+      "choice_data_list": [
+        "Ừm, chắc cũng rảnh......"
+      ],
+      "jpchoice_data_list": [
+        "まあ、暇かな……"
+      ]
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Ngon lành, tóm được nhà tài trợ rồi! Vậy thì đi thôi nào!",
+      "jpname": "トーセンジョーダン",
+      "jptext": "っしゃ、スポンサーゲットぉ！\nんじゃ行くべ行くべ～♪"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Nè, sô-cô-la cậu nhờ tớ mua đấy.",
+      "jpname": "トーセンジョーダン",
+      "jptext": "ほい、頼まれてたチョコ。"
+    },
+    {
+      "name": "",
+      "text": "Tosen Jordan bày đủ loại sô-cô-la từ nhiều cửa hàng lên bàn. Rồi cô nàng cứ thế bóc vỏ từng hộp một.",
+      "jpname": "モノローグ",
+      "jptext": "トーセンジョーダンはテーブルに\nさまざまな店のチョコレートを広げた。\nそして、片っ端から封を開ける。",
+      "choice_data_list": [
+        "Không phải quà Valentine để đem tặng sao?",
+        "Cái này không phải quà Valentine à?"
+      ],
+      "jpchoice_data_list": [
+        "バレンタインプレゼントじゃないのか？",
+        "バレンタインプレゼントじゃないの？"
+      ]
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Hông phải, để ăn ấy chứ. Mùa Valentine chẳng phải có nhiều loại sô-cô-la hiếm lắm sao?",
+      "jpname": "トーセンジョーダン",
+      "jptext": "んにゃ、食べる用。バレンタインって、\nめずらしーチョコ食えんべ？"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Dữ liệu về sô-cô-la mà Jordan-san tích lũy thông qua mạng lưới bạn bè là vô cùng đồ sộ. Nó rất hữu ích để tham khảo khi chọn sô-cô-la.",
+      "jpname": "ミホノブルボン",
+      "jptext": "ジョーダンさんが友人ネットワーク経由で\n蓄積しているチョコ情報は、非常に膨大です。\nチョコ選びの参考になります。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Tôi cũng muốn mượn thông tin của Jordan-san nên đã đề xuất mua chung. Và sau đó cùng chia sẻ số sô-cô-la đã mua như thế này.",
+      "jpname": "ミホノブルボン",
+      "jptext": "私もジョーダンさんの情報をお借りしたく、\n共同購入を提案したのです。そして、\n購入したチョコをこうしてシェアしています。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Bourbon bảo muốn tuyển chọn sô-cô-la bạn bè thật ngon đó. Còn tớ thì được ăn đủ thứ, kiểu đôi bên cùng có lợi ấy nhỉ?",
+      "jpname": "トーセンジョーダン",
+      "jptext": "ブルボンはウマい友チョコ厳選すんだって。\nあたしも色んなの食えてウィンウィン的な？"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Vậy thì, xin phép được dùng.",
+      "jpname": "ミホノブルボン",
+      "jptext": "それでは、いただきます。",
+      "choice_data_list": [
+        "Em đang ăn thử để chọn sô-cô-la làm quà à?"
+      ],
+      "jpchoice_data_list": [
+        "プレゼント用のチョコの試食？"
+      ]
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Vâng. Trải nghiệm thực tế là nguồn đáng tin cậy nhất.",
+      "jpname": "ミホノブルボン",
+      "jptext": "はい。実地体験は最も信頼できます。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Nhoàm nhoàm...... Trạng thái: 'Ngon miệng'. Hương vị caramel này có vẻ sẽ được mọi người ưa chuộng.",
+      "jpname": "ミホノブルボン",
+      "jptext": "もぐもぐ……ステータス『美味』。\nキャラメルの風味は皆さん好まれそうです。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Ngon xỉu! Loại này đỉnh chóp luôn! Này, anh cũng ăn thử đi.",
+      "jpname": "トーセンジョーダン",
+      "jptext": "んまー！　これヤッバ！\nちょ、アンタも食ってみ。"
+    },
+    {
+      "name": "",
+      "text": "Được cả hai mời, tôi ăn thử một miếng sô-cô-la đen đậm. Vị đắng đặc trưng của sô-cô-la từ từ tan chảy và lan tỏa.",
+      "jpname": "モノローグ",
+      "jptext": "2人に勧められ、濃い黒色のチョコを食べる。\nチョコ特有の苦みがじわりと溶け広がった。",
+      "choice_data_list": [
+        "Ít ngọt mà ngon thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "甘さ控えめで美味しい"
+      ]
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "............Trạng thái...... 'Ngạc nhiên'. ......Đây là khẩu vị của Master sao......",
+      "jpname": "ミホノブルボン",
+      "jptext": "…………ステータス……『驚き』。\n……こちらが、マスターの好みですか……。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Tôi cứ nghĩ sô-cô-la thì vị ngọt mới là chuẩn mực. Việc Master thích sô-cô-la không ngọt...... thật nằm ngoài dự đoán.",
+      "jpname": "ミホノブルボン",
+      "jptext": "チョコは甘いものが定番だと思っていました。\n甘くないチョコを好むとは……予想外です。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Vì tôi chưa thử nhiều loại sô-cô-la đắng nên nhận định cần mở rộng phạm vi nếm thử. Hãy thử luôn viên sô-cô-la đắng bên này xem sao.",
+      "jpname": "ミホノブルボン",
+      "jptext": "ビターチョコはあまり試していなかったので、\n試食範囲の拡大が必要と判断。\nこちらのビターも試してみましょう。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Nhoàm nhoàm...... Trạng thái: 'Không tệ'. Tuy có chút vị đắng nhưng vẫn cảm nhận được độ ngọt. ......Viên này thì sao ạ?",
+      "jpname": "ミホノブルボン",
+      "jptext": "もぐもぐ……ステータス『悪くない』。\n少し苦みがあるものの、甘みも感じられます。\n……こちらはどうでしょうか？"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Này, tớ tự nhiên nghĩ thế này nhé. Hình như Bourbon chỉ đơn giản là thèm ăn sô-cô-la thôi đúng không?",
+      "jpname": "トーセンジョーダン",
+      "jptext": "あのさー、ちょお思ったんだけど。\nブルボンて、単にチョコ食いたいだけじゃね？"
+    },
+    {
+      "name": "",
+      "text": "Chẳng phải việc chọn sô-cô-la Valentine chỉ là cái cớ sao. Nhìn vẻ mặt phồng má nhai sô-cô-la của Mihono Bourbon, tôi bất giác thấy nhận xét đó hoàn toàn có lý.",
+      "jpname": "モノローグ",
+      "jptext": "バレンタインのチョコ選びは口実ではないか。\nチョコを頬張るミホノブルボンの表情を見て、\nその指摘に思わず納得してしまったのだった。"
+    }
+  ]
+}

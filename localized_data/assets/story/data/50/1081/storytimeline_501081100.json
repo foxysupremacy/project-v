@@ -1,0 +1,800 @@
+{
+  "title": "Espoir City xuất hiện!",
+  "jptitle": "エスポワールシチー登場！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "——Mùa xuân hoa anh đào bay trong gió. Một phóng viên đã ghé thăm Học viện Tracen.",
+      "jpname": "モノローグ",
+      "jptext": "――桜色の花弁が舞う春。\nひとりの記者が、トレセン学園へ訪れた。",
+      "color_text_info_list": [
+        "Học viện Tracen"
+      ],
+      "jpcolor_text_info_list": [
+        "トレセン学園"
+      ]
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Trainer-san, hôm nay rất mong nhận được sự giúp đỡ của cậu.",
+      "jpname": "記者",
+      "jptext": "トレーナーさん、\n本日はお世話になります。",
+      "choice_data_list": [
+        "Không có gì, tôi cũng mong được hợp tác"
+      ],
+      "jpchoice_data_list": [
+        "こちらこそよろしくお願いします"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chúng tôi cùng cúi đầu chào nhau, rồi tôi mời vị phóng viên tạp chí vào phòng. Chỗ sạch sẽ nhất trong căn phòng này là......",
+      "jpname": "モノローグ",
+      "jptext": "お互いに頭を下げ、雑誌記者を部屋に招く。\nこの部屋で一番綺麗なスペースは……。"
+    },
+    {
+      "name": "",
+      "text": "Tôi vội vàng thu dọn tài liệu cùng \"cuốn sổ\" trên bàn. ......Nếu là chỗ này thì chắc mời phóng viên ngồi cũng ổn.",
+      "jpname": "モノローグ",
+      "jptext": "机から急いで、資料や“ノート”を回収する。\n……この席なら記者を案内しても平気だろう。",
+      "choice_data_list": [
+        "Xin lỗi nhé, phòng hơi bừa bộn một chút"
+      ],
+      "jpchoice_data_list": [
+        "すみません、散らかっていて"
+      ]
+    },
+    {
+      "name": "Phóng viên",
+      "text": "À không sao đâu ạ! Được thấy không khí thường ngày của đội thế này tôi vui lắm. ——Mà này.",
+      "jpname": "記者",
+      "jptext": "いえいえ！　チームの普段の雰囲気を\nうかがえて嬉しいです。――それに。"
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Cuốn sổ kia trông có vẻ đã được dùng rất nhiều rồi nhỉ. ......Trainer giữ nó từ bao giờ vậy?",
+      "jpname": "記者",
+      "jptext": "そちらのノート、\n随分と使い込まれていらっしゃいますね。\n……いつからお持ちなんでしょう？",
+      "choice_data_list": [
+        "......Hồi tôi còn dùng cuốn sổ này thì——"
+      ],
+      "jpchoice_data_list": [
+        "……。このノートを使っていた頃は――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi khẽ vuốt ve trang bìa đã bạc màu, nhớ lại quãng thời gian \"cuốn sổ\" ấy còn được sử dụng mỗi ngày.",
+      "jpname": "モノローグ",
+      "jptext": "色あせた表紙を手でなぞり、\n“ノート”が現役だった時代を思い出す。"
+    },
+    {
+      "name": "",
+      "text": "Hồi đó chúng tôi còn non nớt, thiếu kinh nghiệm. Cũng có rất nhiều điểm còn ngây ngô.",
+      "jpname": "モノローグ",
+      "jptext": "あの頃の自分たちは未熟で、経験不足で。\n甘い部分もたくさんあった。"
+    },
+    {
+      "name": "",
+      "text": "Nhưng chỉ có nhiệt huyết là tràn đầy. Va chạm có, nóng vội cũng có. Dù sao thì cứ liều mình lao về phía trước——",
+      "jpname": "モノローグ",
+      "jptext": "でもやる気だけは満ちていて。ぶつかったり、\n躍起になったり。とにかくがむしゃらに――"
+    },
+    {
+      "name": "",
+      "text": "Hai chúng tôi đã trải qua 3 năm không gì thay thế được.",
+      "jpname": "モノローグ",
+      "jptext": "かけがえのない3年間を、ふたりで過ごした。"
+    },
+    {
+      "name": "",
+      "text": "Chỉ cần giở trang sổ ra là mọi chuyện hồi ấy lập tức ùa về. Đúng vậy, khởi đầu của chúng tôi là——",
+      "jpname": "モノローグ",
+      "jptext": "ページを開けば、当時のことをすぐに\n思い出せる。それこそ自分たちの始まりは――"
+    },
+    {
+      "name": "Các Mã Nương",
+      "text": "Espo-san, chúc mừng nhé! Espon, chúc mừng nha.",
+      "jpname": "ウマ娘たち",
+      "jptext": "エスポさん、おめでと～っ！\nエスポん、おめっとー。",
+      "color_text_info_list": [
+        "Espon",
+        "Espo"
+      ],
+      "jpcolor_text_info_list": [
+        "エスポん",
+        "エスポ"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hả!? Tự dưng cái gì đấy!?",
+      "jpname": "エスポワールシチー",
+      "jptext": "あァん！？　んだ急に！？"
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Tất nhiên là tiệc mừng cậu được ấn định Trận ra mắt rồi♪ Tầm mùa hè cậu sẽ debut đúng không?",
+      "jpname": "スマートファルコン",
+      "jptext": "もっちろん、\nメイクデビューが決まったお祝いっ♪\n夏あたりにデビューするんだよね？",
+      "color_text_info_list": [
+        "Trận ra mắt"
+      ],
+      "jpcolor_text_info_list": [
+        "メイクデビュー"
+      ]
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Năm nay Falco cũng debut đó! Tụi mình lập nhóm đồng niên rực rỡ luôn nhé☆",
+      "jpname": "スマートファルコン",
+      "jptext": "ファル子も今年デビューなの！\n花の同期ユニット結成だ☆",
+      "color_text_info_list": [
+        "Falco"
+      ],
+      "jpcolor_text_info_list": [
+        "ファル子"
+      ]
+    },
+    {
+      "name": "",
+      "text": "——Smart Falcon. Cô ấy là một Mã Nương \"Umadol\" cực kỳ yêu thích sân khấu biểu diễn.",
+      "jpname": "モノローグ",
+      "jptext": "――スマートファルコン。彼女は、\nライブが大好きな“ウマドル”ウマ娘。",
+      "color_text_info_list": [
+        "Smart Falcon"
+      ],
+      "jpcolor_text_info_list": [
+        "スマートファルコン"
+      ]
+    },
+    {
+      "name": "Transcend",
+      "text": "Ừm ừm, thật đáng chúc mừng. Cuối cùng Espon cũng có Trainer phụ trách rồi ha.",
+      "jpname": "トランセンド",
+      "jptext": "うむうむ、実にめでたい。\nついにエスポんにも、担当トレーナーかー。"
+    },
+    {
+      "name": "",
+      "text": "Transcend là bạn cùng lớp của Espoir City, một tay săn tin am hiểu văn hóa ngầm, luôn chạy để tìm kiếm cảm giác rùng mình phấn khích.",
+      "jpname": "モノローグ",
+      "jptext": "トランセンドは、\nゾクゾクを求めて走るサブカル通の情報屋で、\nエスポワールシチーのクラスメイト。",
+      "color_text_info_list": [
+        "Transcend",
+        "Espoir City"
+      ],
+      "jpcolor_text_info_list": [
+        "トランセンド",
+        "エスポワールシチー"
+      ]
+    },
+    {
+      "name": "Furioso",
+      "text": "......Thật khó mà tưởng tượng nổi. Rốt cuộc là người như thế nào mới làm Trainer cho Espo-san đây......",
+      "jpname": "フリオーソ",
+      "jptext": "……想像がつきません。\nいったいどのような方がエスポさんの\nトレーナーに……。"
+    },
+    {
+      "name": "",
+      "text": "Và Furioso, cũng là bạn cùng lớp, là học viên trao đổi đặc biệt đến từ Funabashi với lời thề đánh bại Trung Khu. Cô ấy là nhân tài từng vô địch cả giải G1 \"Zen-Nippon Junior Yushun\".",
+      "jpname": "モノローグ",
+      "jptext": "そして同じくクラスメイトのフリオーソは、\n打倒中央を誓う、船橋からの特別留学生。\nGⅠ『全日本ジュニア優駿』も制した逸材だ。",
+      "color_text_info_list": [
+        "Furioso",
+        "G1",
+        "Zen-Nippon Junior Yushun"
+      ],
+      "jpcolor_text_info_list": [
+        "フリオーソ",
+        "GⅠ",
+        "全日本ジュニア優駿"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Xì! Trainer là ai thì có liên quan quái gì chứ.",
+      "jpname": "エスポワールシチー",
+      "jptext": "チッ！　トレーナーが、\n誰とかカンケーねーだろ。"
+    },
+    {
+      "name": "Transcend",
+      "text": "Ấy chà, tò mò lắm chứ bộ. Cuộc gặp gỡ là ở cái...... \"Dự án K\" đúng không?",
+      "jpname": "トランセンド",
+      "jptext": "いやはや、気になっちゃうって～。\n出会いはあの……『プロジェクトK』っしょ？"
+    },
+    {
+      "name": "Transcend",
+      "text": "\"Dự án K\"...... Đó là đợt tập huấn bí mật được tổ chức ở trường đua Kokura.",
+      "jpname": "トランセンド",
+      "jptext": "『プロジェクトK』……それは、\n小倉レース場で行われている秘密合宿。"
+    },
+    {
+      "name": "Transcend",
+      "text": "Nghe đồn những người được mời tham gia thường là mấy cô nàng ngỗ nghịch cơ mà......",
+      "jpname": "トランセンド",
+      "jptext": "参加者としては、やんちゃな娘が、\n招待されやすいと聞いてるけど……。"
+    },
+    {
+      "name": "Transcend",
+      "text": "Mình muốn biết đầu đuôi câu chuyện lắm đó nha. Này, ở đó cậu đã bắt cặp với Trainer-san thế nào vậy?",
+      "jpname": "トランセンド",
+      "jptext": "その成り行きが知りたいんだよね～。\nね、そこでどうトレーナーさんと組んだの？"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Có gì đâu...... Chỉ là chia thành cặp hai người với Trainer rồi......",
+      "jpname": "エスポワールシチー",
+      "jptext": "別に……なんもねーよ。\nトレーナーとは二人一組になって……。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Là tôi đã nhặt tên đó về đấy!",
+      "jpname": "エスポワールシチー",
+      "jptext": "……あーしがアイツを拾ってやったんだ！"
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Nhặt về á?",
+      "jpname": "スマートファルコン",
+      "jptext": "拾った？"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ờ. Tại tên đó non choẹt, chẳng làm được tích sự gì cả mà.",
+      "jpname": "エスポワールシチー",
+      "jptext": "そっ。アイツが超ひよっこで、\nどーしよーもないヤツだったからよ～。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ngược lại tôi là Mã Nương siêu mạnh đến mức chẳng cần Trainer cũng được, nên đành chiếu cố chăm nom giùm đấy! Hết chuyện!",
+      "jpname": "エスポワールシチー",
+      "jptext": "逆にあーしはトレーナーもいらねーくらい\n超強ぇーウマ娘だから、\n面倒見てやってる！　以上！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Mà tụi mày giải tán mau lên! Sắp đến giờ tập luyện rồi còn gì!",
+      "jpname": "エスポワールシチー",
+      "jptext": "つか、テメェらは散れ！\nもうすぐトレーニングだろが！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Còn lèm bèm làm phiền thì liệu hồn đấy nhá!",
+      "jpname": "エスポワールシチー",
+      "jptext": "ウダウダ言って邪魔すんなら、\nガタガタ言わせんぞコラ！"
+    },
+    {
+      "name": "Transcend",
+      "text": "Ô, ồ......! Khí thế gì thế này......!",
+      "jpname": "トランセンド",
+      "jptext": "お、おう……！\nなんという覇気だこと……！"
+    },
+    {
+      "name": "Furioso",
+      "text": "......Tôi hình dung ra ngay được cảnh tượng Espo-san xuất hiện trước mặt Trainer phụ trách với cái thái độ y như thế rồi.",
+      "jpname": "フリオーソ",
+      "jptext": "……目に浮かびますね。\n担当トレーナーの前でもあの態度で現れる、\nエスポさんの姿が。"
+    },
+    {
+      "name": "Transcend",
+      "text": "À ha ha, đúng vậy ha......",
+      "jpname": "トランセンド",
+      "jptext": "あはは、そうねぇ～……。"
+    },
+    {
+      "name": "Transcend",
+      "text": "............",
+      "jpname": "トランセンド",
+      "jptext": "………………。"
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "......Cầu mong hai người đừng giải tán trước ngày debut nhé!",
+      "jpname": "スマートファルコン",
+      "jptext": "……解散せずに、\nデビューできますようにっ！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "——Xông lên! Lên tinh thần nào!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "――シャッ！　気合い入れてくぞオラァ！！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "(Hôm nay phải làm cho ra trò! Đây là buổi tập đầu tiên kể từ khi lịch trận ra mắt được chốt mà......!)",
+      "jpname": "エスポワールシチー",
+      "jptext": "（今日はブチかます！\nデビュー戦決まって以来、\n初めてのトレーニングだし……！）"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Tôi sẽ cho thấy! Thực lực của tôi......!",
+      "jpname": "エスポワールシチー",
+      "jptext": "見せつけてやる！\nあーしの実力……！"
+    },
+    {
+      "name": "",
+      "text": "(Tít tít♪)",
+      "jpname": "モノローグ",
+      "jptext": "（～～♪）"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Tiếng này là......",
+      "jpname": "エスポワールシチー",
+      "jptext": "この音は……。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Mẹ.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……母さん。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......\"Mẹ luôn cổ vũ con đấy. Từ người mẹ luôn là đồng minh số một của con\"......",
+      "jpname": "エスポワールシチー",
+      "jptext": "……『応援してるからね。\n一番の味方のお母さんより』……。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Đừng có nhắn mấy cái tin vớ vẩn thế chứ. Chuyện đó con biết rồi mà.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……くだんねぇメールしてくんなって。\nんなことわかってるし。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Con gái của mẹ thì không cần lo cũng mạnh lắm đấy.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……テメェの娘は、\n心配しなくても強ぇーんだぞ。"
+    },
+    {
+      "name": "",
+      "text": "Cuối cùng từ hôm nay, quá trình tập luyện chính thức cũng bắt đầu. Tôi mở cuốn sổ ra, chờ đợi Mã Nương mình phụ trách tới.",
+      "jpname": "モノローグ",
+      "jptext": "ついに今日から本格的なトレーニングが\n始まる。ノートを広げ、担当のウマ娘を待つ。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Này tên kia! Chuẩn bị xong chưa hả, Trainer!",
+      "jpname": "エスポワールシチー",
+      "jptext": "オイコラァ！\n準備できてっか、トレーナー！",
+      "choice_data_list": [
+        "Espo!"
+      ],
+      "jpchoice_data_list": [
+        "エスポ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Mã Nương phụ trách của tôi——Espoir City. Tôi gặp cô ấy lần đầu tại \"Dự án K\"...... trong đợt tập huấn đặc biệt tổ chức ở trường đua Kokura.",
+      "jpname": "モノローグ",
+      "jptext": "“担当ウマ娘”エスポワールシチー。\n彼女と出会ったのは、『プロジェクトK』……\n小倉レース場で行われた特別合宿の時だった。"
+    },
+    {
+      "name": "",
+      "text": "Ở đó, cô ấy và tôi bị ghép thành một cặp bắt buộc.",
+      "jpname": "モノローグ",
+      "jptext": "彼女と自分は、\nそこで強制的にペアになったふたりだった。"
+    },
+    {
+      "name": "",
+      "text": "Nhưng sau khi biết được \"cô ấy muốn mạnh mẽ hơn vì mẹ mình\", tôi cũng giành được sự tin tưởng của cô ấy và hai người chính thức ký hợp đồng——",
+      "jpname": "モノローグ",
+      "jptext": "だが、\n『母親のためにも強くなりたい彼女』を知り、\n彼女からの信頼も得て、正式契約を結び――"
+    },
+    {
+      "name": "",
+      "text": "......Vì cách chỉ dẫn thông thường không hiệu quả, tôi vừa làm vừa viết một cuốn \"sách giáo khoa\" chuyên biệt để dẫn dắt cô ấy.",
+      "jpname": "モノローグ",
+      "jptext": "……普通の指導ではままならない、\n彼女を導くための“教科書”。つまりは\n専用ノートを作りながら指導に当たっている。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đừng có bày ra mấy bài tập nhạt nhẽo đấy nhá, tên kia!",
+      "jpname": "エスポワールシチー",
+      "jptext": "腑抜けたトレーニングすんなよ、テメェ！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Trận debut của tôi chắc chắn cả mẹ lẫn lão già thối tha kia sẽ xem! Ngay từ trận đầu tiên, nhất định tôi phải bùng nổ!",
+      "jpname": "エスポワールシチー",
+      "jptext": "あーしのデビューは、\n母さんもクソ親父も見るに決まってる！\n初戦から必ず、ブッかます！",
+      "choice_data_list": [
+        "Đúng rồi, hãy đáp lại kỳ vọng của bố mẹ cậu nữa nhé!"
+      ],
+      "jpchoice_data_list": [
+        "そうだね、ご両親の期待にも応えよう！"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hả!?",
+      "jpname": "エスポワールシチー",
+      "jptext": "はァん！？",
+      "choice_data_list": [
+        "Ớ!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ！？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đồ ngốc! Làm quái gì có chuyện lão già thối tha đó kỳ vọng chứ!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "バカ！\nクソ親父が期待なんてするわけねーだろ！！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Lão ta......! Rõ ràng làm Trainer ở CLB Đào tạo mà......! Lão ta lúc nào cũng xem tôi......!",
+      "jpname": "エスポワールシチー",
+      "jptext": "アイツは……！\n育成クラブのトレーナーをしてるくせに……！\nアイツはあーしを……！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Hừ, tóm lại! Lão già thối tha đó đúng là đồ tồi! Hiểu chưa hả!?",
+      "jpname": "エスポワールシチー",
+      "jptext": "……ッ、ともかく！\nクソ親父はくそなんだ！　わかったか！？",
+      "choice_data_list": [
+        "Tôi, tôi hiểu rồi! ——......Ra là thế à",
+        "Tôi, tôi hiểu rồi! ——......Ra là thế à"
+      ],
+      "jpchoice_data_list": [
+        "わ、わかった！――……そうなのか",
+        "わ、わかった！――……そうなんだ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Khác hẳn khi nhắc đến mẹ, cô ấy thậm chí còn toát lên vẻ giận dữ.",
+      "jpname": "モノローグ",
+      "jptext": "母親に対した時と異なり、\n怒りさえも漂わせる彼女。"
+    },
+    {
+      "name": "",
+      "text": "Từ phía tôi, tốt nhất là không nên động chạm quá nhiều đến chuyện về bố cô ấy. Tôi ghi chú thêm điều đó vào góc cuốn \"sách giáo khoa\".",
+      "jpname": "モノローグ",
+      "jptext": "こちらからは、父親の話題に\nあまり触れないほうがよいだろう。\n新たに“教科書”の端へ書き込む。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Mà này, ngươi vẫn giữ cái thứ đó à. Cái gọi là \"sách giáo khoa\" của ngươi ấy hả?",
+      "jpname": "エスポワールシチー",
+      "jptext": "……ってェ、まだそれ持ってんのかよ。\nテメェの『教科書』だっけ？",
+      "choice_data_list": [
+        "Ừ! Tôi sẽ dựa vào nó để hướng dẫn cậu thật kỹ!",
+        "Ừ! Tôi sẽ dựa vào nó để hướng dẫn cậu thật kỹ!"
+      ],
+      "jpchoice_data_list": [
+        "ああ！これを基にしっかり指導するよ！",
+        "うん！これを基にしっかり指導するよ！"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hừ...... Lệ thuộc vào sách vở thế kia, đúng là non choẹt thật đấy.",
+      "jpname": "エスポワールシチー",
+      "jptext": "ハッ……本だよりとか、\n本当にひよっこだな。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "............Mà này, gọi là sách giáo khoa nhưng trông chẳng khác gì quyển sổ tay thế? Ngươi xin được của ai à?",
+      "jpname": "エスポワールシチー",
+      "jptext": "…………つか、\n教科書ってわりには、見た目ノートすぎね？\n誰から譲ってもらったんだ？",
+      "choice_data_list": [
+        "Hả?"
+      ],
+      "jpchoice_data_list": [
+        "え？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Sách giáo khoa mà giao diện như thế thì làm gì có bán ngoài tiệm? Cho nên......",
+      "jpname": "エスポワールシチー",
+      "jptext": "んなビジュアルの教科書とか、\nフツーには売ってねぇだろ？　だから……。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "À!? Tôi hiểu rồi! Đó là cuốn sổ tay sư phụ của ngươi từng dùng đúng không!? Lúc đào tạo Mã Nương ấy!",
+      "jpname": "エスポワールシチー",
+      "jptext": "あ！？　わかった！\nテメェの師匠が使ってたノートとかだろ！？\nウマ娘を育てるときに！"
+    },
+    {
+      "name": "",
+      "text": "Tôi bối rối trước suy đoán bất ngờ ấy. Cuốn \"sách giáo khoa\" này vốn chẳng có nguồn gốc đặc biệt nào như được truyền lại từ ai cả.",
+      "jpname": "モノローグ",
+      "jptext": "突然の指摘に戸惑う。\nこの“教科書”は誰かから譲り受けたなど、\n特別な由縁があるわけではない。"
+    },
+    {
+      "name": "",
+      "text": "Nó chỉ là thứ tôi đang tự viết cho riêng mình để ghi lại phương pháp dẫn dắt Espoir City thôi............",
+      "jpname": "モノローグ",
+      "jptext": "あくまでも自分用に、\n対エスポワールシチーの攻略法を\n書いている最中のもので…………。",
+      "choice_data_list": [
+        "(Nhưng mà cô ấy lại lỡ kỳ vọng vào điều gì đó kỳ bí mất rồi......)"
+      ],
+      "jpchoice_data_list": [
+        "（けど、謎の期待をされてしまったし……）"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "À, cái mặt kia. Tôi đoán trúng phóc rồi chứ gì? Phải không!?",
+      "jpname": "エスポワールシチー",
+      "jptext": "あ、その顔。当たったな？\nだろ！？",
+      "choice_data_list": [
+        "Ờ, ờ thì...... Ừ! Đại loại thế!",
+        "Ờ, ờ thì...... Ừ! Đại loại thế!"
+      ],
+      "jpchoice_data_list": [
+        "え、えーっと……ああ！そんな感じ！",
+        "え、えーっと……うん！そんな感じ！"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hừ......!",
+      "jpname": "エスポワールシチー",
+      "jptext": "はんっ……！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Vậy thì ngay bây giờ tôi sẽ cho thấy thứ không hề có trong cuốn sách giáo khoa đó.",
+      "jpname": "エスポワールシチー",
+      "jptext": "なら今からその教科書にないことを\n見せてやる。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Sức mạnh của Mã Nương phụ trách siêu tối thượng của ngươi đấy!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "超最強な、\nテメェの担当ウマ娘の力をなァ！！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hự——yaaaaaaaa!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "う～～りゃぁぁああああーー！！"
+    },
+    {
+      "name": "",
+      "text": "Và rồi Espoir City bắt đầu chạy nước rút hết sức! Thành tích của cô ấy là——",
+      "jpname": "モノローグ",
+      "jptext": "そしてエスポワールシチーは、\n全力疾走を始めた！　そのタイムは――",
+      "choice_data_list": [
+        "(......Cũng khá đấy!)"
+      ],
+      "jpchoice_data_list": [
+        "（……まずまず！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trước khi ra mắt mà chạy được như vậy là rất tốt. Nhưng tư thế tăng tốc vẫn còn hơi lỏng lẻo.",
+      "jpname": "モノローグ",
+      "jptext": "デビュー前にしてはいいタイムが出そうだ。\nだが加速のフォームが若干甘い。",
+      "choice_data_list": [
+        "(Phải sửa trước khi thành tật xấu mới được...... Được rồi)"
+      ],
+      "jpchoice_data_list": [
+        "（変なクセがつく前に直さないと……よし）"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hà......, hà......! Sao hả...... Sợ chết khiếp rồi phải không, Trainer......!",
+      "jpname": "エスポワールシチー",
+      "jptext": "はぁ……、はぁ……！\nどうだ……ビビってっかよ、トレーナー……！",
+      "choice_data_list": [
+        "Espo, dừng chạy rồi quay lại đây đi!",
+        "Espo, dừng chạy rồi quay lại đây đi!"
+      ],
+      "jpchoice_data_list": [
+        "エスポ、走るのをやめて戻っておいで！",
+        "エスポ、走るのをやめて戻ってきて！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi ra hiệu cho Espoir City. Trước tiên phải chỉnh lại cách chuyển trọng tâm khi tăng tốc. Phải để cô ấy nhìn thẳng vào vấn đề nằm ở đâu——",
+      "jpname": "モノローグ",
+      "jptext": "エスポワールシチーに指示を出す。\nまずは加速における重心移動から指導しよう。\n彼女には、何が問題かを直視させて――"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hảảảả!?",
+      "jpname": "エスポワールシチー",
+      "jptext": "はぁぁあ～～～～！？"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đừng có lên mặt! Bảo tôi dừng chạy nửa chừng hả!? Cái trò quê mùa đó......",
+      "jpname": "エスポワールシチー",
+      "jptext": "ナマ言うな！　ハンパに走りやめるとか！\nんなだっせぇこと……。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đừng hòng bắt tôi làmmmmmm!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "させんじゃぬぇええええええ！",
+      "choice_data_list": [
+        "Ối!? Espo ơi——!?"
+      ],
+      "jpchoice_data_list": [
+        "あれー！？エスポーー！？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hộc......, hộc...... Đây chính là...... tốc độ tối đa của tôi......!",
+      "jpname": "エスポワールシチー",
+      "jptext": "ゼェー……、ゼェー……。\nこれがあーしの……最速だァ……！"
+    },
+    {
+      "name": "",
+      "text": "Rốt cuộc Espoir City vẫn phớt lờ chỉ thị và tiếp tục tăng tốc. ......Chạy liều mạng đến mức hụt cả hơi.",
+      "jpname": "モノローグ",
+      "jptext": "結局エスポワールシチーは、\n指示を無視して、加速を続けてしまった。\n……無茶な走りで、息切れまで起こして。",
+      "choice_data_list": [
+        "À này, Espo? ......Tôi nói chuyện một chút được không?",
+        "À này, Espo? ......Tôi nói chuyện một chút được không?"
+      ],
+      "jpchoice_data_list": [
+        "あの、エスポ？……少しいいか？",
+        "あの、エスポ？……少しいい？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "......Vạn sự khởi đầu nan. Tôi nhất định phải giải thích cặn kẽ để cô ấy hiểu \"tại sao lúc nãy tôi lại đưa ra chỉ thị đó\".",
+      "jpname": "モノローグ",
+      "jptext": "……何事も初めが肝心だ。\n『なぜ自分が先ほどの指示を出したのか』\nきちんと、理由を理解させておかねば。"
+    },
+    {
+      "name": "",
+      "text": "Nếu bây giờ không xây dựng nền tảng, người chịu thiệt sau này chính là bản thân Espoir City. Vì thế tôi phải kiên nhẫn giảng giải tường tận——",
+      "jpname": "モノローグ",
+      "jptext": "今、基礎を作らずに困るのは、\n未来のエスポワールシチー自身だ。\nそのためにも懇切丁寧に――"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......",
+      "jpname": "エスポワールシチー",
+      "jptext": "……。",
+      "choice_data_list": [
+        "......Espo?"
+      ],
+      "jpchoice_data_list": [
+        "……エスポ？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "............Đằng kia chạy nhanh hơn hẳn nhỉ...... ......Mọi người cũng——......",
+      "jpname": "エスポワールシチー",
+      "jptext": "…………アッチのが、速ぇーじゃん……。\n……みんなも――……。"
+    },
+    {
+      "name": "",
+      "text": "(Áaaaaaaa!!)",
+      "jpname": "モノローグ",
+      "jptext": "（キャーーーー！！）"
+    },
+    {
+      "name": "Mã Nương xung quanh A",
+      "text": "Đỉnh quá đi mất! Vừa nãy thấy không!? Bước chạy của Tap Dance City-san đúng là ở đẳng cấp khác luôn ấy!",
+      "jpname": "周りのウマ娘A",
+      "jptext": "すっごーーーい！　今の見た！？\nタップダンスシチーさんの走り、\n次元が違うんだけど！",
+      "color_text_info_list": [
+        "Tap Dance City"
+      ],
+      "jpcolor_text_info_list": [
+        "タップダンスシチー"
+      ]
+    },
+    {
+      "name": "Mã Nương xung quanh B",
+      "text": "Gold City-san bám sát ngay sau cũng đỉnh không kém nhỉ!? Dáng chạy cũng đẹp mê hồn nữa......",
+      "jpname": "周りのウマ娘B",
+      "jptext": "それに迫ったゴールドシチーさんも\nやばくない！？　走り方も麗しくて……。",
+      "color_text_info_list": [
+        "Gold City"
+      ],
+      "jpcolor_text_info_list": [
+        "ゴールドシチー"
+      ]
+    },
+    {
+      "name": "Các Mã Nương xung quanh",
+      "text": "\"Ôi...... tuyệt quá......\" \"Ôi...... ngầu quá đi mất......\"",
+      "jpname": "周りのウマ娘たち",
+      "jptext": "『はぁ……すご～……』\n『はぁ……かっこいい～……』"
+    },
+    {
+      "name": "",
+      "text": "Ở đường chạy bên cạnh là những Mã Nương sừng sỏ trên đường cỏ. Trong đó có Tap Dance City, người từng khuấy đảo cả Nhật Bản bằng lối chạy tiên phong bứt phá.",
+      "jpname": "モノローグ",
+      "jptext": "隣のコースにいたのは、芝の強豪ウマ娘たち。\n大逃げで日本を沸かせた\nタップダンスシチーなどだった。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "............Này, Trainer.",
+      "jpname": "エスポワールシチー",
+      "jptext": "…………オイ、トレーナー。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Cho tôi tập cái đó đi!! Bày cho tôi mấy bài tập thật ngầu vào!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "アレ、やらせろ！！\nあーしにもすげートレーニングさせやがれ！！",
+      "choice_data_list": [
+        "Hả? Về tố chất của cậu thì thay vì đường cỏ——",
+        "Hả? Về tố chất của cậu thì thay vì đường cỏ——"
+      ],
+      "jpchoice_data_list": [
+        "え？君の適性的には、芝コースより――",
+        "え？貴方の適性的には、芝コースより――"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đừng có——coi thường tôi!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "舐ーーめんな！！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đừng có lải nhải nữa! Này, tôi cũng mang họ \"City\" đấy! Giống bọn Tap...... còn gì!",
+      "jpname": "エスポワールシチー",
+      "jptext": "ぶつくさ言うな！\nほら、あーしも『シチー』だし！\nタップたちと同じ……だろが！",
+      "color_text_info_list": [
+        "Tap"
+      ],
+      "jpcolor_text_info_list": [
+        "タップ"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hay là sao? Ngươi tưởng nhầm tôi là đứa không làm được việc gì à? Hả!?",
+      "jpname": "エスポワールシチー",
+      "jptext": "それともなんだ？\nあーしはできねーヤツだとか\n勘違いしてんのか？　あァん？",
+      "choice_data_list": [
+        "Không, không phải thế đâu......"
+      ],
+      "jpchoice_data_list": [
+        "いいや、そうじゃなくて……"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Thế thì làm đi! Ngay lập tức đấy! Bởi vì tôi là Mã Nương cực mạnh mà!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "だったらやれ！　すぐにだぞ！\nあーしは強ぇーウマ娘なんだからな！！"
+    },
+    {
+      "name": "",
+      "text": "Từ sau khi ký hợp đồng, tôi càng nhìn rõ hơn...... những vấn đề của Espoir City.",
+      "jpname": "モノローグ",
+      "jptext": "契約してからさらによく見えるようになった\n……エスポワールシチーの問題点。"
+    },
+    {
+      "name": "",
+      "text": "Liệu từ giờ trở đi, tôi có thể hoàn thiện được cuốn \"sách giáo khoa\" đủ sức dẫn dắt một cô gái cứng đầu và ngỗ nghịch như cô ấy không đây.",
+      "jpname": "モノローグ",
+      "jptext": "これから自分は、\n強気で反抗期な彼女を指導できる\n“教科書”を、完璧に作ることができるのか。"
+    },
+    {
+      "name": "",
+      "text": "Hành trình tại Twinkle Series của tôi và Espoir City đã bắt đầu trong tâm trạng chất chứa đôi chút âu lo như thế đấy.",
+      "jpname": "モノローグ",
+      "jptext": "エスポワールシチーとの\nトゥインクル・シリーズは、\n多少の不安を抱えた状態で始まったのだった。",
+      "color_text_info_list": [
+        "Twinkle Series"
+      ],
+      "jpcolor_text_info_list": [
+        "トゥインクル・シリーズ"
+      ]
+    }
+  ]
+}

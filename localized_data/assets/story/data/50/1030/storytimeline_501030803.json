@@ -1,0 +1,418 @@
+{
+  "title": "Người đầu bếp trong sách tranh",
+  "jptitle": "絵本の中の料理人",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Rice Shower mặc bộ trang phục thi đấu mới tinh rồi chạy đến chỗ tôi, bảo muốn tôi xem thử.",
+      "jpname": "モノローグ",
+      "jptext": "見てほしい、とライスシャワーが\n新しい勝負服を着てやってきた。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "He he... Onii-sama thấy... thế nào?",
+      "jpname": "ライスシャワー",
+      "jptext": "えへへ……\nお兄さま、どう……かな？",
+      "choice_data_list": [
+        "Hợp với em lắm luôn!"
+      ],
+      "jpchoice_data_list": [
+        "すごく似合ってる！"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "He he... Onee-sama thấy... thế nào?",
+      "jpname": "ライスシャワー",
+      "jptext": "えへへ……\nお姉さま、どう……かな？",
+      "choice_data_list": [
+        "Hợp với em lắm luôn!"
+      ],
+      "jpchoice_data_list": [
+        "すごく似合ってる！"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Hì hì, cảm ơn nhé. Rice cũng thích bộ này lắm luôn đấy.",
+      "jpname": "ライスシャワー",
+      "jptext": "ふふ、ありがとう。\nライスもね、とっても気に入ってるの。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Màu sắc lại dịu dàng, thiết kế cũng dễ thương nữa...",
+      "jpname": "ライスシャワー",
+      "jptext": "色合いも優しくて、\nデザインもかわいいから……。"
+    },
+    {
+      "name": "",
+      "text": "Nghe em nói vậy, tôi gật gù đồng tình. Đúng là một thiết kế mang lại cảm giác vô cùng ấm áp.",
+      "jpname": "モノローグ",
+      "jptext": "言われてうんうんと頷く。\nとても温かみのあるデザインだ。"
+    },
+    {
+      "name": "",
+      "text": "Nó gợi lên một thế giới cổ tích đầy háo hức và mộng mơ... Phải rồi, nếu ví von thì chính là...",
+      "jpname": "モノローグ",
+      "jptext": "メルヘンでワクワクするような、\nそんな世界を感じさせる……\nそう、例えるなら――",
+      "choice_data_list": [
+        "Giống như người đầu bếp trong sách tranh vậy"
+      ],
+      "jpchoice_data_list": [
+        "絵本の中の料理人みたい"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Trong sách tranh...?",
+      "jpname": "ライスシャワー",
+      "jptext": "絵本の中の……？"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...",
+      "jpname": "ライスシャワー",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "N-Này, Onii-sama. \"Người đầu bếp trong sách tranh\" thì sẽ nấu món ăn gì thế nhỉ...!?",
+      "jpname": "ライスシャワー",
+      "jptext": "ね、ねぇ、お兄さま。\n『絵本の中の料理人』は、\nどんなお料理を作るのかな……！？"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "N-Này, Onee-sama. \"Người đầu bếp trong sách tranh\" thì sẽ nấu món ăn gì thế nhỉ...!?",
+      "jpname": "ライスシャワー",
+      "jptext": "ね、ねぇ、お姉さま。\n『絵本の中の料理人』は、\nどんなお料理を作るのかな……！？"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Món nào trông cũng ngon quá đi...!",
+      "jpname": "ライスシャワー",
+      "jptext": "どれも美味しそう……！",
+      "choice_data_list": [
+        "Có món nào đúng với hình dung của em không?"
+      ],
+      "jpchoice_data_list": [
+        "イメージのものはあった？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ưm... Nếu là \"trong sách tranh\", chắc chắn phải là món ăn lấp lánh như phép thuật, vừa kỳ ảo lại vừa dễ thương nhỉ.",
+      "jpname": "ライスシャワー",
+      "jptext": "う～ん……『絵本の中』なら、\nきっと魔法みたいにキラキラしていて、\n不思議でかわいいお料理だよね。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Món này cũng khá giống với hình dung của Rice rồi, nhưng... có hơi đơn giản quá không nhỉ.",
+      "jpname": "ライスシャワー",
+      "jptext": "これとか、イメージに近いけど……\nちょっとシンプルすぎるかなぁ。"
+    },
+    {
+      "name": "",
+      "text": "Theo ánh mắt của em là một món ăn đến từ phương xa lạ lẫm. Dù có vài nguyên liệu chưa từng nghe tên bao giờ, nhưng công thức cũng ghi chú sẵn những nguyên liệu dễ tìm để thay thế.",
+      "jpname": "モノローグ",
+      "jptext": "視線の先には遠い異国の料理。\n聞いたことのない材料もあるが、\n手に入れやすい代替品も書かれている。",
+      "choice_data_list": [
+        "Chúng ta làm thử xem sao nhé"
+      ],
+      "jpchoice_data_list": [
+        "作ってみようか"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ơ?",
+      "jpname": "ライスシャワー",
+      "jptext": "え？"
+    },
+    {
+      "name": "",
+      "text": "Món ăn thì cứ làm theo đúng công thức, còn phần trang trí nếu chăm chút cầu kỳ hơn nữa thì chẳng phải sẽ tiệm cận hình dung của em hơn sao.",
+      "jpname": "モノローグ",
+      "jptext": "料理はレシピ通りにするとして、\n飾りつけでもっと凝れば、\nイメージにより近くなるのではないだろうか。",
+      "choice_data_list": [
+        "Hãy thử biến hình dung của Rice thành hiện thực xem"
+      ],
+      "jpchoice_data_list": [
+        "ライスの中のイメージを形にしてみよう"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Hình dung của Rice à... Tự sáng tạo món ăn thì khó thật đấy, nhưng nếu chỉ là trang trí thôi thì chắc Rice làm được nhỉ?",
+      "jpname": "ライスシャワー",
+      "jptext": "イメージを……。\nオリジナルのお料理はむずかしいけど、\n飾りつけだけなら、できるかな？"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...Ừm. Rice muốn làm thử. Giúp Rice một tay được không?",
+      "jpname": "ライスシャワー",
+      "jptext": "……うんっ。ライス、やってみたい。\nお手伝い、してくれる？"
+    },
+    {
+      "name": "",
+      "text": "Tôi xắn tay áo lên đáp ngay tất nhiên rồi. Đã quyết định vậy thì bắt tay vào chuẩn bị thôi. Điểm quan trọng ở đây là phần trang trí...",
+      "jpname": "モノローグ",
+      "jptext": "もちろんと腕をまくってみせる。\nそうと決まれば、準備だ。\nここで重要なのは飾りつけだが――",
+      "choice_data_list": [
+        "Chén đĩa cũng phải thật cầu kỳ mới được nhé!",
+        "Thử dùng nguyên liệu tạo hình hoa hay chim thì sao?"
+      ],
+      "jpchoice_data_list": [
+        "食器にもこだわらないとね！",
+        "食材で花や鳥をかたどるのは？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ừm, ừm...! Mình cùng đi tìm... bộ chén đĩa lấp lánh thôi, Onii-sama.",
+      "jpname": "ライスシャワー",
+      "jptext": "うん、うん……！\nキラキラした食器……\n見つけにいこう、お兄さまっ。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ừm, ừm...! Mình cùng đi tìm... bộ chén đĩa lấp lánh thôi, Onee-sama.",
+      "jpname": "ライスシャワー",
+      "jptext": "うん、うん……！\nキラキラした食器……\n見つけにいこう、お姉さまっ。"
+    },
+    {
+      "name": "",
+      "text": "Tạm thời thay lại đồng phục rồi đi xem chén đĩa, nhưng mãi vẫn không tìm thấy món nào hợp với hình dung.",
+      "jpname": "モノローグ",
+      "jptext": "いったん制服に着替え食器を見にきたが、\nなかなかイメージに合うものは見つからない。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Cái nào cũng dễ thương hết... nhưng hình như vẫn hơi khác với hình dung của Rice.",
+      "jpname": "ライスシャワー",
+      "jptext": "どれもかわいいけど……\nイメージとは少し違うみたい。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ưm... Hay là mình phải xoay xở bằng thứ khác ngoài chén đĩa nhỉ? Nhưng mà...",
+      "jpname": "ライスシャワー",
+      "jptext": "ううん……食器以外で\n工夫しなくちゃだめかな？\nでも……。"
+    },
+    {
+      "name": "",
+      "text": "Nghĩ đến gương mặt rạng rỡ đầy hào hứng ban nãy của Rice Shower, tôi chẳng nỡ lòng nào bảo em thỏa hiệp cho qua. Đang lúc còn băn khoăn tìm cách thì...",
+      "jpname": "モノローグ",
+      "jptext": "楽しそうな顔をしていたライスシャワーを\n想うと、妥協しようとも言えない。\nどうしたものかと考えていると――"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Á... Onii-sama, nhìn kia kìa.",
+      "jpname": "ライスシャワー",
+      "jptext": "あ……お兄さま、あれを見てっ。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Á... Onee-sama, nhìn kia kìa.",
+      "jpname": "ライスシャワー",
+      "jptext": "あ……お姉さま、あれを見てっ。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Oa...! Ánh hoàng hôn chiếu vào làm thủy tinh lấp lánh quá đi.",
+      "jpname": "ライスシャワー",
+      "jptext": "わぁ……！\n夕焼けでガラスがキラキラしてるっ。"
+    },
+    {
+      "name": "",
+      "text": "Trên bàn bày những chiếc bình hoa và hộp đựng đồ nhỏ làm bằng thủy tinh. Hình dáng vô cùng đa dạng, trong đó còn có cả những chiếc mang hình giày hay thiên nga.",
+      "jpname": "モノローグ",
+      "jptext": "テーブルには、ガラスでできた\n花器や小物入れがあった。形は様々で、\n中には靴や白鳥をかたどったものもある。"
+    },
+    {
+      "name": "",
+      "text": "Dù vốn không được bán với công dụng làm chén đĩa, nhưng những món có bề mặt phẳng hay miệng rộng lại hoàn thành xuất sắc vai trò của một chiếc đĩa.",
+      "jpname": "モノローグ",
+      "jptext": "食器として売られていたものではなかったが、\n平らなものや口の広い形は、\n見事に皿としての役目を果たしていた。"
+    },
+    {
+      "name": "",
+      "text": "Với trí tưởng tượng bay bổng tự do, Rice Shower đã biến hình dung của mình thành hiện thực.",
+      "jpname": "モノローグ",
+      "jptext": "伸び伸びとした発想で、\nライスシャワーはイメージを形にした。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Đẹp quá... Huyền ảo cứ như không phải thế giới thực vậy.",
+      "jpname": "ライスシャワー",
+      "jptext": "綺麗……幻想的で、現実じゃないみたい。"
+    },
+    {
+      "name": "",
+      "text": "Quả thật, khung cảnh lấp lánh trước mắt lúc này vừa kỳ diệu lại vừa tuyệt đẹp... y hệt như bước ra từ trong sách tranh vậy.",
+      "jpname": "モノローグ",
+      "jptext": "確かに、目の前のキラキラとした光景は\n不思議で綺麗で……まるで絵本の中だ。",
+      "choice_data_list": [
+        "Đã mất công làm rồi, em thử biến nó thành thật luôn không?"
+      ],
+      "jpchoice_data_list": [
+        "せっかくだし、本物にしてみない？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Thành thật ạ?",
+      "jpname": "ライスシャワー",
+      "jptext": "本物？",
+      "choice_data_list": [
+        "Em nghĩ món này bước ra từ cuốn sách tranh như thế nào?"
+      ],
+      "jpchoice_data_list": [
+        "これは、どんな絵本から出てきたと思う？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...À! Chẳng lẽ nào.",
+      "jpname": "ライスシャワー",
+      "jptext": "……あ！　もしかしてっ。"
+    },
+    {
+      "name": "",
+      "text": "Hiểu ngay ra ẩn ý trong lời tôi nói, Rice Shower reo vui ríu rít như một đứa trẻ.",
+      "jpname": "モノローグ",
+      "jptext": "すぐに意図を理解したライスシャワーが\n小さな子どものように、はしゃぐ。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ừm, ừm. Rice... sẽ thử nghĩ ra câu chuyện xem sao. Rồi Rice cũng sẽ vẽ món ăn này thật cẩn thận vào nữa. Làm vậy thì nó sẽ thành thật luôn nhỉ.",
+      "jpname": "ライスシャワー",
+      "jptext": "うん、うんっ。ライス……考えてみるね。\nそれで、このお料理もちゃんと描くの。\nそうしたら、本物になるよね。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Rice sẽ cố gắng vẽ thật đẹp, nên... chờ đón xem nhé?",
+      "jpname": "ライスシャワー",
+      "jptext": "がんばって描くから……\n楽しみにしててね？"
+    },
+    {
+      "name": "",
+      "text": "Rice Shower đang thỏa sức nuôi dưỡng trí tưởng tượng của mình. Không biết đó sẽ là một cuốn sách tranh như thế nào đây. Tôi thật sự rất mong chờ câu chuyện về người đầu bếp do em vẽ nên.",
+      "jpname": "モノローグ",
+      "jptext": "想像を膨らませるライスシャワー。\nどんな絵本になるのだろう。\n彼女の描く料理人の物語が楽しみだ。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Oa... Tuyệt quá! Dù không dùng kẹo đường tạo hình thì vẫn làm được nhỉ? Hì hì, háo hức ghê.",
+      "jpname": "ライスシャワー",
+      "jptext": "わぁ……素敵！\n飴細工とかじゃなくても、できるかな？\nふふ、ワクワクするね。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Hoa thì có thể làm từ cà rốt hay cà chua này. À, dùng phô mai lát mỏng chắc cũng được đấy...! Rồi thì, rồi thì... Á.",
+      "jpname": "ライスシャワー",
+      "jptext": "お花は、にんじんやトマトでできるねっ。\nあ、薄いチーズでもできそう……！\nそれから、それから……あっ。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Không biết còn nguyên liệu nào dùng được nữa không nhỉ?",
+      "jpname": "ライスシャワー",
+      "jptext": "他になにか使えそうなものはあるかな？",
+      "choice_data_list": [
+        "Củ cải trắng thì sao?"
+      ],
+      "jpchoice_data_list": [
+        "大根とか？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Củ cải trắng... Ừm. Không quá cứng, có vẻ tỉa thành đủ mọi hình thù được đấy!",
+      "jpname": "ライスシャワー",
+      "jptext": "大根……うんっ。\nかたすぎないし、いろんな形にできそう！"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...He he. Cùng nhau nghĩ ý tưởng thế này vui thật đấy, Onii-sama.",
+      "jpname": "ライスシャワー",
+      "jptext": "……えへへ。\n一緒に考えるの楽しいね、お兄さま。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...He he. Cùng nhau nghĩ ý tưởng thế này vui thật đấy, Onee-sama.",
+      "jpname": "ライスシャワー",
+      "jptext": "……えへへ。\n一緒に考えるの楽しいね、お姉さま。"
+    },
+    {
+      "name": "",
+      "text": "Món ăn được dồn hết tâm huyết và thời gian để hoàn thành tỉ mỉ. Những bông hoa được cắt tỉa cầu kỳ đã tạo nên cả một thế giới quan sống động.",
+      "jpname": "モノローグ",
+      "jptext": "時間をかけ、丁寧に作りあげた料理。\n飾り切りなどでかたどった花たちが、\n1つの世界観を作りあげていた。",
+      "choice_data_list": [
+        "Em làm khéo thật đấy",
+        "Em làm khéo quá đi"
+      ],
+      "jpchoice_data_list": [
+        "上手にできたな",
+        "上手にできたね"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Vâng. Cảm ơn vì đã giúp đỡ Rice nhé, Onii-sama.",
+      "jpname": "ライスシャワー",
+      "jptext": "うん。手伝ってくれてありがとう、お兄さま。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Vâng. Cảm ơn vì đã giúp đỡ Rice nhé, Onee-sama.",
+      "jpname": "ライスシャワー",
+      "jptext": "うん。手伝ってくれてありがとう、お姉さま。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...He he. Không ngờ lại làm ra được món dễ thương đến thế này...",
+      "jpname": "ライスシャワー",
+      "jptext": "……えへへ。\nこんなにかわいくできるなんて……。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Này nhé. Trong lúc nấu ăn, Rice chợt nghĩ rằng... \"Người đầu bếp trong sách tranh\" đã mang tâm trạng thế nào khi làm ra món ăn này nhỉ.",
+      "jpname": "ライスシャワー",
+      "jptext": "あのね。ライス、作りながら思ったの。\n『絵本の中の料理人』は、どんな想いで\nこのお料理を作ったのかなって。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Tuy việc trang trí hơi vất vả thật, nhưng cả lúc đi mua nguyên liệu lẫn lúc chế biến, chắc chắn người ấy cũng thấy vui lắm đúng không?",
+      "jpname": "ライスシャワー",
+      "jptext": "飾りつけは大変だったけど、\n材料を買うときも作ってるときも、\nきっと楽しかったよね？",
+      "choice_data_list": [
+        "Chẳng phải cũng giống hệt tâm trạng của Rice lúc này sao?"
+      ],
+      "jpchoice_data_list": [
+        "今のライスと同じ気持ちじゃないかな？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "À... đúng nhỉ. Bây giờ chính Rice là người đầu bếp mà...",
+      "jpname": "ライスシャワー",
+      "jptext": "あ……そっか。\nいまはライスが料理人さんで……。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "He he. Nếu vậy thì hẳn người ấy đã nấu ăn với một tâm trạng vô cùng hạnh phúc rồi.",
+      "jpname": "ライスシャワー",
+      "jptext": "えへへ。だったらすっごく幸せな気持ちで\n作ってたんだね。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Mong sao các vị khách sẽ nở nụ cười. Mong sao cảm giác hạnh phúc này... sẽ được truyền tải trọn vẹn đến mọi người.",
+      "jpname": "ライスシャワー",
+      "jptext": "お客さんが笑顔になりますように。\n幸せな気持ちが……伝わりますようにって。"
+    },
+    {
+      "name": "",
+      "text": "Ngắm nhìn món ăn bày trên bàn, \"người đầu bếp trong sách tranh\" khẽ mỉm cười thật rạng rỡ.",
+      "jpname": "モノローグ",
+      "jptext": "テーブルの上の料理を見つめ、\n『絵本の中の料理人』は、\n楽しそうに笑うのだった。"
+    }
+  ]
+}

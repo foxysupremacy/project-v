@@ -1,0 +1,650 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Vào khoảng thời gian sau dịp đầu năm mới ít lâu, tôi tình cờ chạm mặt Espoir City tại khu phố thương mại.",
+      "jpname": "モノローグ",
+      "jptext": "正月からしばらくたった頃、\n商店街でエスポワールシチーと\nばったり出くわした。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Á......",
+      "jpname": "エスポワールシチー",
+      "jptext": "あ……。",
+      "choice_data_list": [
+        "Ờm...... Trùng hợp thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "ええっと……奇遇だね"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......",
+      "jpname": "エスポワールシチー",
+      "jptext": "……。"
+    },
+    {
+      "name": "",
+      "text": "Espoir City giữ im lặng tuyệt đối. Có vẻ cô ấy không được sung sức lắm, nhưng tâm trạng thì không tệ.",
+      "jpname": "モノローグ",
+      "jptext": "エスポワールシチーは無言を貫く。\n元気はないが、機嫌は悪くないらしい。",
+      "choice_data_list": [
+        "(Hiếm khi gặp thế này, tìm chủ đề gì nói chuyện mới được......!)"
+      ],
+      "jpchoice_data_list": [
+        "（せっかくだから、何か話題を……！）"
+      ]
+    },
+    {
+      "name": "Người khu phố thương mại",
+      "text": "Nào nào, Lễ hội bốc thăm may mắn đầu xuân đang diễn ra đây! Giải đặc biệt chính là 'Vé du lịch suối nước nóng'!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Vé du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người khu phố thương mại",
+      "text": "Giải nhất là 'Hamburg cà rốt thượng hạng', giải nhì là 'Cà rốt chất đầy núi', giải ba là 'Một củ cà rốt'!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "",
+      "text": "(Ọt......)",
+      "jpname": "モノローグ",
+      "jptext": "（ぐぅ～）",
+      "choice_data_list": [
+        "......Hửm?"
+      ],
+      "jpchoice_data_list": [
+        "……ん？"
+      ]
+    },
+    {
+      "name": "Người khu phố thương mại",
+      "text": "Nào nào, trò bốc thăm vui nhộn đây! Ai cũng có thể tham gia nhé!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Người khu phố thương mại",
+      "text": "Giải nhất là 'Hamburg cà rốt thượng hạng'! Món tuyệt phẩm sử dụng nguyên một củ cà rốt bở tơi, mỗi miếng cắn lại ứa nước thịt đậm đà!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』！\n噛むたびにじゅわっと肉汁が出る、\nほくほくにんじんを一本使った絶品料理！"
+    },
+    {
+      "name": "",
+      "text": "(Ọt ọt......)",
+      "jpname": "モノローグ",
+      "jptext": "（ぐぅ～～～）",
+      "choice_data_list": [
+        "......Được rồi! Tôi đi săn giải nhất đây!!"
+      ],
+      "jpchoice_data_list": [
+        "……よし！1等を狙ってくる！！"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hả, hảa?! Mấy thứ đó đâu có...",
+      "jpname": "エスポワールシチー",
+      "jptext": "は、はあ！？\nんなの別に――",
+      "choice_data_list": [
+        "Cậu đứng cổ vũ tôi cố lên đi!",
+        "Cậu hãy cổ vũ tôi cố lên nhé!"
+      ],
+      "jpchoice_data_list": [
+        "君は頑張れって応援して！",
+        "貴方は頑張れって応援して！"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Cái... Đợi đã! Dừng lại ngay! Này...",
+      "jpname": "エスポワールシチー",
+      "jptext": "な゛……待て！　止まれって！\nオイ――"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ủa, đã đứng xếp hàng rồi hả?! Aaa............!",
+      "jpname": "エスポワールシチー",
+      "jptext": "って、もう並んでやがる！？\nあ゛～…………ッ！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Muốn làm gì thì tự mà cố lên đấy!",
+      "jpname": "エスポワールシチー",
+      "jptext": "勝手にがんばっとけ！",
+      "choice_data_list": [
+        "Được!",
+        "Ừ!"
+      ],
+      "jpchoice_data_list": [
+        "ああ！",
+        "うん！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhận được lời cổ vũ của Espoir City, tôi hăng hái xoay cần gạt của lồng quay xổ số!",
+      "jpname": "モノローグ",
+      "jptext": "エスポワールシチーの声援を受け、\n抽選器のレバーを勇んで回す！"
+    },
+    {
+      "name": "",
+      "text": "Và kết quả là...",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người khu phố thương mại",
+      "text": "Thật bất ngờ! Xin chúc mừnggggg!! Giải đặc biệt 'Vé du lịch suối nước nóng' đã có chủ nhân rồi ạaaaa!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ủa, vượt luôn cả giải nhất rồi kìa!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "って、1等超えてんじゃん！！",
+      "choice_data_list": [
+        "Ủa......?"
+      ],
+      "jpchoice_data_list": [
+        "あれ……？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Thật tình. Cơ mà......",
+      "jpname": "エスポワールシチー",
+      "jptext": "……ったくよー。\nまあ……。"
+    },
+    {
+      "name": "Mọi người ở khu phố thương mại",
+      "text": "'Hảaaa?! Cuối cùng giải đặc biệt cũng ra rồi sao?!' 'Người trúng là vị kia đấy! Đỉnh quá đi!!'",
+      "jpname": "商店街の人々",
+      "jptext": "『えええ！？　ついに特賞でたの！？』\n『当てたの、あの人だって！　すごーい！！』"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Cũng không tệ nhỉ.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……悪かねぇか。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Này, Trainer. Cầm tấm vé du lịch bằng tay phải đi. Xong rồi giơ nắm đấm ăn mừng bằng tay phải luôn.",
+      "jpname": "エスポワールシチー",
+      "jptext": "オラ、トレーナー。旅行券を右手で持て。\nで、右でガッツポーズだ。",
+      "choice_data_list": [
+        "Thế, thế này à......?"
+      ],
+      "jpchoice_data_list": [
+        "こ、こう……？"
+      ]
+    },
+    {
+      "name": "Mọi người ở khu phố thương mại",
+      "text": "'Oa, oaaa...... sướng thế......' 'Đó chính là chủ nhân của vận may ngút trời sao......!'",
+      "jpname": "商店街の人々",
+      "jptext": "『わ、わあ……いいなあ……』\n『あれが豪運の持ち主……！』"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đúng đúng! Cứ thể hiện ra như thế đi! Giơ cao hơn nữa! Xong rồi...",
+      "jpname": "エスポワールシチー",
+      "jptext": "そうそう！　そうやってアピールしとけ！\nもっと高く！　そんで――"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Rồi cứ giữ nguyên như thế bên cạnh tôi nhé.",
+      "jpname": "エスポワールシチー",
+      "jptext": "んで、同じでいろよ。\nあーしと。",
+      "choice_data_list": [
+        "......Espo?"
+      ],
+      "jpchoice_data_list": [
+        "……エスポ？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......",
+      "jpname": "エスポワールシチー",
+      "jptext": "……。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Chẳng ra làm sao cả.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……くだんな。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Tấm vé du lịch đó, tôi cho ngươi đấy! Lúc nào thích thì cứ dùng đi!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "その旅行券、テメェにくれてやる！\n好きなときに使っちまえ！！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Bái bai!",
+      "jpname": "エスポワールシチー",
+      "jptext": "じゃーな！",
+      "choice_data_list": [
+        "Espo!"
+      ],
+      "jpchoice_data_list": [
+        "エスポ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế rồi Espoir City rời đi mất, chỉ để lại mỗi tấm vé du lịch.",
+      "jpname": "モノローグ",
+      "jptext": "そしてエスポワールシチーは\n去ってしまい、旅行券だけが残された。"
+    },
+    {
+      "name": "",
+      "text": "......Tạm thời cứ cất kỹ tấm vé này đã. Ít nhất thì có vẻ bây giờ chưa phải lúc thích hợp để sử dụng nó.",
+      "jpname": "モノローグ",
+      "jptext": "……この券はしばらくしまっておこう。\n少なくとも使うべきは今ではなさそうだ。"
+    },
+    {
+      "name": "Người khu phố thương mại",
+      "text": "Xin chúc mừng giải nhất! Phần thưởng là 'Hamburg cà rốt thượng hạng' ạ!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Được phết đấy chứ.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……やるじゃん。",
+      "choice_data_list": [
+        "Cứ giao cho tôi",
+        "Cứ để tôi lo nhé"
+      ],
+      "jpchoice_data_list": [
+        "任せてくれ",
+        "任せてよ"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đừng có vội đắc ý. Thế rồi.",
+      "jpname": "エスポワールシチー",
+      "jptext": "チョーシのんな。\nんで。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đang ở ngoài đường thế này thì ăn kiểu gì hả?",
+      "jpname": "エスポワールシチー",
+      "jptext": "ここ外だけど、\nどうやって食うわけ？",
+      "choice_data_list": [
+        "Ờm......"
+      ],
+      "jpchoice_data_list": [
+        "えーっと……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Xèo! Xèo xèo xèo!)",
+      "jpname": "モノローグ",
+      "jptext": "（ジュー！　ジャッジャッジャッ！）"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Chẳng phải ngươi còn nấu thêm mấy món thừa thãi nữa à?",
+      "jpname": "エスポワールシチー",
+      "jptext": "なんか余計なもんまで作ってね？",
+      "choice_data_list": [
+        "Tôi nhất định sẽ làm cậu no căng bụng luôn!"
+      ],
+      "jpchoice_data_list": [
+        "お腹いっぱいにしてみせるよ！"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ui trời...... lại bật công tắc phiền phức lên rồi......",
+      "jpname": "エスポワールシチー",
+      "jptext": "うわっ……\nウザいスイッチ入ってっし……。",
+      "choice_data_list": [
+        "Cứ ngồi xuống đợi đi"
+      ],
+      "jpchoice_data_list": [
+        "座って、待ってて"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Từ chối.",
+      "jpname": "エスポワールシチー",
+      "jptext": "断る。",
+      "choice_data_list": [
+        "Hả?!"
+      ],
+      "jpchoice_data_list": [
+        "えっ！？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Này, dịch sang bên cạnh một chút đi!",
+      "jpname": "エスポワールシチー",
+      "jptext": "オラ、もっと横に詰めろ！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Bát đĩa bẩn đã chất đống thế này rồi kia à. Thật tình.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……洗いもん、\nもうこんなに出てんじゃん。ったく。"
+    },
+    {
+      "name": "",
+      "text": "Espoir City xông thẳng vào trong bếp.",
+      "jpname": "モノローグ",
+      "jptext": "エスポワールシチーが、\nキッチンへと乗り込んできた。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Chúc ngon miệng.",
+      "jpname": "エスポワールシチー",
+      "jptext": "いただきます。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Mà công nhận, tay nghề nấu nướng ngon đấy. Của ngươi cũng thế.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……ま、料理はうめぇよな。\nテメェも。"
+    },
+    {
+      "name": "",
+      "text": "Và rồi như thể lòng chợt nhẹ nhõm đi, cô ấy khẽ mỉm cười.",
+      "jpname": "モノローグ",
+      "jptext": "そしてふと気が緩んだように、\n彼女は笑ったのだった。"
+    },
+    {
+      "name": "Người khu phố thương mại",
+      "text": "Giải nhì đây!! Phần thưởng là 'Cà rốt chất đầy núi' ạ!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ha ha, số lượng cũng ra trò phết đấy chứ......!",
+      "jpname": "エスポワールシチー",
+      "jptext": "ははっ、結構量あんぞこれ……！",
+      "choice_data_list": [
+        "Không biết quý khách có hài lòng chưa ạ"
+      ],
+      "jpchoice_data_list": [
+        "ご満足いただけたでしょうか"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Có phải giải nhất đâu.",
+      "jpname": "エスポワールシチー",
+      "jptext": "1等じゃあなかったな。",
+      "choice_data_list": [
+        "Khực......!"
+      ],
+      "jpchoice_data_list": [
+        "くっ……！"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Hừ.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……ふっ。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đã mất công có được thì ăn cho thật ngon nào. Mang qua chỗ Tap thôi.",
+      "jpname": "エスポワールシチー",
+      "jptext": "せっかくならうまく食おうぜ。\nタップのとこ持ってくぞ。",
+      "choice_data_list": [
+        "Tap tức là...... Tap Dance City à?"
+      ],
+      "jpchoice_data_list": [
+        "タップって……タップダンスシチー？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ừ. Cứ giao cho cô ta thì...",
+      "jpname": "エスポワールシチー",
+      "jptext": "おう。アイツに任せりゃ――"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Mở tiệc thôi nàooo!!",
+      "jpname": "タップダンスシチー",
+      "jptext": "宴だーー！！"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Thanks a lot! Espo! Trainer! Tối nay tôi sẽ chiêu đãi cả hai một bữa tiệc BBQ đỉnh cao nhất đời luôn!",
+      "jpname": "タップダンスシチー",
+      "jptext": "Thanks a lot!\nエスポ！　トレーナー！\n今夜は最高のBBQパーティーにしてやるよ！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ồ, nướng đi nướng đi! Ăn đê ăn đê! Đằng nào tôi cũng đang nợ Tap một ân tình mà.",
+      "jpname": "エスポワールシチー",
+      "jptext": "おお、焼け焼け！　食え食え！\nタップには借りがあったしな。"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Hửm? Nợ ân tình á?",
+      "jpname": "タップダンスシチー",
+      "jptext": "ん？　借り？"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Vụ lần trước cô đã tập buổi sáng cùng tôi đấy.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……前に朝トレ付き合ってくれた件。"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Oh! Chuyện từ đời nào rồi còn gì! Espo đúng là có integrity thật đấy.",
+      "jpname": "タップダンスシチー",
+      "jptext": "Oh!　随分と前の話じゃないか！\nエスポはintegrityあるな～。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "In... inte......?",
+      "jpname": "エスポワールシチー",
+      "jptext": "イ……インテ……？",
+      "choice_data_list": [
+        "Chắc ý là cậu rất trọng nghĩa khí đấy"
+      ],
+      "jpchoice_data_list": [
+        "義理堅いってことかな"
+      ]
+    },
+    {
+      "name": "Espo & Tap",
+      "text": "Hả, hảaaa?! That's right!",
+      "jpname": "エスポ＆タップ",
+      "jptext": "は、はああ～～！？\nThat's right!"
+    },
+    {
+      "name": "",
+      "text": "Cùng với đối thủ từng chạy song hành ngày nào, một bữa tiệc đêm liền bắt đầu. Giữa bầu trời đêm vang vọng tiếng cười nói của các Mã Nương.",
+      "jpname": "モノローグ",
+      "jptext": "かつての併走相手と、一夜の宴を開始する。\n夜空にはウマ娘たちの笑い声が響いていた。"
+    },
+    {
+      "name": "Người khu phố thương mại",
+      "text": "Giải ba đây! Phần thưởng là 'Một củ cà rốt' ạ!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hừ......",
+      "jpname": "エスポワールシチー",
+      "jptext": "ふっ……。",
+      "choice_data_list": [
+        "......Gì thế",
+        "......Chuyện gì vậy"
+      ],
+      "jpchoice_data_list": [
+        "……なんだよ",
+        "……なんですか"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Hùng hổ khí thế đến cỡ đó mà cuối cùng trúng mỗi một củ cà rốt...... khục khục.",
+      "jpname": "エスポワールシチー",
+      "jptext": "そりゃあんだけ\nやる気だしてにんじん1本とか……くくっ。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Chỉ đủ làm đồ ăn vặt thôi đấy!",
+      "jpname": "エスポワールシチー",
+      "jptext": "おやつにしかなんねーし！",
+      "choice_data_list": [
+        "Đủ làm đồ ăn vặt là tốt rồi còn gì?"
+      ],
+      "jpchoice_data_list": [
+        "おやつになるなら十分じゃ？"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Bắt đầu ăn vào lại càng đói bụng thêm thì có!",
+      "jpname": "エスポワールシチー",
+      "jptext": "食べ始めたら、\nもっと腹減るわ！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Này, dẫn tôi ra quán ăn gia đình đi. Đi ăn cơm nào.",
+      "jpname": "エスポワールシチー",
+      "jptext": "オラ、ファミレスにでも連れてけ。\n飯食うぞ。",
+      "choice_data_list": [
+        "......Nếu vậy thì tôi khao nhé"
+      ],
+      "jpchoice_data_list": [
+        "……だったら、奢るよ"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Ừ.",
+      "jpname": "エスポワールシチー",
+      "jptext": "おう。"
+    },
+    {
+      "name": "",
+      "text": "Trên đường tới quán ăn gia đình, một củ cà rốt kia đã nhanh chóng nằm gọn trong bụng cô ấy.",
+      "jpname": "モノローグ",
+      "jptext": "ファミレスに向かう道中、\nにんじん1本は彼女のお腹へと\nあっという間におさまったのだった。"
+    },
+    {
+      "name": "Người khu phố thương mại",
+      "text": "Tiếc quá, trật mất rồi! Quà tham gia là 'Khăn giấy' nhé.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......",
+      "jpname": "エスポワールシチー",
+      "jptext": "……。",
+      "choice_data_list": [
+        "............"
+      ],
+      "jpchoice_data_list": [
+        "…………"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đừng có ủ rũ hơn cả tôi thế chứ! Đồ ngốc!",
+      "jpname": "エスポワールシチー",
+      "jptext": "あーしより、\nへこんでんじゃねーよ！　バカ！"
+    },
+    {
+      "name": "",
+      "text": "Kết quả lại ra về tay trắng mất rồi......",
+      "jpname": "モノローグ",
+      "jptext": "結果は空振りに\n終わってしまったのだった……。"
+    }
+  ]
+}

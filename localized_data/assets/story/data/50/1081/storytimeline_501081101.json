@@ -1,0 +1,642 @@
+{
+  "title": "Quyết tâm năm mới",
+  "jptitle": "新年の抱負",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Tưởng rằng đã xử lý được vấn đề tập trung của cô ấy, nào ngờ lại phát sinh thêm chuyện \"tập luyện quá sức\".",
+      "jpname": "モノローグ",
+      "jptext": "集中力の課題に対処できたと思いきや、\n新たに発覚した『オーバーワーク』の問題。"
+    },
+    {
+      "name": "",
+      "text": "......Rốt cuộc, Espoir City chẳng chịu nghỉ cả buổi tự tập lẫn buổi tập chính thức.",
+      "jpname": "モノローグ",
+      "jptext": "……結局、エスポワールシチーは、\n自主トレも普段のトレーニングも、\nどちらも休もうとしなかった。",
+      "choice_data_list": [
+        "(......Cứ thế này thì sớm muộn cũng tới giới hạn mất)"
+      ],
+      "jpchoice_data_list": [
+        "（……このままではいつか限界が来る）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Rung, rung)",
+      "jpname": "モノローグ",
+      "jptext": "（ヴー、ヴー）",
+      "choice_data_list": [
+        "Hửm? Điện thoại......?"
+      ],
+      "jpchoice_data_list": [
+        "ん？電話……？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi cầm chiếc điện thoại đặt trên bàn lên. Cái tên hiện trên màn hình là......",
+      "jpname": "モノローグ",
+      "jptext": "机の上に置いていた\nスマートフォンを手に取る。\n画面に表示されていた名前は……。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Trainer-san, chúc mừng năm mới nhé. Xin lỗi vì đã đột ngột ghé thăm thế này.",
+      "jpname": "エスポの母親",
+      "jptext": "トレーナーさん、\n明けましておめでとうございます～。\n突然お邪魔して、ごめんなさいね。",
+      "choice_data_list": [
+        "Không có gì đâu ạ, mời cô vào trong!"
+      ],
+      "jpchoice_data_list": [
+        "いえいえ、どうぞこちらに！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Người gọi điện tới vào ngày hôm qua không ngờ lại chính là mẹ của cô ấy.",
+      "jpname": "モノローグ",
+      "jptext": "昨日、電話をかけてきたのは、\nまさかの彼女の母親だった。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Chào hỏi xong rồi thì mẹ về nhanh đi.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……挨拶終わったら、\nさっさと帰れよ。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Hì hì, mẹ biết rồi. Ngồi lâu quá cũng làm phiền Trainer-san nữa nhỉ.",
+      "jpname": "エスポの母親",
+      "jptext": "ふふ、わかってる。\nあんまり長居してもトレーナーさんに\nご迷惑だものね。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Nhưng một chút thôi có được không? Mẹ cũng muốn nghe Trainer-san kể về con gái mình đang cố gắng thế nào mỗi ngày mà.",
+      "jpname": "エスポの母親",
+      "jptext": "でもちょっとならいい？\nお母さんも、日々頑張っている娘の話を\nトレーナーさんから聞きたいんだもん。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Thế...... Trainer-san này. Trong mắt Trainer-san thì Espo là——",
+      "jpname": "エスポの母親",
+      "jptext": "それで……トレーナーさん。\nあなたから見たエスポは――"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Cực kỳ hoàn hảo và siêu mạnh luôn!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "超～～完璧に強ぇーーーー！！"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Ôi trời, Espo à. Mẹ đang hỏi Trainer-san cơ mà?",
+      "jpname": "エスポの母親",
+      "jptext": "あら、エスポ。\nお母さんはトレーナーさんにお尋ねしたのよ？"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Hừm......?",
+      "jpname": "エスポワールシチー",
+      "jptext": "……あ～……？"
+    },
+    {
+      "name": "",
+      "text": "Cô ấy lườm tôi một cái sắc lẹm. Với ánh mắt như muốn nói \"Đừng có nói thừa\".",
+      "jpname": "モノローグ",
+      "jptext": "彼女はじろりとこちらを睨んでくる。\n『余計なことを言うな』――そんな目で。"
+    },
+    {
+      "name": "",
+      "text": "Nếu tôi nhớ không nhầm thì người mà cô ấy muốn chứng tỏ \"mình mạnh mẽ\" nhất chính là mẹ cô ấy. Vậy thì phải lựa lời mà nói......",
+      "jpname": "モノローグ",
+      "jptext": "確か彼女が『自分は強い』と、\n一番思わせたい相手が母親だったはずだ。\nとなれば、言葉を選んで……。",
+      "choice_data_list": [
+        "Cậu ấy ngày nào cũng thể hiện tinh thần hiếu thắng lắm ạ",
+        "Cậu ấy vẫn nghỉ ngơi đầy đủ đấy ạ! ......Đúng không?",
+        "Cậu ấy vẫn nghỉ ngơi đầy đủ đấy ạ! ......Đúng không?",
+        "Hiện tại cậu ấy đang mài giũa kỹ thuật ạ"
+      ],
+      "jpchoice_data_list": [
+        "日々、負けん気を発揮していますよ",
+        "きちんとお休みも取っていますよ！……な？",
+        "きちんとお休みも取っていますよ！……ね？",
+        "今は技術を磨いています"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nếu tôi nhớ không nhầm thì người mà cô ấy muốn chứng tỏ \"mình mạnh mẽ\" nhất chính là mẹ cô ấy. Vậy thì phải lựa lời mà nói......",
+      "jpname": "モノローグ",
+      "jptext": "確か彼女が『自分は強い』と、\n一番思わせたい相手が母親だったはずだ。\nとなれば、言葉を選んで……。",
+      "choice_data_list": [
+        "Cậu ấy ngày nào cũng thể hiện tinh thần hiếu thắng lắm ạ",
+        "Cậu ấy vẫn nghỉ ngơi đầy đủ đấy ạ! ......Đúng không?",
+        "Cậu ấy vẫn nghỉ ngơi đầy đủ đấy ạ! ......Đúng không?",
+        "Hiện tại cậu ấy đang mài giũa kỹ thuật ạ"
+      ],
+      "jpchoice_data_list": [
+        "日々、負けん気を発揮していますよ",
+        "きちんとお休みも取っていますよ！……な？",
+        "きちんとお休みも取っていますよ！……ね？",
+        "今は技術を磨いています"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Hừ!",
+      "jpname": "エスポワールシチー",
+      "jptext": "……フンッ！",
+      "choice_data_list": [
+        "Đó vừa là vũ khí, nhưng cũng là con dao hai lưỡi......"
+      ],
+      "jpchoice_data_list": [
+        "そこが武器であり、諸刃の剣で……"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "!",
+      "jpname": "エスポワールシチー",
+      "jptext": "！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......",
+      "jpname": "エスポワールシチー",
+      "jptext": "……。"
+    },
+    {
+      "name": "",
+      "text": "Cô ấy trừng mắt nhìn tôi đầy dữ dội. ......Nhưng tôi cũng không thể nhượng bộ được.",
+      "jpname": "モノローグ",
+      "jptext": "すさまじい目で睨みつけられる。\n……だがこちらも引くことはできない。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "......Ra là vậy. Cảm ơn Trainer đã nói cho tôi biết nhé.",
+      "jpname": "エスポの母親",
+      "jptext": "……。……そうなんですね。\nありがとうございます、教えてくださって。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Về cẩn thận đấy! ......Đừng để cảm lạnh nhé! ......Về tới nhà nhớ nhắn \"LANE\" nữa đấy!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "気をつけて帰れよ！　……風邪、ひくなよ！\n……家についたら『LANE』もしろ！！",
+      "color_text_info_list": [
+        "LANE"
+      ],
+      "jpcolor_text_info_list": [
+        "LANE"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Phiền phức thật.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……うざ。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Ôi trời...... Giỏi quá đi mất, Espo! Con quản lý lịch trình cũng hoàn hảo ghê!",
+      "jpname": "エスポの母親",
+      "jptext": "あら……えらいじゃない、エスポ！\nスケジュール管理も完璧なんだ！"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......",
+      "jpname": "エスポワールシチー",
+      "jptext": "……。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Con là Mã Nương tài giỏi mà.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……できるウマ娘だし。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Về cẩn thận đấy! ......Đừng để cảm lạnh nhé! ......Về tới nhà nhớ nhắn \"LANE\" nữa đấy!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "気をつけて帰れよ！　……風邪、ひくなよ！\n……家についたら『LANE』もしろ！！",
+      "color_text_info_list": [
+        "LANE"
+      ],
+      "jpcolor_text_info_list": [
+        "LANE"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Là như thế đấy! Mẹ không cần phải lo lắng gì đâu!",
+      "jpname": "エスポワールシチー",
+      "jptext": "そーいうこと！\n母さんが心配することはねーの！"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Chà chà! Vậy trong mắt Trainer-san, con là một đứa trẻ đầy triển vọng lắm nhỉ♪",
+      "jpname": "エスポの母親",
+      "jptext": "まあまあ！\nトレーナーさんにとってあなたは、\nと～っても見込みがある子ってことなのね♪"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Ừ.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……おう。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Về cẩn thận đấy! ......Đừng để cảm lạnh nhé! ......Về tới nhà nhớ nhắn \"LANE\" nữa đấy!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "気をつけて帰れよ！　……風邪、ひくなよ！\n……家についたら『LANE』もしろ！！",
+      "color_text_info_list": [
+        "LANE"
+      ],
+      "jpcolor_text_info_list": [
+        "LANE"
+      ]
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Ừ, xin lỗi vì làm con lo lắng. Vậy chào Trainer-san nhé, cảm ơn rất nhiều.",
+      "jpname": "エスポの母親",
+      "jptext": "うん。心配かけてごめんね。\nではトレーナーさんも、\nありがとうございました～。",
+      "choice_data_list": [
+        "Chúc cô luôn mạnh khỏe và đi đường bình an ạ!"
+      ],
+      "jpchoice_data_list": [
+        "どうぞお元気で、お気をつけて！"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "......",
+      "jpname": "エスポワールシチー",
+      "jptext": "……。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......Tôi cũng về đây.",
+      "jpname": "エスポワールシチー",
+      "jptext": "……あーしも帰っから。",
+      "choice_data_list": [
+        "À, Espo này——"
+      ],
+      "jpchoice_data_list": [
+        "あの、エスポ――"
+      ]
+    },
+    {
+      "name": "Espoir City",
+      "text": "Gặp lại sau!!",
+      "jpname": "エスポワールシチー",
+      "jptext": "じゃーな！！"
+    },
+    {
+      "name": "",
+      "text": "......Tôi lại để cô ấy chạy mất rồi. Cứ thế này thì sẽ lặp lại vết xe đổ của năm ngoái mất.",
+      "jpname": "モノローグ",
+      "jptext": "……また彼女に逃げられてしまった。\nこのままでは去年の二の舞だ。",
+      "choice_data_list": [
+        "Phải đối diện thẳng thắn với cậu ấy mới được......!"
+      ],
+      "jpchoice_data_list": [
+        "ちゃんと彼女と向き合わないと……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Rung, rung)",
+      "jpname": "モノローグ",
+      "jptext": "（ヴー、ヴー）"
+    },
+    {
+      "name": "",
+      "text": "Chiếc điện thoại trong túi liên tục rung lên như muốn nhắc nhở sự tồn tại. Lúc này đang không có tâm trí đâu mà——",
+      "jpname": "モノローグ",
+      "jptext": "ポケットにしまったスマートフォンが、\n存在を主張するように何度も震える。\nそれどころではないのに――",
+      "choice_data_list": [
+        "......Ơ?"
+      ],
+      "jpchoice_data_list": [
+        "……えっ？"
+      ]
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Xin lỗi vì đã gọi ra ngoài thế này nhé, Trainer-san. ......Tôi nhất định muốn nói chuyện riêng một đối một.",
+      "jpname": "エスポの母親",
+      "jptext": "お呼び立てしてすみません、トレーナーさん。\n……どうしても1対1で話しておきたくて。",
+      "choice_data_list": [
+        "Không có gì đâu ạ...... Thế chuyện cô muốn nói là gì ạ"
+      ],
+      "jpchoice_data_list": [
+        "いえ……それでお話とは"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Người phụ nữ tôi vừa mới gặp lúc nãy khẽ thở ra một hơi rồi bắt đầu kể.",
+      "jpname": "モノローグ",
+      "jptext": "先ほど会ったばかりのその人は、\nひとつ息を吐いてから、話し始めた。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "......Những điều tôi sắp nói đây, xin hãy giữ bí mật với con bé nhé.",
+      "jpname": "エスポの母親",
+      "jptext": "……。これから話す内容は、\n娘には内緒でお願いしますね。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Cái vẻ gồng mình tỏ ra cứng cỏi của con bé, chẳng phải ngày một nặng thêm sao?",
+      "jpname": "エスポの母親",
+      "jptext": "あの子の強がり、\n日に日に増していってはいませんか？",
+      "choice_data_list": [
+        "......! Sao cô lại biết chuyện đó——"
+      ],
+      "jpchoice_data_list": [
+        "……！どうしてそれを――"
+      ]
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Bởi vì con bé ngày xưa hoàn toàn trái ngược với bây giờ.",
+      "jpname": "エスポの母親",
+      "jptext": "だって昔のあの子は、\n今とはまったく真逆の子でしたから。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "......Nó vừa hay khóc nhè, vừa nhút nhát. Lúc nào cũng chỉ núp sau lưng tôi.",
+      "jpname": "エスポの母親",
+      "jptext": "……泣き虫で、怖がりで。\n私の背中に隠れてばっかりで。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Ngay cả khi đi tham quan CLB Đào tạo nơi bố nó làm việc, nó cũng không rời tôi nửa bước, nó từng là một đứa trẻ như thế đấy.",
+      "jpname": "エスポの母親",
+      "jptext": "父親が勤めている\n育成クラブの見学に行っても、\n私から離れられない、そんな子だったんです。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Thế nhưng.",
+      "jpname": "エスポの母親",
+      "jptext": "でも。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Từ ngày tôi đổ bệnh phải nhập viện——",
+      "jpname": "エスポの母親",
+      "jptext": "私が体を壊して入院した\nあの日から――"
+    },
+    {
+      "name": "Espo ngày nhỏ",
+      "text": "\"Mẹ ơi, bài kiểm tra con làm được gần điểm tối đa luôn! Với lại...... được thầy cô rủ nên con còn làm cả ủy viên thể dục nữa!\"",
+      "jpname": "昔のエスポ",
+      "jptext": "『母さん、あーしテスト満点近くとった！\nそれに……先生に誘われて、\n体育委員にもなったの！』"
+    },
+    {
+      "name": "Espo ngày nhỏ",
+      "text": "\"Con làm được nhiều thứ lắm! Con giỏi lắm đấy! Cho nên là——\"",
+      "jpname": "昔のエスポ",
+      "jptext": "『あーし、いろんなこといっぱいできるよ！\nすごいんだよ！　だからね――』"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "......Trước mặt tôi đang nằm trong phòng bệnh, nó bắt đầu kể đủ thứ chuyện khoe thành tích.",
+      "jpname": "エスポの母親",
+      "jptext": "……病室にいる私に、\nいろんな自慢を話すようになりました。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Hơn nữa, nó còn ra vẻ tự hào bảo rằng \"Con đã chuẩn bị rất nhiều chuyện\" để kể khi tôi xuất viện, rồi cứ thế——",
+      "jpname": "エスポの母親",
+      "jptext": "さらに私が帰ってきた時のための話も、\n『たくさん用意してる』と\n自慢げに言ってきて、そうして……――"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Nó liều mạng kìm nén những giọt nước mắt trực trào khỏi đôi mắt to tròn...... để động viên tôi.",
+      "jpname": "エスポの母親",
+      "jptext": "大きな目からこぼれそうな涙を\n必死にこらえて……私を励ますんです。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Bảo rằng mẹ đừng lo gì cả.",
+      "jpname": "エスポの母親",
+      "jptext": "心配いらないよ、って。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Cho dù có gặp chuyện chẳng lành, hay có chuyện buồn xảy ra. ......Cho dù có rơi vào hoàn cảnh khổ sở đến đâu.",
+      "jpname": "エスポの母親",
+      "jptext": "たとえ嫌なことがあっても、\n悲しいことが起きても。\n……苦しい状況に陥っても。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "\"Con...... mọi thứ đều ổn hết mà! Nên mẹ đừng có lo!\"",
+      "jpname": "エスポワールシチー",
+      "jptext": "『あーしは……全部平気だし！\nだから心配するなって！』"
+    },
+    {
+      "name": "Espoir City",
+      "text": "\"Con mạnh lắm đấy!\"",
+      "jpname": "エスポワールシチー",
+      "jptext": "『あーし、強ぇーから！』"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Như muốn che giấu nỗi bất an to lớn trong lòng, con bé lại càng cố gồng mình tỏ ra mạnh mẽ hơn.",
+      "jpname": "エスポの母親",
+      "jptext": "大きな不安があることを隠すように、\nさらに強がってみせて。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "......Là mẹ nên tôi hiểu rõ. Nhưng cũng chính vì thế...... tôi đã không thể gạt phăng lời nó nói.",
+      "jpname": "エスポの母親",
+      "jptext": "……母親だからわかります。\nでも、だからこそ……無下にできなかった。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Tất cả sự cứng cỏi của con bé đều chỉ là—— ......\"mặt trái của nỗi bất an\" mà thôi.",
+      "jpname": "エスポの母親",
+      "jptext": "あの子の強がりは全部――\n……“不安の裏返し”なのに。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "......Tất cả mọi thứ đều là mặt trái cả.",
+      "jpname": "エスポの母親",
+      "jptext": "……全部が、裏返しだったのに。",
+      "choice_data_list": [
+        "Tất cả đều là mặt trái......"
+      ],
+      "jpchoice_data_list": [
+        "全部が裏返し……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "——Nếu đúng là như vậy, cách nhìn nhận của tôi về cô ấy sẽ thay đổi hoàn toàn.",
+      "jpname": "モノローグ",
+      "jptext": "――そうなると、\n彼女に対する見方が変わってくる。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Mà tập luyện kiểu bình thường thế này chẳng thấm vào đâu cả! Phải chạy cùng Tap mới được chứ!",
+      "jpname": "エスポワールシチー",
+      "jptext": "つか普通のトレーニング程度じゃ足りねぇの！\nタップと走るくらいしねーとさァ！"
+    },
+    {
+      "name": "",
+      "text": "......Cả những lời lẽ cứ ngỡ xuất phát từ tính hiếu thắng kia nữa.",
+      "jpname": "モノローグ",
+      "jptext": "……あの、\n負けん気から来ていると思えた言動も。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Đám người trên khán đài kia chắc cũng nghĩ tôi mạnh hơn mấy đứa khác đúng không......?",
+      "jpname": "エスポワールシチー",
+      "jptext": "観客席にいるヤツらも、\nほかより、あーしのほうが強ぇーって\n思ったんじゃねー……？"
+    },
+    {
+      "name": "",
+      "text": "......Cả sự mất tập trung vì cứ để ý ánh nhìn xung quanh kia nữa.",
+      "jpname": "モノローグ",
+      "jptext": "周りが気になって仕方がない、\n……あの集中力不足も。"
+    },
+    {
+      "name": "",
+      "text": "Không phải cô ấy nghĩ \"người mạnh như mình tập chừng này không đủ\" hay \"muốn phô diễn sức mạnh của bản thân\".",
+      "jpname": "モノローグ",
+      "jptext": "『強い自分にはこの程度じゃ足りない』\n『自分の強さを見せつけたい』\n……と思っているのではなく。"
+    },
+    {
+      "name": "",
+      "text": "Mà nguyên nhân là vì cô ấy nghĩ \"mình yếu nên cần tập thêm\" và \"sợ bị người khác đánh giá là yếu kém\"......",
+      "jpname": "モノローグ",
+      "jptext": "『弱いからトレーニングが足りないと思った』\n『弱いと判断されることを怖がってしまった』\n……ことが原因だったら。"
+    },
+    {
+      "name": "",
+      "text": "\"Bài tập của tôi có chỗ nào khiến cậu không hài lòng à?\"",
+      "jpname": "モノローグ",
+      "jptext": "『俺のトレーニング、何が不満だった？』"
+    },
+    {
+      "name": "",
+      "text": "\"Bài tập của tôi có chỗ nào khiến cậu không hài lòng à?\"",
+      "jpname": "モノローグ",
+      "jptext": "『私のトレーニング、何が不満だった？』"
+    },
+    {
+      "name": "Espoir City",
+      "text": "......",
+      "jpname": "エスポワールシチー",
+      "jptext": "……。"
+    },
+    {
+      "name": "Espoir City",
+      "text": "Nếu không hài lòng thì tôi đã chẳng mất công tới đây rồi.",
+      "jpname": "エスポワールシチー",
+      "jptext": "不満だったら、いちいち来ねーし。"
+    },
+    {
+      "name": "",
+      "text": "Lý do cô ấy tự tập thêm, cũng như lý do cô ấy khao khát bài tập của người Trainer là tôi. ——Tất cả đều khớp với nhau hoàn toàn.",
+      "jpname": "モノローグ",
+      "jptext": "彼女が自主トレを追加した理由も、\nトレーナーである自分のトレーニングを\n欲する理由も。――すべてが合致する。",
+      "choice_data_list": [
+        "Là vì tự cậu ấy nghĩ bản thân mình yếu đuối"
+      ],
+      "jpchoice_data_list": [
+        "自分で自分を、弱いと思っているから"
+      ]
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "......Trainer-san, xin hãy giúp đỡ con bé.",
+      "jpname": "エスポの母親",
+      "jptext": "……トレーナーさん、\nどうかあの子をお願いします。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Chỉ vì cái tính gồng mình đó mà con bé đã không thể bước tiếp trên nhiều con đường. Bao gồm cả chuyện với bố nó nữa.",
+      "jpname": "エスポの母親",
+      "jptext": "あの子はあの強がりのために、\nいくつかの道を進めなくなりました。\n父親との一件も含めて。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Thế nhưng từ khi gặp Trainer...... sau khi chạy xong trận ra mắt, con bé đã——",
+      "jpname": "エスポの母親",
+      "jptext": "でもあなたと出会って……\nデビュー戦を走り終えたあの子は――"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "......Con bé đã cười qua điện thoại đấy.",
+      "jpname": "エスポの母親",
+      "jptext": "……電話先で笑っていたんです。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "——Nó kể rằng Trainer đã nói \"Chắc chắn cậu sẽ còn mạnh hơn nữa!\".",
+      "jpname": "エスポの母親",
+      "jptext": "――トレーナーが\n『必ず、もっと強くなれる！』って、\n言ったって。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Nó bảo hai người đã hẹn với nhau là sẽ tham gia thật nhiều cuộc đua nữa.",
+      "jpname": "エスポの母親",
+      "jptext": "どんどんレースに出よう、\nって……ふたりで約束したって。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Đúng vậy...... Nó đã cười như đang khoe từ tận đáy lòng vậy.",
+      "jpname": "エスポの母親",
+      "jptext": "そう……\n心の底から自慢するように笑っていました。",
+      "choice_data_list": [
+        "......——"
+      ],
+      "jpchoice_data_list": [
+        "……――"
+      ]
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Xin hãy giúp con bé trở nên thật sự mạnh mẽ.",
+      "jpname": "エスポの母親",
+      "jptext": "どうかあの子を強くしてください。"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "Không phải cái vỏ bọc cứng cỏi mà nó tự tạo ra vì tôi để che giấu sự bất an và yếu đuối trong lòng——",
+      "jpname": "エスポの母親",
+      "jptext": "私のために身につけてしまった、\n不安や臆病な自分を隠すための\n強がりじゃなくって――"
+    },
+    {
+      "name": "Mẹ của Espo",
+      "text": "......Xin hãy ban cho con bé sức mạnh đích thực.",
+      "jpname": "エスポの母親",
+      "jptext": "……どうか本物の強さを、あの子に。",
+      "choice_data_list": [
+        "......Vâng ạ"
+      ],
+      "jpchoice_data_list": [
+        "……はい"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Rời khỏi quán cà phê, tôi lại tiễn mẹ của Espoir City ra nhà ga.",
+      "jpname": "モノローグ",
+      "jptext": "喫茶店から出て、\nもう一度エスポワールシチーの母親を\n駅へと送り届ける。",
+      "choice_data_list": [
+        "......Nhất định tôi sẽ làm được"
+      ],
+      "jpchoice_data_list": [
+        "……絶対になんとかする"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi mở cuốn \"sách giáo khoa\" dành riêng cho Espoir City. ——Để tìm ra những điều bản thân có thể làm với tư cách là Trainer của cô ấy.",
+      "jpname": "モノローグ",
+      "jptext": "エスポワールシチー用の“教科書”を開く。\n――彼女のトレーナーとして、\nできることを探るために。"
+    }
+  ]
+}

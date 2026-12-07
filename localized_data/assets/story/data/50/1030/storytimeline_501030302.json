@@ -1,0 +1,656 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một buổi chiều nọ, khi đang đi ngang qua khu phố mua sắm...",
+      "jpname": "モノローグ",
+      "jptext": "ある日の夕方、商店街を通りかかると――"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...A, à này, Onii-sama.",
+      "jpname": "ライスシャワー",
+      "jptext": "……あ、あのね、\nお兄さま。",
+      "choice_data_list": [
+        "Có chuyện gì thế em?",
+        "Sao thế em?"
+      ],
+      "jpchoice_data_list": [
+        "どうしたんだ？",
+        "どうしたの？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...A, à này, Onee-sama.",
+      "jpname": "ライスシャワー",
+      "jptext": "……あ、あのね、\nお姉さま。",
+      "choice_data_list": [
+        "Có chuyện gì thế em?",
+        "Sao thế em?"
+      ],
+      "jpchoice_data_list": [
+        "どうしたんだ？",
+        "どうしたの？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "T-Tấm phiếu này, em... em tặng nhá!",
+      "jpname": "ライスシャワー",
+      "jptext": "こ……この券、あげりゅっ！"
+    },
+    {
+      "name": "",
+      "text": "Tôi đón lấy một mẩu giấy từ tay Rice Shower đang run rẩy vì căng thẳng.",
+      "jpname": "モノローグ",
+      "jptext": "緊張して震えるライスシャワーから、\n1枚の紙を受け取った。"
+    },
+    {
+      "name": "",
+      "text": "Tờ giấy đó là...",
+      "jpname": "モノローグ",
+      "jptext": "その紙は――",
+      "choice_data_list": [
+        "\"Phiếu bốc thăm\" à?"
+      ],
+      "jpchoice_data_list": [
+        "『福引券』？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Vâng! Em được Urara-chan chỉ cho đấy.",
+      "jpname": "ライスシャワー",
+      "jptext": "うん！　ウララちゃんに教えてもらったの。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Cậu ấy bảo ở khu phố mua sắm đang tổ chức \"Đại hội bốc thăm đầu xuân!\" đó.",
+      "jpname": "ライスシャワー",
+      "jptext": "商店街で『しんしゅー・ふくびき大会！』\nをやってるんだよって。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Nghe nói giải đặc biệt là một phần thưởng cực kỳ sang trọng luôn! Thế nên... ừm.",
+      "jpname": "ライスシャワー",
+      "jptext": "特賞は本当に豪華な賞品らしいの！\nだから……その。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Em nghĩ biết đâu Onii-sama cũng muốn thử, nên Rice đã chuẩn bị sẵn đấy.",
+      "jpname": "ライスシャワー",
+      "jptext": "お兄さまもやってみたいかなって、\n思って。ライス、用意してたんだ。",
+      "choice_data_list": [
+        "...Vậy thì mình cùng thử vận may xem sao nhé."
+      ],
+      "jpchoice_data_list": [
+        "……じゃあ一緒に挑戦してみようか"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Em nghĩ biết đâu Onee-sama cũng muốn thử, nên Rice đã chuẩn bị sẵn đấy.",
+      "jpname": "ライスシャワー",
+      "jptext": "お姉さまもやってみたいかなって、\n思って。ライス、用意してたんだ。",
+      "choice_data_list": [
+        "...Vậy thì mình cùng thử vận may xem sao nhé."
+      ],
+      "jpchoice_data_list": [
+        "……じゃあ一緒に挑戦してみようか"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ế, không được đâu ạ! Có Rice ở đây thì chắc chắn sẽ chẳng trúng nổi đâu...",
+      "jpname": "ライスシャワー",
+      "jptext": "ええっ、だめだよ！　ライスがいたら、\n絶対に当たらなくなっちゃう――",
+      "choice_data_list": [
+        "Không được nói như thế đâu nhé!"
+      ],
+      "jpchoice_data_list": [
+        "そういうことは言わない！"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Hawawa... Onii-sama!?",
+      "jpname": "ライスシャワー",
+      "jptext": "はわわ……お兄さまっ！？"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Hawawa... Onee-sama!?",
+      "jpname": "ライスシャワー",
+      "jptext": "はわわ……お姉さまっ！？"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, Lễ hội đại bốc thăm đầu xuân đang diễn ra đây! Giải đặc biệt chính là \"Vé du lịch suối nước nóng\"!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Vé du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải nhất là \"Hamburger cà rốt thượng hạng\", giải nhì là \"Cà rốt chất đống\", giải ba là \"1 củ cà rốt\"!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！",
+      "choice_data_list": [
+        "Cho chúng tôi tham gia với!"
+      ],
+      "jpchoice_data_list": [
+        "参加します！"
+      ]
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Ồ, khí thế lắm! Vậy thì mau thử ngay đi nào!",
+      "jpname": "商店街の人",
+      "jptext": "おっ、威勢がいいね！\nそれじゃ、さっそくやってみな！"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Th-Thật sự... Rice cũng được quay sao?",
+      "jpname": "ライスシャワー",
+      "jptext": "ほ、本当に……ライスもしていいの？",
+      "choice_data_list": [
+        "Ừ!",
+        "Được chứ!"
+      ],
+      "jpchoice_data_list": [
+        "ああ！",
+        "うん！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế rồi hai chúng tôi vừa cầu nguyện vừa cùng nắm tay quay và xoay lồng bốc thăm.",
+      "jpname": "モノローグ",
+      "jptext": "そして2人で祈りながら、\n一緒にレバーを握って抽選器を回した。"
+    },
+    {
+      "name": "",
+      "text": "Kết quả là...",
+      "jpname": "モノローグ",
+      "jptext": "結果は――"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Không thể nào! Xin chúc mừừừừng!! Giải đặc biệt \"Vé du lịch suối nước nóng\" đã xuất hiện rồi đâyyyyy!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Oaaa! Trúng rồi, trúng rồi! Chúc mừng Onii-sama!",
+      "jpname": "ライスシャワー",
+      "jptext": "わああっ！　やったやった！\nお兄さま、おめでとう！",
+      "choice_data_list": [
+        "Chúc mừng em, Rice."
+      ],
+      "jpchoice_data_list": [
+        "おめでとう、ライス"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Oaaa! Trúng rồi, trúng rồi! Chúc mừng Onee-sama!",
+      "jpname": "ライスシャワー",
+      "jptext": "わああっ！　やったやった！\nお姉さま、おめでとう！",
+      "choice_data_list": [
+        "Chúc mừng em, Rice."
+      ],
+      "jpchoice_data_list": [
+        "おめでとう、ライス"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ehehe, không phải chúc mừng Rice đâu. Tại vì người quay trúng là Onii-sama mà.",
+      "jpname": "ライスシャワー",
+      "jptext": "えへへ、ライスはおめでとうじゃないよ。\nだってお兄さまが当たったんだから。",
+      "choice_data_list": [
+        "Nhưng Rice cũng quay chung với anh mà?",
+        "Nhưng Rice cũng cùng quay với anh mà nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "でもライスも一緒に引いただろ？",
+        "でもライスも一緒に引いたでしょ？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ehehe, không phải chúc mừng Rice đâu. Tại vì người quay trúng là Onee-sama mà.",
+      "jpname": "ライスシャワー",
+      "jptext": "えへへ、ライスはおめでとうじゃないよ。\nだってお姉さまが当たったんだから。",
+      "choice_data_list": [
+        "Nhưng Rice cũng quay chung với anh mà?",
+        "Nhưng Rice cũng cùng quay với anh mà nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "でもライスも一緒に引いただろ？",
+        "でもライスも一緒に引いたでしょ？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Á...!",
+      "jpname": "ライスシャワー",
+      "jptext": "あっ……！",
+      "choice_data_list": [
+        "Nên đây là giải đặc biệt do cả hai cùng giành được đấy!"
+      ],
+      "jpchoice_data_list": [
+        "だからこれは2人で手に入れた特賞！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Và Rice Shower cũng hoàn toàn có quyền được nhận giải đặc biệt này.",
+      "jpname": "モノローグ",
+      "jptext": "そしてライスシャワーもこの特賞を\n受け取る権利があるはずだ。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...Thật sự Rice cũng được nhận sao?",
+      "jpname": "ライスシャワー",
+      "jptext": "……本当にライスも、\nもらっていいの？",
+      "choice_data_list": [
+        "Tất nhiên rồi!"
+      ],
+      "jpchoice_data_list": [
+        "もちろん！"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...!",
+      "jpname": "ライスシャワー",
+      "jptext": "……！"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ơ, ờm... nếu vậy thì, à... à này!",
+      "jpname": "ライスシャワー",
+      "jptext": "え、えっと……そしたら、\nあの……あのね！"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Khi dùng tấm vé này... mình cũng có thể dùng chung với nhau được không?",
+      "jpname": "ライスシャワー",
+      "jptext": "使うのも一緒に、できたりする？"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Đã mất công cả hai cùng giành được, nên em muốn... chuyến du lịch này cũng được cùng nhau tận hưởng.",
+      "jpname": "ライスシャワー",
+      "jptext": "せっかく2人で手に入れたものなら、\n旅行も……一緒に楽しみたいなって。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...Không được sao ạ?",
+      "jpname": "ライスシャワー",
+      "jptext": "……だめ？",
+      "choice_data_list": [
+        "Nếu Rice đã nói vậy thì đi chứ!"
+      ],
+      "jpchoice_data_list": [
+        "ライスがそう言うなら！"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Oaa, thật sao!?",
+      "jpname": "ライスシャワー",
+      "jptext": "わあっ、ほんとっ？"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Hihi. Khi nào làm xong hết những việc muốn làm, và muốn được thư giãn một chút, mình cùng đi nhé, Onii-sama!",
+      "jpname": "ライスシャワー",
+      "jptext": "ふふっ。やりたいことが終わって、\nゆっくりしたいなーってなったら、\nいこうねっ！　お兄さま！"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Hihi. Khi nào làm xong hết những việc muốn làm, và muốn được thư giãn một chút, mình cùng đi nhé, Onee-sama!",
+      "jpname": "ライスシャワー",
+      "jptext": "ふふっ。やりたいことが終わって、\nゆっくりしたいなーってなったら、\nいこうねっ！　お姉さま！"
+    },
+    {
+      "name": "",
+      "text": "Và rồi tôi đã hứa với Rice Shower rằng một ngày nào đó, hai người sẽ cùng nhau sử dụng tấm \"Vé du lịch suối nước nóng\" vừa giành được này.",
+      "jpname": "モノローグ",
+      "jptext": "そして手に入れた『温泉旅行券』を、\nいつかライスシャワーと使用することを\n約束したのだった。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Xin chúc mừng, giải nhất! Phần thưởng là \"Hamburger cà rốt thượng hạng\" đây ạ!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Gi-Giải nhất sao!? Onii-sama giỏi quá đi!",
+      "jpname": "ライスシャワー",
+      "jptext": "いっ、いっとう！？　お兄さま、すごい！",
+      "choice_data_list": [
+        "Có lẽ là nhờ quay chung với Rice đấy!"
+      ],
+      "jpchoice_data_list": [
+        "ライスと一緒に引いたからかも！"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Gi-Giải nhất sao!? Onee-sama giỏi quá đi!",
+      "jpname": "ライスシャワー",
+      "jptext": "いっ、いっとう！？　お姉さま、すごい！",
+      "choice_data_list": [
+        "Có lẽ là nhờ quay chung với Rice đấy!"
+      ],
+      "jpchoice_data_list": [
+        "ライスと一緒に引いたからかも！"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ehehe. Làm gì có... chuyện đó đâu ạ.",
+      "jpname": "ライスシャワー",
+      "jptext": "えへへ。そんなこと……ないよぉ。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào, hai người! Phần thưởng đây nhé!",
+      "jpname": "商店街の人",
+      "jptext": "ほい、お2人さん！　賞品だよ！"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Chà... trông ngon quá trời luôn... Chỉ cần nhìn thôi là má đã muốn...",
+      "jpname": "ライスシャワー",
+      "jptext": "ふわぁ……とっても美味しそうだねぇ……。\n見てるだけでほっぺたが――"
+    },
+    {
+      "name": "",
+      "text": "(Ọt......)",
+      "jpname": "モノローグ",
+      "jptext": "（くぅ～～～～……）"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Hawawa, cái bụng này!? Sao lại kêu lên đúng lúc này thế chứ!?",
+      "jpname": "ライスシャワー",
+      "jptext": "はわわっ、お腹さん！？\nどうしていま、鳴っちゃうの！？",
+      "choice_data_list": [
+        "Mình mau về ăn cơm thôi nào."
+      ],
+      "jpchoice_data_list": [
+        "早く帰ってご飯を食べようか"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...Ehehe, vâng ạ.",
+      "jpname": "ライスシャワー",
+      "jptext": "……えへへ、はい。"
+    },
+    {
+      "name": "",
+      "text": "Chắc hẳn vì vừa vui mừng vừa bất ngờ quá mức nên bụng em ấy mới đói meo thế này.",
+      "jpname": "モノローグ",
+      "jptext": "喜びと驚きが大きかった分、\nお腹も空いてしまったのだろう。"
+    },
+    {
+      "name": "",
+      "text": "Món \"Hamburger cà rốt thượng hạng\" vừa nhận được ấy, hai chúng tôi đã cùng nhau thưởng thức thật ngon lành.",
+      "jpname": "モノローグ",
+      "jptext": "手に入れた『特上にんじんハンバーグ』は\n2人で美味しくいただいたのだった。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải nhì đây!! Phần thưởng là \"Cà rốt chất đống\" ạ!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Tuyệt quá... không ngờ lại có chuyện thế này...!",
+      "jpname": "ライスシャワー",
+      "jptext": "すごい……こんなことがあるなんて……！"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Nhìn này, nhìn này, Onii-sama! Có thật nhiều cà rốt luôn đấy!",
+      "jpname": "ライスシャワー",
+      "jptext": "見て見て、お兄さま！\nにんじんさんがいっぱいだよ！",
+      "choice_data_list": [
+        "Mình ăn thế nào cho hết đây nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "どうやって食べようか？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Nhìn này, nhìn này, Onee-sama! Có thật nhiều cà rốt luôn đấy!",
+      "jpname": "ライスシャワー",
+      "jptext": "見て見て、お姉さま！\nにんじんさんがいっぱいだよ！",
+      "choice_data_list": [
+        "Mình ăn thế nào cho hết đây nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "どうやって食べようか？"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...À, đúng rồi nhỉ! Nhiều thế này thì ăn hết cũng vất vả lắm đây.",
+      "jpname": "ライスシャワー",
+      "jptext": "……あ、そっか！\nこんなにいっぱいだったら、\n食べるのも大変だね。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ờm ờm, để xem nào... Ưư...",
+      "jpname": "ライスシャワー",
+      "jptext": "えとえと、えーっと……。\nうぅ～……。"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...Onii-sama có ăn được bánh kẹo do Rice làm không?",
+      "jpname": "ライスシャワー",
+      "jptext": "……お兄さまはライスが作った\nお菓子、食べられる？",
+      "choice_data_list": [
+        "Anh muốn ăn chứ!"
+      ],
+      "jpchoice_data_list": [
+        "食べたい！"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "...Onee-sama có ăn được bánh kẹo do Rice làm không?",
+      "jpname": "ライスシャワー",
+      "jptext": "……お姉さまはライスが作った\nお菓子、食べられる？",
+      "choice_data_list": [
+        "Anh muốn ăn chứ!"
+      ],
+      "jpchoice_data_list": [
+        "食べたい！"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Hoan hô! Rice sẽ làm thật nhiều thật nhiều luôn!",
+      "jpname": "ライスシャワー",
+      "jptext": "やったぁ！　ライス、たーっくさん作るね！"
+    },
+    {
+      "name": "",
+      "text": "Vài ngày sau đó, hai chúng tôi đã cùng nhau thưởng thức những chiếc bánh quy cà rốt do Rice Shower tự tay làm.",
+      "jpname": "モノローグ",
+      "jptext": "後日、ライスシャワーが作った\nにんじんクッキーを2人で食べたのだった。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải ba đây! Phần thưởng là \"1 củ cà rốt\" ạ!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "!",
+      "jpname": "ライスシャワー",
+      "jptext": "！"
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Onii-sama ơi, không bị trượt rồi!",
+      "jpname": "ライスシャワー",
+      "jptext": "お兄さま、はずれじゃない！",
+      "choice_data_list": [
+        "Đúng thật đấy.",
+        "Đúng rồi đó."
+      ],
+      "jpchoice_data_list": [
+        "そうだな",
+        "そうだね"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Onee-sama ơi, không bị trượt rồi!",
+      "jpname": "ライスシャワー",
+      "jptext": "お姉さま、はずれじゃない！",
+      "choice_data_list": [
+        "Đúng thật đấy.",
+        "Đúng rồi đó."
+      ],
+      "jpchoice_data_list": [
+        "そうだな",
+        "そうだね"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ehehe... cũng có lúc được thế này nữa à. Em cứ tưởng thế nào cũng lại trượt giống mọi khi chứ.",
+      "jpname": "ライスシャワー",
+      "jptext": "えへへ……こんなこともあるんだぁ。\nいつもみたいに当たらないって思ってたのに。"
+    },
+    {
+      "name": "",
+      "text": "Tuy chỉ là giải ba, nhưng trúng vẫn là trúng. Tôi đã nhường củ cà rốt phần thưởng cho Rice Shower giữ làm kỷ niệm của ngày hôm nay.",
+      "jpname": "モノローグ",
+      "jptext": "3等ではあったが、当たりは当たり。\n商品のにんじんは今日の記念品として\nライスシャワーに譲ったのだった。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Tiếc quá, trượt rồi! Giải khuyến khích là \"Khăn giấy\" nha.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ưư... quả nhiên vẫn là tại Rice rồi. Onii-sama, xin lỗi nhiều lắm...",
+      "jpname": "ライスシャワー",
+      "jptext": "うぅ～……やっぱりライスのせいだ～。\nお兄さま、ごめんなさい～。",
+      "choice_data_list": [
+        "Nhưng vào mùa này thì có nó cũng quý lắm rồi!"
+      ],
+      "jpchoice_data_list": [
+        "でもこの時期はありがたいから！"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Ưư... quả nhiên vẫn là tại Rice rồi. Onee-sama, xin lỗi nhiều lắm...",
+      "jpname": "ライスシャワー",
+      "jptext": "うぅ～……やっぱりライスのせいだ～。\nお姉さま、ごめんなさい～。",
+      "choice_data_list": [
+        "Nhưng vào mùa này thì có nó cũng quý lắm rồi!"
+      ],
+      "jpchoice_data_list": [
+        "でもこの時期はありがたいから！"
+      ]
+    },
+    {
+      "name": "Rice Shower",
+      "text": "Nhưng mà, nhưng mà... em đã rất muốn quay được phần thưởng thật xịn cơ... hức.",
+      "jpname": "ライスシャワー",
+      "jptext": "でもでも、いい賞品を引いて\nもらいたかったから……ぐすっ。"
+    },
+    {
+      "name": "",
+      "text": "...Và để lau cho Rice Shower đang rưng rưng nước mắt, tôi liền lấy ngay tờ khăn giấy đầu tiên ra dùng.",
+      "jpname": "モノローグ",
+      "jptext": "……と涙目になるライスシャワーのために、\n早速ティッシュの1枚目を使用したのだった。"
+    }
+  ]
+}

@@ -1,0 +1,616 @@
+{
+  "title": "Sau khi đạt mục tiêu - Đuổi theo ngôi sao sáng nhất",
+  "jptitle": "目標達成の後に・一番星を追って",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Cuối năm đã tới. Cho đến tận hôm nay, Narita Top Road đã......",
+      "jpname": "モノローグ",
+      "jptext": "――迎えた年末。\nナリタトップロードは今日まで――"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Taaaaaaa!!",
+      "jpname": "ナリタトップロード",
+      "jptext": "たああああああーーっ！！"
+    },
+    {
+      "name": "",
+      "text": "Không ngừng tích lũy, tích lũy và tích lũy. Từ tập luyện, kinh nghiệm thực chiến, cho đến......",
+      "jpname": "モノローグ",
+      "jptext": "積んで積んで積み上げてきた。\nトレーニング、レース経験、そして……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Hôm nay...... vất vả cho anh rồi ạ......",
+      "jpname": "ナリタトップロード",
+      "jptext": "お疲れ……さまでした……ぁ……。",
+      "choice_data_list": [
+        "......Người em tơi tả quá rồi đấy",
+        "......Em bầm dập hết cả rồi kìa"
+      ],
+      "jpchoice_data_list": [
+        "……ボロボロだな、だいぶ",
+        "……ボロボロだね、だいぶ"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Vâng...... Lúc nào không hay lại thành ra thế này......",
+      "jpname": "ナリタトップロード",
+      "jptext": "はい……。\n知らず知らずのうちに……。"
+    },
+    {
+      "name": "",
+      "text": "Thực lực đúng là đã tiến bộ, nhưng...... đồng thời cơ thể em ấy cũng tổn thương khá nhiều. Tôi cũng đã thử nhắc em ấy giữ gìn thân thể, thế nhưng......",
+      "jpname": "モノローグ",
+      "jptext": "実力はついたが……同時にかなり傷んでいた。\n体をいたわるよう指導もしてみたが……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Lại chảy máu nữa rồi...... Nhưng cỡ này thì nhằm nhò gì......!",
+      "jpname": "ナリタトップロード",
+      "jptext": "また血が……。\nでもこのくらい……！",
+      "choice_data_list": [
+        "Dừng lại ngay!"
+      ],
+      "jpchoice_data_list": [
+        "ストップ！"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Hả...... À, vâng ạ......",
+      "jpname": "ナリタトップロード",
+      "jptext": "え……。あ、はい……。",
+      "choice_data_list": [
+        "Đừng có gắng sức quá mức nữa"
+      ],
+      "jpchoice_data_list": [
+        "無理に頑張らないようにしよう"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "......Vâng, em hiểu rồi ạ!",
+      "jpname": "ナリタトップロード",
+      "jptext": "――はい、わかりました！"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Ơ...... ơ...... nhưng mà chạy mà không gắng sức thì......",
+      "jpname": "ナリタトップロード",
+      "jptext": "え……え……でも頑張らないで走るって……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "À...... Trainer-san ơi...... Em không biết phải giữ tâm thế như thế nào để chạy mới đúng ạ......",
+      "jpname": "ナリタトップロード",
+      "jptext": "あの……トレーナーさん……。\nわかりません、どういう気持ちで\nやればいいのか……。",
+      "choice_data_list": [
+        "Đừng nghĩ ngợi nhiều quá!"
+      ],
+      "jpchoice_data_list": [
+        "考えすぎずに！"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Vâng, vậy thì em cứ thuận theo đà mà chạy thôi! ......Hự!",
+      "jpname": "ナリタトップロード",
+      "jptext": "はい、じゃあ勢い任せで！\n――フッ！"
+    },
+    {
+      "name": "",
+      "text": "Sự vụng về lại phản tác dụng. Hễ bảo đừng gắng sức là em ấy lập tức chẳng biết làm gì nữa......",
+      "jpname": "モノローグ",
+      "jptext": "不器用さが災いした。頑張るなと言うと\n途端、何もできなくなってしまい……。"
+    },
+    {
+      "name": "",
+      "text": "Kết cục là em ấy lại cứ thế vô thức gồng mình lên cố gắng. Vết thương ngoài da lẫn sự mệt mỏi chỉ ngày một chất chồng.",
+      "jpname": "モノローグ",
+      "jptext": "結局、なし崩しに頑張ってしまう。\n生傷や疲れは増す一方だった。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Trainer-san, em xin lỗi...... Rõ ràng em muốn làm cho thật khéo hơn nữa thế mà......",
+      "jpname": "ナリタトップロード",
+      "jptext": "トレーナーさん、すみません……。\nもっとうまくやりたいのに……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Với thực lực hiện tại thì chẳng thể nào chạm tới đỉnh cao được...... Cứ nghĩ thế là bằng mọi giá em lại......",
+      "jpname": "ナリタトップロード",
+      "jptext": "今の実力じゃ頂には届かない……。\nそう感じてしまうと、どうしても……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Cảm xúc ấy, hay đúng hơn là sự thôi thúc ấy. Em không tài nào kìm nén thứ cảm giác đó lại được......",
+      "jpname": "ナリタトップロード",
+      "jptext": "気持ちというか、衝動というか。\nそんな感じのものを止められなくて……。"
+    },
+    {
+      "name": "",
+      "text": "Nhiệt huyết của Narita Top Road hoàn toàn đúng đắn. Chính vì nó đúng đắn nên lại càng khó xử.",
+      "jpname": "モノローグ",
+      "jptext": "ナリタトップロードの情熱は正しい。\n正しいだけに、余計やっかいだった。"
+    },
+    {
+      "name": "",
+      "text": "Thật khó để ngăn cản khát khao hướng tới ánh hào quang ấy. Ít nhất việc tôi có thể làm là......",
+      "jpname": "モノローグ",
+      "jptext": "輝きを目指す気持ちを止めることは難しい。\nせめて、できることは――",
+      "choice_data_list": [
+        "Ngày mai mình nghỉ tập đi"
+      ],
+      "jpchoice_data_list": [
+        "明日は休みにしよう"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Nghỉ hoàn toàn...... sao ạ. Vâng...... À, nhắc mới nhớ ngày mai là......",
+      "jpname": "ナリタトップロード",
+      "jptext": "全休……ですか。はい……。\nあ、そういえば明日は……。",
+      "choice_data_list": [
+        "Ừ, cùng đi xem trận đấu của Admire Vega nhé",
+        "Đúng rồi, mai đi xem Admire Vega thi đấu đi"
+      ],
+      "jpchoice_data_list": [
+        "ああ、アドマイヤベガのレースを観戦しよう",
+        "うん、アドマイヤベガのレースを観戦しよう"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Đúng rồi nhỉ. Ngày mai là ngày Ayabe-san ra sân ở giải Trọng Thưởng......!",
+      "jpname": "ナリタトップロード",
+      "jptext": "ですね。アヤベさんが\n重賞に出る日……！"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Dù không tập luyện thì em nghĩ mình vẫn học hỏi được rất nhiều điều ạ!",
+      "jpname": "ナリタトップロード",
+      "jptext": "トレーニングはしなくとも、\n学べることは多そうです！"
+    },
+    {
+      "name": "",
+      "text": "Sự hiện diện của Admire Vega, Mã Nương mà em ấy hằng ngưỡng mộ, đang ngày một lớn mạnh hơn trong Twinkle Series.",
+      "jpname": "モノローグ",
+      "jptext": "憧れのウマ娘、アドマイヤベガの存在感は、\nトゥインクル・シリーズの中で\n日に日に増していた。"
+    },
+    {
+      "name": "",
+      "text": "Đúng vậy, Admire Vega sau thất bại vì bị giáng hạng ở cuộc đua trước......",
+      "jpname": "モノローグ",
+      "jptext": "そう、アドマイヤベガは\n降着で敗れたレースの後――"
+    },
+    {
+      "name": "",
+      "text": "......Hự!!",
+      "jpname": "モノローグ",
+      "jptext": "――フッ！！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Admire Vega lần này quá vững chãi! Một màn phục hận ngoạn mục!",
+      "jpname": "実況",
+      "jptext": "アドマイヤベガ、今度は盤石ー！\n見事なリベンジです！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Các đối thủ rõ ràng đều ở đẳng cấp cao hơn hẳn. Vậy mà cô ấy đã bẻ gãy màn bám đuổi quyết liệt đó, giành lấy chiến thắng đầy tâm huyết!",
+      "jpname": "実況",
+      "jptext": "相手は明らかに格上ばかり。\nその猛追を退けて、渾身の勝利を飾りました！"
+    },
+    {
+      "name": "",
+      "text": "Nói được làm được. Đúng như lời thề của mình, Admire Vega đã biến nỗi nhục thành sức mạnh để chiến thắng bước lên.",
+      "jpname": "モノローグ",
+      "jptext": "――有言実行。アドマイヤベガは誓った通り、\n屈辱を力に変えて、勝ち上がった。"
+    },
+    {
+      "name": "",
+      "text": "Và ngày mai chính là...... ngày cô ấy tham dự giải Trọng Thưởng. Với cô ấy, đây là một trận đại chiến then chốt.",
+      "jpname": "モノローグ",
+      "jptext": "そして明日は――重賞に出走する日。\n彼女にとっては大一番だった。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "A, ra sân rồi kìa, Trainer-san ơi!",
+      "jpname": "ナリタトップロード",
+      "jptext": "あ、出てきましたよ、トレーナーさんっ。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Ayabe-san ơi, cố lên nhé!",
+      "jpname": "ナリタトップロード",
+      "jptext": "アヤベさーん、ファイトでーす！"
+    },
+    {
+      "name": "Matikanetannhauser",
+      "text": "Hừm hừm, đội cổ vũ bên kia cũng ra gì phết đấy nhỉ. Nhưng mà bên này cũng không thể chịu thua được đâu.",
+      "jpname": "マチカネタンホイザ",
+      "jptext": "むむむ～、あちらの応援団も\nなかなかですねぇ。\nでも、こちらも負けていられません。"
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "Đúng thế đấy, tận hai người bạn cùng xuất chiến cơ mà! Tiến lên nào, nắng đẹp sáng chói, thẳng tiến ngôi sao vàng!",
+      "jpname": "マチカネフクキタル",
+      "jptext": "ですよねっ、友だちが2人も出走！\nいっけー、ピカピカ快晴、めざせ金星！"
+    },
+    {
+      "name": "Admire Vega",
+      "text": "Khán đài ồn ào quá mức. Đây chính là...... giải Trọng Thưởng......",
+      "jpname": "アドマイヤベガ",
+      "jptext": "やけに場が騒がしい。\nこれが……重賞……。"
+    },
+    {
+      "name": "Admire Vega",
+      "text": "Nhưng chẳng liên quan gì cả. Tôi chỉ việc...... tiến thẳng tới nơi mình nhắm tới thôi.",
+      "jpname": "アドマイヤベガ",
+      "jptext": "でも関係ない。\nただ目指す場所へと……進むだけ。"
+    },
+    {
+      "name": "Admire Vega",
+      "text": "Thứ mà tôi nhắm tới...... không phải đỉnh cao của Twinkle Series.",
+      "jpname": "アドマイヤベガ",
+      "jptext": "私が目指すのは……\nトゥインクル・シリーズの頂点じゃない。"
+    },
+    {
+      "name": "Admire Vega",
+      "text": "Mà là bầu trời đêm...... nằm phía bên trên đỉnh cao ấy. Để đến được nơi đó......",
+      "jpname": "アドマイヤベガ",
+      "jptext": "その上にある……夜空。\nそこへ行くためには――"
+    },
+    {
+      "name": "Admire Vega",
+      "text": "Hự......!!",
+      "jpname": "アドマイヤベガ",
+      "jptext": "フッ――！！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Admire Vega vừa xuất phát đã lập tức lùi xuống rất gọn! Vẫn như thường lệ, cô ấy chọn vị trí hơi lùi về sau nhóm giữa.",
+      "jpname": "実況",
+      "jptext": "アドマイヤベガ、スタートと同時に、\nスッと下がった！　いつも通り、\n中団よりやや後ろの位置取り。"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Không hề có chút hoảng hốt nào. Cô ấy cứ thế lặng lẽ tiến bước như thể đang lướt trên dòng nước chảy!",
+      "jpname": "実況",
+      "jptext": "慌てる様子は一切なし。\nまるで流れる水に乗るかのように、\n淡々と進んでいく！"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Ayabe-san...... Lúc nào cậu ấy cũng thật điềm tĩnh, nhưng mà......",
+      "jpname": "ナリタトップロード",
+      "jptext": "アヤベさん……。\nいつも冷静ですけど……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Trainer-san, hôm nay cậu ấy......",
+      "jpname": "ナリタトップロード",
+      "jptext": "トレーナーさん、今日は……。",
+      "choice_data_list": [
+        "Ừ, sắc bén hơn hẳn rồi",
+        "Đúng vậy, trông sắc sảo hơn trước nhiều"
+      ],
+      "jpchoice_data_list": [
+        "ああ、より研ぎ澄まされてるな",
+        "うん、より研ぎ澄まされてるね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Không có lấy một động tác thừa nào. Hệt như đang ẩn mình vào trong màn đêm tĩnh mịch.",
+      "jpname": "モノローグ",
+      "jptext": "余計な動きは一切しない。\nまるで夜の静寂に身を潜めるかのよう。"
+    },
+    {
+      "name": "",
+      "text": "Và rồi......",
+      "jpname": "モノローグ",
+      "jptext": "そして――"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Admire Vega băng lên mượt mà như nước chảy! Vị trí thứ ba, thứ hai, rồi vươn lên dẫn đầu!",
+      "jpname": "実況",
+      "jptext": "アドマイヤベガ、\n流れるようにあがっていく！\n3番手、2番手、そして先頭！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Hoàn toàn không hề gồng cứng! Tăng tốc đầy tự nhiên rồi giữ nguyên thế cán đích ở vị trí thứ nhất!",
+      "jpname": "実況",
+      "jptext": "力む様子はまるでない！\n自然体で加速し、そのまま1着でゴール！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Admire Vega! Chính là Admire Vega! Ở phương trời Tây, giờ đây một ngôi sao sáng bậc nhất đã rực sáng không chút tì vết!",
+      "jpname": "実況",
+      "jptext": "アドマイヤベガ！　アドマイヤベガです！\n西の空に、今、文句なしの一等星が輝いた！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Tại chuỗi Tam Miện Classic vào năm sau, chắc chắn cô ấy sẽ là một trong những nhân vật chính!",
+      "jpname": "実況",
+      "jptext": "来年のクラシック三冠では、間違いなく\n主役のひとりとなることでしょう。",
+      "color_text_info_list": [
+        "Tam Miện Classic"
+      ],
+      "jpcolor_text_info_list": [
+        "クラシック三冠"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Đây chính là...... Ayabe-san của hiện tại...... Nếu không vượt qua được bước chạy này......",
+      "jpname": "ナリタトップロード",
+      "jptext": "これが……今のアヤベさん……。\nこの走りを超えないと……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "......Thì sẽ chẳng thể chạm tới đỉnh cao. Cũng chẳng thể...... đáp lại kỳ vọng của tất cả mọi người đang cổ vũ......",
+      "jpname": "ナリタトップロード",
+      "jptext": "……頂には届かない。応援してくれる\nみんなの期待にも……応えられない……。",
+      "choice_data_list": [
+        "............"
+      ],
+      "jpchoice_data_list": [
+        "…………"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Hỏng rồi, tôi thầm nghĩ. Màn trình diễn xuất sắc của kình địch sẽ càng trở thành lý do để em ấy tự ép bản thân hơn nữa.",
+      "jpname": "モノローグ",
+      "jptext": "しまった、と思った。宿敵の好走は、\nより自分を追い込む理由となる。"
+    },
+    {
+      "name": "",
+      "text": "Vốn định cho em ấy nghỉ ngơi, nhưng thế này e rằng lại càng khiến Narita Top Road kiệt quệ thêm mất thôi.",
+      "jpname": "モノローグ",
+      "jptext": "休息させるつもりだったが、\nこれではナリタトップロードを\nさらに疲弊させてしまうことになりそうだ。"
+    },
+    {
+      "name": "",
+      "text": "Và rồi...... sang ngày hôm sau.",
+      "jpname": "モノローグ",
+      "jptext": "そして――翌日。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Taaaaaaa!!",
+      "jpname": "ナリタトップロード",
+      "jptext": "たああああああーーっ！！"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Hà, hà...... Mình mà chỉ chạy được đến mức này thôi sao......!",
+      "jpname": "ナリタトップロード",
+      "jptext": "はぁ、はぁ……この程度の走りしか\nできないなんて……！",
+      "choice_data_list": [
+        "Em muốn chạy thêm một lượt nữa không?",
+        "Cố thêm một hiệp nữa không em?"
+      ],
+      "jpchoice_data_list": [
+        "もう1本だけ行くか？",
+        "もう1本だけ行く？"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "............",
+      "jpname": "ナリタトップロード",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Không ạ!!!!!",
+      "jpname": "ナリタトップロード",
+      "jptext": "いえ！！！！！"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Hôm nay mình dừng lại...... ở đây thôi ạ.",
+      "jpname": "ナリタトップロード",
+      "jptext": "今日はここで――切り上げます。",
+      "choice_data_list": [
+        "Hả......"
+      ],
+      "jpchoice_data_list": [
+        "え……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dáng vẻ của Narita Top Road bỗng thay đổi đôi chút. Ngọn lửa nhiệt huyết rực cháy vẫn y nguyên. Thế nhưng......",
+      "jpname": "モノローグ",
+      "jptext": "ナリタトップロードの様子が少し変わった。\n燃える情熱はそのまま。だが……。"
+    },
+    {
+      "name": "",
+      "text": "Ánh sắc nơi đáy mắt lại khác hẳn. Ánh sáng này là......",
+      "jpname": "モノローグ",
+      "jptext": "瞳の奥の色が違う。\nこの光は――"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Em hiểu ra rồi ạ. Cậu ấy không phải đối thủ mà chỉ cần lao đầu vào một cách liều mạng là đuổi kịp được......",
+      "jpname": "ナリタトップロード",
+      "jptext": "わかったんです。がむしゃらさだけで\n追いつける相手じゃない……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Ayabe-san đang ở một tầm cao xa hơn rất nhiều so với những gì em từng nghĩ. Để đuổi kịp cậu ấy cần rất nhiều thời gian. Vì thế......",
+      "jpname": "ナリタトップロード",
+      "jptext": "アヤベさんは思ったより、ずっと高みにいる。\n追いつくには長い時間が。だから……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Con đường núi này, chỉ có thể từng bước từng bước leo lên một cách chắc chắn mà thôi.",
+      "jpname": "ナリタトップロード",
+      "jptext": "この山道は、少しずつ確実に\n登っていくしかないんだって。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Nếu không làm vậy thì ước mơ của em sẽ chẳng thành hiện thực, thậm chí còn làm phụ lòng những người đang ủng hộ mình nữa......",
+      "jpname": "ナリタトップロード",
+      "jptext": "そうしないと私の夢は叶わず、\n応援してくれる人まで失望させてしまう……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Quả không hổ danh là Ayabe-san, người em hằng ngưỡng mộ. Chính vì thế......",
+      "jpname": "ナリタトップロード",
+      "jptext": "さすがは私の憧れ、アヤベさんです。\nだからこそ……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Em muốn bám theo cậu ấy mà không bị gục ngã giữa chừng...... nhất định là thế!",
+      "jpname": "ナリタトップロード",
+      "jptext": "力尽きることなく、\nついていきたい……絶対に！",
+      "choice_data_list": [
+        "Top Road......"
+      ],
+      "jpchoice_data_list": [
+        "トップロード……"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Sau khi xem trận đua hôm qua, tự nhiên tâm trạng của em bỗng xoay chuyển hoàn toàn......",
+      "jpname": "ナリタトップロード",
+      "jptext": "昨日のレースを見たら、\nなんか気持ちがひっくり返ってしまって……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Chính em cũng thấy bất ngờ luôn ấy. Cảm giác nôn nóng bỗng dưng tan biến mất tăm......",
+      "jpname": "ナリタトップロード",
+      "jptext": "自分でもびっくりです。\n急に焦りが消えたと言いますか……。"
+    },
+    {
+      "name": "",
+      "text": "Thứ đã làm thay đổi Narita Top Road, có lẽ...... chính là bản năng của một Mã Nương khao khát trở nên mạnh mẽ hơn.",
+      "jpname": "モノローグ",
+      "jptext": "ナリタトップロードを変えたのは、おそらく\n……強くなりたいというウマ娘の本能。"
+    },
+    {
+      "name": "",
+      "text": "Sự mạnh mẽ áp đảo của kình địch, ngược lại đã dạy cho em ấy hiểu rằng nếu cứ giữ nguyên như thế này thì sẽ chẳng bao giờ chạm tới được ánh hào quang.",
+      "jpname": "モノローグ",
+      "jptext": "ライバルのあまりの強さが、逆に、\nこのままでは輝きにたどり着けないと\n教えてくれたようだった。"
+    },
+    {
+      "name": "Admire Vega",
+      "text": "Trận đua tiếp theo...... sao. Giải đấu tôi đang đưa vào tầm ngắm là......",
+      "jpname": "アドマイヤベガ",
+      "jptext": "次走……ですか。\n視野に入れているレースは――"
+    },
+    {
+      "name": "Admire Vega",
+      "text": "'Yayoi Sho'. Từ đó tôi dự định sẽ tiến thẳng tới các trận chính thức của Tam Miện Classic.",
+      "jpname": "アドマイヤベガ",
+      "jptext": "『弥生賞』。そこからクラシック三冠本番へ\n向かおうかと。",
+      "color_text_info_list": [
+        "Yayoi Sho"
+      ],
+      "jpcolor_text_info_list": [
+        "弥生賞"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "(Ra thế...... Ayabe-san sẽ dự 'Yayoi Sho' vào tháng Ba năm sau......)",
+      "jpname": "ナリタトップロード",
+      "jptext": "（そうなんだ……。アヤベさん、\n来年3月の『弥生賞』に……）"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "(Trong một trận đua chính thức, mình thậm chí còn chưa từng chạy lần nào. Có lẽ vẫn còn hơi sớm......)",
+      "jpname": "ナリタトップロード",
+      "jptext": "（レース本番では、まだ1度も走ったこと\nない。まだ早いかもしれない……）"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "(Nhưng mà, nếu có thể cảm nhận được...... bước chạy đó ở ngay cự ly gần......!)",
+      "jpname": "ナリタトップロード",
+      "jptext": "（でも、あの走りを……\n間近で感じることができたら……！）"
+    },
+    {
+      "name": "",
+      "text": "Tính cách ngay thẳng là thế. Chính vì vậy, chỉ nhìn vào biểu cảm ấy thôi là tôi đã hiểu rõ mồn một tâm tư của em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "真っ直ぐな性格。だからこそ、\nその表情から、気持ちはありありとわかった。",
+      "choice_data_list": [
+        "Thử thách thức một phen xem sao nhé"
+      ],
+      "jpchoice_data_list": [
+        "挑んでみようか"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Trainer-san......?",
+      "jpname": "ナリタトップロード",
+      "jptext": "トレーナーさん……？",
+      "choice_data_list": [
+        "Với Admire Vega ngay tại 'Yayoi Sho'"
+      ],
+      "jpchoice_data_list": [
+        "『弥生賞』でアドマイヤベガに"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "......!?",
+      "jpname": "ナリタトップロード",
+      "jptext": "――！？"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "......Đến lúc rồi sao anh. Cuối cùng cũng đến rồi nhỉ......!",
+      "jpname": "ナリタトップロード",
+      "jptext": "――来ましたか。\n来たんですね、ついに……！"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Đúng vậy ạ. Nếu không thật sự cùng chạy bên nhau hết mình thì chắc chắn có rất nhiều điều chẳng thể nào hiểu thấu được.",
+      "jpname": "ナリタトップロード",
+      "jptext": "そうですね。本気で一緒に走ってみなければ\nわからないこと、たくさんあります、\nきっと。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Em muốn biết ạ! Em muốn biết sự lợi hại thực sự của Ayabe-san ngay tại 'Yayoi Sho'!",
+      "jpname": "ナリタトップロード",
+      "jptext": "私、知りたいですっ。『弥生賞』で\nアヤベさんの本当のすごさを！",
+      "choice_data_list": [
+        "Được, cứ quyết định vậy đi",
+        "Tốt lắm, chốt vậy nhé"
+      ],
+      "jpchoice_data_list": [
+        "よし、決まりだ",
+        "よし、決まりだね"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "......Vâng ạ!",
+      "jpname": "ナリタトップロード",
+      "jptext": "――はい！"
+    },
+    {
+      "name": "",
+      "text": "Một năm mải miết đuổi theo ngôi sao hằng ngưỡng mộ dần khép lại. Và rồi......",
+      "jpname": "モノローグ",
+      "jptext": "憧れの星を追いかけ続けた1年が終わる。\nそして――"
+    },
+    {
+      "name": "",
+      "text": "Năm tới cuối cùng cũng là năm đối đầu trực diện. Admire Vega đang chờ đón ở 'Yayoi Sho'.",
+      "jpname": "モノローグ",
+      "jptext": "来年はいよいよ激突の年。\nアドマイヤベガが『弥生賞』で待っている。"
+    }
+  ]
+}
