@@ -1,0 +1,376 @@
+{
+  "title": "Lời giải tối ưu cùng anh",
+  "jptitle": "君と至る最適解",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Đã tròn một năm kể từ khi bắt đầu thu thập dữ liệu để hoàn thiện cỗ máy tập luyện \"U-TAS\".",
+      "jpname": "モノローグ",
+      "jptext": "トレーニングマシン\n『U-TAS』完成のために、\nデータを集め始めて1年が経った。"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "Thế này là toàn bộ dữ liệu đã được truyền đi hết...... không có bất kỳ lỗi nào. \"U-TAS\" đã hoàn thành rồi......!",
+      "jpname": "シュガーライツ",
+      "jptext": "これでデータは全て送信……エラーもなし。\n『U-TAS』の完成だ……！",
+      "choice_data_list": [
+        "May quá......!"
+      ],
+      "jpchoice_data_list": [
+        "よかった……！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ồ...... khoan đã nào Tiến sĩ. Chỉ số ở chỗ này vẫn đang dừng lại ở mức 99% thì phải ạ?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "おや……待ってください。\nここの数値、99％で止まっていますが？"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "Hửm? Dữ liệu về \"Chuyển động co cơ tối đa ở vùng chân\" à. Ôi dào, miễn đủ để khởi động máy là không vấn đề gì đâu.",
+      "jpname": "シュガーライツ",
+      "jptext": "ん？　『脚部の最大筋肉収縮運動』の\nデータか。なに、起動するぶんには問題ない。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Không đâu ạ, nếu vẫn còn dư địa để hoàn thiện hơn nữa thì nhất định phải đo đạc cho thật triệt để chứ.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "いえ、伸びしろが残っているのならば\n徹底的に計測すべきです。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Trainer-kun, chúng ta hãy cùng kiểm chứng phương pháp đo tối ưu nhất nào!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "トレーナー君、\n我々で最適な計測方法を検証しよう！",
+      "choice_data_list": [
+        "Ừ, cùng tìm ra đáp án thật thuyết phục nào em",
+        "Ừ, cùng tìm ra đáp án thật thuyết phục nào"
+      ],
+      "jpchoice_data_list": [
+        "ああ、納得のいく答えを出そう",
+        "うん、納得のいく答えを出そう"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Tôi đề xuất đo bằng máy đẩy chân (leg press). Rõ ràng đó là phương pháp tiếp cận tối ưu nhất cho phần chân rồi.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "私はレッグプレスでの計測を推奨する。\n脚部に最適なアプローチなのは明白だ。",
+      "choice_data_list": [
+        "Làm thế thì không đạt được mức tải tối đa tức thời đâu em?",
+        "Làm thế thì không đạt được mức tải tối đa tức thời đâu mà?"
+      ],
+      "jpchoice_data_list": [
+        "それだと瞬間的な最大負荷に至らないぞ？",
+        "それだと瞬間的な最大負荷に至らないよ？"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Cứ tăng trọng lượng lên mức trần rồi chú trọng vào lực bộc phát. Đo bằng máy leg press chính là lời giải tối ưu nhất.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "重さを上限いっぱいにして瞬発力を意識する。\nレッグプレスでの計測こそ最適解だ。",
+      "choice_data_list": [
+        "Khoan đã! Còn VR Umalator thì sao hả em?",
+        "Khoan đã! Thử VR Umalator xem sao?"
+      ],
+      "jpchoice_data_list": [
+        "待った！VRウマレーターはどうだ？",
+        "待った！VRウマレーターはどう？"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Không, thế thì sao được? VR Umalator đã được tối ưu hóa hiệu chỉnh tải trọng, chứ không phải 100% giá trị thực đo. Độ tin cậy của nguồn dữ liệu sẽ bị giảm sút đấy.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "いや、どうだろう？　VRウマレーターは\n負荷補正が最適化され、100％実測値では\nない。ソースの信頼性に欠けるだろう。",
+      "choice_data_list": [
+        "Độ tin cậy và phép đo giới hạn vốn là sự đánh đổi mà em",
+        "Độ tin cậy và phép đo giới hạn vốn là sự đánh đổi đấy"
+      ],
+      "jpchoice_data_list": [
+        "信頼性と限定的な計測はトレードオフだ",
+        "信頼性と限定的な計測はトレードオフだよ"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Không đời nào, phải dung hòa cả hai mới đúng! Chỉ cần hội tụ đủ điều kiện để năng lượng bùng nổ trong tích tắc là được!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "いいや、両立すべきだ！　瞬間的に\nエネルギーを爆発させる条件を揃えればいい！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Tôi đề xuất phương án kết hợp giữa việc tự đốt cháy năng lượng của bản thân với việc tạo môi trường có thể gia áp bị động!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "私は自身のエネルギー燃焼と、\n受動的に加圧できる環境作りを提案する！",
+      "choice_data_list": [
+        "Tốn chừng ấy công đoạn sẽ làm chậm tiến độ hoàn thành mất đấy!"
+      ],
+      "jpchoice_data_list": [
+        "その工数で開発完了が遅れるよ！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Không cần mấy bước ngoặt thỏa hiệp nửa vời làm gì! Tuyệt đối không thể đưa sản phẩm chưa hoàn thiện vào thực chiến được!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "妥協のターニングポイントなど不要！\n未完成品を実践投入するわけにはいかない！"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "K-Khoan đã, bình tĩnh nào! Hai người đừng có máu chiến quá đà như thế chứ, được không?",
+      "jpname": "シュガーライツ",
+      "jptext": "ま、待て待て！\n2人ともヒートアップしすぎないように、な？"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Không đâu ạ, việc đẩy nhịp độ lên cao là yếu tố bắt buộc! Dù có chạy ở một môi trường trống rỗng thì cũng đâu thể phát huy năng lực vận động đến cực hạn được chứ!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "いいえ、ヒートアップは不可欠です！\n何もない環境で走ったとて、\n極限まで運動能力を発揮できないでしょう！",
+      "choice_data_list": [
+        "Đúng thế, không phải điều kiện khắc nghiệt thì chẳng có ý nghĩa gì!"
+      ],
+      "jpchoice_data_list": [
+        "そう、過酷な状態でなければ意味がない！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Vậy thì hãy giả định trường hợp có thể coi là điều kiện khắc nghiệt nhất. Tiêu biểu nhất chính là...... ngay giữa một trận đua!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "では過酷な状態と言えるケースを想定だ。\n代表的なのは……レース中だろう！",
+      "choice_data_list": [
+        "Không có ý kiến phản đối!"
+      ],
+      "jpchoice_data_list": [
+        "異議なし！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Quá trình khởi động trước trận và mồ hôi vã ra vì cảm giác căng thẳng. Đó chính là trạng thái giúp phát huy phong độ cao nhất.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "レース前の準備運動と緊張感による発汗。\n最もパフォーマンスを発揮できる状態だ。",
+      "choice_data_list": [
+        "Còn những yếu tố bất định phụ thuộc vào mặt sân thì sao?"
+      ],
+      "jpchoice_data_list": [
+        "バ場に左右される不確定要素はどうする？"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Chỉ cần tham chiếu những điều kiện mang tính phổ quát là được! Ví dụ như cự ly đường chạy hay góc cua là những hằng số cố định mà!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "普遍的な条件のみ参照すればいい！\n例えばコースの距離やカーブの角度は一定だ！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Trên cơ sở đó, nếu nói đến thời điểm chịu áp lực lớn nhất trong suốt cuộc đua thì――",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "その上で、レース中に負荷が\n最もかかるポイントといえば――"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Đúng rồi, dốc lên lúc nào cũng khắc nghiệt cả! Đó chính là nơi cơ bắp hoạt động dữ dội nhất!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "そうだ、上り坂は常に過酷！\n最も筋肉の躍動が激しい場所となる！",
+      "choice_data_list": [
+        "Nói cách khác, nếu muốn đo tải trọng tối đa ở phần chân thì......!"
+      ],
+      "jpchoice_data_list": [
+        "つまり脚部の最大負荷を計測するなら……！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Chính là chạy ở tốc độ tối đa trên đoạn dốc lên! Đây mới là lời giải tối ưu nhất!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "上り坂でのトップスピード！\nこれが最適解だ！"
+    },
+    {
+      "name": "",
+      "text": "Sau cuộc tranh luận nảy lửa với Biwa Hayahide, cả hai quyết định tiến hành thực nghiệm kết luận vừa rút ra.",
+      "jpname": "モノローグ",
+      "jptext": "ビワハヤヒデとの激論の末、\n導き出した結論を実証することとなった。"
+    },
+    {
+      "name": "",
+      "text": "Khi thực tế khoác lên mình trang phục thi đấu và thử đo mức co cơ tối đa ở phần chân trên đường dốc――",
+      "jpname": "モノローグ",
+      "jptext": "実際に勝負服を着用し、坂路で\n脚部の最大筋肉収縮量を計測してみると――"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ừm...... ừm! Hoàn hảo rồi! Kết quả đo đạc thế này thì hoàn toàn đầy đủ trọn vẹn rồi!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "うむ……うむ！　完ぺきだ！\nこの計測結果ならば十全だろう！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hahaha, thành công rồi nhé! Giả thuyết của chúng ta đã được chứng minh rồi đấy, Trainer-kun!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ははは、やったな！\n我々の仮説が証明されたぞ、トレーナー君！",
+      "choice_data_list": [
+        "Ừ, dữ liệu hoàn hảo thật đấy!",
+        "Ừ, dữ liệu hoàn hảo lắm em!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、完ぺきなデータだな！",
+        "うん、完ぺきなデータだよ！"
+      ]
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "Thật tình. Hai người máu lửa quá làm tôi thót cả tim. ......Nhưng mà, đúng là một cặp bài trùng ăn ý đấy.",
+      "jpname": "シュガーライツ",
+      "jptext": "まったく。熱が入りすぎてヒヤヒヤしたよ。\n……だが、いいコンビだな。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ahaha, đúng vậy đấy ạ. Đôi khi tạo ra phản ứng hóa học mãnh liệt thông qua sự va chạm quan điểm―― đó chính là chúng tôi!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "あはは、そうでしょう。時に摩擦によって\n強烈な化学反応を起こす――\nこれが私たちです！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Cơ mà mối quan hệ ấy chỉ thành lập được khi mục tiêu và độ tin cậy của cả hai ngang bằng nhau thôi...... nhỉ, Trainer-kun!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "2人の目標と信頼度が、等しい故に成り立つ\n関係ですがね……なあ、トレーナー君！",
+      "choice_data_list": [
+        "Ừ, em là cộng sự tuyệt vời nhất mà",
+        "Ừ, chúng ta là cộng sự tuyệt vời nhất đấy"
+      ],
+      "jpchoice_data_list": [
+        "ああ、最高のパートナーだよ",
+        "うん、最高のパートナーだよ"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hừ...... Với tôi, khoảng thời gian được tranh luận cùng anh chính là niềm hạnh phúc tột bậc. Xác suất để gặp được một người cộng sự như thế chẳng hề cao chút nào.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ふっ……私は君と議論する時間が至福だ。\nそんなパートナーと出会える確率は高くない。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Tôi luôn biết ơn vì cuộc gặp gỡ này đấy, Trainer-kun. Từ tận đáy lòng, cảm ơn anh!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "出会いに感謝しているよ、トレーナー君。\n心から、ありがとう！"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "Fufu, cũng đến lúc hoàn tất nốt công việc của hai người rồi nhỉ. Nào, nhập dữ liệu vừa đo vào thôi!",
+      "jpname": "シュガーライツ",
+      "jptext": "ふふ、そろそろ2人の仕事を仕上げようか。\nさ、今のデータを入力するぞ！"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "Thế này là 100%...... 110%...... vẫn còn tăng nữa sao!? Tỷ lệ hiệu năng vọt lên tận 120%! Chuyện gì thế này!",
+      "jpname": "シュガーライツ",
+      "jptext": "これで100％……110％……まだ上がる！？\n性能比が120％まで上昇！　なんだこれは！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Đây chính là nhiệt huyết và lý thuyết của chúng tôi―― là kết tinh được bồi đắp suốt một chặng đường dài đấy ạ!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "これが我々の情熱と理論――\n長きにわたり築き上げた結晶です！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Tôi đang vô cùng mong chờ...... tương lai nơi các Mã Nương có thể sải bước khỏe mạnh mà \"U-TAS\" kiến tạo nên.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "心待ちにしています……『U-TAS』が創る、\nウマ娘が健やかに走る未来を。",
+      "choice_data_list": [
+        "Anh em mình cũng phải cố gắng đừng để tụt lại phía sau tương lai ấy nhé",
+        "Anh em mình cũng phải nỗ lực để theo kịp tương lai ấy nhé"
+      ],
+      "jpchoice_data_list": [
+        "その未来に乗り遅れないようにしないとな",
+        "その未来に乗り遅れないようにしないとね"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ừ, đúng thế. Công nghệ tiên tiến, lý thuyết mới mẻ. Tôi sẽ tiến bước với quyết tâm đi trước đón đầu tất cả những điều đó.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ああ、そうだな。革新的な技術、理論。\nその全ての先を行く覚悟で進む。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nếu là tôi cùng Trainer-kun thì chắc chắn làm được! Hãy tiếp tục cùng nhau tìm kiếm những lời giải chưa từng ai thấy nhé!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "私とトレーナー君とならできるさ！\n共に求め続けよう、まだ見ぬ解を！"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "C-Cái gì thế này! Tỷ lệ tích lũy dữ liệu đạt 110%!? Thành phẩm vượt xa cả sức tưởng tượng luôn rồi!",
+      "jpname": "シュガーライツ",
+      "jptext": "こ、これは！　データ集積率110％！？\n想像以上の仕上がりだよ！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Fufu, đây chính là lời giải tối ưu của chúng tôi đấy ạ.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ふふ、これが私たちの最適解です。"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "Công suất tối đa của \"U-TAS\" đã tăng vọt. Hiệu năng này chẳng hề thua kém ngay cả khi đối đầu với các Mã Nương G1 đâu!",
+      "jpname": "シュガーライツ",
+      "jptext": "『U-TAS』の最大出力が上昇した。\nGⅠウマ娘相手にも引けを取らない性能だ！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ồ, điều đó thật thú vị đấy ạ. Nhất định đến ngày đưa vào vận hành, tôi rất muốn được thử giao đấu với nó một phen.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ほう、それは興味深い。\nぜひ運用の暁には対戦もしてみたいものです。",
+      "choice_data_list": [
+        "Đối thủ lại là chính dữ liệu của bản thân nghe sôi sục thật đấy!",
+        "Đấu với chính dữ liệu của mình nghe hào hứng thật đấy!"
+      ],
+      "jpchoice_data_list": [
+        "自分のデータが相手とは燃えるな！",
+        "自分のデータが相手とは燃えるね！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Haha, cứ giữ tinh thần đó nhé! Hãy dốc hết toàn bộ những gì chúng ta có để va chạm với nó nào!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "はは、その意気だよ！\n持てる全てをぶつけようじゃないか！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hy vọng thế này sẽ suôn sẻ......",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "これで上手くいくといいのだが……。"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "Dữ liệu vừa nhập vào...... ừm, không thừa không thiếu. Lần này thì hoàn thành thật sự rồi!",
+      "jpname": "シュガーライツ",
+      "jptext": "入力したデータは……うん、過不足ない。\n今度こそ完成だ！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "May quá......! Lần này đúng là vất vả cho Tiến sĩ nhiều lắm rồi ạ!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "よかった……！\n今度こそ本当にお疲れ様です！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Trainer-kun nữa, vất vả cho anh rồi!!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "トレーナー君も、お疲れ！！"
+    },
+    {
+      "name": "",
+      "text": "Như để sẻ chia niềm vui hoàn thành thành quả, tôi và Biwa Hayahide cùng bắt tay nhau thật chặt!",
+      "jpname": "モノローグ",
+      "jptext": "完成の喜びを分かち合うように、\nビワハヤヒデと強く握手を\n交わしたのだった！"
+    }
+  ]
+}

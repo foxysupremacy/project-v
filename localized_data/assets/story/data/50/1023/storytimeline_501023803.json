@@ -1,0 +1,262 @@
+{
+  "title": "Đi tìm giả thiết \"if\"",
+  "jptitle": "ifを求めよ",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, khi tôi đang tập luyện cùng Biwa Hayahide thì――",
+      "jpname": "モノローグ",
+      "jptext": "ある日、ビワハヤヒデと\nトレーニングしていた時のこと――"
+    },
+    {
+      "name": "???",
+      "text": "Hãy cho tôi thu thập dữ liệu tập luyện của cậu đi! Làm ơn đấy, hợp tác với tôi nhé!",
+      "jpname": "？？？",
+      "jptext": "君のトレーニングデータを収集させてほしい！\n頼む、協力してくれ！"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Ơ, em đang hơi bận một chút nên...... cho em xin lỗi ạ!",
+      "jpname": "ウマ娘A",
+      "jptext": "いや、ちょっと忙しいんで……ごめんなさい！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Chuyện đó rốt cuộc...... là đang làm gì vậy nhỉ?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "あれは一体……何をしているんだ？"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "À, hai người là......! Xin lỗi, liệu hai người có thể nghe tôi nói chuyện một lát được không?",
+      "jpname": "シュガーライツ",
+      "jptext": "ああ、君たちは……！\nすまないが、話を聞いてもらえるか？"
+    },
+    {
+      "name": "",
+      "text": "Cô ấy, Tiến sĩ Sugar Lights, là một nhà khoa học có quan hệ hợp tác với Học viện Tracen. Có lẽ đây là chuyện liên quan đến một dự án quan trọng――",
+      "jpname": "モノローグ",
+      "jptext": "彼女、シュガーライツ博士はトレセン学園と\n協力関係にある科学者だ。\n大事なプロジェクトの話かもしれない――",
+      "choice_data_list": [
+        "Vâng, nếu chỉ cần bọn tôi thì xin sẵn lòng lắng nghe ạ",
+        "Vâng, nếu chúng tôi giúp được thì xin sẵn lòng lắng nghe ạ"
+      ],
+      "jpchoice_data_list": [
+        "ええ、俺たちでよければ伺いますよ",
+        "ええ、私たちでよければ伺いますよ"
+      ]
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "Cảm ơn hai người! Hiện tại tôi đang phát triển một cỗ máy hỗ trợ việc tập luyện an toàn.",
+      "jpname": "シュガーライツ",
+      "jptext": "ありがとう！　私は今、安全な\nトレーニングを補助するマシンを開発中でね。"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "Tính năng của cỗ máy này là trực quan hóa cường độ vận động, đề xuất lộ trình tập luyện tối ưu theo từng giai đoạn! Thậm chí còn tự động tính toán cả rủi ro chấn thương nữa!",
+      "jpname": "シュガーライツ",
+      "jptext": "そのマシンの機能は運動強度の視覚化、\n最適なトレーニングの段階を提案！\nさらにケガのリスクの自動計算まで！"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "Đó chính là cỗ máy trong mơ hỗ trợ tập luyện cho Mã Nương, mang tên \"U-TAS\"!",
+      "jpname": "シュガーライツ",
+      "jptext": "それが、ウマ娘のトレーニングを補佐する\n夢のマシン『U-TAS』さ！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Thật là một triết lý thiết kế hướng về Mã Nương......! Nếu thành hiện thực, chắc chắn tương lai của các Mã Nương sẽ thay đổi mất!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "なんてウマ娘に寄り添った設計思想……！\n実現すればウマ娘の未来が変わるでしょう！"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "Thế nhưng, dữ liệu tập luyện để huấn luyện cho \"U-TAS\" lại đang thiếu trầm trọng...... khiến quá trình phát triển bị đình trệ.",
+      "jpname": "シュガーライツ",
+      "jptext": "だが、『U-TAS』に学習させるトレーニング\nデータが足りなくてね……開発が滞っている。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nếu vậy, nhất định hãy để tôi được hợp tác với Tiến sĩ. Bất kể dữ liệu nào tôi cũng xin sẵn lòng cung cấp ạ.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "でしたら、ぜひ私に協力させてください。\nどんなデータでも提供いたします。",
+      "choice_data_list": [
+        "Ừ, dự án này nhất định phải tiến hành!",
+        "Ừ, dự án này rất đáng để thúc đẩy đấy!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、このプロジェクトは進めるべきだ！",
+        "うん、このプロジェクトは進めるべきだよ！"
+      ]
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "C-Có ổn thật không vậy!? Việc này chẳng khác nào làm tình nguyện viên không công đâu đấy?",
+      "jpname": "シュガーライツ",
+      "jptext": "い、いいのか！？\nほとんどボランティアのようなものだぞ？"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Không sao đâu ạ. Chẳng phải việc này có thể thay đổi tương lai của các Mã Nương sao?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "構いません。\nウマ娘の未来を変えられるのでしょう？"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Có thể đẩy lùi những chấn thương khiến người ta phải chìm trong đau khổ bi thương――",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "悲嘆に暮れてしまうような\nケガを遠ざけられる――"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "――Chỉ cần thế là quá đủ rồi ạ. Không ai đáng phải trải qua cảm giác ấy thêm một lần nào nữa.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "――それで十分です。\nあんな思いを、もう誰もする必要はない。"
+    },
+    {
+      "name": "Sugar Lights",
+      "text": "Ra vậy...... Nếu thế thì tôi xin không khách sáo mà nhận sự giúp đỡ của hai người nhé. Có thế này tiến độ phát triển mới tiến triển được!",
+      "jpname": "シュガーライツ",
+      "jptext": "そうか……なら、遠慮なく提供してもらおう。\nこれで開発が進むよ！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hừm...... Đã mất công làm thì chúng ta hãy thu thập dữ liệu thật hiệu quả để đẩy nhanh tốc độ phát triển lên tối đa đi ạ.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ふむ……せっかくなら効率よくデータを集め、\n開発速度にブーストをかけましょう。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "......Trainer-kun, tôi có một thỉnh cầu. Tôi muốn anh cho phép tôi công khai toàn bộ dữ liệu của bản thân ra bên ngoài không giữ lại chút nào.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……トレーナー君、お願いがある。\n私のデータを、余すことなく外部へ\n公開する許可を出してほしい。",
+      "choice_data_list": [
+        "......Em đang có tính toán gì rồi đúng không",
+        "......Em có chủ đích gì rồi đúng không"
+      ],
+      "jpchoice_data_list": [
+        "……何か考えがあるんだな",
+        "……何か考えがあるんだね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Những lúc thế này đầu óc Biwa Hayahide luôn nhạy bén phi thường. Tôi quyết định tin tưởng vào lời của em và đồng ý......!",
+      "jpname": "モノローグ",
+      "jptext": "こういう時のビワハヤヒデは冴えている。\n彼女の言葉を信じ、承諾することにした……！"
+    },
+    {
+      "name": "",
+      "text": "Vài ngày sau, Biwa Hayahide mời đông đảo học viên tới và mở một buổi thuyết trình giới thiệu về \"U-TAS\".",
+      "jpname": "モノローグ",
+      "jptext": "後日、ビワハヤヒデは多くの生徒を招き、\n『U-TAS』の説明会を開いた。",
+      "choice_data_list": [
+        "Tập trung đông quá nhỉ...... Nào, bắt đầu thôi em!",
+        "Tập trung đông thật đấy...... Nào, bắt đầu thôi em!"
+      ],
+      "jpchoice_data_list": [
+        "たくさん集まったな……よし、始めよう！",
+        "たくさん集まったね……よし、始めよう！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Chư vị! Hiện tại tôi đang tham gia vào quá trình phát triển cỗ máy tập luyện mang tên \"U-TAS\". Tôi rất mong nhận được sự hợp tác của mọi người!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "諸君！　私は今、『U-TAS』という\nトレーニングマシンの開発に携わっている。\n君たちにも、ぜひ協力をお願いしたい！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Cụ thể là tôi muốn nhờ mọi người cung cấp dữ liệu tập luyện của bản thân.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "具体的には、トレーニングデータの\n提供をしてほしいんだ。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Đổi lại phần thù lao――toàn bộ dữ liệu của tôi, thứ được tôi gầy dựng thông qua quá trình mài giũa cạnh tranh cùng bao chiến hữu lẫy lừng! Tôi xin công khai tất cả cho mọi người!!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "その報酬として――並みいる戦友たちと\n切磋琢磨し築き上げた私のデータ！\nその全てを、君たちに公開しよう！！"
+    },
+    {
+      "name": "Các Mã Nương",
+      "text": "!? Ồooooooo!!",
+      "jpname": "ウマ娘たち",
+      "jptext": "！？　おお～～～！！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Trong đó bao gồm cả những dữ liệu tập luyện cường độ cao mô phỏng cho các trận đua G1. Tính hữu dụng của nó hẳn không cần tôi phải giải thích thêm nữa rồi!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "GⅠレースを想定した、\n強負荷のトレーニングデータも含まれる。\nその有用性は説明するまでもないだろう！"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Làm vậy chẳng phải rủi ro cực kỳ lớn sao ạ? Cứ có cảm giác như đằng sau có ẩn tình gì ấy......",
+      "jpname": "ウマ娘A",
+      "jptext": "それ、めちゃくちゃリスクありますよね？\nなにか裏がありそう、っていうか……。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hừ. Cho dù các bạn có tham khảo dữ liệu \"quá khứ\" của tôi đi nữa, tôi cũng chẳng có ý định chịu thua đâu. ......Và hơn nữa, đây không phải là một canh bạc đầu cơ.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ふっ。『過去』のデータを参照された\nところで、負けるつもりはないさ。\n……そして、これは投機ではない。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Đây là một khoản \"đầu tư\" nhằm vừa thúc đẩy sự trưởng thành của mọi người, vừa hoàn thiện cỗ máy trong mơ mang tên \"U-TAS\"!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "君たちの成長を促しつつ、\n『U-TAS』という夢のマシンを\n完成させる『投資』だ！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nào, đây chính là cơ hội đấy! Cơ hội để chúng ta cùng \"kiến tạo nên tương lai\"!!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "さあ、これはチャンスだぞ！\n私たちの『未来を創る』チャンスだ！！"
+    },
+    {
+      "name": "Các Mã Nương",
+      "text": "\"...Tôi! Tôi sẽ hợp tác!\" \"À, chơi đánh úp thế là ăn gian đấy nhé! Cả tớ nữa!\"",
+      "jpname": "ウマ娘たち",
+      "jptext": "『……私！　私、協力する！』\n『あ、抜け駆けズルいって！　アタシも！』",
+      "choice_data_list": [
+        "Tuyệt quá......! Thế này thì thời gian phát triển sẽ rút ngắn lại rồi!"
+      ],
+      "jpchoice_data_list": [
+        "すごい……！これで開発期間が縮む！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Thành công rồi đấy, Trainer-kun! Chúng ta đã tiến thêm một bước tới tương lai không còn Mã Nương phải khóc vì chấn thương rồi!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "やったな、トレーナー君！\nケガに泣くウマ娘が減る未来に前進したぞ！",
+      "choice_data_list": [
+        "Ừ, từ giờ trở đi sẽ bận rộn lắm đấy",
+        "Ừ, từ giờ trở đi sẽ bận lắm đây em"
+      ],
+      "jpchoice_data_list": [
+        "ああ、ここから忙しくなるぞ",
+        "うん、ここから忙しくなるよ"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Chúng ta cũng bắt tay vào hành động thôi. Vì \"U-TAS\", hãy cùng thu thập thật nhiều dữ liệu tập luyện thành công nào!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "私たちも動き出そう。『U-TAS』のために、\nトレーニングの成功データを集めるんだ！"
+    },
+    {
+      "name": "",
+      "text": "Chìa khóa để phát triển \"U-TAS\" nằm ở số lượng buổi tập luyện thành công.",
+      "jpname": "モノローグ",
+      "jptext": "『U-TAS』の開発は、\nトレーニングで成功した数が鍵を握っている。"
+    },
+    {
+      "name": "",
+      "text": "Hãy vừa cẩn thận đừng để thất bại, vừa cùng Biwa Hayahide thu thập thật nhiều dữ liệu thành công nhé!",
+      "jpname": "モノローグ",
+      "jptext": "失敗しないように気をつけながら、\nビワハヤヒデと多くの成功データを集めよう！"
+    }
+  ]
+}

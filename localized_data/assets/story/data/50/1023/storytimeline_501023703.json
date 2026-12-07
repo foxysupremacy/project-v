@@ -1,0 +1,318 @@
+{
+  "title": "Phân định sáng tối",
+  "jptitle": "明暗を分かつ",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Khi đang đi dạo trước nhà ga, Biwa Hayahide chợt dừng bước như vừa sực nhớ ra điều gì.",
+      "jpname": "モノローグ",
+      "jptext": "駅前を歩いていると、ビワハヤヒデが\n何かを思い出したように足を止めた。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...À phải rồi, Trainer-kun.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "――そうだ、トレーナー君。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Anh còn nhớ tiệm cà phê mà trước đây tôi định giới thiệu cho anh không?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "以前、君に紹介しようとした\n喫茶店のことを覚えているだろうか？",
+      "choice_data_list": [
+        "Cái tiệm hôm trước kéo cửa cuốn đóng im ỉm ấy hả?"
+      ],
+      "jpchoice_data_list": [
+        "シャッターが閉まってたお店のこと？"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ừ. Chuyện tiệm đóng cửa ngay giữa giờ kinh doanh làm tôi cứ bận tâm mãi... Anh cho phép tôi ghé qua xem thử tình hình được không?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ああ。営業時間中に閉まっていたのが\n気がかりでな……見にいっても構わないか？"
+    },
+    {
+      "name": "",
+      "text": "Tôi gật đầu trước lời đề nghị của Biwa Hayahide, rồi cùng em đi xem tình hình tiệm cà phê.",
+      "jpname": "モノローグ",
+      "jptext": "ビワハヤヒデの言葉に頷き、\n店の様子を見に行くことにした。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Giờ đóng cửa của tiệm là 20 giờ. Lẽ ra giờ này vẫn phải đang mở chứ...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "店の閉店時間は20時。\n通常ならば開いているはず――"
+    },
+    {
+      "name": "",
+      "text": "Tôi nhìn theo ánh mắt của Biwa Hayahide. Đập vào mắt là hình ảnh một người trông giống chủ tiệm đang chuẩn bị kéo cửa cuốn đóng lại.",
+      "jpname": "モノローグ",
+      "jptext": "ビワハヤヒデの視線の先を見る。\nすると、店主と思しき人物が\n今まさにシャッターを閉めようとしていた。",
+      "choice_data_list": [
+        "Hình như đang định đóng cửa à...?"
+      ],
+      "jpchoice_data_list": [
+        "閉めようとしてる……？"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Phải... Sao lại thế được nhỉ. ...Tôi chạy sang hỏi chuyện xem sao.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ああ……なぜだろう。\n――話を聞きに行ってくる。"
+    },
+    {
+      "name": "",
+      "text": "Thấy Biwa Hayahide chạy vội về phía tiệm, tôi cũng luống cuống chạy theo sau.",
+      "jpname": "モノローグ",
+      "jptext": "ビワハヤヒデが店の方へ駆けて行ったので、\n慌てて追いかけることにした。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Xin lỗi cho tôi hỏi một chút. Chẳng phải vẫn chưa tới giờ đóng cửa sao ạ...?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ちょっと失礼。\nまだ閉店時間ではないはずでは……？"
+    },
+    {
+      "name": "Chủ tiệm cà phê",
+      "text": "...Xin lỗi cháu nhé. Dạo gần đây bác hay đóng cửa sớm hơn một chút.",
+      "jpname": "喫茶店の店主",
+      "jptext": "……すまないね。最近はちょっと早めに\n店を閉めるようにしているんだ。"
+    },
+    {
+      "name": "Chủ tiệm cà phê",
+      "text": "Chẳng là có mở cửa muộn thêm nữa thì cũng chẳng có khách nào ghé vào cả.",
+      "jpname": "喫茶店の店主",
+      "jptext": "あまり長く開けていても、\nお客が入らないもんでね。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Không có khách nào ghé sao...?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "お客が入らない……？"
+    },
+    {
+      "name": "Chủ tiệm cà phê",
+      "text": "Ừ, gần đây có một quán cafe lớn do barista nổi tiếng điều hành mới khai trương.",
+      "jpname": "喫茶店の店主",
+      "jptext": "ああ、近くに有名バリスタの経営する\n大きなカフェができたんだ。"
+    },
+    {
+      "name": "Chủ tiệm cà phê",
+      "text": "Từ ngày quán đó mở ra, khách khứa bên này vắng tanh luôn. Chắc cũng sắp đến lúc bác phải tính chuyện đóng tiệm hẳn rồi...",
+      "jpname": "喫茶店の店主",
+      "jptext": "あの店ができてから客足はパッタリだよ。\nそろそろ、店を畳むことも考えないとね……。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Không thể nào...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "そんな……。"
+    },
+    {
+      "name": "",
+      "text": "...Quán cafe do barista danh tiếng điều hành. Chắc hẳn chính là quán mà trước đây tôi từng cùng Biwa Hayahide ghé vào rồi.",
+      "jpname": "モノローグ",
+      "jptext": "――有名バリスタが経営するカフェ。\nそれは、以前ビワハヤヒデと訪れた\nあのお店のことだろう。"
+    },
+    {
+      "name": "Chủ tiệm cà phê",
+      "text": "Từ trước tới giờ, bác cũng thử hết cách này tới cách khác mới gắng gượng duy trì được tiệm đấy chứ.",
+      "jpname": "喫茶店の店主",
+      "jptext": "ここまで、試行錯誤を重ねて\nなんとかやってきたんだけどね。"
+    },
+    {
+      "name": "Chủ tiệm cà phê",
+      "text": "Nào là nghĩ ra thực đơn theo từng mùa, rồi chiều theo đủ mọi yêu cầu của khách quen...",
+      "jpname": "喫茶店の店主",
+      "jptext": "季節ごとのメニューを考案したり、\n常連のお客さんの要望に応えたり……。"
+    },
+    {
+      "name": "Chủ tiệm cà phê",
+      "text": "...Thế nhưng dù có cố gắng đến đâu đi nữa, bác cũng không tài nào địch lại nổi barista nổi tiếng cả.",
+      "jpname": "喫茶店の店主",
+      "jptext": "……けど、いくら頑張ろうと\n有名バリスタには敵わないんだよ。"
+    },
+    {
+      "name": "Chủ tiệm cà phê",
+      "text": "Một người vừa có thực lực vừa có danh tiếng như thế mà đã nghiêm túc ra tay thì một tiệm bình dân tẻ nhạt như bên bác làm sao mà đấu lại nổi.",
+      "jpname": "喫茶店の店主",
+      "jptext": "実力も知名度もある人に本気を出されたら、\nうちみたいな地味な店じゃ太刀打ちできない。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "......",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "",
+      "text": "Không biết có phải lời của ông chủ chạm trúng tâm tư gì hay không mà sắc mặt Biwa Hayahide bỗng sầm xuống.",
+      "jpname": "モノローグ",
+      "jptext": "店主の言葉に思うところがあるのか、\nビワハヤヒデの表情が曇る。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...Những điều bác nói tôi đều hiểu cả. Thế nhưng...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……おっしゃることはわかります。\nしかし――"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Lý do tôi yêu thích tiệm cà phê này là bởi sự thoải mái dễ chịu, bầu không khí nơi đây, cũng như tính cách thân thiện của bác chủ.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "私がこの店を気に入っていたのは居心地の\n良さや雰囲気、店主の人柄があってのこと。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Và tất cả những điều đó đều là thành quả từ bao lần bác mày mò thử nghiệm để làm hài lòng khách hàng mà.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "そしてそれらは店主がお客を満足させるため\n試行錯誤した結果であったはず。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nếu vậy thì lần này bác lại tiếp tục tìm tòi hướng đi mới xem sao, chẳng phải được lắm ư?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ならば、今回も新たに試行錯誤を\nすればいいではありませんか？"
+    },
+    {
+      "name": "",
+      "text": "Từng lời Biwa Hayahide nói ra đều chất chứa đầy nhiệt huyết. Thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "ビワハヤヒデの言葉に熱がこもる。\nが――"
+    },
+    {
+      "name": "Chủ tiệm cà phê",
+      "text": "...Cảm ơn cháu. Được cháu nói tới mức này bác vui lắm.",
+      "jpname": "喫茶店の店主",
+      "jptext": "……ありがとう。\nそこまで言ってもらえて嬉しいよ。"
+    },
+    {
+      "name": "Chủ tiệm cà phê",
+      "text": "Nhưng việc kinh doanh quán xá đâu có đơn giản thế. Bác không thể không thận trọng cân nhắc được...",
+      "jpname": "喫茶店の店主",
+      "jptext": "けれど、店の経営は簡単じゃない。\n慎重にならざるを得ないんだ……。"
+    },
+    {
+      "name": "",
+      "text": "Dù tấm lòng nhiệt thành có vẻ đã truyền tới được, song em vẫn chưa thể thuyết phục ông chủ tiệm thay đổi ý định...",
+      "jpname": "モノローグ",
+      "jptext": "熱意は伝わったようだが、\n店主を説得するには至らなかったようだ……。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...Ở lĩnh vực nào cũng khắc nghiệt như nhau cả nhỉ. Cái chuyện tiếp tục giành chiến thắng ấy.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……どの世界でも難しいものだな。\n勝ち続けていくということは。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Giá mà tôi có thể làm được dù chỉ một chút gì đó cho tiệm thì hay biết mấy...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "少しでも、\n私にできることがあればいいのだが……。"
+    },
+    {
+      "name": "",
+      "text": "Sự khó khăn để duy trì chuỗi chiến thắng. Có lẽ đó cũng là điều khiến em liên hệ tới chính bản thân mình.",
+      "jpname": "モノローグ",
+      "jptext": "勝ち続けることの難しさ。それはきっと、\n彼女自身にも重なることなのだろう。",
+      "choice_data_list": [
+        "Giá như tiệm đó cũng có một vũ khí lợi hại nào đấy thì hay biết mấy",
+        "Nếu chỉ phụ giúp quảng bá thì chắc anh em mình làm được đấy"
+      ],
+      "jpchoice_data_list": [
+        "あの店にも何か武器があればいいのに",
+        "宣伝を手伝うことならできるかも"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...Phải rồi! Chính là nó đấy, Trainer-kun!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "――そうか！\nそれだ、トレーナー君！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Vũ khí của tiệm cà phê đó...! Là khách quen lâu năm, hơn ai hết chính tôi hiểu rõ điểm mạnh của nơi ấy!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "あの店の武器……！\nそれは常連客である私だからこそ知っている！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nếu truyền đạt lại được điều đó, biết đâu suy nghĩ của bác chủ cũng sẽ thay đổi...!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "それを伝えれば店主の気持ちも\n変わるかもしれない……！",
+      "choice_data_list": [
+        "Cố lên nhé, Hayahide!"
+      ],
+      "jpchoice_data_list": [
+        "頑張れ、ハヤヒデ！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Cảm ơn anh! Nhờ có anh mà tôi cảm thấy mình đã tìm ra việc bản thân có thể làm được rồi!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ありがとう！　君のおかげで\n私にできることが見つかった気がするよ！"
+    },
+    {
+      "name": "",
+      "text": "Tôi cầu mong tấm lòng của Biwa Hayahide sẽ chạm tới được ông chủ tiệm, rồi cùng em cất bước ra về.",
+      "jpname": "モノローグ",
+      "jptext": "ビワハヤヒデの想いが店主に届くことを祈り、\n帰路についたのだった。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Đúng vậy nhỉ, nếu xét trong phạm vi khả thi thì cũng chỉ làm được tới mức đó thôi.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "そうだな、実現可能な範囲で言えば、\nそれくらいだろう。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Thế nhưng, có quảng bá đôi chút thì hiệu quả thu về cũng chẳng đáng là bao...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "だが、多少の宣伝をしたところで\n得られる効果は知れているし――",
+      "choice_data_list": [
+        "Giá mà có được một đầu mối nào đó thì hay nhỉ...",
+        "Phải chi tìm được một điểm đột phá nào đó nhỉ..."
+      ],
+      "jpchoice_data_list": [
+        "何か取っ掛かりがあればな……",
+        "何か取っ掛かりがあればね……"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...Đúng rồi! Nếu tạo ra được một điểm đột phá để khuếch đại hiệu quả quảng bá lên thì vẫn còn cơ hội thắng!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……それだ！　取っ掛かりを作り、\n宣伝効果を増大させれば勝機はある！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Rốt cuộc tiệm cà phê đó đang cần thứ gì... Về nhà tôi phải tổng hợp thông tin lại ngay mới được!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "あの店に必要なものが果たして何なのか――\n帰ってから情報をまとめないとな！",
+      "choice_data_list": [
+        "Nếu có việc gì cần phụ thì cứ nói với anh nhé",
+        "Có chuyện gì anh giúp được thì cứ bảo em nhé"
+      ],
+      "jpchoice_data_list": [
+        "手伝えることがあったら言ってくれ",
+        "手伝えることがあったら言ってね"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Cảm ơn anh, Trainer-kun. Nhất định tôi sẽ giữ cho tiệm cà phê đó tiếp tục tồn tại cho mà xem...!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ありがとう、トレーナー君。\n絶対にあの店を存続させてみせる……！"
+    },
+    {
+      "name": "",
+      "text": "Trong đôi mắt Biwa Hayahide khi đáp lời ánh lên một quyết tâm vô cùng mạnh mẽ.",
+      "jpname": "モノローグ",
+      "jptext": "そう答えるビワハヤヒデの瞳は、\n強い決意に満ちていた。"
+    }
+  ]
+}

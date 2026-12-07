@@ -1,0 +1,1042 @@
+{
+  "title": "Anh chính là của em",
+  "jptitle": "貴方は私の",
+  "text_block_list": [
+    {
+      "name": "Fan nhà Mejiro A",
+      "text": "McQueen-san ơi! Mùa thu này cũng hãy cố gắng hết mình nhé ạ!",
+      "jpname": "メジロ家のファンA",
+      "jptext": "マックイーンさ～んっ！\n秋シーズンもがんばってくださいまし～っ！"
+    },
+    {
+      "name": "Fan nhà Mejiro B",
+      "text": "Chúng tôi đã chuẩn bị băng rôn thêu bằng chỉ vàng thượng hạng nhất, xứng tầm với hào quang của McQueen-san đấy ạ!",
+      "jpname": "メジロ家のファンB",
+      "jptext": "マックイーンさんの輝きにふさわしい\n最高級の金糸で横断幕をご用意しましたの～！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Ôi......! Cảm ơn mọi người rất nhiều. Để đáp lại sự kỳ vọng của mọi người, tôi sẽ nỗ lực rèn luyện mỗi ngày ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "まあ……！　ありがとうございます。\nいただいた期待に応えられるよう、\n日々精進いたしますわ。",
+      "choice_data_list": [
+        "(Fan của em ấy nhiệt huyết kinh khủng......!)"
+      ],
+      "jpchoice_data_list": [
+        "（彼女のファンは熱量がすごい……！）"
+      ]
+    },
+    {
+      "name": "Fan nhà Mejiro C",
+      "text": "Hà...... đến dáng vẫy tay thôi cũng thật mỹ lệ...... Phẩm chất cao quý của McQueen-san đúng là không có giới hạn mà.",
+      "jpname": "メジロ家のファンC",
+      "jptext": "はあ……手を振る姿も麗しい……。\nマックイーンさんの品は天井知らずですわ～。"
+    },
+    {
+      "name": "Fan nhà Mejiro D",
+      "text": "Tôi chưa từng trực tiếp trò chuyện với vị Trainer-sama hướng dẫn tiểu thư bao giờ, nhưng...... chắc hẳn anh ấy cũng là một người tuyệt vời lắm.",
+      "jpname": "メジロ家のファンD",
+      "jptext": "指導者のトレーナー様とは、\n直接お話ししたことはありませんが……\nきっと彼も素晴らしい方なんでしょう。"
+    },
+    {
+      "name": "Fan nhà Mejiro D",
+      "text": "Tôi chưa từng trực tiếp trò chuyện với vị Trainer-sama hướng dẫn tiểu thư bao giờ, nhưng...... chắc hẳn cô ấy cũng là một người tuyệt vời lắm.",
+      "jpname": "メジロ家のファンD",
+      "jptext": "指導者のトレーナー様とは、\n直接お話ししたことはありませんが……\nきっと彼女も素晴らしい方なんでしょう。"
+    },
+    {
+      "name": "Fan nhà Mejiro E",
+      "text": "Chắc chắn phải là một người vừa có lễ nghi chuẩn mực vừa có phong thái uy nghiêm lắm đấy! Là người do chính McQueen-san lựa chọn mà, tuyệt đối không thể nói năng xoàng xĩnh được đâu!",
+      "jpname": "メジロ家のファンE",
+      "jptext": "きっとマナーも貫禄もある御人ですわ！\nマックイーンさんが選んだ方ですもの、\nヘボなことは言いませんわよ！",
+      "choice_data_list": [
+        "(Nói năng xoàng xĩnh sao!?)"
+      ],
+      "jpchoice_data_list": [
+        "（ヘボなこと！？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sống lưng tôi bỗng lạnh toát. Lỡ như vì một sơ suất nào đó mà bản thân khiến fan của Mejiro McQueen thất vọng, thậm chí còn......",
+      "jpname": "モノローグ",
+      "jptext": "背筋がぞわっとする。もしも何かの\nきっかけで自分がメジロマックイーンの\nファンを幻滅させ、さらには……。",
+      "choice_data_list": [
+        "(Nếu đến cả McQueen cũng bị mất mặt theo thì......!)"
+      ],
+      "jpchoice_data_list": [
+        "（マックイーンまで幻滅されたら……！）"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trainer-san? Anh có chuyện gì sao ạ?",
+      "jpname": "メジロマックイーン",
+      "jptext": "トレーナーさん？\nどうかいたしまして？",
+      "choice_data_list": [
+        "Kh-Không, không có chuyện chi đâu ạ!"
+      ],
+      "jpchoice_data_list": [
+        "ど、どうもしていらっしゃらなくて！"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Trainer-san? Kiểu nói chuyện đó là sao vậy ạ?",
+      "jpname": "メジロマックイーン",
+      "jptext": "……トレーナーさん？\nその言葉遣いは？",
+      "choice_data_list": [
+        "X-Xin lỗi em! Nghe kỳ cục lắm nhỉ!",
+        "X-Xin lỗi em! Nghe kỳ lắm phải không!"
+      ],
+      "jpchoice_data_list": [
+        "ご、ごめん！変だったよな！",
+        "ご、ごめん！変だったよね！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thật không thể chấp nhận được cái lỗi sơ đẳng thế này. Mình phải nhanh chóng rèn luyện cách ăn nói và cử chỉ sao cho thật thanh lịch mới được......!",
+      "jpname": "モノローグ",
+      "jptext": "こんな失態なんて、もってのほかだ。\n一刻も早く、品のある言葉遣いや\n振る舞いを身につけなければ……！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Thật tình.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……もう。"
+    },
+    {
+      "name": "Các fan nhà Mejiro",
+      "text": "(......Xôn xao, thì thầm)",
+      "jpname": "メジロ家のファンたち",
+      "jptext": "（……ざわざわ、ひそひそ）",
+      "choice_data_list": [
+        "(Hôm nay fan của McQueen cũng lại......)"
+      ],
+      "jpchoice_data_list": [
+        "（今日もマックイーンのファンが……）"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trainer-san, anh có rảnh không ạ? Hôm nay em có 1 đề xuất này.",
+      "jpname": "メジロマックイーン",
+      "jptext": "トレーナーさん、よろしいですか？\n本日1つ提案があって。",
+      "choice_data_list": [
+        "G-Gì thế em?"
+      ],
+      "jpchoice_data_list": [
+        "なっ、なに？"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trước đó chúng ta di chuyển sang chỗ khác nhé ạ? Ở đây dễ gây chú ý quá mức mất.",
+      "jpname": "メジロマックイーン",
+      "jptext": "その前に移動しませんこと？\nここでは目立ちすぎてしまいますから。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Đến tầm khu vực này thì chẳng có ai nữa rồi nhỉ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……この辺りまで来れば\n誰もいませんわね。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Thế nên là——",
+      "jpname": "メジロマックイーン",
+      "jptext": "ということで――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Này thì!",
+      "jpname": "メジロマックイーン",
+      "jptext": "えいっ！"
+    },
+    {
+      "name": "",
+      "text": "(Xịt——!)",
+      "jpname": "モノローグ",
+      "jptext": "（ピシャーッ！）",
+      "choice_data_list": [
+        "Lạnh quá!?"
+      ],
+      "jpchoice_data_list": [
+        "冷たい！？"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Nào, em cũng chuẩn bị sẵn súng nước cho anh rồi đấy ạ! Anh cứ tha hồ bắn nước vào em đi!",
+      "jpname": "メジロマックイーン",
+      "jptext": "さあ、貴方用の水鉄砲も用意していますわ！\n存分に私へ水をおかけなさい！",
+      "choice_data_list": [
+        "Hả, chuyện này là sao cơ!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ、どういうこと！？"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Đúng như nghĩa đen đó ạ. Kìa kìa, anh sơ hở đầy ra kia kìa!",
+      "jpname": "メジロマックイーン",
+      "jptext": "そのままの意味ですっ。\nほうら、隙だらけですわよ！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Này thì, này thì này!!",
+      "jpname": "メジロマックイーン",
+      "jptext": "えいっ、えいえいっ！！",
+      "choice_data_list": [
+        "Kh-Khoan đã!!"
+      ],
+      "jpchoice_data_list": [
+        "ま、待って！！"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Không có khoan nhượng gì hết ạ! Hì hì...... nào, nhanh lên đi anh!",
+      "jpname": "メジロマックイーン",
+      "jptext": "待ったはなしです！\nふふっ……ほら、早くっ！"
+    },
+    {
+      "name": "",
+      "text": "Xem ra Mejiro McQueen chẳng thèm nghe lời can ngăn nào nữa rồi. Nếu vậy thì đúng như lời em ấy nói——",
+      "jpname": "モノローグ",
+      "jptext": "どうやらメジロマックイーンは\n聞く耳を持たないようだ。\nならば彼女の言う通り――",
+      "choice_data_list": [
+        "Được rồi, với em anh cũng không 'khoan nhượng' nữa đâu nhé!",
+        "Được thôi, anh cũng chẳng 'khoan nhượng' với em đâu đấy!"
+      ],
+      "jpchoice_data_list": [
+        "わかった、君も『待った』はなしだぞ！",
+        "わかった、貴方も『待った』はなしだよ！"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Vâng ạ, anh cứ nhào vô đi!",
+      "jpname": "メジロマックイーン",
+      "jptext": "ええ、かかってらっしゃいっ！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Ướt nhẹp hết cả rồi ạ......",
+      "jpname": "メジロマックイーン",
+      "jptext": "びっしょりですわ～……。",
+      "choice_data_list": [
+        "Anh xin lỗi......"
+      ],
+      "jpchoice_data_list": [
+        "ごめん……"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Hì hì. Anh đừng xin lỗi ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……ふふっ。謝らないでください。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Bởi vì anh luôn hết mình đối diện với mọi chuyện như thế, nên em mới có thể là chính mình được đấy ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "そうやっていつでも本気で\n向き合ってくれる貴方だから、\n私は私でいられるのです。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trainer-san. Bản thân anh vốn dĩ đã là một người tuyệt vời rồi. Anh không cần phải gồng mình lên một cách gượng gạo đâu ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "トレーナーさん。貴方は元から\n素敵な方。変に力む必要はありませんわ。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Bởi vì anh chính là 'Trainer của Mejiro McQueen' do chính em lựa chọn cơ mà.",
+      "jpname": "メジロマックイーン",
+      "jptext": "だって貴方は私が選んだ\n『メジロマックイーンのトレーナー』\nなのですから。",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Để anh có thể nhớ lại điều đó bất cứ lúc nào, hay là em chụp ảnh khuôn mặt hiện giờ của anh lại nhé ạ?",
+      "jpname": "メジロマックイーン",
+      "jptext": "それをいつでも思い出せるように、\n今の貴方の顔を\n写真に収めてしまいましょうか？",
+      "choice_data_list": [
+        "......Không đâu, anh sẽ chẳng quên nữa đâu",
+        "......Không cần đâu, anh nhớ mãi rồi"
+      ],
+      "jpchoice_data_list": [
+        "……いや、もう忘れないよ",
+        "……ううん、もう忘れないよ"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Hì hì. Vậy thì tốt rồi ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "ふふっ。ならば結構です。"
+    },
+    {
+      "name": "Fan nhà Mejiro A",
+      "text": "Á, McQueen-san ướt sũng hết cả rồi!? Bộ dạng đó rốt cuộc là......!",
+      "jpname": "メジロ家のファンA",
+      "jptext": "きゃあ、マックイーンさんがビショビショ！？\nそのお姿はいったい……！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "! À, ờm...... chuyện này là...... Là......",
+      "jpname": "メジロマックイーン",
+      "jptext": "！　あ、ああ……これは……。\nその……。",
+      "choice_data_list": [
+        "Là buổi tập huấn đặc biệt hướng tới mùa thu đấy ạ"
+      ],
+      "jpchoice_data_list": [
+        "秋に向けての特訓ですよ"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "!!",
+      "jpname": "メジロマックイーン",
+      "jptext": "！！"
+    },
+    {
+      "name": "Fan nhà Mejiro B",
+      "text": "Ôi chao ôi chao! Thì ra là thế ạ! Đúng là McQueen-san và Trainer-san! Thật chu đáo và thấu đáo quá đi mất!",
+      "jpname": "メジロ家のファンB",
+      "jptext": "まあまあまあ！　そうでしたの！\nさすがマックイーンさんたち！\n思慮深いですわ～っ！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Hì hì. Trainer-san thật là.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……ふふっ。\nトレーナーさんってば。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Chắc lúc đó em nên chụp lại bức ảnh đó mới phải.",
+      "jpname": "メジロマックイーン",
+      "jptext": "やっぱりあの時、\n写真を撮っておけばよかったかしら。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Bởi trông gương mặt anh lúc này còn oai phong hơn lúc nãy nữa cơ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……先ほどよりも\n凜々しいお顔になってしまって。"
+    },
+    {
+      "name": "Fan nhà Mejiro B",
+      "text": "Chúng tôi đã chuẩn bị băng rôn thêu bằng chỉ vàng thượng hạng nhất, xứng tầm với hào quang của McQueen-san đấy ạ!",
+      "jpname": "メジロ家のファンB",
+      "jptext": "マックイーンさんの輝きにふさわしい\n最高級の金糸で横断幕をご用意しましたの～！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Ôi......! Cảm ơn mọi người rất nhiều. Để đáp lại sự kỳ vọng của mọi người, tôi sẽ nỗ lực rèn luyện mỗi ngày ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "まあ……！　ありがとうございます。\nいただいた期待に応えられるよう、\n日々精進いたしますわ。",
+      "choice_data_list": [
+        "(Fan của em ấy nhiệt huyết kinh khủng......!)"
+      ],
+      "jpchoice_data_list": [
+        "（彼女のファンは熱量がすごい……！）"
+      ]
+    },
+    {
+      "name": "Fan nhà Mejiro C",
+      "text": "Hà...... đến dáng vẫy tay thôi cũng thật mỹ lệ...... Phẩm chất cao quý của McQueen-san đúng là không có giới hạn mà.",
+      "jpname": "メジロ家のファンC",
+      "jptext": "はあ……手を振る姿も麗しい……。\nマックイーンさんの品は天井知らずですわ～。"
+    },
+    {
+      "name": "Fan nhà Mejiro D",
+      "text": "Tôi chưa từng trực tiếp trò chuyện với vị Trainer-sama hướng dẫn tiểu thư bao giờ, nhưng...... chắc hẳn anh ấy cũng là một người tuyệt vời lắm.",
+      "jpname": "メジロ家のファンD",
+      "jptext": "指導者のトレーナー様とは、\n直接お話ししたことはありませんが……\nきっと彼も素晴らしい方なんでしょう。"
+    },
+    {
+      "name": "Fan nhà Mejiro D",
+      "text": "Tôi chưa từng trực tiếp trò chuyện với vị Trainer-sama hướng dẫn tiểu thư bao giờ, nhưng...... chắc hẳn cô ấy cũng là một người tuyệt vời lắm.",
+      "jpname": "メジロ家のファンD",
+      "jptext": "指導者のトレーナー様とは、\n直接お話ししたことはありませんが……\nきっと彼女も素晴らしい方なんでしょう。"
+    },
+    {
+      "name": "Fan nhà Mejiro E",
+      "text": "Chắc chắn phải là một người vừa có lễ nghi chuẩn mực vừa có phong thái uy nghiêm lắm đấy! Là người do chính McQueen-san lựa chọn mà, tuyệt đối không thể nói năng xoàng xĩnh được đâu!",
+      "jpname": "メジロ家のファンE",
+      "jptext": "きっとマナーも貫禄もある御人ですわ！\nマックイーンさんが選んだ方ですもの、\nヘボなことは言いませんわよ！",
+      "choice_data_list": [
+        "(Nói năng xoàng xĩnh sao!?)"
+      ],
+      "jpchoice_data_list": [
+        "（ヘボなこと！？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sống lưng tôi bỗng lạnh toát. Lỡ như vì một sơ suất nào đó mà bản thân khiến fan của Mejiro McQueen thất vọng, thậm chí còn......",
+      "jpname": "モノローグ",
+      "jptext": "背筋がぞわっとする。もしも何かの\nきっかけで自分がメジロマックイーンの\nファンを幻滅させ、さらには……。",
+      "choice_data_list": [
+        "(Nếu đến cả McQueen cũng bị mất mặt theo thì......!)"
+      ],
+      "jpchoice_data_list": [
+        "（マックイーンまで幻滅されたら……！）"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trainer-san? Anh có chuyện gì sao ạ?",
+      "jpname": "メジロマックイーン",
+      "jptext": "トレーナーさん？\nどうかいたしまして？",
+      "choice_data_list": [
+        "Kh-Không, không có chuyện chi đâu ạ!"
+      ],
+      "jpchoice_data_list": [
+        "ど、どうもしていらっしゃらなくて！"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Trainer-san? Kiểu nói chuyện đó là sao vậy ạ?",
+      "jpname": "メジロマックイーン",
+      "jptext": "……トレーナーさん？\nその言葉遣いは？",
+      "choice_data_list": [
+        "X-Xin lỗi em! Nghe kỳ cục lắm nhỉ!",
+        "X-Xin lỗi em! Nghe kỳ lắm phải không!"
+      ],
+      "jpchoice_data_list": [
+        "ご、ごめん！変だったよな！",
+        "ご、ごめん！変だったよね！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thật không thể chấp nhận được cái lỗi sơ đẳng thế này. Mình phải nhanh chóng rèn luyện cách ăn nói và cử chỉ sao cho thật thanh lịch mới được......!",
+      "jpname": "モノローグ",
+      "jptext": "こんな失態なんて、もってのほかだ。\n一刻も早く、品のある言葉遣いや\n振る舞いを身につけなければ……！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Thật tình.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……もう。"
+    },
+    {
+      "name": "Các fan nhà Mejiro",
+      "text": "(......Xôn xao, thì thầm)",
+      "jpname": "メジロ家のファンたち",
+      "jptext": "（……ざわざわ、ひそひそ）",
+      "choice_data_list": [
+        "(Hôm nay fan của McQueen cũng lại......)"
+      ],
+      "jpchoice_data_list": [
+        "（今日もマックイーンのファンが……）"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trainer-san, anh có rảnh không ạ? Hôm nay em có 1 đề xuất này.",
+      "jpname": "メジロマックイーン",
+      "jptext": "トレーナーさん、よろしいですか？\n本日1つ提案があって。",
+      "choice_data_list": [
+        "G-Gì thế em?"
+      ],
+      "jpchoice_data_list": [
+        "なっ、なに？"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trước đó chúng ta di chuyển sang chỗ khác nhé ạ? Ở đây dễ gây chú ý quá mức mất.",
+      "jpname": "メジロマックイーン",
+      "jptext": "その前に移動しませんこと？\nここでは目立ちすぎてしまいますから。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Đến tầm khu vực này thì chẳng có ai nữa rồi nhỉ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……この辺りまで来れば\n誰もいませんわね。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Thế nên là——",
+      "jpname": "メジロマックイーン",
+      "jptext": "ということで――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Này thì!",
+      "jpname": "メジロマックイーン",
+      "jptext": "えいっ！"
+    },
+    {
+      "name": "",
+      "text": "(Xịt——!)",
+      "jpname": "モノローグ",
+      "jptext": "（ピシャーッ！）",
+      "choice_data_list": [
+        "Lạnh quá!?"
+      ],
+      "jpchoice_data_list": [
+        "冷たい！？"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Nào, em cũng chuẩn bị sẵn súng nước cho anh rồi đấy ạ! Anh cứ tha hồ bắn nước vào em đi!",
+      "jpname": "メジロマックイーン",
+      "jptext": "さあ、貴方用の水鉄砲も用意していますわ！\n存分に私へ水をおかけなさい！",
+      "choice_data_list": [
+        "Hả, chuyện này là sao cơ!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ、どういうこと！？"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Đúng như nghĩa đen đó ạ. Kìa kìa, anh sơ hở đầy ra kia kìa!",
+      "jpname": "メジロマックイーン",
+      "jptext": "そのままの意味ですっ。\nほうら、隙だらけですわよ！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Này thì, này thì này!!",
+      "jpname": "メジロマックイーン",
+      "jptext": "えいっ、えいえいっ！！",
+      "choice_data_list": [
+        "Kh-Khoan đã!!"
+      ],
+      "jpchoice_data_list": [
+        "ま、待って！！"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Không có khoan nhượng gì hết ạ! Hì hì...... nào, nhanh lên đi anh!",
+      "jpname": "メジロマックイーン",
+      "jptext": "待ったはなしです！\nふふっ……ほら、早くっ！"
+    },
+    {
+      "name": "",
+      "text": "Xem ra Mejiro McQueen chẳng thèm nghe lời can ngăn nào nữa rồi. Nếu vậy thì đúng như lời em ấy nói——",
+      "jpname": "モノローグ",
+      "jptext": "どうやらメジロマックイーンは\n聞く耳を持たないようだ。\nならば彼女の言う通り――",
+      "choice_data_list": [
+        "Được rồi, với em anh cũng không 'khoan nhượng' nữa đâu nhé!",
+        "Được thôi, anh cũng chẳng 'khoan nhượng' với em đâu đấy!"
+      ],
+      "jpchoice_data_list": [
+        "わかった、君も『待った』はなしだぞ！",
+        "わかった、貴方も『待った』はなしだよ！"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Vâng ạ, anh cứ nhào vô đi!",
+      "jpname": "メジロマックイーン",
+      "jptext": "ええ、かかってらっしゃいっ！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Ướt nhẹp hết cả rồi ạ......",
+      "jpname": "メジロマックイーン",
+      "jptext": "びっしょりですわ～……。",
+      "choice_data_list": [
+        "Anh xin lỗi......"
+      ],
+      "jpchoice_data_list": [
+        "ごめん……"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Hì hì. Anh đừng xin lỗi ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……ふふっ。謝らないでください。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Bởi vì anh luôn hết mình đối diện với mọi chuyện như thế, nên em mới có thể là chính mình được đấy ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "そうやっていつでも本気で\n向き合ってくれる貴方だから、\n私は私でいられるのです。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trainer-san. Bản thân anh vốn dĩ đã là một người tuyệt vời rồi. Anh không cần phải gồng mình lên một cách gượng gạo đâu ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "トレーナーさん。貴方は元から\n素敵な方。変に力む必要はありませんわ。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Bởi vì anh chính là 'Trainer của Mejiro McQueen' do chính em lựa chọn cơ mà.",
+      "jpname": "メジロマックイーン",
+      "jptext": "だって貴方は私が選んだ\n『メジロマックイーンのトレーナー』\nなのですから。",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Hì hì...... mà nghĩ lại thì, em cũng hơi nghịch ngợm quá đà mất rồi.",
+      "jpname": "メジロマックイーン",
+      "jptext": "ふふっ……それにしても、\n少しはしゃぎすぎてしまいました。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Chuyện này cũng là tại anh đấy nhé? ......Em đùa thôi ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "これも貴方のせいかしら？\n……なんて。"
+    },
+    {
+      "name": "",
+      "text": "Và ngày hôm sau——",
+      "jpname": "モノローグ",
+      "jptext": "そして翌日――",
+      "choice_data_list": [
+        "McQueen, thành tích thời gian tốt lắm đấy!"
+      ],
+      "jpchoice_data_list": [
+        "マックイーン、いいタイムだよ！"
+      ]
+    },
+    {
+      "name": "Fan nhà Mejiro A",
+      "text": "Ôi chao! Trainer-san của McQueen-san trông phong thái cũng thật oai nghiêm quá đi!",
+      "jpname": "メジロ家のファンA",
+      "jptext": "まあ～っ！　マックイーンさんの\nトレーナーさんも凜々しい\n立ち振る舞いですわね～！"
+    },
+    {
+      "name": "Fan nhà Mejiro B",
+      "text": "Chẳng cần nói chuyện trực tiếp cũng hiểu rõ được ngay! Sự gắn kết bền chặt giữa hai người đó! Thật mỹ lệ làm sao!",
+      "jpname": "メジロ家のファンB",
+      "jptext": "お話しせずともわかりますわっ！\nあのお2人の絆の固さ！　麗しいですわ！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Hì hì.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……ふふっ。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "——Này, Trainer-san.",
+      "jpname": "メジロマックイーン",
+      "jptext": "――ね。トレーナーさん。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Chẳng cần phải gồng mình cứng nhắc, cứ là chính mình như mọi khi thôi. Trainer-san của em vốn dĩ đã là một người tuyệt vời rồi đúng không ạ?",
+      "jpname": "メジロマックイーン",
+      "jptext": "肩肘をはらずとも、いつも通りでも。\n私のトレーナーさんは\n素晴らしい方でしたでしょう？"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Vậy nên từ giờ anh đừng tự ép bản thân nữa nhé ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "だからもう無理はなさらないでくださいね。",
+      "choice_data_list": [
+        "Ừ, anh hiểu rồi",
+        "Ừm, anh biết rồi mà"
+      ],
+      "jpchoice_data_list": [
+        "ああ、わかったよ",
+        "うん、わかったよ"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Hì hì, may quá ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "ふふっ、よかった。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Tại vì, thấy anh cứng nhắc thái quá như thế——",
+      "jpname": "メジロマックイーン",
+      "jptext": "だって、堅苦しすぎる貴方、だなんて――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "——tự dưng em lại thấy hơi cô đơn đấy ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "――なんだか寂しいんですもの。"
+    },
+    {
+      "name": "Fan nhà Mejiro B",
+      "text": "Chúng tôi đã chuẩn bị băng rôn thêu bằng chỉ vàng thượng hạng nhất, xứng tầm với hào quang của McQueen-san đấy ạ!",
+      "jpname": "メジロ家のファンB",
+      "jptext": "マックイーンさんの輝きにふさわしい\n最高級の金糸で横断幕をご用意しましたの～！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Ôi......! Cảm ơn mọi người rất nhiều. Để đáp lại sự kỳ vọng của mọi người, tôi sẽ nỗ lực rèn luyện mỗi ngày ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "まあ……！　ありがとうございます。\nいただいた期待に応えられるよう、\n日々精進いたしますわ。",
+      "choice_data_list": [
+        "(Fan của em ấy nhiệt huyết kinh khủng......!)"
+      ],
+      "jpchoice_data_list": [
+        "（彼女のファンは熱量がすごい……！）"
+      ]
+    },
+    {
+      "name": "Fan nhà Mejiro C",
+      "text": "Hà...... đến dáng vẫy tay thôi cũng thật mỹ lệ...... Phẩm chất cao quý của McQueen-san đúng là không có giới hạn mà.",
+      "jpname": "メジロ家のファンC",
+      "jptext": "はあ……手を振る姿も麗しい……。\nマックイーンさんの品は天井知らずですわ～。"
+    },
+    {
+      "name": "Fan nhà Mejiro D",
+      "text": "Tôi chưa từng trực tiếp trò chuyện với vị Trainer-sama hướng dẫn tiểu thư bao giờ, nhưng...... chắc hẳn anh ấy cũng là một người tuyệt vời lắm.",
+      "jpname": "メジロ家のファンD",
+      "jptext": "指導者のトレーナー様とは、\n直接お話ししたことはありませんが……\nきっと彼も素晴らしい方なんでしょう。"
+    },
+    {
+      "name": "Fan nhà Mejiro D",
+      "text": "Tôi chưa từng trực tiếp trò chuyện với vị Trainer-sama hướng dẫn tiểu thư bao giờ, nhưng...... chắc hẳn cô ấy cũng là một người tuyệt vời lắm.",
+      "jpname": "メジロ家のファンD",
+      "jptext": "指導者のトレーナー様とは、\n直接お話ししたことはありませんが……\nきっと彼女も素晴らしい方なんでしょう。"
+    },
+    {
+      "name": "Fan nhà Mejiro E",
+      "text": "Chắc chắn phải là một người vừa có lễ nghi chuẩn mực vừa có phong thái uy nghiêm lắm đấy! Là người do chính McQueen-san lựa chọn mà, tuyệt đối không thể nói năng xoàng xĩnh được đâu!",
+      "jpname": "メジロ家のファンE",
+      "jptext": "きっとマナーも貫禄もある御人ですわ！\nマックイーンさんが選んだ方ですもの、\nヘボなことは言いませんわよ！",
+      "choice_data_list": [
+        "(Nói năng xoàng xĩnh sao!?)"
+      ],
+      "jpchoice_data_list": [
+        "（ヘボなこと！？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sống lưng tôi bỗng lạnh toát. Lỡ như vì một sơ suất nào đó mà bản thân khiến fan của Mejiro McQueen thất vọng, thậm chí còn......",
+      "jpname": "モノローグ",
+      "jptext": "背筋がぞわっとする。もしも何かの\nきっかけで自分がメジロマックイーンの\nファンを幻滅させ、さらには……。",
+      "choice_data_list": [
+        "(Nếu đến cả McQueen cũng bị mất mặt theo thì......!)"
+      ],
+      "jpchoice_data_list": [
+        "（マックイーンまで幻滅されたら……！）"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trainer-san? Anh có chuyện gì sao ạ?",
+      "jpname": "メジロマックイーン",
+      "jptext": "トレーナーさん？\nどうかいたしまして？",
+      "choice_data_list": [
+        "Kh-Không, không có chuyện chi đâu ạ!"
+      ],
+      "jpchoice_data_list": [
+        "ど、どうもしていらっしゃらなくて！"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Trainer-san? Kiểu nói chuyện đó là sao vậy ạ?",
+      "jpname": "メジロマックイーン",
+      "jptext": "……トレーナーさん？\nその言葉遣いは？",
+      "choice_data_list": [
+        "X-Xin lỗi em! Nghe kỳ cục lắm nhỉ!",
+        "X-Xin lỗi em! Nghe kỳ lắm phải không!"
+      ],
+      "jpchoice_data_list": [
+        "ご、ごめん！変だったよな！",
+        "ご、ごめん！変だったよね！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thật không thể chấp nhận được cái lỗi sơ đẳng thế này. Mình phải nhanh chóng rèn luyện cách ăn nói và cử chỉ sao cho thật thanh lịch mới được......!",
+      "jpname": "モノローグ",
+      "jptext": "こんな失態なんて、もってのほかだ。\n一刻も早く、品のある言葉遣いや\n振る舞いを身につけなければ……！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Thật tình.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……もう。"
+    },
+    {
+      "name": "Các fan nhà Mejiro",
+      "text": "(......Xôn xao, thì thầm)",
+      "jpname": "メジロ家のファンたち",
+      "jptext": "（……ざわざわ、ひそひそ）",
+      "choice_data_list": [
+        "(Hôm nay fan của McQueen cũng lại......)"
+      ],
+      "jpchoice_data_list": [
+        "（今日もマックイーンのファンが……）"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trainer-san, anh có rảnh không ạ? Hôm nay em có 1 đề xuất này.",
+      "jpname": "メジロマックイーン",
+      "jptext": "トレーナーさん、よろしいですか？\n本日1つ提案があって。",
+      "choice_data_list": [
+        "G-Gì thế em?"
+      ],
+      "jpchoice_data_list": [
+        "なっ、なに？"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trước đó chúng ta di chuyển sang chỗ khác nhé ạ? Ở đây dễ gây chú ý quá mức mất.",
+      "jpname": "メジロマックイーン",
+      "jptext": "その前に移動しませんこと？\nここでは目立ちすぎてしまいますから。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Đến tầm khu vực này thì chẳng có ai nữa rồi nhỉ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……この辺りまで来れば\n誰もいませんわね。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Thế nên là——",
+      "jpname": "メジロマックイーン",
+      "jptext": "ということで――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Này thì!",
+      "jpname": "メジロマックイーン",
+      "jptext": "えいっ！"
+    },
+    {
+      "name": "",
+      "text": "(Xịt——!)",
+      "jpname": "モノローグ",
+      "jptext": "（ピシャーッ！）",
+      "choice_data_list": [
+        "Lạnh quá!?"
+      ],
+      "jpchoice_data_list": [
+        "冷たい！？"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Nào, em cũng chuẩn bị sẵn súng nước cho anh rồi đấy ạ! Anh cứ tha hồ bắn nước vào em đi!",
+      "jpname": "メジロマックイーン",
+      "jptext": "さあ、貴方用の水鉄砲も用意していますわ！\n存分に私へ水をおかけなさい！",
+      "choice_data_list": [
+        "Hả, chuyện này là sao cơ!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ、どういうこと！？"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Đúng như nghĩa đen đó ạ. Kìa kìa, anh sơ hở đầy ra kia kìa!",
+      "jpname": "メジロマックイーン",
+      "jptext": "そのままの意味ですっ。\nほうら、隙だらけですわよ！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Này thì, này thì này!!",
+      "jpname": "メジロマックイーン",
+      "jptext": "えいっ、えいえいっ！！",
+      "choice_data_list": [
+        "Kh-Khoan đã!!"
+      ],
+      "jpchoice_data_list": [
+        "ま、待って！！"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Không có khoan nhượng gì hết ạ! Hì hì...... nào, nhanh lên đi anh!",
+      "jpname": "メジロマックイーン",
+      "jptext": "待ったはなしです！\nふふっ……ほら、早くっ！"
+    },
+    {
+      "name": "",
+      "text": "Xem ra Mejiro McQueen chẳng thèm nghe lời can ngăn nào nữa rồi. Nếu vậy thì đúng như lời em ấy nói——",
+      "jpname": "モノローグ",
+      "jptext": "どうやらメジロマックイーンは\n聞く耳を持たないようだ。\nならば彼女の言う通り――",
+      "choice_data_list": [
+        "Được rồi, với em anh cũng không 'khoan nhượng' nữa đâu nhé!",
+        "Được thôi, anh cũng chẳng 'khoan nhượng' với em đâu đấy!"
+      ],
+      "jpchoice_data_list": [
+        "わかった、君も『待った』はなしだぞ！",
+        "わかった、貴方も『待った』はなしだよ！"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Vâng ạ, anh cứ nhào vô đi!",
+      "jpname": "メジロマックイーン",
+      "jptext": "ええ、かかってらっしゃいっ！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Ướt nhẹp hết cả rồi ạ......",
+      "jpname": "メジロマックイーン",
+      "jptext": "びっしょりですわ～……。",
+      "choice_data_list": [
+        "Anh xin lỗi......"
+      ],
+      "jpchoice_data_list": [
+        "ごめん……"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Hì hì. Anh đừng xin lỗi ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……ふふっ。謝らないでください。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Bởi vì anh luôn hết mình đối diện với mọi chuyện như thế, nên em mới có thể là chính mình được đấy ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "そうやっていつでも本気で\n向き合ってくれる貴方だから、\n私は私でいられるのです。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trainer-san. Bản thân anh vốn dĩ đã là một người tuyệt vời rồi. Anh không cần phải gồng mình lên một cách gượng gạo đâu ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "トレーナーさん。貴方は元から\n素敵な方。変に力む必要はありませんわ。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Bởi vì anh chính là 'Trainer của Mejiro McQueen' do chính em lựa chọn cơ mà.",
+      "jpname": "メジロマックイーン",
+      "jptext": "だって貴方は私が選んだ\n『メジロマックイーンのトレーナー』\nなのですから。",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Hì hì...... mà nghĩ lại thì, em cũng hơi nghịch ngợm quá đà mất rồi.",
+      "jpname": "メジロマックイーン",
+      "jptext": "ふふっ……それにしても、\n少しはしゃぎすぎてしまいました。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Chuyện này cũng là tại anh đấy nhé? ......Em đùa thôi ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "これも貴方のせいかしら？\n……なんて。"
+    },
+    {
+      "name": "",
+      "text": "Và ngày hôm sau——",
+      "jpname": "モノローグ",
+      "jptext": "そして翌日――",
+      "choice_data_list": [
+        "McQueen, thành tích thời gian tốt lắm đấy!"
+      ],
+      "jpchoice_data_list": [
+        "マックイーン、いいタイムだよ！"
+      ]
+    },
+    {
+      "name": "Fan nhà Mejiro A",
+      "text": "Ôi chao! Trainer-san của McQueen-san trông phong thái cũng thật oai nghiêm quá đi!",
+      "jpname": "メジロ家のファンA",
+      "jptext": "まあ～っ！　マックイーンさんの\nトレーナーさんも凜々しい\n立ち振る舞いですわね～！"
+    },
+    {
+      "name": "Fan nhà Mejiro B",
+      "text": "Chẳng cần nói chuyện trực tiếp cũng hiểu rõ được ngay! Sự gắn kết bền chặt giữa hai người đó! Thật mỹ lệ làm sao!",
+      "jpname": "メジロ家のファンB",
+      "jptext": "お話しせずともわかりますわっ！\nあのお2人の絆の固さ！　麗しいですわ！"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "......Hì hì.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……ふふっ。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "——Này, Trainer-san.",
+      "jpname": "メジロマックイーン",
+      "jptext": "――ね。トレーナーさん。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Chẳng cần phải gồng mình cứng nhắc, cứ là chính mình như mọi khi thôi. Trainer-san của em vốn dĩ đã là một người tuyệt vời rồi đúng không ạ?",
+      "jpname": "メジロマックイーン",
+      "jptext": "肩肘をはらずとも、いつも通りでも。\n私のトレーナーさんは\n素晴らしい方でしたでしょう？"
+    },
+    {
+      "name": "Mejiro Bright",
+      "text": "Ái chà? Ryan Onee-sama, sao chị lại đứng chắn đường thế ạ?",
+      "jpname": "メジロブライト",
+      "jptext": "あら～？　ライアンお姉さま、\nどうして通せんぼなさるの～？"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "À, chuyện đó là...... Tại McQueen bây giờ đang có bầu không khí tốt đẹp lắm nên......!",
+      "jpname": "メジロライアン",
+      "jptext": "そ、それは……っ\nマックイーンが今\nとってもいい雰囲気だし……！"
+    },
+    {
+      "name": "Mejiro Dober",
+      "text": "? Chẳng phải vẫn như mọi khi sao? Dù sao người đang ở cùng cũng là Trainer mà, đúng không?",
+      "jpname": "メジロドーベル",
+      "jptext": "？　別にいつも通りじゃない？\nだって一緒にいるのって\nトレーナーなんでしょう？"
+    },
+    {
+      "name": "Mejiro Palmer",
+      "text": "......Không đâu, cái bầu không khí kia khác hẳn đấy. Chắc chắn McQueen đang mong chờ câu nói tiếp theo của Trainer-san đấy......!",
+      "jpname": "メジロパーマー",
+      "jptext": "……いや、あの雰囲気は違うね。\nきっとマックイーンはトレーナーさんの\n次の一言に期待してるはず……！"
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "Hì hì. Palmer, bình tĩnh nào. Nếu cứ rướn người ra thêm nữa là hai người họ phát hiện ra đấy?",
+      "jpname": "メジロアルダン",
+      "jptext": "ふふっ。パーマー、落ち着いて。\nそれ以上身を乗り出せば、\nお2人にも悟られてしまいますよ？"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "............",
+      "jpname": "メジロマックイーン",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Tại sao mọi người lại có mặt ở đây hết vậy hả!?",
+      "jpname": "メジロマックイーン",
+      "jptext": "なんで皆さん、いらっしゃいますの～っ！？"
+    },
+    {
+      "name": "Nhà Mejiro",
+      "text": "Kyaaaa!? Waaaaa!",
+      "jpname": "メジロ家",
+      "jptext": "きゃああ～～っ！？\nわあああああ～っ！"
+    },
+    {
+      "name": "",
+      "text": "Mejiro McQueen vừa đỏ mặt vừa chạy về phía các Mã Nương nhà Mejiro đang nấp sau mỏm đá.",
+      "jpname": "モノローグ",
+      "jptext": "メジロマックイーンは赤面しながら、\n岩場に隠れていたメジロ家のウマ娘たちの\nほうへと走っていくのだった。"
+    }
+  ]
+}

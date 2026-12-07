@@ -1,0 +1,558 @@
+{
+  "title": "Lễ Tri Ân người hâm mộ",
+  "jptitle": "ファン感謝祭",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm nay là ngày diễn ra \"Đại lễ Tri Ân người hâm mộ\"! Các Mã Nương sẽ giao lưu cùng người hâm mộ thông qua vô vàn tiết mục sôi nổi, thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "今日は『ファン大感謝祭』の日！\nウマ娘たちが様々な催しで、\nファンと交流するのだが――"
+    },
+    {
+      "name": "Đội trưởng SP",
+      "text": "—Điện hạ, công tác kiểm tra an toàn đã hoàn tất. Vì không có vấn đề gì nên chúng tôi xin phép đứng quan sát ở bên ngoài.",
+      "jpname": "SP隊長",
+      "jptext": "――殿下、安全確認が終了しました。\n問題ないため我々は外で見守っております。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Cảm ơn mọi người nhiều. Nhưng mà... thật sự như vậy có ổn không?",
+      "jpname": "ファインモーション",
+      "jptext": "ありがとうございます。\nけれど……本当によいのですか？"
+    },
+    {
+      "name": "",
+      "text": "—Lẽ ra bình thường, lần này em ấy đã không được phép tham dự.",
+      "jpname": "モノローグ",
+      "jptext": "――本来であれば、彼女は今回\n参加を許されなかったはずだった。"
+    },
+    {
+      "name": "",
+      "text": "Từ sau những màn trình diễn ở Cấp Classic, độ nổi tiếng của em ngày một tăng cao. Riêng lần này, phía hộ tống đánh giá không thể đảm bảo an toàn giữa biển người hâm mộ chen chúc. Thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "クラシック級での活躍から人気は増す一方。\n今回に限っては、ファンでごったがえす中で\n安全が保障できないという判断だ。だが――"
+    },
+    {
+      "name": "Đội trưởng SP",
+      "text": "\"—Ngài nhất quyết muốn để Điện hạ tham dự lễ hội này bằng được sao.\"",
+      "jpname": "SP隊長",
+      "jptext": "『――どうしても殿下を、\n催しに参加させたいと仰るのですね』"
+    },
+    {
+      "name": "",
+      "text": "Cách đây ít lâu, tôi đã trực tiếp đến thương lượng với Đội trưởng đội cận vệ để xin phép cho Fine Motion được tham gia. Bởi tôi tin điều này thực sự cần thiết cho em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "少し前、護衛隊長にファインモーションの\n参加を許してもらうため、直談判を行った。\n彼女のために絶対必要だと考えたからだ。",
+      "choice_data_list": [
+        "Tôi không muốn em ấy quen với nỗi cô đơn"
+      ],
+      "jpchoice_data_list": [
+        "寂しさに慣れてほしくないんです"
+      ]
+    },
+    {
+      "name": "Đội trưởng SP",
+      "text": "\"...Tôi hết lòng kính trọng Điện hạ. Vì thế nên tôi mới luôn phục tùng ngài như chủ nhân. Nhưng mà...\"",
+      "jpname": "SP隊長",
+      "jptext": "『……私は、殿下を心より尊敬しています。\n故に、主として従って参りました。\nですが……』"
+    },
+    {
+      "name": "Đội trưởng SP",
+      "text": "\"...Tôi sẽ thuyết phục trụ sở chính ở quê nhà. Ngài có thể hợp tác cùng tôi không?\"",
+      "jpname": "SP隊長",
+      "jptext": "『……国の本部を説得します。\nご協力いただけますか？』"
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, với tư cách đại diện phía học viện, tôi cũng trực tiếp trao đổi với trụ sở chính, và cuối cùng em ấy đã được chấp thuận cho tham gia.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、自分が学園代表として\n本部にも話を通し、参加を許されたのだった。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Chắc hẳn anh đã vất vả cố gắng nhiều lắm nhỉ. Cảm ơn anh nhé.",
+      "jpname": "ファインモーション",
+      "jptext": "きっと、たくさん頑張ってくれたんだよね。\nありがとう。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Đội trưởng cũng vất vả rồi.",
+      "jpname": "ファインモーション",
+      "jptext": "隊長も、ご苦労さまでした。"
+    },
+    {
+      "name": "Đội trưởng SP",
+      "text": "Nhiệm vụ của tôi là bảo vệ cuộc sống học đường của Điện hạ. Nếu biện pháp đối phó lại là bắt ngài không được tham dự, thì lòng tự trọng của tôi không cho phép làm thế.",
+      "jpname": "SP隊長",
+      "jptext": "私の仕事は、殿下の学園生活を\nお守りすること。不参加が対策では、\nプライドが許せなかっただけです。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Hihi... vậy sao. Thật lòng cảm ơn cả hai người nhiều lắm.",
+      "jpname": "ファインモーション",
+      "jptext": "ふふ……そうですか。\n本当に2人とも、ありがとう。"
+    },
+    {
+      "name": "Phát thanh học viện",
+      "text": "\"Môn thi đấu tiếp theo là Chạy Đua Trả Lời Câu Hỏi! Xin mời các học viên tham dự tập trung.\"",
+      "jpname": "校内放送",
+      "jptext": "『続いての競技は、ランニングクイズ！\n参加の生徒はお集まりください』"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "A! Sắp bắt đầu rồi kìa! Vậy em đi trước nhé!",
+      "jpname": "ファインモーション",
+      "jptext": "あ！　始まるみたい！\nそれじゃあ、行ってきます！"
+    },
+    {
+      "name": "Các fan",
+      "text": "Fine Motion!! Cố lênnnnn!!",
+      "jpname": "ファンたち",
+      "jptext": "ファインモーション！！\n頑張れ～～～～ッッ！！"
+    },
+    {
+      "name": "",
+      "text": "Giữa tiếng hò reo vang dội của người hâm mộ, cuộc thi Chạy Đua Trả Lời Câu Hỏi chính thức khai màn...",
+      "jpname": "モノローグ",
+      "jptext": "ファンの大歓声の中、\nランニングクイズの競技は始まり――"
+    },
+    {
+      "name": "MC sự kiện",
+      "text": "\"—Chưa mắc bất kỳ lỗi sai nào tính đến hiện tại! Về nhất là Fine Motion-san, và đây là câu hỏi cuối cùng!\"",
+      "jpname": "イベント司会",
+      "jptext": "『――ここまでノーミス！\n1着で来ましたファインモーションさん、\n最後の問題です！』"
+    },
+    {
+      "name": "MC sự kiện",
+      "text": "\"Có một bài hát nhạc kịch nổi tiếng bắt đầu bằng âm 'Đô', vậy trong tiếng Anh, chữ 'Đô' (Doe) ở đây mang ý nghĩa gì ạ?\"",
+      "jpname": "イベント司会",
+      "jptext": "『ド、から始まる有名なミュージカルの\n曲がありますが、英語だとこちらのドは\n何を意味するのでしょうか？』"
+    },
+    {
+      "name": "Fan",
+      "text": "Ồ, câu hỏi tiếng Anh kìa! Đúng là câu hỏi cho điểm luôn rồi!",
+      "jpname": "ファン",
+      "jptext": "おっ、英語の問題！\nこれはサービス問題だな！"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "...Đô.",
+      "jpname": "ファインモーション",
+      "jptext": "……ド。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Đô rê mi, rê đô, đô rê mi rê đô rê♪",
+      "jpname": "ファインモーション",
+      "jptext": "ドレミ～レド、\nドレミレドレ～♪"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Á, lỡ hát nhầm mất rồi.",
+      "jpname": "ファインモーション",
+      "jptext": "あっ、間違えちゃった。"
+    },
+    {
+      "name": "Khán giả",
+      "text": "C-cái vừa nãy... nghĩ kiểu gì cũng là bài hát đó mà nhỉ...!?",
+      "jpname": "観客たち",
+      "jptext": "い、今の……どう考えても\nあの曲だよな……！？"
+    },
+    {
+      "name": "MC sự kiện",
+      "text": "À, à ừm... Sai sạch sành sanh rồi nhỉ? Rất tiếc, không chính xác rồi ạ!",
+      "jpname": "イベント司会",
+      "jptext": "え、ええと……全部が違います？　ね？\n残念、不正解ですー！"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Ahaha, bất giác em lại ngân nga hát theo mất tiêu♪",
+      "jpname": "ファインモーション",
+      "jptext": "あはは～、思わず歌っちゃった♪"
+    },
+    {
+      "name": "Các fan",
+      "text": "Hóa ra Fine Motion... thật ra cũng có nét tưng tửng ghê nhỉ...?",
+      "jpname": "ファンたち",
+      "jptext": "ファインモーションって……\n実はけっこう変わってる……？"
+    },
+    {
+      "name": "",
+      "text": "Dù trả lời sai câu đố, nhưng Fine Motion vẫn khuấy động bầu không khí của khán giả vô cùng sôi nổi.",
+      "jpname": "モノローグ",
+      "jptext": "クイズこそ外したが、しっかり\n観客を盛り上げたファインモーションだった。"
+    },
+    {
+      "name": "MC sự kiện",
+      "text": "\"Quán ramen tọa lạc ở cửa bắc nhà ga mang tên Kenkengakugaku. Chủ quán nơi đó từng...\"",
+      "jpname": "イベント司会",
+      "jptext": "『駅の北口に店を構えるラーメン屋、\n喧々諤々【けんけんがくがく】。\nその店主が――』"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Đáp án là \"Ikebukuro\"!",
+      "jpname": "ファインモーション",
+      "jptext": "答えは『池袋』！"
+    },
+    {
+      "name": "Khán giả",
+      "text": "Ồooooooooo!? Trả lời ngay tắp lự luôn!",
+      "jpname": "観客たち",
+      "jptext": "おおおおおおお～～～～！？\n即答だ！"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Có lẽ phần tiếp theo của câu hỏi là: \"Quán ăn cội nguồn nơi vị chủ quán đó từng theo học nghề nằm ở nhà ga nào?\"",
+      "jpname": "ファインモーション",
+      "jptext": "恐らく問題文の続きは、\n『その店主が修行していたルーツの\nお店があるのは何駅？』"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Vốn dĩ chủ quán từng theo học việc ở hai cửa tiệm là \"Kankangakugaku\" và \"Kenkengougou\"...",
+      "jpname": "ファインモーション",
+      "jptext": "元々、『侃侃諤諤【かんかんがくがく】』と\n『喧喧囂囂【けんけんごうごう】』の\n2店舗で店主は修行なさっていて……。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Tại \"Kankangakugaku\" chủ yếu học về quản lý kinh doanh, còn cội nguồn hương vị ramen thực chất lại xuất phát từ \"Kenkengougou\", nên trong trường hợp này Ikebukuro mới là đáp án đúng!",
+      "jpname": "ファインモーション",
+      "jptext": "『侃侃諤諤』では主に経営の勉強、\nラーメンのルーツ自体は『喧喧囂囂』\nだからこの場合は池袋が正解！"
+    },
+    {
+      "name": "MC sự kiện",
+      "text": "Không hổ danh là Fine Motion-san, hoàn toàn chính xác! Đây vốn là câu hỏi siêu khó mà càng là người mê ramen càng dễ trả lời nhầm, thật quá xuất sắc ạ!",
+      "jpname": "イベント司会",
+      "jptext": "さすがファインモーションさん、大正解！\nこちらはラーメン好きほど間違える\n超難問でしたが、素晴らしいです！"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Tên quán cũng chính là gợi ý đấy ạ! Kìa, chữ mở đầu là \"Kenken\" mà♪",
+      "jpname": "ファインモーション",
+      "jptext": "店名がヒントにもなっているんですよ！\nほら、最初が『喧喧【けんけん】』だから♪"
+    },
+    {
+      "name": "Người tự xưng sành ăn ramen",
+      "text": "Tình yêu và vốn kiến thức uyên thâm về ramen... Fine Motion, không thể xem thường được. Liệu cô ấy có trở thành \"Hắc Thuyền\" khai mở kỷ nguyên mới của giới ramen chăng...",
+      "jpname": "自称ラーメン通",
+      "jptext": "ラーメンへの愛と深い知識……\nファインモーション、侮れん。\nラーメン界の黒船たりえるか……。"
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, Fine Motion đã giành được thành tích tuyệt vời và khiến toàn bộ khán giả phấn khích tột độ!",
+      "jpname": "モノローグ",
+      "jptext": "こうして、ファインモーションは\n見事な結果を残し、\n観客を大いに沸かせた！"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Hì, người nóng bừng lên hết cả rồi! Dù mới chạy có một tẹo thôi đấy!",
+      "jpname": "ファインモーション",
+      "jptext": "ひゃ～、ほっかほか！\n軽くしか走っていないのに！",
+      "choice_data_list": [
+        "Tại sức nóng từ các fan cũng kinh khủng quá mà",
+        "Cũng tại khán giả cổ vũ nhiệt tình quá đấy"
+      ],
+      "jpchoice_data_list": [
+        "ファンの熱気もすごかったからな",
+        "ファンの熱気もすごかったからね"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Vâng, thật sự là...",
+      "jpname": "ファインモーション",
+      "jptext": "うん、本当に――"
+    },
+    {
+      "name": "Các fan",
+      "text": "Fineeee!! Fine Motion, cố lênnn!",
+      "jpname": "ファンたち",
+      "jptext": "ファイン～～～～っ！！\nファインモーション、がんばれーー！"
+    },
+    {
+      "name": "Các fan",
+      "text": "Ahaha! Hay lắm Fine! Tiến lên nàooo...",
+      "jpname": "ファンたち",
+      "jptext": "あははっ！　いいぞファイン！\nいけーっ……――"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Những tiếng hô vang \"Fine Motion\", hôm nay em nghe thấy rõ ràng hơn mọi khi nhiều.",
+      "jpname": "ファインモーション",
+      "jptext": "『ファインモーション』って声が、\nいつもよりはっきり聞こえたの。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "...Tại sao mọi người lại dốc sức cổ vũ cho em đến như vậy nhỉ?",
+      "jpname": "ファインモーション",
+      "jptext": "……どうしてあんなに、\n一生懸命応援してくれるのかな？",
+      "choice_data_list": [
+        "Vì họ say mê bước chạy của em đấy",
+        "Tại họ trót yêu dáng chạy của em rồi"
+      ],
+      "jpchoice_data_list": [
+        "君の走りに惚れ込んでるから",
+        "貴方の走りに惚れ込んでるから"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Điều đó có nghĩa là...",
+      "jpname": "ファインモーション",
+      "jptext": "それって――"
+    },
+    {
+      "name": "Mã Nương khóa dưới",
+      "text": "A, à ừm...! Cho em xin một chút thời gian được không ạ...!",
+      "jpname": "後輩ウマ娘",
+      "jptext": "あ、あの……！\n今ちょっと、いいでしょうか……！"
+    },
+    {
+      "name": "Mã Nương khóa dưới",
+      "text": "Em... em muốn nói lời cảm ơn với Fine-san ạ!",
+      "jpname": "後輩ウマ娘",
+      "jptext": "私……\nファインさんにお礼を言いたいんです！"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Cảm ơn...?",
+      "jpname": "ファインモーション",
+      "jptext": "お礼……？"
+    },
+    {
+      "name": "Mã Nương khóa dưới",
+      "text": "Vâng! Cảm ơn chị vì đã chạy một cách đầy tận hưởng như thế... ạ!",
+      "jpname": "後輩ウマ娘",
+      "jptext": "はい！　楽しんで走ってくれて、\nありがとうございます……って！"
+    },
+    {
+      "name": "Mã Nương khóa dưới",
+      "text": "Trước đây em chưa từng nghĩ rằng mình được phép tận hưởng cuộc đua đâu. Em cứ nghĩ điều đó chỉ dành riêng cho những người mạnh mẽ thôi.",
+      "jpname": "後輩ウマ娘",
+      "jptext": "私、レースを楽しんでいいなんて、\n考えたこともなかったんです。\nそんなの、強い人にしか許されてないって。"
+    },
+    {
+      "name": "Mã Nương khóa dưới",
+      "text": "Nhưng mà... khi nhìn thấy bước chạy của Fine-san, em cảm thấy như có thứ gì đó trong lòng mình được cởi bỏ...",
+      "jpname": "後輩ウマ娘",
+      "jptext": "でも……ファインさんの走りを見て、\n何かが、ほどけていく感じがして……。"
+    },
+    {
+      "name": "Mã Nương khóa dưới",
+      "text": "À, tuyệt thật đấy nhỉ. Hóa ra đường đua lại vui vẻ đến thế sao.",
+      "jpname": "後輩ウマ娘",
+      "jptext": "ああ、いいな～って。\nレースって、楽しそうだなぁって。"
+    },
+    {
+      "name": "Mã Nương khóa dưới",
+      "text": "—Em cũng muốn được chạy như Fine-san. Bỗng nhiên em thấy mình có động lực cố gắng hẳn lên!",
+      "jpname": "後輩ウマ娘",
+      "jptext": "――私もファインさんみたいに走りたい。\n急に頑張ろうって気持ちになって！"
+    },
+    {
+      "name": "Mã Nương khóa dưới",
+      "text": "Hiện tại em vẫn còn yếu lắm, nhưng mà... một ngày nào đó, em muốn có được những cuộc đua vừa mạnh mẽ vừa đẹp đẽ như Fine-san ạ!",
+      "jpname": "後輩ウマ娘",
+      "jptext": "今はまだ弱いままだけど、でも……\nいつかファインさんみたいに、\n強くて美しいレースをしたいです！"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "...—",
+      "jpname": "ファインモーション",
+      "jptext": "……――"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "...Kỳ lạ thật đấy. Rõ ràng trước giờ chỉ toàn thấy vui thôi mà.",
+      "jpname": "ファインモーション",
+      "jptext": "……変なの。\nずっと、楽しいだけだったのに。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Vui sướng và hạnh phúc... nên cứ ngỡ như một giấc mơ. Em vẫn luôn tự nhủ rằng khoảng thời gian này chắc chắn sẽ tan biến mất, nên phải tận hưởng hết mình.",
+      "jpname": "ファインモーション",
+      "jptext": "嬉しくて幸せで……だから夢みたいで。\nこの時間は、きっと消えてしまうから、\n全力で楽しまなきゃって思っていた。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Chỉ có vậy thôi. Thế nhưng mọi người lại gọi vang tên em.",
+      "jpname": "ファインモーション",
+      "jptext": "それだけだったの。なのに\nみんな、名前を呼んでくれる。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Lại nói rằng muốn được chạy giống như em...",
+      "jpname": "ファインモーション",
+      "jptext": "私みたいに走りたいって、\n言ってくれる……。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Em bỗng nảy sinh khao khát giá như chuyện này đừng bao giờ kết thúc. Sau khi qua vạch đích, em muốn cuộc đua cứ tiếp diễn mãi mãi...",
+      "jpname": "ファインモーション",
+      "jptext": "終わらないでほしくなっちゃったの。\nゴールした後も、ずっとずっと\nレースが続いてほしくて――"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "—Dẫu biết rằng chuyện không có hồi kết là điều chẳng thể nào xảy ra.",
+      "jpname": "ファインモーション",
+      "jptext": "――終わらないなんて、ありえないのにね。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Bởi khi ấy ở nơi đó, sẽ chẳng còn có em nữa...",
+      "jpname": "ファインモーション",
+      "jptext": "そこにもう、\n私はいられないのに……。",
+      "choice_data_list": [
+        "Với bất kỳ ai, điểm kết thúc cũng nhất định sẽ tới"
+      ],
+      "jpchoice_data_list": [
+        "誰にでも終わりは必ず来る"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "...Vâng, em hiểu chứ. Thế nên...",
+      "jpname": "ファインモーション",
+      "jptext": "……うん、わかっているよ。\nだから……。",
+      "choice_data_list": [
+        "Nhưng không phải tất cả đều biến mất đâu"
+      ],
+      "jpchoice_data_list": [
+        "でも全てがなくなるわけじゃない"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Giống như Mã Nương vừa nãy đã ngưỡng mộ bước chạy của Fine Motion, niềm rung động sẽ còn mãi. Ký ức, kỷ niệm, tất cả sẽ tiếp tục sống trong trái tim mọi người.",
+      "jpname": "モノローグ",
+      "jptext": "先ほどのウマ娘がファインモーションの\n走りに憧れたように、感動は残る。\n記憶は、思い出は、心の中で続いていく。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Sao anh có thể khẳng định chắc chắn như thế chứ? Mọi người rồi chắc chắn sẽ quên mất thôi.",
+      "jpname": "ファインモーション",
+      "jptext": "どうしてそう言い切れるの？\nみんなきっと、忘れてしまうよ。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Giống như hương nước hoa rồi cũng sẽ bay đi mất vậy. Rốt cuộc chỉ có mỗi mình em ôm trọn những kỷ niệm này bước tiếp sao?",
+      "jpname": "ファインモーション",
+      "jptext": "パルファンさえ飛んでいくように。\nただ私だけが、思い出を抱えてゆくの？",
+      "choice_data_list": [
+        "Chỉ cần em trở thành \"nền móng\" trong trái tim mọi người là được"
+      ],
+      "jpchoice_data_list": [
+        "みんなの心の“礎”になればいい"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "—Trở thành nền móng cho sự phồn vinh của tổ quốc. Đó là sứ mệnh của em.",
+      "jpname": "ファインモーション",
+      "jptext": "――祖国の繁栄の礎となる。\nそれが、私の使命。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Tự thỏa hiệp với trái tim mình... để trở thành nền móng cho tổ quốc.",
+      "jpname": "ファインモーション",
+      "jptext": "心と折り合いをつけて……\n――祖国の礎となるために。"
+    },
+    {
+      "name": "",
+      "text": "Cũng là để những điều trân quý với em ấy không hóa thành những chiếc đinh đóng chặt lấy trái tim em.",
+      "jpname": "モノローグ",
+      "jptext": "彼女にとって大切なものが、\n心を磔にする釘とならないためにも。",
+      "choice_data_list": [
+        "Với tư cách là nền móng của Twinkle Series..."
+      ],
+      "jpchoice_data_list": [
+        "トゥインクル・シリーズの礎として――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Một kỷ niệm mãnh liệt đến mức trở thành niềm ngưỡng mộ suốt đời của các Mã Nương chạy tại Twinkle Series... và thành câu chuyện lưu truyền mãi mãi trong lòng người hâm mộ...!",
+      "jpname": "モノローグ",
+      "jptext": "トゥインクル・シリーズを走るウマ娘の\n一生の憧れになるような……ファンの\n一生の語り草になる強烈な思い出を……！",
+      "choice_data_list": [
+        "Hãy để lại một cú chấn động mang tên Fine Motion nào!"
+      ],
+      "jpchoice_data_list": [
+        "ファインモーションという衝撃を残そう！"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "...Khụ.",
+      "jpname": "ファインモーション",
+      "jptext": "……っ。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "...Anh cũng không ngờ lại là người liều lĩnh gớm nhỉ. Cú chấn động gì chứ, làm gì có cách nào chứng minh được đâu.",
+      "jpname": "ファインモーション",
+      "jptext": "……キミも意外と、無茶な人だね。\n衝撃なんて、証明する手立てもないじゃない。",
+      "choice_data_list": [
+        "Nhưng làm vậy thì em sẽ không cô đơn nữa"
+      ],
+      "jpchoice_data_list": [
+        "けどそうすれば、寂しくない"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "...Nếu làm được điều như thế thật... Nếu có thể ở lại trong trái tim mọi người... thì đó quả là chuyện hạnh phúc biết bao.",
+      "jpname": "ファインモーション",
+      "jptext": "……もしそんなことができるなら……\nみんなの心に残れるのなら……\nそれはとても、幸せなことだね。",
+      "choice_data_list": [
+        "Tiếc là anh không thể cho em nhìn thấy trái tim anh được",
+        "Chỉ tiếc là chẳng thể mở lòng anh ra cho em xem thôi"
+      ],
+      "jpchoice_data_list": [
+        "俺の心を見せられないのが残念だ",
+        "私の心を見せられないのが残念だよ"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "...Trong đó, có hình bóng của em ở trong đó không ạ?",
+      "jpname": "ファインモーション",
+      "jptext": "……そこには、\n私がいるの？",
+      "choice_data_list": [
+        "Tất nhiên rồi!"
+      ],
+      "jpchoice_data_list": [
+        "もちろん！"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Hihi. Vậy sao ạ...",
+      "jpname": "ファインモーション",
+      "jptext": "ふふっ。\nそっか～……。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Giá mà em trong đó đang cười thì tốt biết mấy. Giá mà đó là hình ảnh em đang chạy thật nhiều, thật nhiều thì hay biết mấy...",
+      "jpname": "ファインモーション",
+      "jptext": "笑っているといいな。\nたくさん、走っているところだといいな……。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "...Vâng, đúng thật nhỉ. Muốn lưu lại dáng hình mình mong ước thì chỉ có cách ra sân thi đấu thôi.",
+      "jpname": "ファインモーション",
+      "jptext": "……うん、そうだね。\n望む姿を残すには、レースに出るしかない。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Tất cả mọi chuyện... hãy cùng kiểm chứng tại \"Takarazuka Kinen\" nhé anh.",
+      "jpname": "ファインモーション",
+      "jptext": "全ては――\n『宝塚記念』で、確かめましょう。",
+      "color_text_info_list": [
+        "Takarazuka Kinen"
+      ],
+      "jpcolor_text_info_list": [
+        "宝塚記念"
+      ]
+    }
+  ]
+}

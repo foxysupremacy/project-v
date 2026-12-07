@@ -1,0 +1,300 @@
+{
+  "title": "Hồi quy tuyến tính",
+  "jptitle": "リニア・リグレッション",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, khi tôi cùng Biwa Hayahide ghé thăm thư viện thì――",
+      "jpname": "モノローグ",
+      "jptext": "ある日、ビワハヤヒデと図書室を\n訪れた時のこと――"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Gay rồi đây. Không tìm thấy cuốn giáo trình mình cần. Ngay cả lịch sử mượn sách cũng không có lưu lại, nghĩa là......",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "参ったな。目当ての教本が見当たらない。\n貸出の履歴も残っていないということは……。",
+      "choice_data_list": [
+        "Có khi nào đang có ai đó đọc ở ngay đây không?"
+      ],
+      "jpchoice_data_list": [
+        "誰かがここで読んでいるのかも？"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ồ, cuốn sách đó...... Hóa ra là Kris S-kun à. Đúng lúc tôi đang tìm nó đấy.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "おや、その本……クリスエス君だったのか。\nちょうど、それを探していたんだよ。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Không cần vội đâu, bao giờ đọc xong thì cậu chuyển lại giúp tôi là được.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "急ぐ必要はないから、読み終わったら\n私に回してもらえると助かる。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Chuyện đó......――thật xin lỗi. I'm sorry, but...... có lẽ sẽ hơi lâu đấy.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "それは……――申し訳ない。\nI'm sorry, but……遅くなりそうだ。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Cuốn giáo trình này...... tiếng Nhật, difficult. Những chỗ không hiểu......――quá nhiều.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "この教本……日本語が、difficult.\nわからない部分が……――多すぎる。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hừm, nếu vậy thì để tôi giải thích cho. Việc có thể cùng nhau đọc cũng rất có lợi cho chúng tôi mà. Nhỉ, Trainer-kun.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ふむ、そういうことなら私が解説しよう。\n一緒に読めるのは、私たちにとっても\nありがたい。なあ、トレーナー君。",
+      "choice_data_list": [
+        "Ừ, nếu Kris S thấy ổn thì sao nhỉ?",
+        "Ừ, không biết Kris S có đồng ý không nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "ああ、クリスエスがよければどうかな？",
+        "うん、クリスエスがよければどうかな？"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "......――Thật sự, rất cảm ơn. Hiện giờ――tôi đang bị kẹt ở chỗ này......",
+      "jpname": "シンボリクリスエス",
+      "jptext": "……――とても、助かる。\n今――ここで、詰まっているのだが……。"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, Biwa Hayahide vừa xen kẽ giải thích, vừa cùng Symboli Kris S đọc tiếp cuốn sách.",
+      "jpname": "モノローグ",
+      "jptext": "それからビワハヤヒデは解説を挟みながら、\nシンボリクリスエスと本を読み進めていった。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nếu dùng phương pháp này thì theo tính toán, tốc độ đạt được sẽ không tương xứng với lượng năng lượng tiêu hao.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "この方法だと計算上、エネルギーの損耗に\n対し、スピードが出ないということになる。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "I see......――Vậy, còn chỗ này thì sao?",
+      "jpname": "シンボリクリスエス",
+      "jptext": "I see……――では、こちらは？"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Đọc là \"Tán dật tính vi tiểu nhiễu loạn\" (nhiễu loạn tiêu tán cực nhỏ). Là chỉ yếu tố bất định trong dòng chảy rối đấy.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "『散逸性微小擾乱』と読む。\n乱流における不確定要素のことだ。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Phải rồi, thay vì chỉ hiểu bằng mặt chữ, cậu hãy thử hình dung thực tế xem.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "そうだな、文字で理解するだけでなく\n実際に想像するといい。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Dòng không khí đang trôi, ngọn gió thổi tạt qua. Chúng đều là những hiện tượng biến động và hỗn độn.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "流れている空気、吹きつける風。\nそれらは流動的でカオスな現象だ。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Không thể dự đoán chính xác hay kiểm soát hoàn toàn được, nếu đưa vào phép tính của bước chạy thì cũng sẽ nảy sinh sai số thôi.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "正確な予測もコントロールも不可能で、\n走りの計算に入れても誤差が生まれてしまう。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Đúng là luồng khí hỗn loạn! Lúc thì cản trở bước tiến, lúc lại hóa thành gió thuận!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "まさに乱れた気流！\n時に行く手を阻み、時に追い風となる！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Điều quan trọng chính là một đôi chân và phần hông vững chãi, ít bị chi phối bởi luồng không khí đấy!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "大切なのは、空気の流れに左右されにくい\n強靭な足腰というわけだ！"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Tán dật tính vi tiểu nhiễu loạn...... đã nhớ, đã hiểu. Amazing......――rất dễ hiểu.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "散逸性微小擾乱……覚えた、理解した。\nAmazing……――わかりやすい。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Fufu, thế thì tốt rồi.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ふふ、それはよかった。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Tôi...... không có chị em gái. Nên......――không biết sự tồn tại ấy là như thế nào.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "私に……姉妹はいない。\nだから……――どんな存在か、わからない。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "But now...... giá mà có một người chị như cậu. Hẳn là sẽ......――vững tâm lắm, tôi nghĩ vậy.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "But now……お前のような姉がいたら。\n心強い……――と、思う。",
+      "choice_data_list": [
+        "Ừ, em giống hệt một người chị thực thụ luôn đấy",
+        "Ừ, trông em đúng dáng một người chị gái thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "ああ、本当のお姉さんみたいだよ",
+        "うん、本当のお姉さんみたいだよ"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ahahaha. Không phải khoe đâu chứ, thâm niên làm chị của tôi cũng dài lắm rồi đấy.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "あっはっはっは。\n自慢ではないが、姉歴は長くてね。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hồi nhỏ tôi cũng hay dạy Brian cách đọc sách giống như thế này đây.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "幼い頃は今のように、\nブライアンに本の読み方を教えたものさ。"
+    },
+    {
+      "name": "Hayahide lúc nhỏ",
+      "text": "――Nghe kỹ đây, Brian. Hãy học theo chú heo út trong \"Ba chú heo con\" ấy, đừng có làm qua loa đấy nhé.",
+      "jpname": "幼いハヤヒデ",
+      "jptext": "――いいか、ブライアン。\n『3匹の子ブタ』の\n末っ子みたいに、手を抜くなよ。"
+    },
+    {
+      "name": "Hayahide lúc nhỏ",
+      "text": "Nếu chăm chỉ cố gắng thì chân cũng sẽ chạy nhanh hơn. Chỉ cần nắm vững nền tảng cơ bản thì nhất định sẽ tiến bộ.",
+      "jpname": "幼いハヤヒデ",
+      "jptext": "真面目に頑張ったら、足も速くなる。\n基本をしっかり押さえれば、成長できる。"
+    },
+    {
+      "name": "Hayahide lúc nhỏ",
+      "text": "Ngược lại, nếu cứ mải lười biếng trốn tập thì...... sẽ bị sói ăn thịt mất đấy nhé! Gràooo!",
+      "jpname": "幼いハヤヒデ",
+      "jptext": "逆にサボってばかりだと……\n狼に食べられちゃうぞ～～！　グァァ～～！"
+    },
+    {
+      "name": "Brian lúc nhỏ",
+      "text": "Kyahahaha! Nhột quá đi! Ahahaha, chị hai ơi tha cho em màaa!",
+      "jpname": "幼いブライアン",
+      "jptext": "きゃはははっ！　くすぐったいよ！\nあはははっ、ねーちゃんやめてぇ～～！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hoài niệm thật đấy. Nhờ Brian mà cái tật thích lo lắng chăm sóc người khác của tôi đến tận bây giờ vẫn chẳng bỏ được.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "懐かしいな。ブライアンのおかげで、\n誰かの世話を焼く癖が今でも抜けないよ。",
+      "choice_data_list": [
+        "Ngày trước em đúng là một người chị dịu dàng thật đấy",
+        "Hồi nhỏ em là một người chị dịu dàng lắm nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "優しいお姉さんだったんだな",
+        "優しいお姉さんだったんだね"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nói thế là hơi sai sự thật rồi đấy, Trainer-kun. Bây giờ tôi vẫn dịu dàng lắm chứ bộ? Fufu.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "それは語弊があるぞ、トレーナー君。\n私は今でも優しいからな？　ふふっ。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "――......Hẳn là đáng tin cậy lắm. Nếu có một người chị như cậu.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "――……頼もしいだろうな。\nお前のような、姉がいたら。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Vậy thì cứ thoải mái dựa dẫm vào tôi bất cứ lúc nào cậu muốn nhé. Tôi chẳng thấy phiền khi được người khác làm nũng đâu!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "では、好きな時に頼ってくれたまえ。\n甘えられて悪い気はしないからな！",
+      "choice_data_list": [
+        "Khi Hayahide muốn làm nũng thì anh sẽ cố gắng hết sức",
+        "Lúc Hayahide muốn làm nũng thì anh sẽ cố hết mình nhé",
+        "Độ đáng tin cậy của em thì anh đảm bảo luôn đấy!",
+        "Còn chuyện em đáng tin cậy thì anh đảm bảo luôn nhé!"
+      ],
+      "jpchoice_data_list": [
+        "ハヤヒデが甘えたい時は俺が頑張ろう",
+        "ハヤヒデが甘えたい時は私が頑張ろう",
+        "頼りになるのは俺が保証するよ！",
+        "頼りになるのは私が保証するよ！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Vậy thì cứ thoải mái dựa dẫm vào tôi bất cứ lúc nào cậu muốn nhé. Tôi chẳng thấy phiền khi được người khác làm nũng đâu!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "では、好きな時に頼ってくれたまえ。\n甘えられて悪い気はしないからな！",
+      "choice_data_list": [
+        "Khi Hayahide muốn làm nũng thì anh sẽ cố gắng hết sức",
+        "Lúc Hayahide muốn làm nũng thì anh sẽ cố hết mình nhé",
+        "Độ đáng tin cậy của em thì anh đảm bảo luôn đấy!",
+        "Còn chuyện em đáng tin cậy thì anh đảm bảo luôn nhé!"
+      ],
+      "jpchoice_data_list": [
+        "ハヤヒデが甘えたい時は俺が頑張ろう",
+        "ハヤヒデが甘えたい時は私が頑張ろう",
+        "頼りになるのは俺が保証するよ！",
+        "頼りになるのは私が保証するよ！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nghe câu đó tôi vui lắm nhưng mà...... ừm. Tôi không quen chuyện làm nũng lắm đâu.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "その気持ちは嬉しいが……ううん。\n甘えるのには慣れていなくてね。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Dù là Trainer-kun, thỉnh thoảng cứ làm nũng với tôi một chút cũng được đấy nhé?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "トレーナー君といえど、時には\n私に甘えてくれていいんだぞ？"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Ừ...... rất đáng thử. Cậu ấy...... rất dịu dàng.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "ああ……オススメだ。\nとても……優しい。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nào, thử gọi một tiếng \"chị ơi\" xem nào. Fufufufu!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ほら、お姉ちゃんと呼んでみたまえ。\nふふふふっ！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Haha, được cả Trainer-kun bảo chứng luôn cơ à. Thế này thì chẳng thể làm qua loa được rồi.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ははっ、トレーナー君のお墨付きとはね。\nこれは半端なことはできないな。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nếu là việc trong khả năng của tôi thì tôi sẽ giúp hết sức. Cứ gọi tôi bất cứ lúc nào nhé, Kris S-kun.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "私にできることなら力になるよ。\nいつでも声をかけてくれ、クリスエス君。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Ừ――......lần tới, lại nhờ cậu. Phần explanation...... của những cuốn sách tôi không đọc được.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "ああ――……また、頼む。\n読めない本のexplanation……を。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Cứ giao cho tôi. Tôi sẽ đào tạo cậu thành chuyên gia tiếng Nhật luôn cho xem!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "任せたまえ。私が君を日本語の\nエキスパートにしてあげよう！"
+    }
+  ]
+}

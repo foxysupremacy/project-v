@@ -1,0 +1,560 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Buổi chiều. Sau khi mua xong những dụng cụ tập luyện còn thiếu, trên đường quay về--",
+      "jpname": "モノローグ",
+      "jptext": "夕方。足りなくなったトレーニング用品の\n買い出しを済ませて、戻る途中――"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hửm? Đằng kia có vẻ náo nhiệt quá nhỉ...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ん？　あちらの方が騒がしいようだが……。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Nào nào, Lễ hội Bốc thăm Trúng thưởng Đầu xuân đang diễn ra đây! Giải Đặc biệt chính là 'Vé du lịch suối nước nóng' đấy!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Vé du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Giải Nhất là 'Hamburg cà rốt thượng hạng', giải Nhì là 'Cà rốt chất núi', giải Ba là 'Một củ cà rốt'!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Nào nào, trò quay số vừa vui vừa hấp dẫn đây! Ai cũng tham gia được nhé!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hừm, quay số trúng thưởng sao. Nhắc mới nhớ, lúc mua sắm ban nãy tôi có nhận được một tấm phiếu thì phải.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ふむ、福引か。そういえば先ほどの買い物で、\n券らしきものを1枚いただいたな。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Đã mất công ghé qua thì thử sức xem sao nhỉ. Vậy thì Trainer-kun--",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "せっかくだし、挑戦してみるか。\nではトレーナー君――",
+      "choice_data_list": [
+        "Cố lên, Hayahide!"
+      ],
+      "jpchoice_data_list": [
+        "頑張れ、ハヤヒデ！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...Hả?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……へ？"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "T-tôi là người quay số sao? Không phải anh à?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "わ、私が福引をするのか？\n君ではなく？",
+      "choice_data_list": [
+        "Em không thích à?"
+      ],
+      "jpchoice_data_list": [
+        "嫌だった？"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Không, không phải không thích! Chỉ là... tôi chưa từng nghĩ tới chuyện đó thôi.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "いや、嫌ではない！\nただ……その考えがなくてな。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Mấy trò thế này bình thường tôi toàn đứng bên ngoài quan sát thôi mà.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "こういうのは基本見守る側だったから。",
+      "choice_data_list": [
+        "......Đứng sau em gái em à?"
+      ],
+      "jpchoice_data_list": [
+        "……妹の後ろで？"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ưm... dáng vẻ lúc con bé trúng thưởng trông dễ thương lắm đấy.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "むぅ……当たった時の様子が、\nとてもかわいらしかったんだ。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hồi đó con bé vẫn còn nhút nhát và trầm tính lắm. Lúc quay trúng thưởng, hiếm hoi lắm mới thấy nó cất tiếng reo 'Hoan hô!'...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "まだ人見知りで大人しかった頃だがね。\n当たりが出た時は珍しく声に出して\n『やったー』と……。",
+      "choice_data_list": [
+        "Hôm nay tới lượt em reo 'Hoan hô' rồi đấy",
+        "Hôm nay tới lượt em reo 'Hoan hô' rồi nhé"
+      ],
+      "jpchoice_data_list": [
+        "今日は君が『やったー』ってする番だな",
+        "今日は貴方が『やったー』ってする番だね"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ưm... đáp ứng kỳ vọng đó của anh e là hơi khó đấy.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "む……その期待に応えることは\n難しいかもしれんが。"
+    },
+    {
+      "name": "",
+      "text": "Biwa Hayahide hăng hái bước tới bên lồng quay số rồi xoay tay cầm.",
+      "jpname": "モノローグ",
+      "jptext": "ビワハヤヒデは勇んで抽選器へ向かい、\nレバーを回した。"
+    },
+    {
+      "name": "",
+      "text": "Kết quả là--",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Trời ơi! Xin chúc mừừừừng!! Giải Đặc biệt 'Vé du lịch suối nước nóng' đã lộ diện rồi đây!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": ".........Hả?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "…………へ？"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Tr-trúng mất rồi... Giải Đặc biệt cơ đấy...!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "あ、当たってしまった……。\n特賞が……！",
+      "choice_data_list": [
+        "Tuyệt quá đi chứ!",
+        "Tuyệt thật đấy!"
+      ],
+      "jpchoice_data_list": [
+        "すごいじゃないか！",
+        "すごいね！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ừ, ừm...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "う、うん……。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "......... ...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "…………\n……。",
+      "choice_data_list": [
+        "......Em không sao chứ?"
+      ],
+      "jpchoice_data_list": [
+        "……大丈夫？"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Kh-không sao. Chỉ là vẫn đang hơi sững sờ chút thôi.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "だ、大丈夫だ。\nまだ放心状態が続いているだけで。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nhưng mà giải Đặc biệt sao... giả sử trong một lồng quay có khoảng 300 viên bi. Thì số bi giải Đặc biệt là--",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "しかし特賞とは……おおよそ1つの抽選器に\n300玉入っているとして。特賞の玉は――"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Chỉ có 1 viên thôi nhé!",
+      "jpname": "商店街の人",
+      "jptext": "1つだね！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Chỉ với một tấm phiếu mà chúng ta lại quay trúng tỷ lệ 1 trên 300 sao...!?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "300分の1をたった1枚で挑んだ\n私たちが獲得しただと……！？",
+      "choice_data_list": [
+        "Nghĩa là em gặp may đấy!",
+        "Là do em gặp may đấy nhé!"
+      ],
+      "jpchoice_data_list": [
+        "運がよかったってことだ！",
+        "運がよかったってことだよ！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ừ, ừm...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "う、うむ……。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nhưng mà vé du lịch suối nước nóng à... Hừm, đợi một thời gian nữa khi mọi chuyện lắng xuống, tôi cũng muốn dùng thử...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "だが温泉旅行券か……。\nふむ、しばらくして落ち着いたら、\n使いたいものだが……。",
+      "choice_data_list": [
+        "Hayahide, em muốn giữ à?"
+      ],
+      "jpchoice_data_list": [
+        "ハヤヒデ、欲しい？"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Á. X-xin lỗi! Đây là thứ anh cũng có phần, thậm chí còn có quyền dùng cùng người khác nữa mà! Sao tôi lại mặc định là đi cùng mình chứ...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "あっ。す、すまない！　これは君ももらい、\n別の人と使う権利だってあるものだよな！\nどうして私は自分と行く前提で……。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Haiz... hỏng thật rồi. Có vẻ dư chấn vẫn còn đọng lại trong đầu tôi đây.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "はぁ……駄目だな。\nまだ衝撃が頭に残っているようだよ。",
+      "choice_data_list": [
+        "Anh thế nào cũng được",
+        "Anh sao cũng được hết"
+      ],
+      "jpchoice_data_list": [
+        "俺はどっちでもいいぞ",
+        "私はどっちでもいいよ"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Gì cơ... anh giao hết cho tôi quyết định sao!? Ư, ưm...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "なっ……私に委ねるというのか！？\nむ、むぅ……。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Vậy thì, hãy đợi đến thời điểm thích hợp. Sau khi Twinkle Series kết thúc chẳng hạn, lúc đó hãy bàn xem 'ai dùng như thế nào' nhé.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "では、然るべきタイミングで。\nトゥインクル・シリーズが終わった後にでも、\n『誰がどう使うか』を検討することにしよう。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...Nếu như lúc đó cả hai chúng ta đều rảnh. Chuyện khi ấy thì cứ để khi ấy tính.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……もしも、お互いに空いていれば。\nその時はその時で。"
+    },
+    {
+      "name": "",
+      "text": "Biwa Hayahide nâng niu cất tấm vé du lịch suối nước nóng vào túi.",
+      "jpname": "モノローグ",
+      "jptext": "ビワハヤヒデは大切そうに\n温泉旅行券をしまったのだった。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Xin chúc mừng giải Nhất! Phần thưởng là 'Hamburg cà rốt thượng hạng' ạ!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Trúng rồi! Trainer-kun!!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "やった！　トレーナー君！！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hì hì. Thấy giỏi chưa, đến cả tôi cũng quay được giải Nhất--",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ふふっ。すごいだろ、\n私だって1等を――"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...Khụ. Quả nhiên khi giành được giải Nhất, tôi đã hiểu cảm giác muốn nhảy cẫng lên là như thế nào.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……コホン。確かに1等を取ると、\n飛び跳ねてしまいたくなる気持ちはわかった。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Món hamburg này trúng được từ tấm phiếu nhận lúc đi mua sắm dụng cụ tập luyện.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "このハンバーグは、トレーニング用品の\n買い出しで取得した券で当てたものだ。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Vậy thì hai người cùng chia nhau thưởng thức mới đúng lẽ chứ nhỉ.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ならば2人で分け合うのが\n筋というものだろう。",
+      "choice_data_list": [
+        "Thật sự được chứ?",
+        "Có thật không đấy?"
+      ],
+      "jpchoice_data_list": [
+        "いいのか？",
+        "いいの？"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Được chứ. Cơ mà, bộ dạng của tôi lúc nãy nhớ giữ bí mật đấy nhé.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "いいぞ。ただし、先ほどの\n私の様子は黙っておいてくれ。",
+      "choice_data_list": [
+        "Bịt miệng anh à......"
+      ],
+      "jpchoice_data_list": [
+        "口止め……"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Kh-không phải! Làm ơn đấy!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ちっ、違う！　お願いだ！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Lớn đầu thế này rồi mà người chị lại reo hò phấn khích vì quay số, lỡ truyền tới tai em gái thì... chắc chắn con bé cũng thấy ngượng thay cho chị nó mất.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "この歳になって姉がクジではしゃぐなど、\n誰かを伝って妹の耳に入ったら\n……彼女だって恥ずかしいだろう。"
+    },
+    {
+      "name": "",
+      "text": "Sau khi hứa với Biwa Hayahide xong, hai chúng tôi đã cùng nhau thưởng thức món hamburg cà rốt.",
+      "jpname": "モノローグ",
+      "jptext": "ビワハヤヒデと約束してから、\nにんじんハンバーグを2人で\nいただいたのだった。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Giải Nhì đây!! Phần thưởng là 'Cà rốt chất núi' ạ!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ồ... số lượng đáng nể thật đấy. Từng này thì có lẽ tạm thời không phải lo thiếu cà rốt rồi, nhưng--",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "おぉ……大した量だな。これだけあれば\nしばらくにんじんに困ることはないが――"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...Đã mất công trúng thế này. Thay cho lời cảm ơn thường ngày, tôi đem chia bớt đi có được không anh?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……せっかくだ。日頃のお礼を込めて、\nおすそ分けしてもいいかな。",
+      "choice_data_list": [
+        "Cho cả hai người kia nữa à?"
+      ],
+      "jpchoice_data_list": [
+        "あの2人にも？"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ủa, chưa cần nói ra mà anh đã đoán trúng rồi sao. Đúng vậy, là hai người họ đấy.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "おや、言わずともわかってしまったか。\nそうだよ、あの2人だ。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ticket ơiii! Taishin ơi!! Ở đây này!!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "チケットー！　タイシーン！！\nここだー！！"
+    },
+    {
+      "name": "Winning Ticket",
+      "text": "Cảm ơn nhaaaa!",
+      "jpname": "ウイニングチケット",
+      "jptext": "ありがとーーー！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hì hì, Trainer-kun. Trước hết Ticket đang lao tới với tốc độ tối đa đấy. Anh cẩn thận kẻo bị va phải nh...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ふふっ、トレーナー君。まずはチケットが\n全速力で来るぞ。ぶつからないように\n気をつけてくれたま……。"
+    },
+    {
+      "name": "",
+      "text": "(RẦMMMMM!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ドガーーーーン！！）"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Trainer-kun!? Ticket!?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "トレーナー君！？　チケット！？"
+    },
+    {
+      "name": "",
+      "text": "...Thế là chúng tôi cũng đã chia sẻ đống cà rốt khổng lồ đó cùng với Winning Ticket và Narita Taishin.",
+      "jpname": "モノローグ",
+      "jptext": "……こうして大量のにんじんを\nウイニングチケットとナリタタイシンとも\n分け合ったのだった。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Giải Ba nhé! Phần thưởng là 'Một củ cà rốt' ạ!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Trúng rồi!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "やった！",
+      "choice_data_list": [
+        "Trúng rồi kìa!",
+        "Hay quá rồi nhé!"
+      ],
+      "jpchoice_data_list": [
+        "やったな！",
+        "やったね！"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...Khụ, ừm. Đúng thế, dù là giải Ba nhưng quay trúng được vẫn thật tốt.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……ん、んん。そうだな、\n3等とはいえ、引き当てられてよかったよ。"
+    },
+    {
+      "name": "",
+      "text": "Củ cà rốt giải Ba được Biwa Hayahide bẻ làm đôi, hai người chúng tôi quyết định chia nhau mỗi người 0,5 củ.",
+      "jpname": "モノローグ",
+      "jptext": "3等のにんじんはビワハヤヒデが半分に割り、\n0.5個ずつ分け合うことにした。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Tiếc quá, trật rồi! Quà tham gia là 'Khăn giấy' nhé.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Cái gì... khăn giấy sao...!?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "なっ……ティッシュ……！？",
+      "choice_data_list": [
+        "Tiếc thật đấy",
+        "Tiếc quá nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "残念だったな",
+        "残念だったね"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...Ư, ưm... Nhưng mà, sau khi thử sức tôi cũng hiểu ra được một chuyện.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……む、むぅ……だが、\n挑戦して理解できたこともある。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Mỗi lần quay trật, em gái tôi lại ỉu xìu xuống, nhìn dáng vẻ đó cũng dễ thương thật đấy nhưng...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "くじに外れた時の妹はしょんぼりとして、\nそれはそれでかわいかったのだが……。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Người trong cuộc lúc quay trượt hóa ra lại có cảm giác hụt hẫng thế này sao...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "外れた当人はこんなにも切ない\n気持ちだったのだな……。"
+    },
+    {
+      "name": "",
+      "text": "Tôi vừa an ủi Biwa Hayahide đang rũ vai thất vọng vừa rời khỏi khu phố mua sắm...",
+      "jpname": "モノローグ",
+      "jptext": "肩を落とすビワハヤヒデを慰めながら、\n商店街を後にしたのだった……。"
+    }
+  ]
+}
