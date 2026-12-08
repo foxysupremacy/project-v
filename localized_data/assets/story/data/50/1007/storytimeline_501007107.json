@@ -1,0 +1,386 @@
+{
+  "title": "Valentine",
+  "jptitle": "バレンタイン",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm nay là Valentine. Ngày mà ai nấy đều cảm thấy lòng mình xao xuyến --",
+      "jpname": "モノローグ",
+      "jptext": "今日はバレンタイン。\n皆、それぞれに心ときめかせる日――"
+    },
+    {
+      "name": "",
+      "text": "Không chỉ giữa bạn bè với nhau, nghe nói giữa Mã Nương và Trainer cũng thường trao quà cho nhau như một minh chứng của tình hữu nghị. Thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "友だち同士はもちろん、ウマ娘と\nトレーナーの間でも友好の証として\n贈りあうことがあるという。しかし……。",
+      "choice_data_list": [
+        "(Chắc đội tôi là ngoại lệ rồi...)"
+      ],
+      "jpchoice_data_list": [
+        "（ウチは例外かな……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Mã Nương tôi phụ trách là Gold Ship vượt xa mọi quy chuẩn thông thường. Tốt nhất là đừng nên trông chờ điều gì bình thường ở cậu ấy.",
+      "jpname": "モノローグ",
+      "jptext": "担当のゴールドシップは規格外のウマ娘だ。\n普通のことは期待しない方がいいだろう。"
+    },
+    {
+      "name": "",
+      "text": "Trước mắt, tôi cũng đã chuẩn bị sẵn phần sô-cô-la để tặng từ phía mình rồi.",
+      "jpname": "モノローグ",
+      "jptext": "とりあえず、こちらから\n渡すチョコレートは用意してある。"
+    },
+    {
+      "name": "",
+      "text": "Chỉ cần đưa món này vào cuối buổi tập luyện là có thể khép lại ngày hôm nay một cách êm đẹp rồi.",
+      "jpname": "モノローグ",
+      "jptext": "これをトレーニング終わりに渡せば、\nそれっぽく今日を終えられるはずだ。"
+    },
+    {
+      "name": "",
+      "text": "Tôi cứ đinh ninh như vậy thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "と、思っていたのだが……。"
+    },
+    {
+      "name": "",
+      "text": "Đừng nói là tới giờ tập, mãi đến chiều tà rồi mà Gold Ship vẫn chẳng thấy tăm hơi đâu cả.",
+      "jpname": "モノローグ",
+      "jptext": "トレーニング時間どころか、夕方になっても\nゴールドシップは姿を現さない。",
+      "choice_data_list": [
+        "Chẳng lẽ có chuyện gì rồi sao...?"
+      ],
+      "jpchoice_data_list": [
+        "何かあったんじゃ……？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi bắt đầu thấy lo lắng, vừa định nhấc máy gọi điện cho cậu ấy thì đúng lúc đó.",
+      "jpname": "モノローグ",
+      "jptext": "心配になり、\n電話をかけようと思った、その時。"
+    },
+    {
+      "name": "",
+      "text": "(Rè rè, rè rè)",
+      "jpname": "モノローグ",
+      "jptext": "（ブーッ、ブーッ）"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "\"Peace peace☆ Đây là Golshi-chan☆ Hôm nay chẳng gặp mặt tí nào cả, chú mày vẫn còn sống chứ hả?\"",
+      "jpname": "ゴールドシップ",
+      "jptext": "『ピスピース☆　こちらゴルシちゃん☆\n今日まったく会ってねーけど生きてる？』",
+      "choice_data_list": [
+        "Đằng ấy mới ổn không đấy!?"
+      ],
+      "jpchoice_data_list": [
+        "そっちこそ大丈夫！？"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "\"Ối... nhiệt tình hơn chị đây tưởng đấy nha. Xin lỗi xin lỗi, tại có chút việc riêng gấp.\"",
+      "jpname": "ゴールドシップ",
+      "jptext": "『うお……思った以上に前のめりだな。\nわりーわりー、ちょっとヤボ用でさ』"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "\"-- Thật ra bây giờ tôi đang ở ngoài biển đây.\"",
+      "jpname": "ゴールドシップ",
+      "jptext": "『――実は今、海にいんだわ』",
+      "choice_data_list": [
+        "...Hả?"
+      ],
+      "jpchoice_data_list": [
+        "……えっ？"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "\"Thì biển chứ đâu. Gold Ship in the sea.\"",
+      "jpname": "ゴールドシップ",
+      "jptext": "『海だよ海。\nゴールドシップ・イン・ザ・シー』"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "\"Chà, tại lúc tóm con cá tráp đỏ hơi tốn công chút xíu ấy mà.\"",
+      "jpname": "ゴールドシップ",
+      "jptext": "『いやあ、真鯛とっ捕まえるのにちょい\n手間取っちまってさ～』"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "\"Cơ mà sắp xử lý xong rồi nên chú mày cứ ở yên bên đó đợi đi nhé. Thế nhá!\"",
+      "jpname": "ゴールドシップ",
+      "jptext": "『けどま、もうちょいでシメ終わるから\nオマエはそっちで待ってろよな。じゃッ』"
+    },
+    {
+      "name": "",
+      "text": "(Tút, tút...)",
+      "jpname": "モノローグ",
+      "jptext": "（プーッ、プーッ……）"
+    },
+    {
+      "name": "",
+      "text": "Đầu óc tôi chưa kịp tiêu hóa nổi chuyện quá sức bất ngờ này... nhưng theo như lời cậu ấy nói thì đành phải ngồi chờ cậu ấy về thôi.",
+      "jpname": "モノローグ",
+      "jptext": "予想外のことに頭がついていかないが……\n言われた通り、帰りを待つしかないのだろう。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Phù... tôi về rồi đây!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ふぃ～……ただいまっと！",
+      "choice_data_list": [
+        "Tôi chờ cậu nãy giờ!",
+        "Tôi đợi cậu nãy giờ đấy!"
+      ],
+      "jpchoice_data_list": [
+        "待ってた！",
+        "待ってたよ！"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ồ, vồ vập như cún con đón chủ về nhà luôn ta.",
+      "jpname": "ゴールドシップ",
+      "jptext": "おお、飼い主が帰ってきたときの\nワンコ並みの食らいつきだな。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Xin lỗi vì làm chú mày lo nhé. Nhưng tôi mang về thứ hoàn toàn xứng đáng với công chờ đợi đấy!",
+      "jpname": "ゴールドシップ",
+      "jptext": "心配かけて悪かった。けど、\nそれに見合うだけのモンは持ってきたぜ！"
+    },
+    {
+      "name": "",
+      "text": "(RẦMMMMMMM!!!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ドーーーーーンッッッ！！！！）"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Có ngay đây!! Một em cá tráp đỏ tươi roi rói!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ヘイお待ち！！　真鯛一丁ッ！！",
+      "choice_data_list": [
+        "...Hả"
+      ],
+      "jpchoice_data_list": [
+        "……えっ"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hì hì, tại hôm nay là Valentine mà. Đây là tấm lòng cảm tạ đấy. Cảm ơn vì mọi khi nhé, Trainer!",
+      "jpname": "ゴールドシップ",
+      "jptext": "へへっ、今日はバレンタインだからな。\n感謝の印だ。いつもありがとな、トレーナー！"
+    },
+    {
+      "name": "",
+      "text": "(Đập phành phạch, phành phạch!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ビチッ、ビチビチッ！！）",
+      "choice_data_list": [
+        "N-Nó vẫn còn sống kìa...!!"
+      ],
+      "jpchoice_data_list": [
+        "い、生きてる……！！"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "...Trọng tâm chú mày để ý lại là chỗ đó à.",
+      "jpname": "ゴールドシップ",
+      "jptext": "……食いつくのそっちかよ。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Tại sức sống của nó mãnh liệt hơn tôi tưởng, nên tôi chẳng sơ chế gì mà xách thẳng về đây luôn.",
+      "jpname": "ゴールドシップ",
+      "jptext": "思った以上に生命力が強かったもんでな、\nシメずにそのまま連れてきたぜ。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nào, chỗ này chú mày hãy chịu trách nhiệm mổ xẻ sạch đẹp cho nó nhé! Nhé!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ほら、ここはオマエが責任もって\nキレイにさばいてやってくれ！　なッ！"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, tôi mang con cá tráp đỏ tới nhà ăn và nhờ đầu bếp chuyên nghiệp sơ chế giúp.",
+      "jpname": "モノローグ",
+      "jptext": "その後、真鯛はカフェテリアへ持っていき、\nプロの調理師にさばいてもらった。"
+    },
+    {
+      "name": "",
+      "text": "Món sashimi cá tráp đỏ làm ra... phải nói là ngon tuyệt hảo.",
+      "jpname": "モノローグ",
+      "jptext": "刺身にしてもらった真鯛は……\nとても美味しかった。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "\"Cơ mà bắt được ngon lành rồi nên coi như chuẩn bị hoàn tất. Thế nhé, chú mày cũng mau lết xác ra đây đi.\"",
+      "jpname": "ゴールドシップ",
+      "jptext": "『けどま、無事に捕まえたから準備完了だ。\nつーわけで、オマエも早くこっち来いよな』",
+      "choice_data_list": [
+        "Hả?"
+      ],
+      "jpchoice_data_list": [
+        "え？"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "\"Tôi đợi ở dọc bờ biển đấy. Thế nhá!\"",
+      "jpname": "ゴールドシップ",
+      "jptext": "『海岸沿いで待ってっから。じゃッ』"
+    },
+    {
+      "name": "",
+      "text": "(Tút, tút...)",
+      "jpname": "モノローグ",
+      "jptext": "（プーッ、プーッ……）"
+    },
+    {
+      "name": "",
+      "text": "Tuy chẳng hiểu mô tê gì nhưng xem ra trước mắt cứ phải ra biển một chuyến rồi...!",
+      "jpname": "モノローグ",
+      "jptext": "何がなんだかよくわからないが、\nとりあえず海へ行くしかないようだ……！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ơi, bên này bên này! Đợi nãy giờ rồi đấy!",
+      "jpname": "ゴールドシップ",
+      "jptext": "おー、こっちこっち！\n待ってたぜ！",
+      "choice_data_list": [
+        "Sao lại ra tận nơi thế này..."
+      ],
+      "jpchoice_data_list": [
+        "なんでこんな場所に……"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hả? Chẳng lẽ chú mày không biết à? Hôm nay là Valentine đấy.",
+      "jpname": "ゴールドシップ",
+      "jptext": "あァ？　まさかオマエ知らねーのか？\n今日はバレンタインだぞ。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Thế nên là... NÀY!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "つーわけで……ホレ！！"
+    },
+    {
+      "name": "",
+      "text": "Cậu ấy dúi vào tay tôi thứ gì đó khiến tôi vội vàng chụp lấy nhưng --",
+      "jpname": "モノローグ",
+      "jptext": "なにかを手渡されたので、\n慌ててキャッチしたが――"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Sashimi cá tráp đỏ đấy. Độ giòn sần sật tươi ngon là số một luôn.",
+      "jpname": "ゴールドシップ",
+      "jptext": "真鯛の刺身。\nプリプリした歯ごたえが最高だぜ。",
+      "choice_data_list": [
+        "Sa-Sashimi...!?"
+      ],
+      "jpchoice_data_list": [
+        "さ、刺身……！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trước món quà nằm ngoài mọi sức tưởng tượng, tôi bất giác ngửa mặt nhìn trời...",
+      "jpname": "モノローグ",
+      "jptext": "予想外すぎる贈り物に、\n思わず天を仰いだ……。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Phù... ăn no căng bụng luôn. Ngon thật đấy, món cá tráp đỏ.",
+      "jpname": "ゴールドシップ",
+      "jptext": "ふぃ～……食った食った。\nうまかったな～、真鯛。"
+    },
+    {
+      "name": "",
+      "text": "Dù đây là một ngày Valentine nằm ngoài mọi dự liệu, nhưng sashimi cá tráp đỏ công nhận ngon thật...",
+      "jpname": "モノローグ",
+      "jptext": "予想外すぎるバレンタインではあったが、\n真鯛の刺身はおいしかった……。"
+    },
+    {
+      "name": "",
+      "text": "Hơn nữa, tôi cũng muốn cảm ơn tấm lòng chân thành của cậu ấy khi đã cất công đi bắt rồi tự tay làm cá cho mình.",
+      "jpname": "モノローグ",
+      "jptext": "それに、わざわざ真鯛を捕まえ、\nさばいてくれた真心には感謝したい。",
+      "choice_data_list": [
+        "Cầm lấy đi, quà đáp lễ cho cậu đấy"
+      ],
+      "jpchoice_data_list": [
+        "これ、お返しにどうぞ"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hửm? Gì đây, hóa ra chú mày cũng chuẩn bị sẵn quà à. Chu đáo gớm nhỉ.",
+      "jpname": "ゴールドシップ",
+      "jptext": "ん？　なんだ、オマエも用意してたのかよ。\n律儀なヤツだな。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Mà công nhận, cả hai đứa đều âm thầm chuẩn bị quà cho nhau, nghe cũng hay đấy chứ. Chọn cá tráp đỏ quả nhiên là chân ái rồi.",
+      "jpname": "ゴールドシップ",
+      "jptext": "しっかし、お互いがお互いに\nプレゼントを用意してた、か。\nやっぱ真鯛にしといて正解だったかな。",
+      "choice_data_list": [
+        "Ý cậu là sao?"
+      ],
+      "jpchoice_data_list": [
+        "どういうこと？"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ố, hỏi câu đó luôn à? Muốn biết tâm tư thầm kín của Golshi-chan rồi chứ gì?",
+      "jpname": "ゴールドシップ",
+      "jptext": "おっ、それ聞いちゃう？\nゴルシちゃんの本心知りたい感じ？"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Trong thế giới loài cá ấy, cũng có thứ gọi là \"ngôn ngữ loài cá\" đấy. Giống hệt như ngôn ngữ các loài hoa ấy mà.",
+      "jpname": "ゴールドシップ",
+      "jptext": "魚にはな、魚言葉っつーのがあんだよ。\n花言葉みてーにさ。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Thế thì, ý nghĩa của cá tráp đỏ là gì ư --",
+      "jpname": "ゴールドシップ",
+      "jptext": "んで、真鯛の魚言葉は、っつーと――"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "-- Thôi đổi ý rồi, chẳng thèm nói nữa đâu.",
+      "jpname": "ゴールドシップ",
+      "jptext": "――やっぱや～めた。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Tự dưng tôi nhớ ra câu Maruzen từng nói. \"Phụ nữ cuốn hút phải biết giữ bí mật\" ấy mà.",
+      "jpname": "ゴールドシップ",
+      "jptext": "マルゼンが言ってたの思い出したぜ。\n『イイ女にはヒミツがある』ってな。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Chỗ này tôi cố tình để tùy chú mày tự suy diễn đấy! Nếu tò mò thì tự đi mà tra! Thế nhá!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ここはあえてオメーの裁量に任せるわ！\n気になったら勝手に調べろ！　じゃッ！"
+    },
+    {
+      "name": "",
+      "text": "Tuy bị quay như chong chóng bởi tính khí phóng khoáng của Gold Ship, nhưng tôi cảm thấy... mình đã có một ngày thật vui.",
+      "jpname": "モノローグ",
+      "jptext": "ゴールドシップの奔放さに振り回されつつも、\n楽しい1日になった……気がした。"
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Trên đường đi chơi cùng Silence Suzuka trở về, tôi ghé qua khu phố mua sắm. Thế rồi —",
+      "jpname": "モノローグ",
+      "jptext": "サイレンススズカと出かけた帰りに、\n商店街へと⽴ち寄った。すると――"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "......Sao có vẻ đông đúc quá anh nhỉ.",
+      "jpname": "サイレンススズカ",
+      "jptext": "……なんだか、混んでいますね。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, Lễ hội Rút thăm trúng thưởng Đầu xuân đang diễn ra đây! Giải đặc biệt lại còn là \"Phiếu du lịch suối nước nóng\" nữa cơ đấy!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Phiếu du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải nhất là \"Hamburger cà rốt thượng hạng\", giải nhì là \"Cà rốt chất đầy núi\", giải ba là \"1 củ cà rốt\"!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, trò rút thăm siêu vui đây! Ai ai cũng mời vào thử sức nào!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "À, rút thăm trúng thưởng...... Hèn gì.",
+      "jpname": "サイレンススズカ",
+      "jptext": "あ、福引……どうりで。"
+    },
+    {
+      "name": "",
+      "text": "Nghĩ lại thì lúc nãy khi đi mua đồ, hình như tôi có nhận được một tấm phiếu rút thăm.",
+      "jpname": "モノローグ",
+      "jptext": "そういえば、さっき買い物した時に\n福引券をもらった気がする。",
+      "choice_data_list": [
+        "Anh có phiếu rút thăm đây, em ra quay thử đi"
+      ],
+      "jpchoice_data_list": [
+        "福引券があるから引いておいで"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Nhưng mà, người giữ phiếu rút thăm là Trainer-san cơ mà —",
+      "jpname": "サイレンススズカ",
+      "jptext": "でも、福引券を持っているのは\nトレーナーさんですから――"
+    },
+    {
+      "name": "",
+      "text": "(Keng keng keng!)",
+      "jpname": "モノローグ",
+      "jptext": "（カランカラン！）"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Ồ, giải nhất \"Hamburger cà rốt thượng hạng\"! Xin chúc mừng quý khách!",
+      "jpname": "商店街の人",
+      "jptext": "おお～、1等『特上にんじんハンバーグ』！\nおめでとうございま～す！"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Ơ? Tiếng chuông đó......",
+      "jpname": "サイレンススズカ",
+      "jptext": "あら？　あの鐘の音……。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Hì, tự dưng thấy hơi hoài niệm.",
+      "jpname": "サイレンススズカ",
+      "jptext": "ふふっ、なんだかちょっと懐かしい。",
+      "choice_data_list": [
+        "Hoài niệm sao?"
+      ],
+      "jpchoice_data_list": [
+        "懐かしい？"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Vâng...... Hồi còn nhỏ, em từng tham gia một cuộc đua nho nhỏ tổ chức ở quê nhà.",
+      "jpname": "サイレンススズカ",
+      "jptext": "ええと……子どもの頃、地元でやっていた\n小さなレースに出ていたんです。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Vì là một giải đấu thực sự rất nhỏ tên là \"Cuộc đua nhí\", nên chẳng có cả bảng vạch đích —",
+      "jpname": "サイレンススズカ",
+      "jptext": "『ちびっこレース』っていう本当に小さな\n大会だったので、ゴール板もなくて――"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Mỗi khi cán đích, chú nhân viên phụ trách lại rung chuông chúc mừng.",
+      "jpname": "サイレンススズカ",
+      "jptext": "ゴールすると、\n係のおじさんが鐘を鳴らしてくれたんです。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Giống hệt...... như lúc nãy vậy.",
+      "jpname": "サイレンススズカ",
+      "jptext": "ちょうど……あんな風に。",
+      "choice_data_list": [
+        "Vậy thì hãy giành hạng nhất để được rung chuông nào!"
+      ],
+      "jpchoice_data_list": [
+        "なら、1着を取って鳴らしてもらおう！"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Ơ, hạng nhất ạ? Chẳng phải giải nhất mới đúng sao......",
+      "jpname": "サイレンススズカ",
+      "jptext": "え、1着？　1等の間違いじゃ……。",
+      "choice_data_list": [
+        "Để được nghe tiếng chuông chứ!"
+      ],
+      "jpchoice_data_list": [
+        "鐘の音を聞くために！"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Hì...... Ra là vậy.",
+      "jpname": "サイレンススズカ",
+      "jptext": "ふふっ……なるほど。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Vậy được không ạ? Để em quay thử nhé.",
+      "jpname": "サイレンススズカ",
+      "jptext": "では、いいですか？　引かせてもらっても。",
+      "choice_data_list": [
+        "Tất nhiên rồi!"
+      ],
+      "jpchoice_data_list": [
+        "もちろん！"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Em cảm ơn anh. ......Em sẽ mang hạng nhất về cho xem.",
+      "jpname": "サイレンススズカ",
+      "jptext": "ありがとうございます。\n……取ってきますね、1着を。"
+    },
+    {
+      "name": "",
+      "text": "Silence Suzuka hăm hở xoay tay quay của lồng bốc thăm!",
+      "jpname": "モノローグ",
+      "jptext": "サイレンススズカが勇んで\n福引のレバーを回した！"
+    },
+    {
+      "name": "",
+      "text": "Kết quả là —",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Trời ơi! Xin chúc mừng quý khách!! Giải đặc biệt \"Phiếu du lịch suối nước nóng\" đã xuất hiện rồi đây!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Ể ể, còn cao hơn cả hạng nhất nữa......!?",
+      "jpname": "サイレンススズカ",
+      "jptext": "えぇっ、1着よりもっと上……！？"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "À...... Trainer-san ơi, cái này nếu tính trong cuộc đua thì sẽ thành thế nào ạ?",
+      "jpname": "サイレンススズカ",
+      "jptext": "あの……トレーナーさん、\nこれってレースだとどうなるんでしょう？",
+      "choice_data_list": [
+        "Phá kỷ lục...... chẳng hạn?"
+      ],
+      "jpchoice_data_list": [
+        "レコード更新……とか？"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Phá kỷ lục......",
+      "jpname": "サイレンススズカ",
+      "jptext": "レコード更新……。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Hì, thế cũng hay đấy nhỉ.",
+      "jpname": "サイレンススズカ",
+      "jptext": "ふふっ、それもいいですね。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Nhưng mà...... Phiếu du lịch suối nước nóng thì phải dùng thế nào đây ta.",
+      "jpname": "サイレンススズカ",
+      "jptext": "だけど……\n温泉旅行券ってどう使えばいいのかしら。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Chuyện đi du lịch thì em chỉ mới từng đi cùng gia đình thôi......",
+      "jpname": "サイレンススズカ",
+      "jptext": "旅行なんて、\n家族と行ったことくらいしか……。",
+      "choice_data_list": [
+        "Hay là em rủ bạn bè đi cùng?"
+      ],
+      "jpchoice_data_list": [
+        "友だちを誘って行くのは？"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Bạn bè...... ạ?",
+      "jpname": "サイレンススズカ",
+      "jptext": "友だち……ですか？"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "À, ừm, biết rủ ai đi bây giờ nhỉ......? Đi du lịch là chuyện lớn lắm đấy chứ......",
+      "jpname": "サイレンススズカ",
+      "jptext": "え、ええと、誰を誘えばいいんでしょう……？\n旅行なんて大事だし……。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Ưm......",
+      "jpname": "サイレンススズカ",
+      "jptext": "うぅん……。",
+      "choice_data_list": [
+        "Không cần phải quyết định ngay đâu",
+        "Em chưa cần quyết định ngay đâu mà"
+      ],
+      "jpchoice_data_list": [
+        "今すぐに決める必要はない",
+        "今すぐに決める必要はないよ"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Cũng phải ạ. Vậy thì......",
+      "jpname": "サイレンススズカ",
+      "jptext": "それもそうですね。じゃあ……。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Nếu được thì tấm phiếu du lịch suối nước nóng này, Trainer-san giữ giúp em có được không ạ?",
+      "jpname": "サイレンススズカ",
+      "jptext": "よければこの温泉旅行券、\nトレーナーさんが預かってくれませんか？",
+      "choice_data_list": [
+        "Giữ giúp á?"
+      ],
+      "jpchoice_data_list": [
+        "預かる？"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Vâng. Em chưa thể quyết định ngay được, mà cầm theo bên mình thì cứ thấy bận tâm mãi......",
+      "jpname": "サイレンススズカ",
+      "jptext": "はい。すぐには決められませんし、\n持っていても気になりそうなので……。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Khi nào quyết định xong em sẽ đến lấy. ......Nhờ anh nhé.",
+      "jpname": "サイレンススズカ",
+      "jptext": "どうするか決めたら取りに行きます。\n……よろしくお願いします。"
+    },
+    {
+      "name": "",
+      "text": "Theo nguyện vọng của Silence Suzuka, tôi quyết định giữ hộ em tấm phiếu du lịch suối nước nóng.",
+      "jpname": "モノローグ",
+      "jptext": "サイレンススズカの希望により、\n温泉旅行券を預かっておくことにした。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Xin chúc mừng giải nhất! Phần thưởng là \"Hamburger cà rốt thượng hạng\" đây ạ!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Ôi, hạng nhất...... Hì!",
+      "jpname": "サイレンススズカ",
+      "jptext": "まぁ、1着……ふふっ！",
+      "choice_data_list": [
+        "Chúc mừng em!"
+      ],
+      "jpchoice_data_list": [
+        "おめでとう！"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Em cảm ơn ạ.",
+      "jpname": "サイレンススズカ",
+      "jptext": "ありがとうございます。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Dù chỉ là rút thăm trúng thưởng thôi nhưng giành được hạng nhất...... vẫn vui thật đấy anh nhỉ.",
+      "jpname": "サイレンススズカ",
+      "jptext": "たとえ福引でも1着を取れるって……\n嬉しいですね。",
+      "choice_data_list": [
+        "Món hamburger trông cũng ngon lắm đấy",
+        "Hamburger nhìn cũng hấp dẫn lắm nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "ハンバーグも美味しそうだしな",
+        "ハンバーグも美味しそうだしね"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "À...... Đúng thật ạ.",
+      "jpname": "サイレンススズカ",
+      "jptext": "あ……確かに。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Nhưng ký túc xá cũng có bữa ăn rồi nên chắc hơi nhiều...... Trainer-san, mình chia đôi ăn chung nhé?",
+      "jpname": "サイレンススズカ",
+      "jptext": "だけど、寮の食事もあるから少し多いかも……\nトレーナーさん、半分ずつにしませんか？"
+    },
+    {
+      "name": "",
+      "text": "Tôi và Silence Suzuka quyết định chia đôi phần hamburger nhận được để cùng ăn.",
+      "jpname": "モノローグ",
+      "jptext": "獲得したハンバーグはサイレンススズカと\n半分ずつにして食べることにした。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải nhì đây!! Phần thưởng là \"Cà rốt chất đầy núi\" ạ!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Hạng nhì...... chỉ thiếu một chút nữa thôi.",
+      "jpname": "サイレンススズカ",
+      "jptext": "2着……あと少しでした。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Cơ mà nhiều thật đấy anh nhỉ, ngần này cà rốt......",
+      "jpname": "サイレンススズカ",
+      "jptext": "それにしてもすごい量ですね、\nにんじん……。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Biết làm sao với đống này đây, nhiều quá trời luôn.",
+      "jpname": "サイレンススズカ",
+      "jptext": "どうしましょう、こんなにたくさん。",
+      "choice_data_list": [
+        "Chia cho mọi người ở ký túc xá thì sao?"
+      ],
+      "jpchoice_data_list": [
+        "寮のみんなと分けたら？"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "À...... Hay đấy ạ. Em sẽ làm thế.",
+      "jpname": "サイレンススズカ",
+      "jptext": "あ……いいですね。そうします。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Hì, Spe-chan mà thấy chắc sẽ mừng lắm đây......",
+      "jpname": "サイレンススズカ",
+      "jptext": "ふふっ、スペちゃんが見たら喜びそう……。"
+    },
+    {
+      "name": "",
+      "text": "Tôi cùng Silence Suzuka khuân đống cà rốt về tận ký túc xá.",
+      "jpname": "モノローグ",
+      "jptext": "サイレンススズカと一緒に\nにんじんを寮まで運んで帰った。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải ba đây! Phần thưởng là \"1 củ cà rốt\" ạ!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Hạ, hạng ba...... sao ạ.",
+      "jpname": "サイレンススズカ",
+      "jptext": "さ、3着……ですか。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Em xin lỗi Trainer-san, tại vận may của em không đủ......",
+      "jpname": "サイレンススズカ",
+      "jptext": "すみませんトレーナーさん、\n私の運が足りず……。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Có lẽ nhờ Fukukitaru làm phép cầu may giùm thì tốt hơn nhỉ......",
+      "jpname": "サイレンススズカ",
+      "jptext": "フクキタルにおまじない\nしてもらった方がよかったかな……。",
+      "choice_data_list": [
+        "Phép cầu may á?"
+      ],
+      "jpchoice_data_list": [
+        "おまじない？"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Nghe cậu ấy bảo có phép cầu may...... dành riêng cho lúc rút quẻ hay những dịp như thế đấy ạ.",
+      "jpname": "サイレンススズカ",
+      "jptext": "おみくじなんかを引く時用の……\nおまじないがあるそうなんです。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Còn hiệu nghiệm đến đâu thì em không rõ lắm......",
+      "jpname": "サイレンススズカ",
+      "jptext": "効果のほどは、わかりませんが……。"
+    },
+    {
+      "name": "",
+      "text": "Chúng tôi bỏ củ cà rốt giải ba vào túi mua sắm rồi vừa ngắm hoàng hôn vừa đi về.",
+      "jpname": "モノローグ",
+      "jptext": "3等賞のにんじんを買い物袋に入れ、\n夕日を眺めながら帰った。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Tiếc quá, trượt mất rồi! Quà tham dự là \"Khăn giấy\" nhé.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Không thể nào......! Đến cả top 3 cũng không vào nổi sao......!",
+      "jpname": "サイレンススズカ",
+      "jptext": "そんな……！\n3着以内に入れないなんて……！"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Không được, kết quả thế này không chấp nhận được......!",
+      "jpname": "サイレンススズカ",
+      "jptext": "ダメです、こんな結果……！"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Trainer-san, mình phải mau chóng đi tập luyện thôi......!",
+      "jpname": "サイレンススズカ",
+      "jptext": "トレーナーさん、\n急いでトレーニングをしないと……！",
+      "choice_data_list": [
+        "Không sao đâu, chỉ là rút thăm thôi mà!"
+      ],
+      "jpchoice_data_list": [
+        "大丈夫、福引だから！"
+      ]
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "À...... Đ-Đúng thật nhỉ......",
+      "jpname": "サイレンススズカ",
+      "jptext": "あ……そ、そうでした……。"
+    },
+    {
+      "name": "Silence Suzuka",
+      "text": "Haa...... Em xin lỗi, hình như em hơi hăng máu quá đà rồi......",
+      "jpname": "サイレンススズカ",
+      "jptext": "はぁ……すみません、\n少し熱くなりすぎていたみたいです……。"
+    },
+    {
+      "name": "",
+      "text": "Tôi cùng Silence Suzuka trông đầy vẻ tiếc nuối vừa ngắm hoàng hôn vừa bước về......",
+      "jpname": "モノローグ",
+      "jptext": "残念そうなサイレンススズカと\n夕日を眺めながら帰った……。"
+    }
+  ]
+}

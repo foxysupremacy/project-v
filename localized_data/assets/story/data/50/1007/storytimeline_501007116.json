@@ -1,0 +1,444 @@
+{
+  "title": "Chương Quyết chiến thực thụ",
+  "jptitle": "ガチバトル編",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "\"Cuốn bí kíp thất truyền\" cùng những từ khóa để tìm đường tới Eden......",
+      "jpname": "モノローグ",
+      "jptext": "エデンへたどり着くための\n『秘伝の書』やキーワード……。"
+    },
+    {
+      "name": "",
+      "text": "Có lẽ tất cả những thứ đó đều là kế sách được bày ra để thúc đẩy Gold Ship hăng hái tham gia các cuộc đua.",
+      "jpname": "モノローグ",
+      "jptext": "あれらは、ゴールドシップを\nレースへ駆り立てるために\n考えられた作戦なのかもしれない。"
+    },
+    {
+      "name": "",
+      "text": "Dẫu sao đi nữa, bản thân cậu ấy cũng đã thực sự có động lực rồi, nên coi như chiến thuật này thành công mỹ mãn vậy.",
+      "jpname": "モノローグ",
+      "jptext": "いずれにせよ、本当に彼女自身が\nやる気になっているのだから成功なのだろう。",
+      "choice_data_list": [
+        "(Hiện tại tôi cứ thử nương theo đà này xem sao!)"
+      ],
+      "jpchoice_data_list": [
+        "（今はこの流れに乗ってみよう！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Để chuẩn bị cho trận đua sắp tới, hôm nay tôi lại ra sân tập luyện.",
+      "jpname": "モノローグ",
+      "jptext": "次のレースに備え、\n今日もトレーニングに向かった。"
+    },
+    {
+      "name": "",
+      "text": "......Thế nhưng hôm nay trên đường chạy vẫn chẳng thấy bóng dáng Gold Ship đâu. Hết cách, tôi đành đi rảo quanh học viện tìm kiếm.",
+      "jpname": "モノローグ",
+      "jptext": "……が、今日もコースに\nゴールドシップの姿はない。\n仕方なく、学園内を探し歩くことにした。"
+    },
+    {
+      "name": "",
+      "text": "Tôi đi khắp trong trường, rồi cuối cùng khi leo lên đến sân thượng thì--",
+      "jpname": "モノローグ",
+      "jptext": "学園内を歩き、\nやがて屋上にたどり着くと――"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Lạ thật đấy. Xưa nay tao cũng từng trải qua không ít trận đấu căng như dây đàn rồi, cơ mà......",
+      "jpname": "ゴールドシップ",
+      "jptext": "不思議だな。今までも\nヒリつく勝負は何度も経験してきたが……。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hôm nay là ngày tao thấy máu chiến bừng bừng nhất đấy, Nakayama......",
+      "jpname": "ゴールドシップ",
+      "jptext": "今日が1番オラついてる気がするぜ、\nナカヤマ……。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Có thứ gì đó bên trong tao đang mách bảo rằng, không thắng được mày thì không xong đâu--",
+      "jpname": "ゴールドシップ",
+      "jptext": "アタシの中のなにかが言ってんだ、\nオマエに勝たねえとダメだって――"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Không vượt qua được mày thì đời nào tao đặt chân tới được Eden chứ......!",
+      "jpname": "ゴールドシップ",
+      "jptext": "オマエを超えないと決して\nエデンにはたどり着けないってな……！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hồ. Chuyện Eden gì đó thì tao chẳng rành lắm, nhưng nghe cũng thú vị đấy chứ.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "へえ。エデンがどうこうってのは\nよくわからないが、面白いじゃねえか。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Muốn đấu thì tao chiều hết. Nhất là...... kèo càng cháy thì càng khoái.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "勝負したいってんなら大歓迎だ。\n特に……アツければアツいほどな。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ngon...... Vậy thì bắt đầu ngay và luôn đi. Tranh thủ lúc máu còn đang nóng!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "よし……じゃあ早速始めようぜ。\n熱が冷めないうちによお！！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Vừa khéo quá, Trainer! Hôm nay chú mày lại làm người chứng kiến nhé!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ちょうどいい、トレーナー！\nオメーは今日も見届け人だ！",
+      "choice_data_list": [
+        "Hả?"
+      ],
+      "jpchoice_data_list": [
+        "え？"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Đã quyết thế thì phóng hết tốc lực như Mach luôn nào! Này, bám theo cho sát vào đấy!",
+      "jpname": "ゴールドシップ",
+      "jptext": "そうと決まればマッハで駆け抜けるぞ！\nオラァ、しっかりついて来いッ！"
+    },
+    {
+      "name": "",
+      "text": "Tôi đành vội vã chạy đuổi theo sau hai người Gold Ship......!",
+      "jpname": "モノローグ",
+      "jptext": "急いでゴールドシップたちの後を\n追いかけることにした……！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Mở màn bằng tiết mục kinh điển! Thi ăn siêu cay!! Mang món đó ra đây nào, El!",
+      "jpname": "ゴールドシップ",
+      "jptext": "まずは定番！　激辛勝負だッ！\nアレ持ってきてくれ、エル！"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Vậy thì lên món ngay đâyyy!",
+      "jpname": "エルコンドルパサー",
+      "jptext": "ではいきまーす！"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Xin giới thiệu bánh mì nướng kẹp nóng siêu cayyyy ngập tràn sốt ớt Habanero đâyyyy!!",
+      "jpname": "エルコンドルパサー",
+      "jptext": "激辛ホットサンド\nハバネロチリソースマシマシでぇぇーす！！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Này này, nhìn đỏ rực cả đĩa thế kia...... Độ cay chắc không nương tay tí nào đâu nhỉ......!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "オイオイ、全体的に赤いな……\n手加減なしに辛そうだ……！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Đã là đấu nghiêm túc thì phải thế chứ......! Nào chiến thôiiiiii!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "真剣勝負だからな……！\nそんじゃいくぜええええッ！！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Khụ......! Cay điên đảo thật sự luôn đấy......!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ぐっ……！\nマジにイカれた辛さだったぜ……！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Khặc, khụ......! Nhưng mà chén sạch bách rồi nhé, khụ phì......!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ゴハッ、グフッ……！\nけど完食だッ、ゴファッ……！！"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Bueno! Cả hai người đều ăn sạch sành sanh luôn! Trận này hòa nhaaaa!!",
+      "jpname": "エルコンドルパサー",
+      "jptext": "ブエノ！　2人とも完食とは！\n勝負は引き分けデェェーース！！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Trong mồm vẫn còn cay xè, cơ mà...... tiếp theo là thi gập bụng! Ryan, trông cậy vào cậu đấy!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "まだ口ん中辛いが……次は腹筋勝負だ！\nライアン、頼むぜ！！"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Ừm, vậy thử thách gập bụng 100 cái trong 1 phút, bắt đầu nhé!",
+      "jpname": "メジロライアン",
+      "jptext": "うんっ、それじゃ1分間で\n腹筋100回チャレンジ、いくよ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "100 cái trong 1 phút...... hả? Ha ha, được đấy chứ. Thú vị lắm......!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "1分間で100回……だと？\nハハッ、いいじゃねえか。面白い……！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hộc...... hộc...... mẹ kiếp, đúng là mất trí thật rồi......!!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ハァ……ッ、ハァ……ッ、\nったく、正気の沙汰じゃないぜ……！！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hà...... hà......!! Nhưng mà hai đứa mình đều hoàn thành xuất sắc rồi nhỉ...... ọe hụ!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "はぁっ、はぁっ……！！\nけどお互いにやり切ったな……ゲベボッ！！"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Đỉnh quá đi hai cậu! Đúng chuẩn 100 cái luôn! Vậy là trận này hòa rồi nhé!",
+      "jpname": "メジロライアン",
+      "jptext": "すごいね2人とも！　きっちり100回！\nこれで勝負は引き分けだね！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Này này...... Chỗ này khác hẳn nãy giờ rồi đấy nhé?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "オイオイ……今までと\nえらく違うんじゃねえか？"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ừ, tại màn cuối là thi đóng giả tượng đồng ngay giữa thanh thiên bạch nhật trước mặt thiên hạ mà lị!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ああ、なにしろ最後は大衆の面前で\n銅像になりきる勝負だからなッ！！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Hả?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……ハァ？"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ngon lành rồi Bamboo! Thể hiện đúng chất Trưởng ban Kỷ luật mà canh chừng thật nghiêm vào nhé!",
+      "jpname": "ゴールドシップ",
+      "jptext": "よっしゃバンブー！\n風紀委員長らしくビシッと頼んだぜ！"
+    },
+    {
+      "name": "Bamboo Memory",
+      "text": "Rõ ạ, chỉ cần canh không để hai người nhúc nhích là được chứ gì? Vậy, bắt đầu!!",
+      "jpname": "バンブーメモリー",
+      "jptext": "うッス、動かないよう見張ればいいんスよね？\nじゃ、始めっ！！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Này, làm thật đấy hả......?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "おい、マジにやんのか……？"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "............",
+      "jpname": "ゴールドシップ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "............",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Đứa trẻ",
+      "text": "Mẹ ơi, mấy chị kia đang làm gì thế?",
+      "jpname": "子ども",
+      "jptext": "ねーママ、あのおねえちゃんたち、\nなにやってるの～？"
+    },
+    {
+      "name": "Người mẹ",
+      "text": "Suỵt, không được nhìn chằm chằm người ta như thế......!",
+      "jpname": "母親",
+      "jptext": "シッ、あんまりジロジロ見ないの……！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "............",
+      "jpname": "ゴールドシップ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "............Hự.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "…………っ。"
+    },
+    {
+      "name": "Mã Nương qua đường A",
+      "text": "......Này này, kia chẳng phải học sinh trường mình sao?",
+      "jpname": "通りすがりのウマ娘A",
+      "jptext": "……ねえねえ、\nあれ、うちの生徒じゃない？"
+    },
+    {
+      "name": "Mã Nương qua đường B",
+      "text": "Ối, đúng thật kìa. Đang làm trò gì thế nhỉ? Khó hiểu quá trời......",
+      "jpname": "通りすがりのウマ娘B",
+      "jptext": "うわ、ホントだ。\nなにしてんだろ？　謎すぎ……。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "............Khụ.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "…………ぐっ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "............Khốn kiếp, hết chịu nổi rồi!!!! Cái trò thi thố bẽ mặt quái quỷ gì thế này chứ hả......!!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "…………畜生、限界だッ！！！！\nなんだ、この恥さらしな勝負はよ……ッ！！"
+    },
+    {
+      "name": "Bamboo Memory",
+      "text": "Á, cử động rồi nhé. --Tiếc quá, Nakayama thua rồi nhé!!",
+      "jpname": "バンブーメモリー",
+      "jptext": "あっ、動いたッスね。\n――残念、ナカヤマの負けっス！！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Chíu!! Thắng rồi, thắng rồi!! Thắng rồiiiiiiiii!!!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "シャアッ！！　勝った、勝った！！\n勝ったァァァァァーーーッ！！！！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Bị mày chơi một vố đau thật đấy, Golshi......! Bị kéo tuột vào sân chơi của mày lúc nào không hay!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "してやられたぜ、ゴルシ……！\nまんまとアンタの土俵に引きずり込まれた！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Nhưng mà dù nội dung có là gì đi nữa thì đấu vẫn là đấu......! Tao tâm phục khẩu phục......!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "だが、どんな内容だろうと勝負は勝負……！\n結果は認める……！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Lần tới so tài, tao nhất định sẽ kéo mày sang sân chơi của tao mà thắng đường đường chính chính cho xem!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "次に勝負する時は、こっちの\n土俵に引き込んで堂々と勝ってやるさ！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Chiều luôn! Từ giờ tới lúc tái đấu tao cũng sẽ giữ nắm đấm nóng hổi chờ sẵn đấy!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "おうよッ！　再戦するそん時まで\nアタシも拳をあっためとくぜッ！！"
+    },
+    {
+      "name": "",
+      "text": "-- Chiến thắng Nakayama Festa!! (Còn tiếp)",
+      "jpname": "モノローグ",
+      "jptext": "――ナカヤマフェスタに勝利！！\n　　　　　　　　　　　　（続く）",
+      "color_text_info_list": [
+        "Nakayama Festa"
+      ],
+      "jpcolor_text_info_list": [
+        "ナカヤマフェスタ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế là cuộc so tài rực lửa chẳng hiểu mô tê gì đó đã khép lại với phần thắng thuộc về Gold Ship......",
+      "jpname": "モノローグ",
+      "jptext": "こうして、よくわからないアツい勝負は\nゴールドシップの勝利で幕を閉じた……。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Phù, cháy hết mình rồi...... đen thui như chảo há cảo để quên qua đêm vậy.",
+      "jpname": "ゴールドシップ",
+      "jptext": "ふぅ、燃え尽きたぜ……ひと晩放置した\n鉄鍋餃子みてーに、真っ黒によ。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nhưng mà thắng được cả Nakayama kia rồi. Kiểu này nhất định sẽ đặt chân tới được...... cả Eden nữa.",
+      "jpname": "ゴールドシップ",
+      "jptext": "けど、あのナカヤマに勝ったんだ。これなら\nきっとたどり着ける……エデンにもな。"
+    },
+    {
+      "name": "",
+      "text": "Nghĩ lại thì hôm nay cậu ấy đã nhắc tới Eden mấy lần liền.",
+      "jpname": "モノローグ",
+      "jptext": "そういえば今日、彼女は何度か\nエデンのことを口にしている。"
+    },
+    {
+      "name": "",
+      "text": "Trước đây còn quên sạch cả sự tồn tại của nó, không hiểu từ lúc nào cậu ấy lại hào hứng đến thế nhỉ......?",
+      "jpname": "モノローグ",
+      "jptext": "前は存在すら忘れていたのに、いつの間に\nこれほど乗り気になったのだろう……？"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hửm, gì thế chú mày. Bộ chế độ nghiêm túc của Golshi-chan kỳ bí lắm hay sao?",
+      "jpname": "ゴールドシップ",
+      "jptext": "ん、なんだオマエ。ゴルシちゃんの\n本気モードがそんなに摩訶不思議か？",
+      "choice_data_list": [
+        "À, đại khái là vậy"
+      ],
+      "jpchoice_data_list": [
+        "まあ、そんなところ"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hết cách, vậy tôi chỉ kể cho riêng chú mày nghe thôi đấy nhé.",
+      "jpname": "ゴールドシップ",
+      "jptext": "仕方ねえ、じゃあオマエにだけ話してやるよ。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Dạo gần đây, thi thoảng tôi hay mơ thấy giấc mơ kỳ lạ lắm. Kiểu như có giọng nói bí ẩn bảo hãy đến Eden đi, đại loại thế.",
+      "jpname": "ゴールドシップ",
+      "jptext": "最近、ちょくちょく変な夢を見んだよ。\n謎の声がエデンまで来い、みたいな感じで。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hơn nữa, rõ ràng là giấc mơ chẳng hiểu đầu cua tai nheo gì mà giọng nói lại mang cảm giác thân quen lạ lùng......",
+      "jpname": "ゴールドシップ",
+      "jptext": "しかも、意味わかんねえ夢なのに\n不思議と懐かしい声なんだよな……。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Kiểu cảm giác hoài niệm như khi thấy McQueen ấy, rồi lại xen lẫn chút thân thuộc như khi ở bên Nakayama vậy......",
+      "jpname": "ゴールドシップ",
+      "jptext": "マックイーンに感じてる懐かしさみてーな、\nそれでいてナカヤマに感じてる\n親近感みてーな……。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cơ mà xét về độ hoài niệm thì vẫn thua xa mùi chiếu tatami nhà ông ngoại thôi.",
+      "jpname": "ゴールドシップ",
+      "jptext": "ま、懐かしいレベルで言ったら\nじいちゃん家の畳のニオイには負けるけどな。"
+    },
+    {
+      "name": "",
+      "text": "Không ngờ lại có lý do đàng hoàng đến thế......!!",
+      "jpname": "モノローグ",
+      "jptext": "意外とちゃんとした理由があった……！！"
+    },
+    {
+      "name": "",
+      "text": "Tuy nhiên nhắc tới Eden là nhắc tới \"Cuốn bí kíp thất truyền\".",
+      "jpname": "モノローグ",
+      "jptext": "とはいえエデンといえば『秘伝の書』。"
+    },
+    {
+      "name": "",
+      "text": "Lẽ nào người chuẩn bị \"Cuốn bí kíp thất truyền\" đó còn có thể xuất hiện vào tận trong giấc mơ nữa hay sao......?",
+      "jpname": "モノローグ",
+      "jptext": "『秘伝の書』を用意した人物は\nまさか夢の中にまで現れることが\nできるのだろうか……？"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nào, rảnh rỗi quá thì về thôi. Tôi chạy nước rút nhẹ nhàng hết ga đây, đuổi theo cho kịp nhé.",
+      "jpname": "ゴールドシップ",
+      "jptext": "うっし、ヒマだから帰るか～。\n軽く全力スプリントすっからついて来いよ～。"
+    },
+    {
+      "name": "",
+      "text": "Dù vẫn hơi lấn cấn đôi chút, tôi cũng đành chạy đuổi theo Gold Ship.",
+      "jpname": "モノローグ",
+      "jptext": "微妙に気になりつつも、\nゴールドシップを追いかけることにした。"
+    }
+  ]
+}

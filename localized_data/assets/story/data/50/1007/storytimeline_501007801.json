@@ -1,0 +1,864 @@
+{
+  "title": "Quán ven biển (Gia đình)",
+  "jptitle": "海の家（族）",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Trong đợt trại hè, lúc tôi ghé qua một quán ven biển để mua chút đồ thì......",
+      "jpname": "モノローグ",
+      "jptext": "合宿中、ちょっとした買い物で\n海の家に寄ると――"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hêi, xin mời vào! Quý khách đi 1 người? 2 người? Hay 3 tá nào?",
+      "jpname": "ゴールドシップ",
+      "jptext": "ヘーイ、ラッシャーイ！\nお客さん、お1人？　お2人？　3ダース？",
+      "choice_data_list": [
+        "......Cậu đang làm gì thế?",
+        "......Cậu đang làm gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "……何してるんだ？",
+        "……何してるの？"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Tất nhiên là buôn bán rồi! Cái quán ven biển này đã rơi vào tay bọn Golshi-sama đây rồi mà lị!",
+      "jpname": "ゴールドシップ",
+      "jptext": "商売に決まってんだろ！\nこの海の家はゴルシ様たちの\n手に落ちたんだからなあ！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cứ đà này tôi sẽ nâng cấp nó thành Đại Cung Điện Biển Cả, kiếm bộn tiền đến mức 564 năm sau được khai quật lên như di tích đáy biển luôn! Phải không hả!?",
+      "jpname": "ゴールドシップ",
+      "jptext": "このまま海の大宮殿にランクアップさせて、\n564年後に海底遺跡として発掘される\nくれー稼いでやるぜ！　なあ！？"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hừ, nếu đi cùng mày thì cũng chẳng phải chuyện viển vông đâu. Làm một cú thay đổi cục diện xem nào...... cái cách thức buôn bán của thế giới này ấy.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ふ、テメーとならあながち絵空事じゃねえな。\n塗り替えてやるか……この世界の商売の形を。"
+    },
+    {
+      "name": "",
+      "text": "Tôi đảo mắt nhìn quanh quán nhưng chẳng thấy bóng dáng nhân viên đâu cả. Chẳng lẽ hai người này chiếm quán thật rồi sao......?",
+      "jpname": "モノローグ",
+      "jptext": "店内を見回すが、店員の姿はない。\nまさか、本当に乗っ取ったのだろうか……？",
+      "choice_data_list": [
+        "(C-Có ổn không vậy trời......!?)",
+        "(C-Có sao không thế này......!?)"
+      ],
+      "jpchoice_data_list": [
+        "（だ、大丈夫なんだろうか……！？）",
+        "（だ、大丈夫なのかな……！？）"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Mà công nhận chú mày chạy tới đúng lúc thật đấy! Có ông ở đây thì gia đình biển cả bọn tôi vô đối rồi!",
+      "jpname": "ゴールドシップ",
+      "jptext": "しっかし、いいとこに駆けつけてくれたぜ！\nオメーがいればアタシら海の家族に敵はねえ！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ở đây có mối liên kết mà dù là áp suất đáy biển sâu cũng chẳng thể nghiền nát được......!! Chúng ta là gia đình mạnh nhất!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "深海の水圧だろーと潰れねえ絆がここには\nある……！！　アタシらは最強の家族だ！！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nakayama là ông chủ! Tôi là sinh viên nghèo vượt khó! Con hải âu đằng kia là nữ chính âm thầm dõi theo, còn Trainer là cái cốc giấy dùng quen của quán!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ナカヤマがおやっさん！　アタシ苦学生！\nそこのカモメが陰で見守るヒロインで、\nトレーナーは愛用の紙コップだっ！！",
+      "choice_data_list": [
+        "Hả"
+      ],
+      "jpchoice_data_list": [
+        "えっ"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nào, trước tiên bắt tay vào phát triển thực đơn thôi! Tạm thời món mì xào cay Garam Masala gấp 1000 lần là không thể thiếu rồi nhỉ, ông chủ!",
+      "jpname": "ゴールドシップ",
+      "jptext": "うっし、まずはメニュー開発行くか！\nとりあえずガラムマサラ1000倍焼きそばは\n外せねーよな、おやっさん！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nào là đá bào tầng đất đóng băng vĩnh cửu, rồi bánh dango chiên ngập cá cơm nở rộ......! Uôooo, cảm hứng tuôn trào không dừng được luôn!",
+      "jpname": "ゴールドシップ",
+      "jptext": "永久凍土かき氷とか、アンチョビ満開\nアゲアゲ団子とか……！　ウオオ、\nインスピレーションが湧いてたまらねーぜ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Hừ, nghe cũng được đấy chứ? Cứ làm theo ý mày thích đi.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……ふ、いいんじゃねえか？\nテメーの好きにやってみな。",
+      "choice_data_list": [
+        "Hả!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi thấy bất an theo đủ mọi nghĩa...... nhưng giờ đang là giờ trưa. Chưa kịp đắn đo thì đông đảo học sinh đã kéo thành từng tốp ùa vào quán ven biển!",
+      "jpname": "モノローグ",
+      "jptext": "あらゆる意味で不安しかない……が、\n今は昼時。悩む間もなく、多くの生徒たちが\n群れをなして海の家へ殺到してきた！"
+    },
+    {
+      "name": "Các học sinh khách",
+      "text": "\"Thảm chiên pháo hoa Niagara\", \"Súp cổ đại nước biển sâu\"......? Gì thế này, món kiểu gì vậy!? Hay gọi thử một phần xem sao nhỉ?",
+      "jpname": "客の生徒たち",
+      "jptext": "『ナイアガラ花火じゅうたん揚げ』、\n『海洋深層水古代スープ』……？\n何これ、どんな料理！？　頼んでみようかな？"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "......Xin phép làm phiền. Mì xào của Golshi ngon lắm mà...... Tôi lại thấy thèm rồi.",
+      "jpname": "オグリキャップ",
+      "jptext": "……お邪魔する。ゴルシの焼きそばは\n美味しいからな……また食べたくなった。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ồ, xuất hiện rồi đấy hả, Quái vật Dạ Dày! Hôm nay Golshi-chan sẽ tiếp chiêu cậu bằng món mì xào Garam Masala gấp 1000 lần đặc chế đây!",
+      "jpname": "ゴールドシップ",
+      "jptext": "おう、出やがったなストマックモンスター！\nオメーはゴルシちゃん特製、ガラムマサラ\n1000倍焼きそばで迎え撃ってやらあ！"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Hửm......!? C-Cái này là......!?",
+      "jpname": "オグリキャップ",
+      "jptext": "む……！？　こ、これは……！？"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "......Ngon thật!",
+      "jpname": "オグリキャップ",
+      "jptext": "……美味しい！"
+    },
+    {
+      "name": "Các học sinh khách",
+      "text": "Ồ, đến Oguri-senpai cũng công nhận kìa......! Hóa ra ngon thật à! Cho tụi em bên này một suất với ạ!",
+      "jpname": "客の生徒たち",
+      "jptext": "おおっ、オグリ先輩も認めた……！\n本当に美味しいんだ！　すみません、\nこっちもくださーい！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cảm ơn nhiều nhé! Vậy đáp lại sự ủng hộ nhiệt tình này, giờ vàng khuyến mãi 564 giây bắt đầu! Lên món size đỉnh Himalaya phục vụ mọi người đêêêê!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "サンキュー！　そんじゃ盛況に\nお応えして564秒サービスタイムだ！\nヒマラヤ盛りでご提供だぜええええ！！"
+    },
+    {
+      "name": "Các học sinh khách",
+      "text": "Hoan hô! Thế cho em một phần với, em nữa!",
+      "jpname": "客の生徒たち",
+      "jptext": "やったー！　じゃあ私も私もー！",
+      "choice_data_list": [
+        "Bán chạy như tôm tươi luôn......!"
+      ],
+      "jpchoice_data_list": [
+        "爆売れしてる……！"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Quả nhiên cứ để con nhỏ đó tự do vùng vẫy thì thú vị hơn hẳn.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……やはりヤツは、\n自由にやらせてみた方が面白い。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Với lại, cái sự dễ gần trời sinh kia nữa. ......Đúng là thứ mà tôi chẳng bao giờ có duyên sở hữu.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "それに、あの天性の人懐っこさ。\n……私にゃ縁のない持ち物だな。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Này này, ông chủ! Cốc giấy! Đừng đứng ngẩn ra đấy nữa mà phụ một tay đi! Phải hợp sức cả gia đình lại chứ!",
+      "jpname": "ゴールドシップ",
+      "jptext": "おうおう、おやっさん！　紙コップ！\nぼーっとしてねえで手伝ってくれ！\nファミリーの力を合わせんだよ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hừ...... ừ, chờ đấy!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ふ――ああ、待ってな！"
+    },
+    {
+      "name": "",
+      "text": "Buổi bán hàng khép lại suôn sẻ trong cảnh đông khách nườm nượp! Và khi chúng tôi đang dọn dẹp chuẩn bị đóng cửa thì......",
+      "jpname": "モノローグ",
+      "jptext": "無事、盛況のまま終わることができた！\nそして、店じまいの準備をしていると――"
+    },
+    {
+      "name": "Cô bé",
+      "text": "Ư-Ưm...... Các chị ơi...... Em cảm ơn các chị nhiều lắm ạ!",
+      "jpname": "小さな女の子",
+      "jptext": "あ、あの……！　お姉ちゃんたち……\nありがとうございました！",
+      "choice_data_list": [
+        "À ừm...... Cháu là?",
+        "À ừm...... Bé là?"
+      ],
+      "jpchoice_data_list": [
+        "えっと……君は？",
+        "えっと……貴方は？"
+      ]
+    },
+    {
+      "name": "Cô bé",
+      "text": "......Ở đây là quán của ông nội em ạ. Nhưng mà ông em bị say nắng ngã bệnh mất rồi......",
+      "jpname": "小さな女の子",
+      "jptext": "……ここ、わたしのおじいちゃんのお店なの。\nでも、おじいちゃん、\nあつさでたおれちゃって……。"
+    },
+    {
+      "name": "Cô bé",
+      "text": "......Ông bảo mọi người ở Học viện Tracen đang mong chờ nên không thể đóng cửa được. Thế là ông cứ cố gượng dậy đòi mở quán bằng được.",
+      "jpname": "小さな女の子",
+      "jptext": "……おじいちゃん、トレセン学園の人たちが\n楽しみにしてるから、しめるのはダメだって。\nムリして、お店あけようとしてたの。"
+    },
+    {
+      "name": "Cô bé",
+      "text": "Đúng lúc đó thì các chị bảo \"Cứ giao hết cho bọn chị lo\", rồi......",
+      "jpname": "小さな女の子",
+      "jptext": "そうしたら、お姉ちゃんたちが、\nまかせておけ、って――",
+      "choice_data_list": [
+        "Ra là chuyện như vậy sao......",
+        "Hóa ra là thế à......"
+      ],
+      "jpchoice_data_list": [
+        "そういうことだったのか……",
+        "そういうことだったの……"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Hừ, thôi ngay đi. Ít nhất thì tôi đây chẳng nhận lời vì thương hại đâu.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……へっ、よしなよ。少なくとも私は、\n同情で引き受けたわけじゃねえ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Chỉ là...... thử làm cái gì đó cùng một đứa đầu óc kỳ quái, chẳng biết sẽ bày ra trò gì...... tôi chỉ thấy hứng thú với chuyện đó thôi.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ただ……奇想天外、何をしでかすか\nわからねえヤツと何かをやってみる……\nそいつに興味が湧いただけさ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Cứ bám vào bài bản cũ rích rồi làm cho tròn vai...... so với mấy thứ đó thì trò này khiến tim tôi rạo rực hơn nhiều.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "定石に頼り、そつなくこなすだけ……\nそんなのよりは、よほど心が躍るからな。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hê hê hê, cứ chờ mà xem nhé! Từ ngày mai kiệu rước Golshi gắn đèn lấp lánh sẽ xuất trận đi lôi kéo khách đấy!",
+      "jpname": "ゴールドシップ",
+      "jptext": "へっへっへ、楽しみにしときな！\n明日からは呼び込みにイルミネーション\nつけたゴルシ神輿が出動するからよ！"
+    },
+    {
+      "name": "Cô bé",
+      "text": "Tuyệt quá! Cái gì thế cái gì thế ạ!?",
+      "jpname": "小さな女の子",
+      "jptext": "すごい！　なにそれなにそれ！？"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hừ...... Đúng là cái đứa chẳng biết chữ bài bản viết thế nào mà.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ふ……全く、定石からは程遠いヤツだぜ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Này. Nếu đã thế thì hợp thể luôn quầy hàng vào cái kiệu đó, biến thành quán ven biển di động luôn thì sao hả?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "――おい。それならよ、\nその神輿に屋台も合体させちまって、\n移動式海の家にしちまったらどうだ？"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ồ, ý hay đấy chứ! Tôi đang thừa cái động cơ phản lực đây, gắn luôn vào cho nó máu!",
+      "jpname": "ゴールドシップ",
+      "jptext": "おう、いいじゃねーか！\n余ってるジェットエンジンあっからよ、\nそいつもくっつけちまおうぜ！"
+    },
+    {
+      "name": "Cô bé",
+      "text": "Th-Thật ạ!? Rồi sao nữa, rồi sao nữa ạ!?",
+      "jpname": "小さな女の子",
+      "jptext": "ほ……ホント！？\nそれでそれで！？"
+    },
+    {
+      "name": "",
+      "text": "Ý tưởng kỳ quái này lại kéo theo ý tưởng kỳ quái khác...... Và thế là hai người hợp sức cùng nhau khuấy động quán ven biển suốt những ngày xen kẽ giữa lịch trại hè.",
+      "jpname": "モノローグ",
+      "jptext": "奇想天外が奇想天外を呼び……\n2人は協力して、合宿の合間に\n海の家を盛り上げていくことになるのだった。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hêi, xin mời vào! Quý khách đi 1 người? 2 người? Hay 3 tá nào?",
+      "jpname": "ゴールドシップ",
+      "jptext": "ヘーイ、ラッシャーイ！\nお客さん、お1人？　お2人？　3ダース？",
+      "choice_data_list": [
+        "......Cậu đang làm gì thế?",
+        "......Cậu đang làm gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "……何してるんだ？",
+        "……何してるの？"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Tất nhiên là buôn bán rồi! Cái quán ven biển này đã rơi vào tay bọn Golshi-sama đây rồi mà lị!",
+      "jpname": "ゴールドシップ",
+      "jptext": "商売に決まってんだろ！\nこの海の家はゴルシ様たちの\n手に落ちたんだからなあ！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cứ đà này tôi sẽ nâng cấp nó thành Đại Cung Điện Biển Cả, kiếm bộn tiền đến mức 564 năm sau được khai quật lên như di tích đáy biển luôn! Phải không hả!?",
+      "jpname": "ゴールドシップ",
+      "jptext": "このまま海の大宮殿にランクアップさせて、\n564年後に海底遺跡として発掘される\nくれー稼いでやるぜ！　なあ！？"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hừ, nếu đi cùng mày thì cũng chẳng phải chuyện viển vông đâu. Làm một cú thay đổi cục diện xem nào...... cái cách thức buôn bán của thế giới này ấy.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ふ、テメーとならあながち絵空事じゃねえな。\n塗り替えてやるか……この世界の商売の形を。"
+    },
+    {
+      "name": "",
+      "text": "Tôi đảo mắt nhìn quanh quán nhưng chẳng thấy bóng dáng nhân viên đâu cả. Chẳng lẽ hai người này chiếm quán thật rồi sao......?",
+      "jpname": "モノローグ",
+      "jptext": "店内を見回すが、店員の姿はない。\nまさか、本当に乗っ取ったのだろうか……？",
+      "choice_data_list": [
+        "(C-Có ổn không vậy trời......!?)",
+        "(C-Có sao không thế này......!?)"
+      ],
+      "jpchoice_data_list": [
+        "（だ、大丈夫なんだろうか……！？）",
+        "（だ、大丈夫なのかな……！？）"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Mà công nhận chú mày chạy tới đúng lúc thật đấy! Có ông ở đây thì gia đình biển cả bọn tôi vô đối rồi!",
+      "jpname": "ゴールドシップ",
+      "jptext": "しっかし、いいとこに駆けつけてくれたぜ！\nオメーがいればアタシら海の家族に敵はねえ！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ở đây có mối liên kết mà dù là áp suất đáy biển sâu cũng chẳng thể nghiền nát được......!! Chúng ta là gia đình mạnh nhất!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "深海の水圧だろーと潰れねえ絆がここには\nある……！！　アタシらは最強の家族だ！！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nakayama là ông chủ! Tôi là sinh viên nghèo vượt khó! Con hải âu đằng kia là nữ chính âm thầm dõi theo, còn Trainer là cái cốc giấy dùng quen của quán!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ナカヤマがおやっさん！　アタシ苦学生！\nそこのカモメが陰で見守るヒロインで、\nトレーナーは愛用の紙コップだっ！！",
+      "choice_data_list": [
+        "Hả"
+      ],
+      "jpchoice_data_list": [
+        "えっ"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nào, trước tiên bắt tay vào phát triển thực đơn thôi! Tạm thời món mì xào cay Garam Masala gấp 1000 lần là không thể thiếu rồi nhỉ, ông chủ!",
+      "jpname": "ゴールドシップ",
+      "jptext": "うっし、まずはメニュー開発行くか！\nとりあえずガラムマサラ1000倍焼きそばは\n外せねーよな、おやっさん！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nào là đá bào tầng đất đóng băng vĩnh cửu, rồi bánh dango chiên ngập cá cơm nở rộ......! Uôooo, cảm hứng tuôn trào không dừng được luôn!",
+      "jpname": "ゴールドシップ",
+      "jptext": "永久凍土かき氷とか、アンチョビ満開\nアゲアゲ団子とか……！　ウオオ、\nインスピレーションが湧いてたまらねーぜ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Hừ, nghe cũng được đấy chứ? Cứ làm theo ý mày thích đi.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……ふ、いいんじゃねえか？\nテメーの好きにやってみな。",
+      "choice_data_list": [
+        "Hả!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi thấy bất an theo đủ mọi nghĩa...... nhưng giờ đang là giờ trưa. Chưa kịp đắn đo thì đông đảo học sinh đã kéo thành từng tốp ùa vào quán ven biển!",
+      "jpname": "モノローグ",
+      "jptext": "あらゆる意味で不安しかない……が、\n今は昼時。悩む間もなく、多くの生徒たちが\n群れをなして海の家へ殺到してきた！"
+    },
+    {
+      "name": "Các học sinh khách",
+      "text": "\"Thảm chiên pháo hoa Niagara\", \"Súp cổ đại nước biển sâu\"......? Gì thế này, món kiểu gì vậy!? Hay gọi thử một phần xem sao nhỉ?",
+      "jpname": "客の生徒たち",
+      "jptext": "『ナイアガラ花火じゅうたん揚げ』、\n『海洋深層水古代スープ』……？\n何これ、どんな料理！？　頼んでみようかな？"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "......Xin phép làm phiền. Mì xào của Golshi ngon lắm mà...... Tôi lại thấy thèm rồi.",
+      "jpname": "オグリキャップ",
+      "jptext": "……お邪魔する。ゴルシの焼きそばは\n美味しいからな……また食べたくなった。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ồ, xuất hiện rồi đấy hả, Quái vật Dạ Dày! Hôm nay Golshi-chan sẽ tiếp chiêu cậu bằng món mì xào Garam Masala gấp 1000 lần đặc chế đây!",
+      "jpname": "ゴールドシップ",
+      "jptext": "おう、出やがったなストマックモンスター！\nオメーはゴルシちゃん特製、ガラムマサラ\n1000倍焼きそばで迎え撃ってやらあ！"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Hửm......!? C-Cái này là......!?",
+      "jpname": "オグリキャップ",
+      "jptext": "む……！？　こ、これは……！？"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "......Ngon thật!",
+      "jpname": "オグリキャップ",
+      "jptext": "……美味しい！"
+    },
+    {
+      "name": "Các học sinh khách",
+      "text": "Ồ, đến Oguri-senpai cũng công nhận kìa......! Hóa ra ngon thật à! Cho tụi em bên này một suất với ạ!",
+      "jpname": "客の生徒たち",
+      "jptext": "おおっ、オグリ先輩も認めた……！\n本当に美味しいんだ！　すみません、\nこっちもくださーい！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cảm ơn nhiều nhé! Vậy đáp lại sự ủng hộ nhiệt tình này, giờ vàng khuyến mãi 564 giây bắt đầu! Lên món size đỉnh Himalaya phục vụ mọi người đêêêê!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "サンキュー！　そんじゃ盛況に\nお応えして564秒サービスタイムだ！\nヒマラヤ盛りでご提供だぜええええ！！"
+    },
+    {
+      "name": "Các học sinh khách",
+      "text": "Hoan hô! Thế cho em một phần với, em nữa!",
+      "jpname": "客の生徒たち",
+      "jptext": "やったー！　じゃあ私も私もー！",
+      "choice_data_list": [
+        "Bán chạy như tôm tươi luôn......!"
+      ],
+      "jpchoice_data_list": [
+        "爆売れしてる……！"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Quả nhiên cứ để con nhỏ đó tự do vùng vẫy thì thú vị hơn hẳn.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……やはりヤツは、\n自由にやらせてみた方が面白い。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Với lại, cái sự dễ gần trời sinh kia nữa. ......Đúng là thứ mà tôi chẳng bao giờ có duyên sở hữu.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "それに、あの天性の人懐っこさ。\n……私にゃ縁のない持ち物だな。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Này này, ông chủ! Cốc giấy! Đừng đứng ngẩn ra đấy nữa mà phụ một tay đi! Phải hợp sức cả gia đình lại chứ!",
+      "jpname": "ゴールドシップ",
+      "jptext": "おうおう、おやっさん！　紙コップ！\nぼーっとしてねえで手伝ってくれ！\nファミリーの力を合わせんだよ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hừ...... ừ, chờ đấy!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ふ――ああ、待ってな！"
+    },
+    {
+      "name": "",
+      "text": "Buổi bán hàng khép lại suôn sẻ trong cảnh đông khách nườm nượp! Và khi chúng tôi đang dọn dẹp chuẩn bị đóng cửa thì......",
+      "jpname": "モノローグ",
+      "jptext": "無事、盛況のまま終わることができた！\nそして、店じまいの準備をしていると――"
+    },
+    {
+      "name": "Cô bé",
+      "text": "Ư-Ưm...... Các chị ơi...... Em cảm ơn các chị nhiều lắm ạ!",
+      "jpname": "小さな女の子",
+      "jptext": "あ、あの……！　お姉ちゃんたち……\nありがとうございました！",
+      "choice_data_list": [
+        "À ừm...... Cháu là?",
+        "À ừm...... Bé là?"
+      ],
+      "jpchoice_data_list": [
+        "えっと……君は？",
+        "えっと……貴方は？"
+      ]
+    },
+    {
+      "name": "Cô bé",
+      "text": "......Ở đây là quán của ông nội em ạ. Nhưng mà ông em bị say nắng ngã bệnh mất rồi......",
+      "jpname": "小さな女の子",
+      "jptext": "……ここ、わたしのおじいちゃんのお店なの。\nでも、おじいちゃん、\nあつさでたおれちゃって……。"
+    },
+    {
+      "name": "Cô bé",
+      "text": "......Ông bảo mọi người ở Học viện Tracen đang mong chờ nên không thể đóng cửa được. Thế là ông cứ cố gượng dậy đòi mở quán bằng được.",
+      "jpname": "小さな女の子",
+      "jptext": "……おじいちゃん、トレセン学園の人たちが\n楽しみにしてるから、しめるのはダメだって。\nムリして、お店あけようとしてたの。"
+    },
+    {
+      "name": "Cô bé",
+      "text": "Đúng lúc đó thì các chị bảo \"Cứ giao hết cho bọn chị lo\", rồi......",
+      "jpname": "小さな女の子",
+      "jptext": "そうしたら、お姉ちゃんたちが、\nまかせておけ、って――",
+      "choice_data_list": [
+        "Ra là chuyện như vậy sao......",
+        "Hóa ra là thế à......"
+      ],
+      "jpchoice_data_list": [
+        "そういうことだったのか……",
+        "そういうことだったの……"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Hừ, thôi ngay đi. Ít nhất thì tôi đây chẳng nhận lời vì thương hại đâu.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……へっ、よしなよ。少なくとも私は、\n同情で引き受けたわけじゃねえ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Chỉ là...... thử làm cái gì đó cùng một đứa đầu óc kỳ quái, chẳng biết sẽ bày ra trò gì...... tôi chỉ thấy hứng thú với chuyện đó thôi.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ただ……奇想天外、何をしでかすか\nわからねえヤツと何かをやってみる……\nそいつに興味が湧いただけさ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Cứ bám vào bài bản cũ rích rồi làm cho tròn vai...... so với mấy thứ đó thì trò này khiến tim tôi rạo rực hơn nhiều.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "定石に頼り、そつなくこなすだけ……\nそんなのよりは、よほど心が躍るからな。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hê hê hê, cứ chờ mà xem nhé! Từ ngày mai kiệu rước Golshi gắn đèn lấp lánh sẽ xuất trận đi lôi kéo khách đấy!",
+      "jpname": "ゴールドシップ",
+      "jptext": "へっへっへ、楽しみにしときな！\n明日からは呼び込みにイルミネーション\nつけたゴルシ神輿が出動するからよ！"
+    },
+    {
+      "name": "Cô bé",
+      "text": "Tuyệt quá! Cái gì thế cái gì thế ạ!?",
+      "jpname": "小さな女の子",
+      "jptext": "すごい！　なにそれなにそれ！？"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hừ...... Đúng là cái đứa chẳng biết chữ bài bản viết thế nào mà.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ふ……全く、定石からは程遠いヤツだぜ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Này, khoan đã. Hiếm lắm mới ra biển. Theo tính toán của tôi thì chỗ này chắc chắn phải chơi hẳn thuyền gắn đèn trang trí mới đúng bài.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "――おう、待ちな。せっかくの海だ。\n私の考えじゃ、ここは断然、\nイルミネーション船だね。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hả? Đi thuyền thì sao gắn bánh xích xe tăng vào được hả! Không duyệt đâu nhé!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ああ？　船じゃあキャタピラが\nつけらんねーじゃねーか！　いただけねーな！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hừ...... Vậy thì nhân đây thi đấu phân thắng bại luôn đi? Bánh xích với chân vịt, xem thứ nào hơn......!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ふ……じゃあここは競い合って\n決めてみようか？　キャタピラとスクリュー、\nどっちが上か……！"
+    },
+    {
+      "name": "",
+      "text": "Hai người vừa ăn ý lại vừa thi đua ganh tài với nhau...... Nhờ vậy mà từ hôm sau trở đi, quán ven biển vẫn cứ thế làm ăn phát đạt chẳng hiểu vì sao.",
+      "jpname": "モノローグ",
+      "jptext": "共鳴しながらも切磋琢磨しあう2人――\nおかげで、海の家は翌日からも\nなんだかんだ盛況を極めたのだった。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hêi, xin mời vào! Quý khách đi 1 người? 2 người? Hay 3 tá nào?",
+      "jpname": "ゴールドシップ",
+      "jptext": "ヘーイ、ラッシャーイ！\nお客さん、お1人？　お2人？　3ダース？",
+      "choice_data_list": [
+        "......Cậu đang làm gì thế?",
+        "......Cậu đang làm gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "……何してるんだ？",
+        "……何してるの？"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Tất nhiên là buôn bán rồi! Cái quán ven biển này đã rơi vào tay bọn Golshi-sama đây rồi mà lị!",
+      "jpname": "ゴールドシップ",
+      "jptext": "商売に決まってんだろ！\nこの海の家はゴルシ様たちの\n手に落ちたんだからなあ！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cứ đà này tôi sẽ nâng cấp nó thành Đại Cung Điện Biển Cả, kiếm bộn tiền đến mức 564 năm sau được khai quật lên như di tích đáy biển luôn! Phải không hả!?",
+      "jpname": "ゴールドシップ",
+      "jptext": "このまま海の大宮殿にランクアップさせて、\n564年後に海底遺跡として発掘される\nくれー稼いでやるぜ！　なあ！？"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hừ, nếu đi cùng mày thì cũng chẳng phải chuyện viển vông đâu. Làm một cú thay đổi cục diện xem nào...... cái cách thức buôn bán của thế giới này ấy.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ふ、テメーとならあながち絵空事じゃねえな。\n塗り替えてやるか……この世界の商売の形を。"
+    },
+    {
+      "name": "",
+      "text": "Tôi đảo mắt nhìn quanh quán nhưng chẳng thấy bóng dáng nhân viên đâu cả. Chẳng lẽ hai người này chiếm quán thật rồi sao......?",
+      "jpname": "モノローグ",
+      "jptext": "店内を見回すが、店員の姿はない。\nまさか、本当に乗っ取ったのだろうか……？",
+      "choice_data_list": [
+        "(C-Có ổn không vậy trời......!?)",
+        "(C-Có sao không thế này......!?)"
+      ],
+      "jpchoice_data_list": [
+        "（だ、大丈夫なんだろうか……！？）",
+        "（だ、大丈夫なのかな……！？）"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Mà công nhận chú mày chạy tới đúng lúc thật đấy! Có ông ở đây thì gia đình biển cả bọn tôi vô đối rồi!",
+      "jpname": "ゴールドシップ",
+      "jptext": "しっかし、いいとこに駆けつけてくれたぜ！\nオメーがいればアタシら海の家族に敵はねえ！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ở đây có mối liên kết mà dù là áp suất đáy biển sâu cũng chẳng thể nghiền nát được......!! Chúng ta là gia đình mạnh nhất!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "深海の水圧だろーと潰れねえ絆がここには\nある……！！　アタシらは最強の家族だ！！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nakayama là ông chủ! Tôi là sinh viên nghèo vượt khó! Con hải âu đằng kia là nữ chính âm thầm dõi theo, còn Trainer là cái cốc giấy dùng quen của quán!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "ナカヤマがおやっさん！　アタシ苦学生！\nそこのカモメが陰で見守るヒロインで、\nトレーナーは愛用の紙コップだっ！！",
+      "choice_data_list": [
+        "Hả"
+      ],
+      "jpchoice_data_list": [
+        "えっ"
+      ]
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nào, trước tiên bắt tay vào phát triển thực đơn thôi! Tạm thời món mì xào cay Garam Masala gấp 1000 lần là không thể thiếu rồi nhỉ, ông chủ!",
+      "jpname": "ゴールドシップ",
+      "jptext": "うっし、まずはメニュー開発行くか！\nとりあえずガラムマサラ1000倍焼きそばは\n外せねーよな、おやっさん！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Nào là đá bào tầng đất đóng băng vĩnh cửu, rồi bánh dango chiên ngập cá cơm nở rộ......! Uôooo, cảm hứng tuôn trào không dừng được luôn!",
+      "jpname": "ゴールドシップ",
+      "jptext": "永久凍土かき氷とか、アンチョビ満開\nアゲアゲ団子とか……！　ウオオ、\nインスピレーションが湧いてたまらねーぜ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Hừ, nghe cũng được đấy chứ? Cứ làm theo ý mày thích đi.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……ふ、いいんじゃねえか？\nテメーの好きにやってみな。",
+      "choice_data_list": [
+        "Hả!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi thấy bất an theo đủ mọi nghĩa...... nhưng giờ đang là giờ trưa. Chưa kịp đắn đo thì đông đảo học sinh đã kéo thành từng tốp ùa vào quán ven biển!",
+      "jpname": "モノローグ",
+      "jptext": "あらゆる意味で不安しかない……が、\n今は昼時。悩む間もなく、多くの生徒たちが\n群れをなして海の家へ殺到してきた！"
+    },
+    {
+      "name": "Các học sinh khách",
+      "text": "\"Thảm chiên pháo hoa Niagara\", \"Súp cổ đại nước biển sâu\"......? Gì thế này, món kiểu gì vậy!? Hay gọi thử một phần xem sao nhỉ?",
+      "jpname": "客の生徒たち",
+      "jptext": "『ナイアガラ花火じゅうたん揚げ』、\n『海洋深層水古代スープ』……？\n何これ、どんな料理！？　頼んでみようかな？"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "......Xin phép làm phiền. Mì xào của Golshi ngon lắm mà...... Tôi lại thấy thèm rồi.",
+      "jpname": "オグリキャップ",
+      "jptext": "……お邪魔する。ゴルシの焼きそばは\n美味しいからな……また食べたくなった。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Ồ, xuất hiện rồi đấy hả, Quái vật Dạ Dày! Hôm nay Golshi-chan sẽ tiếp chiêu cậu bằng món mì xào Garam Masala gấp 1000 lần đặc chế đây!",
+      "jpname": "ゴールドシップ",
+      "jptext": "おう、出やがったなストマックモンスター！\nオメーはゴルシちゃん特製、ガラムマサラ\n1000倍焼きそばで迎え撃ってやらあ！"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "Hửm......!? C-Cái này là......!?",
+      "jpname": "オグリキャップ",
+      "jptext": "む……！？　こ、これは……！？"
+    },
+    {
+      "name": "Oguri Cap",
+      "text": "......Ngon thật!",
+      "jpname": "オグリキャップ",
+      "jptext": "……美味しい！"
+    },
+    {
+      "name": "Các học sinh khách",
+      "text": "Ồ, đến Oguri-senpai cũng công nhận kìa......! Hóa ra ngon thật à! Cho tụi em bên này một suất với ạ!",
+      "jpname": "客の生徒たち",
+      "jptext": "おおっ、オグリ先輩も認めた……！\n本当に美味しいんだ！　すみません、\nこっちもくださーい！"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cảm ơn nhiều nhé! Vậy đáp lại sự ủng hộ nhiệt tình này, giờ vàng khuyến mãi 564 giây bắt đầu! Lên món size đỉnh Himalaya phục vụ mọi người đêêêê!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "サンキュー！　そんじゃ盛況に\nお応えして564秒サービスタイムだ！\nヒマラヤ盛りでご提供だぜええええ！！"
+    },
+    {
+      "name": "Các học sinh khách",
+      "text": "Hoan hô! Thế cho em một phần với, em nữa!",
+      "jpname": "客の生徒たち",
+      "jptext": "やったー！　じゃあ私も私もー！",
+      "choice_data_list": [
+        "Bán chạy như tôm tươi luôn......!"
+      ],
+      "jpchoice_data_list": [
+        "爆売れしてる……！"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Quả nhiên cứ để con nhỏ đó tự do vùng vẫy thì thú vị hơn hẳn.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……やはりヤツは、\n自由にやらせてみた方が面白い。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Với lại, cái sự dễ gần trời sinh kia nữa. ......Đúng là thứ mà tôi chẳng bao giờ có duyên sở hữu.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "それに、あの天性の人懐っこさ。\n……私にゃ縁のない持ち物だな。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Này này, ông chủ! Cốc giấy! Đừng đứng ngẩn ra đấy nữa mà phụ một tay đi! Phải hợp sức cả gia đình lại chứ!",
+      "jpname": "ゴールドシップ",
+      "jptext": "おうおう、おやっさん！　紙コップ！\nぼーっとしてねえで手伝ってくれ！\nファミリーの力を合わせんだよ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hừ...... ừ, chờ đấy!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ふ――ああ、待ってな！"
+    },
+    {
+      "name": "",
+      "text": "Buổi bán hàng khép lại suôn sẻ trong cảnh đông khách nườm nượp! Và khi chúng tôi đang dọn dẹp chuẩn bị đóng cửa thì......",
+      "jpname": "モノローグ",
+      "jptext": "無事、盛況のまま終わることができた！\nそして、店じまいの準備をしていると――"
+    },
+    {
+      "name": "Cô bé",
+      "text": "Ư-Ưm...... Các chị ơi...... Em cảm ơn các chị nhiều lắm ạ!",
+      "jpname": "小さな女の子",
+      "jptext": "あ、あの……！　お姉ちゃんたち……\nありがとうございました！",
+      "choice_data_list": [
+        "À ừm...... Cháu là?",
+        "À ừm...... Bé là?"
+      ],
+      "jpchoice_data_list": [
+        "えっと……君は？",
+        "えっと……貴方は？"
+      ]
+    },
+    {
+      "name": "Cô bé",
+      "text": "......Ở đây là quán của ông nội em ạ. Nhưng mà ông em bị say nắng ngã bệnh mất rồi......",
+      "jpname": "小さな女の子",
+      "jptext": "……ここ、わたしのおじいちゃんのお店なの。\nでも、おじいちゃん、\nあつさでたおれちゃって……。"
+    },
+    {
+      "name": "Cô bé",
+      "text": "......Ông bảo mọi người ở Học viện Tracen đang mong chờ nên không thể đóng cửa được. Thế là ông cứ cố gượng dậy đòi mở quán bằng được.",
+      "jpname": "小さな女の子",
+      "jptext": "……おじいちゃん、トレセン学園の人たちが\n楽しみにしてるから、しめるのはダメだって。\nムリして、お店あけようとしてたの。"
+    },
+    {
+      "name": "Cô bé",
+      "text": "Đúng lúc đó thì các chị bảo \"Cứ giao hết cho bọn chị lo\", rồi......",
+      "jpname": "小さな女の子",
+      "jptext": "そうしたら、お姉ちゃんたちが、\nまかせておけ、って――",
+      "choice_data_list": [
+        "Ra là chuyện như vậy sao......",
+        "Hóa ra là thế à......"
+      ],
+      "jpchoice_data_list": [
+        "そういうことだったのか……",
+        "そういうことだったの……"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Hừ, thôi ngay đi. Ít nhất thì tôi đây chẳng nhận lời vì thương hại đâu.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……へっ、よしなよ。少なくとも私は、\n同情で引き受けたわけじゃねえ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Chỉ là...... thử làm cái gì đó cùng một đứa đầu óc kỳ quái, chẳng biết sẽ bày ra trò gì...... tôi chỉ thấy hứng thú với chuyện đó thôi.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ただ……奇想天外、何をしでかすか\nわからねえヤツと何かをやってみる……\nそいつに興味が湧いただけさ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Cứ bám vào bài bản cũ rích rồi làm cho tròn vai...... so với mấy thứ đó thì trò này khiến tim tôi rạo rực hơn nhiều.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "定石に頼り、そつなくこなすだけ……\nそんなのよりは、よほど心が躍るからな。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Hê hê hê, cứ chờ mà xem nhé! Từ ngày mai kiệu rước Golshi gắn đèn lấp lánh sẽ xuất trận đi lôi kéo khách đấy!",
+      "jpname": "ゴールドシップ",
+      "jptext": "へっへっへ、楽しみにしときな！\n明日からは呼び込みにイルミネーション\nつけたゴルシ神輿が出動するからよ！"
+    },
+    {
+      "name": "Cô bé",
+      "text": "Tuyệt quá! Cái gì thế cái gì thế ạ!?",
+      "jpname": "小さな女の子",
+      "jptext": "すごい！　なにそれなにそれ！？"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hừ...... Đúng là cái đứa chẳng biết chữ bài bản viết thế nào mà.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ふ……全く、定石からは程遠いヤツだぜ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Mà thôi, làm vừa phải thôi đấy. Ý tưởng của mày thú vị thật, nhưng làm quá lên là cuối cùng nó chẳng còn ra dáng quán ven biển nữa đâu.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ま、だがほどほどにしときな。\nアンタの考えは面白れえが、あんまりやると\n最終的に海の家じゃなくなっちまいそうだ。"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "Cái gì thế này! Phải tiến hóa dần lên thì mới thú vị chứ lị!",
+      "jpname": "ゴールドシップ",
+      "jptext": "なんだよオイ！　そこは進化していくから\n面白れーんじゃねーかよ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Còn phải giữ nghĩa khí với ông lão chủ quán nữa chứ. Thôi, việc cầm lái cứ giao cho \"ông chủ\" đây lo.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "店主のじいさんへの義理もあるだろうが。ま、\n舵取りはこの“おやっさん”に任せときな。"
+    },
+    {
+      "name": "",
+      "text": "Nakayama Festa vừa vỗ vỗ vai vừa dỗ dành Gold Ship. Nhờ sự hợp tác của cả hai, quán ven biển vẫn tiếp tục nườm nượp khách từ hôm sau trở đi.",
+      "jpname": "モノローグ",
+      "jptext": "ぽんぽんと肩を叩きながらなだめる\nナカヤマフェスタ。2人の協力で、\n海の家は翌日以降も盛況を極めたのだった。"
+    }
+  ]
+}
