@@ -1,0 +1,734 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Khi tôi cùng Dream Journey đến khu phố mua sắm để mua thêm dụng cụ phục vụ tập luyện thì――",
+      "jpname": "モノローグ",
+      "jptext": "ドリームジャーニーとトレーニングに使う\n備品の買い出しに、商店街に来ていると――"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, lễ hội rút thăm trúng thưởng lớn đầu xuân đang diễn ra đây! Giải đặc biệt chính là \"Phiếu du lịch suối nước nóng\"!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Phiếu du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải nhất là \"Bít tết cà rốt thượng hạng\", giải nhì là \"Một núi cà rốt\", giải ba là \"Một củ cà rốt\"!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, trò rút thăm siêu vui đây! Ai cũng có thể tham gia nhé!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Khu lữ quán đó......――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "あの旅館……――",
+      "choice_data_list": [
+        "Có gì khiến cô để tâm à?",
+        "Có chuyện gì khiến cô bận tâm sao?"
+      ],
+      "jpchoice_data_list": [
+        "何か気になるのか？",
+        "何か気になるの？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Vâng. Về tấm phiếu du lịch suối nước nóng ở giải đặc biệt kia thì――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ええ。\n特賞の温泉旅行券なのですが――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Đó là khu lữ quán mà trước giờ tôi vẫn để ý, vì thấy có vẻ rất hợp để đưa gia đình đi nghỉ dưỡng.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "家族を連れていくのによさそうだと、\n以前から気になっていた旅館でして。",
+      "choice_data_list": [
+        "Ồ......!"
+      ],
+      "jpchoice_data_list": [
+        "へぇ……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhắc mới nhớ, nhờ lần mua sắm vừa nãy mà tôi sực nhớ ra mình đang có vừa tròn một tấm phiếu rút thăm.",
+      "jpname": "モノローグ",
+      "jptext": "そういえば、先ほどの買い物で福引券が\nちょうど1回分あるのを思い出す。",
+      "choice_data_list": [
+        "Vậy cô thử rút thăm lần này xem sao?"
+      ],
+      "jpchoice_data_list": [
+        "なら、この福引やってみる？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Ồ――...... có ổn thật không ạ? Tấm phiếu đó là thứ có được từ lần mua sắm của Trainer-san mà.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "おや――……いいのですか？\nそれはトレーナーさんの買い物で\n得たものですが。",
+      "choice_data_list": [
+        "Vì đó là đồ cần thiết cho \"chuyến hành trình\" của chúng ta mà.",
+        "Bởi đó là thứ cần thiết cho \"chuyến hành trình\" của chúng ta mà."
+      ],
+      "jpchoice_data_list": [
+        "俺たちの“旅”に必要な買い物だったから",
+        "私たちの“旅”に必要な買い物だったから"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............Ra là vậy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………なるほど。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Vậy thì...... tôi xin mạn phép nhận tấm lòng này và thử sức một phen nhé.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "では……お言葉に甘えて、\n挑戦させていただきますね。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Đã mất công thử rồi, giá mà trúng được món gì đó thì tốt――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "せっかくなので、\n何かしら当たればいいのですが――"
+    },
+    {
+      "name": "",
+      "text": "Dream Journey chậm rãi xoay tay quay của lồng quay xổ số......!",
+      "jpname": "モノローグ",
+      "jptext": "ドリームジャーニーが\nゆっくりと抽選器のレバーを回す……！"
+    },
+    {
+      "name": "",
+      "text": "Và kết quả là――",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Trời ơi!! Xin chúc mừnggggg!! Giải đặc biệt \"Phiếu du lịch suối nước nóng\" đã lộ diện rồi đâyyyyy!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Không ngờ――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "なんと――",
+      "choice_data_list": [
+        "Trúng rồi!!!"
+      ],
+      "jpchoice_data_list": [
+        "やった！！！"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Chà chà......――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "いやはや……――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Thật lòng mà nói, tôi cũng chẳng ngờ là mình lại trúng thật đâu.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "正直、本当に当たるとは\n思ってもいませんでした。",
+      "choice_data_list": [
+        "Chắc là nhờ ăn ở hằng ngày cả đấy nhỉ."
+      ],
+      "jpchoice_data_list": [
+        "日頃の行いが出たね"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "――――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Phụt...... ha ha......! Anh nói chuyện thú vị thật đấy, Trainer-san――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ふっ……ははッ……！\n面白いことを言いますね、トレーナーさん――",
+      "choice_data_list": [
+        "(C-Câu vừa rồi có chỗ nào đáng cười à......?)",
+        "(C-Câu vừa rồi có gì đáng cười sao......?)"
+      ],
+      "jpchoice_data_list": [
+        "（い、今の笑うところあったか……？）",
+        "（い、今の笑うところあった……？）"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Xem ra cũng có vị thần rộng lượng đến thế cơ đấy――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "随分と寛容な神もいたものだ――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............Nào, về tấm phiếu này thì.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………さて、こちらの券ですが。",
+      "choice_data_list": [
+        "Bao giờ cô định đi cùng gia đình?"
+      ],
+      "jpchoice_data_list": [
+        "家族とは、いつ行く？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......Tôi đã suy nghĩ một chút, tấm phiếu này liệu có thể nhờ phía Trainer-san giữ giúp được không ạ?",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……少々考えたのですが、\nこちらはトレーナーさんのほうで\n預かっていただいてもよろしいでしょうか。",
+      "choice_data_list": [
+        "Hả? Tại sao lại――"
+      ],
+      "jpchoice_data_list": [
+        "えっ？なんで――"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Chuyến đi này quả thật rất hấp dẫn, thế nhưng...... hiện tại chúng ta vẫn đang ở giữa \"chuyến hành trình\" của mình mà.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "この旅も、大変魅力的ではあるのですが……\n今は我々の“旅”の途中ですから。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Tôi nghĩ đợi đến khi chuyện bên này tạm khép lại một chặng rồi hãy đi thì sẽ ổn hơn.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "こちらが一区切りしてから行くのが\nよいかと思いましてね。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......Với lại, nếu để tôi giữ thì kiểu gì tôi cũng lỡ mang ra dùng cho gia đình mất thôi――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……それと、私が持っていると、\nついつい家族のために\n使ってしまいそうになるので――",
+      "choice_data_list": [
+        "......Nếu đã vậy thì tôi hiểu rồi."
+      ],
+      "jpchoice_data_list": [
+        "……そういうことなら、わかったよ"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Tôi xin cảm ơn.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ありがとうございます。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Phì――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ふふッ――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............Hãy cố gắng lên nhé. Trainer-san.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………頑張ってくださいね。\nトレーナーさん。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Xin chúc mừng giải nhất! Phần thưởng là \"Bít tết cà rốt thượng hạng\" ạ!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Ồ......! Thứ này tuyệt quá.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "おや……！\nこれは素晴らしい。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......Chà, quả nhiên tôi cũng đoán trước là chẳng dễ gì trúng được phiếu du lịch suối nước nóng đâu, nhưng――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……まぁ、さすがに温泉旅行券は\n当たらないとは思っていましたが――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Dù vậy đây vẫn là chiến lợi phẩm quá đỗi mỹ mãn rồi. Miếng bít tết này là hàng cực phẩm đấy......",
+      "jpname": "ドリームジャーニー",
+      "jptext": "それでも十分すぎる成果ですね。\nこのハンバーグ、非常にいい品だ……。",
+      "choice_data_list": [
+        "Cô định ăn cùng Orfevre à?"
+      ],
+      "jpchoice_data_list": [
+        "オルフェーヴルと食べる？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Hừm......――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ふむ……――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Trainer-san. Đã mất công thế này thì――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "トレーナーさん。\nせっかくですので――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "――Chờ lâu rồi chứ ạ? Nào, chúng ta cùng dùng bữa thôi.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――お待たせしました。\nさぁ、いただきましょうか。",
+      "choice_data_list": [
+        "Ồ......! Hoành tráng quá......!"
+      ],
+      "jpchoice_data_list": [
+        "おぉ～……！すごい……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "――Trên bàn bày biện đầy ắp những món ăn tỏa hương thơm nức mũi do chính Dream Journey mượn bếp căn tin để tự tay nấu.",
+      "jpname": "モノローグ",
+      "jptext": "――テーブルには、ドリームジャーニーが\nカフェテリアのキッチンを借りて作った\n食欲そそる香りの料理が並べられている。"
+    },
+    {
+      "name": "",
+      "text": "Lấy món bít tết giải thưởng làm món chính, đi kèm salad khoai tây, súp minestrone, trứng cuộn, cá ngâm giấm―― món nào trông cũng ngon tuyệt......!",
+      "jpname": "モノローグ",
+      "jptext": "景品のハンバーグを主菜とし、ポテトサラダ、\nミネストローネ、オムレツ、魚のマリネ――\nどれもとても美味しそうだ……！",
+      "choice_data_list": [
+        "Nhưng mà, tôi ăn cùng thật sự có ổn không?",
+        "Nhưng mà, để tôi ăn cùng thế này thật sự ổn chứ?"
+      ],
+      "jpchoice_data_list": [
+        "でも、本当に一緒に食べていいのか？",
+        "でも、本当に一緒に食べていいの？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Những món ăn này đều là do Dream Journey chuẩn bị \"tiện tay\" sau khi quyết định sẽ cùng tôi thưởng thức món bít tết kia――",
+      "jpname": "モノローグ",
+      "jptext": "これらの料理は、ドリームジャーニーが\n自分とハンバーグを一緒に食べることになり、\n彼女が『ついでに』と作ったものだった――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Vâng. Đây là lời cảm ơn vì đã luôn giúp đỡ tôi suốt thời gian qua đấy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ええ。日頃お世話になっているお礼ですよ。",
+      "choice_data_list": [
+        "......Cảm ơn cô đã nấu nhiều món thế này nhé!"
+      ],
+      "jpchoice_data_list": [
+        "……たくさん作ってくれて、ありがとう！"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Phì. Nguyên liệu có thượng hạng đến mấy mà chỉ ăn mỗi bít tết thì cũng nhạt nhẽo lắm.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ふふッ。いくらものがよくても、\nハンバーグだけでは味気ないですからね。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Với tư cách là những người đồng hành trong \"chuyến hành trình\", hôm nay hãy cùng nhau dùng bữa vậy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "“旅”を共にする者として、\n今日は食事を共にするとしましょう。"
+    },
+    {
+      "name": "",
+      "text": "Thế rồi, tôi đã cùng Dream Journey thưởng thức món bít tết phần thưởng ngon tuyệt ấy, thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "そうして、ドリームジャーニーと共に\n景品のハンバーグに舌鼓を打ったのだが――"
+    },
+    {
+      "name": "",
+      "text": "Trong thâm tâm tôi, sự ấm áp đọng lại trong những món ăn do Dream Journey tự tay nấu dường như lại để lại ấn tượng sâu sắc hơn cả――",
+      "jpname": "モノローグ",
+      "jptext": "自分の中では、ドリームジャーニーが\n作ってくれた料理に宿る温かさのほうが、\nどこか印象深く感じられたのだった――"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải nhì đâyyy!! Phần thưởng là \"Một núi cà rốt\" ạ!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Hừm. Trúng được giải cũng là chuyện may mắn ngoài mong đợi, nhưng mà――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ふむ。当たったのは僥倖でしたが――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Lại nhận về nhiều hơn tôi tưởng mất rồi. E là chẳng thể dễ dàng dùng hết được đâu.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "思った以上に\nたくさんいただいてしまいましたね。\n簡単には使い切れなさそうです。",
+      "choice_data_list": [
+        "Hay là chia bớt cho mọi người xem sao?"
+      ],
+      "jpchoice_data_list": [
+        "誰かに分けてみる？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Ý kiến hay đấy. Vậy chúng ta làm thế nhé.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "いい考えですね。\nそうしましょうか。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......Vậy thì, nhân tiện――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……では、せっかくなら――"
+    },
+    {
+      "name": "Gold Ship",
+      "text": "――Được rồi, bật hỏa lực tối đa ngay lúc này nào!! Giữ trọn vị ngọt ngon lành lại hết luôn đê!!",
+      "jpname": "ゴールドシップ",
+      "jptext": "――っしゃ、ここで最大火力だッ！！\n旨味を一気に閉じこめっぞ！！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Khục khục......! Cảm giác hồi hộp ngay sát lằn ranh củ cà rốt sắp cháy khét này......! Đã thật đấy chứ......!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "くくッ……！\nにんじんが焦げるギリギリを突くスリル……！\nたまんねぇな……！"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Nào, Or. Nướng chín rồi đấy, ăn đi em. Vừa khéo ngon lắm đấy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ほら、オル。\n焼けたからお食べ。いい塩梅だよ。"
+    },
+    {
+      "name": "Orfevre",
+      "text": "Ừm――",
+      "jpname": "オルフェーヴル",
+      "jptext": "うむ――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Tôi đang nướng phần thịt cho Trainer-san đây rồi. Xin hãy đợi thêm một chút nhé.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "トレーナーさんには今、\nお肉を焼いていますので。\n少し待っていてくださいね。",
+      "choice_data_list": [
+        "Cảm ơn cô......! Để tôi cũng nướng giúp phần của Journey――",
+        "Cảm ơn cô nhé......! Để tôi cũng nướng phần của Journey――"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう……！俺もジャーニーのを――",
+        "ありがとう……！私もジャーニーのを――"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "À, đừng bận tâm. Cứ tự nhiên tận hưởng cùng mọi người đi ạ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ああ、お気になさらず。\nどうぞ皆と楽しんでください。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Đây là việc vì bản thân tôi muốn làm nên mới làm mà. ......Đúng không?",
+      "jpname": "ドリームジャーニー",
+      "jptext": "私がやりたくてやっていることなので。\n……ね？"
+    },
+    {
+      "name": "",
+      "text": "――Vậy là những củ cà rốt phần thưởng đã được tận dụng trọn vẹn cho khoảng thời gian quây quần ấm áp ấy......!",
+      "jpname": "モノローグ",
+      "jptext": "――こうして景品のにんじんは、\n団らんの時間に活用されたのだった……！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải ba đây! Phần thưởng là \"Một củ cà rốt\" ạ!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Phì―― chà...... chắc cũng chỉ đến thế thôi nhỉ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ふふッ――\nまぁ……こんなものでしょう。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Tuy nhiên, chỉ vỏn vẹn một củ cà rốt thế này ngược lại cũng khó nghĩ xem nên dùng vào việc gì đây.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "しかし、にんじん1本というのも\n逆に使いどころが難しいですね。",
+      "choice_data_list": [
+        "Quả thật là......"
+      ],
+      "jpchoice_data_list": [
+        "たしかに……"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............Lâu rồi chưa làm lại, thử xem sao nhỉ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………久しぶりにやるか。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Trainer-san, củ cà rốt này tôi giữ lấy có được không?",
+      "jpname": "ドリームジャーニー",
+      "jptext": "トレーナーさん、こちらのにんじん、\n私が預かってもかまいませんか？",
+      "choice_data_list": [
+        "Chuyện đó tất nhiên là được chứ."
+      ],
+      "jpchoice_data_list": [
+        "それはもちろん、構わないよ"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Xin cảm ơn. Vậy thì, hãy đón chờ ngày mai nhé.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ありがとうございます。\nでは、明日をお楽しみに。"
+    },
+    {
+      "name": "",
+      "text": "Ngày hôm sau, tại buổi họp chiến lược――",
+      "jpname": "モノローグ",
+      "jptext": "次の日、ミーティングの場にて――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Hôm nay chúng ta vừa ăn món này vừa họp nhé.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "今日はこちらを食べながら\nミーティングを行いましょうか。"
+    },
+    {
+      "name": "",
+      "text": "Nói rồi, thứ mà Dream Journey đặt lên bàn là những chiếc bánh cupcake nhỏ xinh.",
+      "jpname": "モノローグ",
+      "jptext": "ドリームジャーニーがそう言って\nテーブルに並べたのは、\n小さなカップケーキだった。",
+      "choice_data_list": [
+        "(Mùi hương này, chẳng lẽ là――)"
+      ],
+      "jpchoice_data_list": [
+        "（この匂い、もしかして――）"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "――Đúng như dự đoán rồi đấy, đây là bánh làm từ củ cà rốt hôm qua.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――お察しのとおり、\n昨日のにんじんを使ったケーキです。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Chỉ là món bánh đơn giản thôi, xin mời dùng thử.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "簡単なものですが、どうぞ召し上がれ。",
+      "choice_data_list": [
+        "Cảm ơn cô, trông ngon quá chừng......!",
+        "Cảm ơn cô nhé, trông ngon quá đi......!"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう、すごく美味しそうだ……！",
+        "ありがとう、すごく美味しそう……！"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............Hồi xưa tôi vẫn thường hay làm món này cho Or ăn lắm――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………昔はよく、\nオルに作ってあげていたのですが――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Dạo gần đây ít có dịp làm lại, nên cũng thấy hơi hoài niệm một chút.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "最近はあまり機会がなかったので、\n少し懐かしい気持ちになりましたよ。",
+      "choice_data_list": [
+        "......Đó là hương vị của ký ức nhỉ.",
+        "......Là hương vị gắn liền với kỷ niệm nhỉ."
+      ],
+      "jpchoice_data_list": [
+        "……思い出の味なんだな",
+        "……思い出の味なんだね"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............Vâng.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………ええ。"
+    },
+    {
+      "name": "Orfe lúc nhỏ",
+      "text": "......! ......Ngon quá――",
+      "jpname": "幼いオルフェ",
+      "jptext": "……！\n……美味しい――"
+    },
+    {
+      "name": "Journey lúc nhỏ",
+      "text": "Hì hì, may quá.",
+      "jpname": "幼いジャーニー",
+      "jptext": "ふふっ、よかった。"
+    },
+    {
+      "name": "Journey lúc nhỏ",
+      "text": "......Em ăn thật nhiều vào nhé. Rồi chị lại làm cho.",
+      "jpname": "幼いジャーニー",
+      "jptext": "……いっぱいお食べ。\nまた作ってあげるから。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......Đó là một ký ức rất trân quý.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……大事な、記憶です。"
+    },
+    {
+      "name": "",
+      "text": "......Món bánh cà rốt do Dream Journey làm mang vị ngọt dịu êm ái, tan mềm trong miệng đầy thư thái――",
+      "jpname": "モノローグ",
+      "jptext": "……ドリームジャーニーの作ってくれた\nにんじんケーキは、甘くて優しい口当たりの、\nどこかほっとする味で――"
+    },
+    {
+      "name": "",
+      "text": "Qua đó, tôi cũng cảm nhận được một phần tình cảm sâu đậm mà cô ấy dành cho người em gái của mình......",
+      "jpname": "モノローグ",
+      "jptext": "彼女の妹に対する深い想いの一端を\n感じ取ることができたのだった……。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Tiếc quá, trượt mất rồi! Giải khuyến khích là \"Khăn giấy\" nhé.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Chà chà......――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "やれやれ……――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Đã mất công được Trainer-san nhường cho cơ hội, vậy mà kết quả lại ra thế này.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "せっかくトレーナーさんから\n機会をいただけたのに、この結果とは。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Chuyện phó mặc cho vận may đúng là chẳng thể nào chiều lòng người được――",
+      "jpname": "ドリームジャーニー",
+      "jptext": "運頼みというのは、\n本当にままならないものだ――",
+      "choice_data_list": [
+        "(Cảm giác...... cô ấy để bụng hơn tôi tưởng thì phải?)"
+      ],
+      "jpchoice_data_list": [
+        "（なんか……思ったより気にしている？）"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Món này xin Trainer-san cứ giữ lấy mà dùng. Coi như chút đền bù nhỏ nhoi vậy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "こちらはトレーナーさんがお使いください。\nせめてもの償いです。",
+      "choice_data_list": [
+        "C-Cảm ơn cô......"
+      ],
+      "jpchoice_data_list": [
+        "あ、ありがとう……"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Nào, chúng ta mau quay về thôi.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "さぁ、早く帰りましょうか。"
+    },
+    {
+      "name": "",
+      "text": "Dream Journey trông có vẻ tiếc nuối vì bốc trượt hơn cả những gì tôi nghĩ......――",
+      "jpname": "モノローグ",
+      "jptext": "外れてしまったことに対し、\n思っていた以上に残念そうな\nドリームジャーニーであった……――"
+    }
+  ]
+}

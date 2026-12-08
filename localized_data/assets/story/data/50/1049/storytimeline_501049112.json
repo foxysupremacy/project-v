@@ -1,0 +1,452 @@
+{
+  "title": "Chuyến du lịch suối nước nóng",
+  "jptitle": "温泉旅行",
+  "text_block_list": [
+    {
+      "name": "El Condor Pasa",
+      "text": "Nakayama-senpai! El nghe nói lịch trình chuyến viễn chinh đã được chốt rồi đấy ạ!",
+      "jpname": "エルコンドルパサー",
+      "jptext": "ナカヤマ先輩！　遠征の日程、\n決まったと聞きましたよ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Tai thính gớm nhỉ, El.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "耳が早ぇな、エル。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Tại El dỏng tai lên nghe ngóng suốt mà!",
+      "jpname": "エルコンドルパサー",
+      "jptext": "ピーンと立ててましたから！"
+    },
+    {
+      "name": "",
+      "text": "Ngày lên đường cho chuyến viễn chinh dài hạn đang dần đến gần. Lần này chúng tôi lên lịch trình sẽ xuất ngoại ngay sau khi mùa xuân khép lại.",
+      "jpname": "モノローグ",
+      "jptext": "徐々に近づいてくる長期遠征の日程。\n今回は春が終わればそのまま\n渡航するスケジュールを立てていた。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "À nhắc mới nhớ, Trainer-san. Trainer-san đã liên lạc được với người quen của El-El chưa ạ?",
+      "jpname": "エルコンドルパサー",
+      "jptext": "そういえばトレーナーさん。\nエルエルの知り合いと連絡とれましたか？",
+      "choice_data_list": [
+        "Ừ, tôi cũng chào hỏi qua ứng dụng gọi điện rồi",
+        "Ừm, tôi cũng đã chào hỏi qua ứng dụng gọi điện rồi"
+      ],
+      "jpchoice_data_list": [
+        "ああ、通話アプリで挨拶もできたよ",
+        "うん、通話アプリで挨拶もできたよ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trong thời gian viễn chinh, chúng tôi sẽ phải sinh hoạt ở một vùng đất xa lạ. Có càng nhiều người quen biết càng tốt.",
+      "jpname": "モノローグ",
+      "jptext": "遠征中は住み慣れていない土地で\n生活をすることになる。\n少しでも知り合いは多い方がいい。"
+    },
+    {
+      "name": "",
+      "text": "Huống chi lại là người do El Condor Pasa giới thiệu. Có những người đáng tin cậy ở nước bạn thật sự khiến chúng tôi thấy nhẹ nhõm vô cùng.",
+      "jpname": "モノローグ",
+      "jptext": "それにエルコンドルパサーの紹介だ。\n安心して信頼ができる人が\n現地にもいるというのはありがたかった。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Buenooo! Vậy thì Nakayama-senpai, sau buổi tập hôm nay El-El sẽ mở lớp dạy tiếng Pháp cho đây ạ!",
+      "jpname": "エルコンドルパサー",
+      "jptext": "ブエノー！　ではナカヤマ先輩、\n今日のトレーニングの後は\nエルエルがフランス語講座をしてあげますね！"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Trước tiên hãy bắt đầu từ câu chào hỏi dùng được trong mọi tình huống! \"La victoire est à moi!\"",
+      "jpname": "エルコンドルパサー",
+      "jptext": "まずは何にでも使える\nよろしくのフレーズから！\n『ラ・ヴィクトワール・エ・タ・モア！』"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "...\"Đừng có lên mặt\". Bên này cũng học thuộc vài câu tiếng Pháp rồi đấy. Không lừa được đâu.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……“調子に乗るな”。\nこっちはフランス語もいくつか覚えてんだ。\nだまされんぞ。"
+    },
+    {
+      "name": "Manhattan Cafe",
+      "text": "............Trước lúc đó hãy nghỉ ngơi đã.",
+      "jpname": "マンハッタンカフェ",
+      "jptext": "………………その前に休息を。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Éc!? Cafe-senpai!?",
+      "jpname": "エルコンドルパサー",
+      "jptext": "ケッ！？　カフェ先輩！？"
+    },
+    {
+      "name": "Manhattan Cafe",
+      "text": "...Cần phải xả hết mệt mỏi đi. Nếu cậu thực sự............ muốn sang bên đó.",
+      "jpname": "マンハッタンカフェ",
+      "jptext": "……疲労は抜くべきです。\nあちらへ…………行くならば。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Ồ uôi... Nhắc mới nhớ, Cafe-senpai với Nakayama-senpai trở nên thân thiết với nhau rồi nhỉ.",
+      "jpname": "エルコンドルパサー",
+      "jptext": "おぉう……カフェ先輩と\nナカヤマ先輩、仲良しになったんでしたっけ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Ừ, từ sau Lễ Tri Ân ấy mà. Phòng của nhỏ đó ở khá dễ chịu đấy.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ああ、感謝祭以来な。\nアイツの部屋、結構居心地いいぜ。",
+      "choice_data_list": [
+        "...Mà nhắc tới nghỉ ngơi mới nhớ"
+      ],
+      "jpchoice_data_list": [
+        "……それにしても休息か"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chợt mở chiếc ví ra. Bên trong vẫn kẹp tấm phiếu du lịch từng làm vật cược giữa hai đứa.",
+      "jpname": "モノローグ",
+      "jptext": "ふと、財布を開く。\nそこには賭けの対象にしていた\n旅行券が挟まっていた。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Cơ mà ông nhớ dai thật đấy. Rõ ràng là trò rút thăm từ gần một năm trước rồi còn gì.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "しかし、よく思い出せたな。\n1年近く前の福引だったってのに。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Và điều đó có nghĩa là tôi đã đạt được thành tích đủ để sử dụng tấm phiếu này nhỉ.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "そして私はこれを使える成績を\n収めたってことか。",
+      "choice_data_list": [
+        "Ừ, ván cược phiếu du lịch là phần thắng của cậu",
+        "Ừm, kèo cược phiếu du lịch lần này cậu thắng rồi"
+      ],
+      "jpchoice_data_list": [
+        "ああ、旅行券の賭けは君の勝ち",
+        "うん、旅行券の賭けは貴方の勝ち"
+      ]
+    },
+    {
+      "name": "Khách trọ A",
+      "text": "Hả... Kia, chẳng phải là Nakayama Festa sao!?",
+      "jpname": "宿の利用客A",
+      "jptext": "えっ……あれ、ナカヤマフェスタ！？"
+    },
+    {
+      "name": "Khách trọ B",
+      "text": "Thật kìa! Ch-chắc chắn là đi nghỉ dưỡng bí mật đấy! Phải giữ im lặng mới được...!",
+      "jpname": "宿の利用客B",
+      "jptext": "本当だ！　きっ、きっとお忍びだよ！\n静かにしなきゃ……！"
+    },
+    {
+      "name": "Khách trọ B",
+      "text": "Cậu ấy đang gánh trên vai niềm tự hào của Nhật Bản mà, nên trong lúc riêng tư phải để cậu ấy thư giãn thật thoải mái chứ!",
+      "jpname": "宿の利用客B",
+      "jptext": "日本を背負ってもらうんだし\nプライベートでは\nいっぱいリラックスさせてあげなきゃ！"
+    },
+    {
+      "name": "Khách trọ A",
+      "text": "Ừm ừm!! Sự ủng hộ mà tụi mình có thể làm cũng chỉ có những chuyện nhỏ nhặt thế này thôi mà...!",
+      "jpname": "宿の利用客A",
+      "jptext": "うんうんっ！！　私たちにできる応援って、\nこういうことくらいしかないし……！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "...Nghe lọt hết cả rồi đấy nhé.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……丸聞こえだけどな。",
+      "choice_data_list": [
+        "Vậy thì nhận lấy tấm lòng ấy và nghỉ ngơi thôi nào"
+      ],
+      "jpchoice_data_list": [
+        "その気遣いをいただいて、休もうか"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Ừ. Ngâm mình trong bồn nước nóng rồi duỗi thẳng chân ra thư giãn thôi.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ああ。\n湯につかりながら足を伸ばすさ。"
+    },
+    {
+      "name": "",
+      "text": "Trong lúc ngâm mình...",
+      "jpname": "モノローグ",
+      "jptext": "入浴中……。"
+    },
+    {
+      "name": "",
+      "text": "Nhờ công dụng của nước nóng, đôi vai cứng mỏi cũng được thả lỏng, cảm giác cơ thể nhẹ nhõm hẳn đi.",
+      "jpname": "モノローグ",
+      "jptext": "お湯の効果で、肩もほぐれ\n体が軽くなったような気がする。"
+    },
+    {
+      "name": "",
+      "text": "Nhân tiện bật điều hòa lên, tôi lấy chiếc máy tính xách tay từ trong túi hành lý mang theo ra.",
+      "jpname": "モノローグ",
+      "jptext": "クーラーをつけるついでに、\n持ってきた鞄からパソコンを取り出す。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Phù... Nước nóng tuyệt thật đấy...",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ふぅ～……いい湯だった……。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Ồ, bật sẵn điều hòa rồi cơ à. Ông chu đáo phết nhỉ.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "おっ、クーラーついてんじゃん。\nアンタ、気が利くな。",
+      "choice_data_list": [
+        "Còn cậu thì cứ thản nhiên bước vào phòng tôi như chốn không người nhỉ",
+        "Còn cậu thì cứ tự nhiên bước vào phòng tôi như không có chuyện gì nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "そして君は俺の部屋に自然と入ってくるな",
+        "そして貴方は私の部屋に自然と入ってくるね"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Thôi nào, có sao đâu chứ. Mà ông lại bật chế độ làm việc lên rồi à?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "まあまあ、別にいいじゃねぇか。\nそしてアンタは仕事モードか？"
+    },
+    {
+      "name": "",
+      "text": "(Tinh!)",
+      "jpname": "モノローグ",
+      "jptext": "（ピロン！）"
+    },
+    {
+      "name": "",
+      "text": "Điện thoại báo có email mới gửi đến. Địa chỉ hiển thị là của người quen bên Pháp mà El Condor Pasa giới thiệu.",
+      "jpname": "モノローグ",
+      "jptext": "スマホがメールの着信を知らせる。\n表示されていたアドレスは、\nエルコンドルパサーの知り合いのものだった。",
+      "choice_data_list": [
+        "Ừ, có vài thư tôi muốn trả lời trước",
+        "Ừm, có mấy việc tôi muốn phản hồi trước cho xong"
+      ],
+      "jpchoice_data_list": [
+        "ああ、いくつか返信しておきたくて",
+        "うん、いくつか返信しておきたくて"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Rung, rung)",
+      "jpname": "モノローグ",
+      "jptext": "（ヴー、ヴー）"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "...Ủa, lần này tới lượt tôi à. Từ Laurel này, cả Spe nữa...",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……っと、今度は私か。\nローレルに、スぺに……。"
+    },
+    {
+      "name": "",
+      "text": "(Rung, rung)",
+      "jpname": "モノローグ",
+      "jptext": "（ヴー、ヴー）"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Này này, vẫn còn gửi tới nữa hả. Từ bố tôi, từ Jordan... ...Còn cái tên lạ hoắc khó hiểu này chắc chắn là Golshi rồi.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "オイオイ、まだ届くのかよ。\n親父さんに、ジョーダンに……\n……このよくわからん名前のはゴルシだな。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Thông báo nổ không ngớt luôn.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "やまないな、通知。",
+      "choice_data_list": [
+        "Điều đó chứng tỏ cậu đang được kỳ vọng nhiều đến thế đấy"
+      ],
+      "jpchoice_data_list": [
+        "その分、期待されているってことだよ"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "...Ừ. Cả El, cả Cafe nữa. Với lại mấy vị khách tình cờ gặp ở lữ quán này nữa chứ.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……ああ。エルに、カフェも。\nそれに旅館で鉢合わせたお客さんも。"
+    },
+    {
+      "name": "",
+      "text": "(Tinh! Tinh!)",
+      "jpname": "モノローグ",
+      "jptext": "（ピロン！　ピロン！）"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Rồi cả những người ở nơi viễn chinh mà ông đang giữ liên lạc nữa...",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "それにアンタが連絡を取っている、\n遠征先にいる人たちも……。"
+    },
+    {
+      "name": "",
+      "text": "(Tinh! Tinh!)",
+      "jpname": "モノローグ",
+      "jptext": "（ピロン！　ピロン！）"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": ".........",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "………。"
+    },
+    {
+      "name": "",
+      "text": "(Tinh! Tinh!)",
+      "jpname": "モノローグ",
+      "jptext": "（ピロン！　ピロン！）"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Mà nhiều quá mức rồi đấy! Này, Trainer!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "にしても多すぎだ！\nおい、トレーナー！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Ra ngoài đi, ra ngoài! Cả máy tính lẫn điện thoại đó, vứt hết lại trong phòng đi!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "外出るぞ、外！\nそのパソコンもスマホも\n全部部屋に置いていけ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hôm nay là ngày nghỉ ngơi cơ mà.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "今日は休息の日なんだろ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Được kỳ vọng thì cũng vui thật, nhưng kéo theo đó lắm chuyện phiền toái phát sinh ghê.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "期待は嬉しいが、\nその分厄介なことも増えるもんだ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Nào là xin phép phỏng vấn. Rồi nào là lắm kẻ nhăm nhe muốn làm nhà tài trợ.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "やれ、インタビューをお願いしたいだ。\nやれ、スポンサー志望のヤツが現れるだ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Nếu ngay lúc này mà tôi đột nhiên biến mất tăm, hẳn sẽ bị mắng cho một trận ra trò đấy nhỉ.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "ここでもし私が突然消えたら、\n相当なお叱りがくんだろうな。",
+      "choice_data_list": [
+        "Áp lực đè nặng lắm sao?"
+      ],
+      "jpchoice_data_list": [
+        "プレッシャーが大きい？"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Cũng phải. Nếu bị trói buộc chặt quá đến mức ngạt thở thì bỏ trốn cũng là một cách hay đấy chứ nhỉ.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "そうだなァ。がんじがらめで\n息苦しくなったら逃げるのも手かもなァ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "............ Lúc đó, ông có trốn cùng không?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "…………。\nその時は、アンタも逃げるかい？",
+      "choice_data_list": [
+        "Hả?"
+      ],
+      "jpchoice_data_list": [
+        "えっ？"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Ấy. Sóng biển đẹp gớm nhỉ. Nào, Trainer! Đưa tay đây!!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "っと。波、綺麗だぜ。\nほら、トレーナー！　手！！",
+      "choice_data_list": [
+        "Hảaa!?"
+      ],
+      "jpchoice_data_list": [
+        "ええっ！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Bị Nakayama Festa nắm tay kéo đi, chúng tôi tiến sâu hơn qua khỏi bãi cát. Bước thẳng xuống dưới làn nước biển.",
+      "jpname": "モノローグ",
+      "jptext": "ナカヤマフェスタに手を引かれ、\n砂浜より、もっと深くへ。\n海の中へと進んでいく。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Ahahahaha!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "アッハハハハッ！"
+    },
+    {
+      "name": "",
+      "text": "Giày ướt sũng, đầu gối ướt sũng. --Và rồi cả hai cùng ngã nhào xuống biển.",
+      "jpname": "モノローグ",
+      "jptext": "靴が濡れ、膝が濡れ。\n――そのまま2人で海に倒れ込んだ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Cả hai đứa đều ướt như chuột lột rồi. Hahaha!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "2人ともずぶ濡れだ。ハハハッ！"
+    },
+    {
+      "name": "",
+      "text": "Quần áo ướt nhẹp. Mỗi bước đi đôi giày lại kêu óp ép. Ngay cả cơ thể vừa mới tắm rửa sạch sẽ bằng nước suối nóng cũng dính nhớp nháp vì gió biển.",
+      "jpname": "モノローグ",
+      "jptext": "服はずぶ濡れ。歩くたびにぐちゃぐちゃと\n靴の音が鳴り。温泉で綺麗にしたはずの体も\n潮風でベタベタになっていた。",
+      "choice_data_list": [
+        "Sao cậu lại làm thế này..."
+      ],
+      "jpchoice_data_list": [
+        "どうしてこんなことを……"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Vì tôi biết nếu là ông, thì sẽ không bao giờ buông tay.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "アンタなら、\n手を離さないってわかってたから。",
+      "choice_data_list": [
+        "Hả?"
+      ],
+      "jpchoice_data_list": [
+        "え？"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Kẻ dám mở miệng bảo muốn cùng tôi mơ giấc mộng lớn, nếu tôi bảo sẽ nhảy xuống biển bỏ trốn, thì rốt cuộc cũng sẽ nhảy ùm xuống cùng một vùng biển ấy thôi nhỉ.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "私と夢を見ようって言ってるヤツは、\n私が海に飛び込んで逃げるっつったら、\n結局同じ海に飛び込んでくるんだろうな。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "--Sau này lại cùng nhau ướt sũng như chuột lột lần nữa nhé.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "――また一緒に、ずぶ濡れになってくれよ。"
+    },
+    {
+      "name": "",
+      "text": "Đó là khoảnh khắc mà tôi cảm nhận được sợi dây gắn kết không gì thay thế nổi giữa mình và Nakayama Festa...",
+      "jpname": "モノローグ",
+      "jptext": "ナカヤマフェスタとの間に、\nかけがえのない絆を感じた\nひとときだった……。"
+    }
+  ]
+}

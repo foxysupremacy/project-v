@@ -1,0 +1,682 @@
+{
+  "title": "Niềm ngưỡng mộ sắc vàng kim",
+  "jptitle": "黄金色の憧れ",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, khi Trận ra mắt của Dream Journey đang cận kề.",
+      "jpname": "モノローグ",
+      "jptext": "――ドリームジャーニーのデビュー戦が迫る\nある日のこと。"
+    },
+    {
+      "name": "",
+      "text": "...Hôm nay tôi nhờ Dream Journey kiểm tra lại bản mô phỏng cho Trận ra mắt mà mình đã tổng hợp.",
+      "jpname": "モノローグ",
+      "jptext": "……今日はドリームジャーニーに\n自分のほうでまとめたデビュー戦の\nシミュレーションを確認してもらっていた。"
+    },
+    {
+      "name": "",
+      "text": "Dream Journey thông minh đến đáng sợ. Thông tin nửa vời sẽ chẳng giúp ích gì cho cô, nên trong lòng tôi khá căng thẳng, nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "ドリームジャーニーは恐ろしく聡明だ。\n半端な情報では彼女のプラスにならないため、\n内心緊張していたのだが――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......Ra vậy. Và đến khúc cua thứ 4 thì cần phải tiến lên tới vị trí này sao.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――……なるほど。\nそして第4コーナー時点では\nここまで進出しておく必要がある、と。",
+      "choice_data_list": [
+        "Phải....... Có giúp ích được cho cô chứ?",
+        "Ừm....... Có giúp ích được gì cho cô không?"
+      ],
+      "jpchoice_data_list": [
+        "ああ。…………参考になったか？",
+        "うん。…………参考になったかな？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Vâng. Rất hữu ích đấy ạ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……ええ。とてもなりましたよ。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Quả thật, xét theo lối chạy của tôi và các Mã Nương tham gia khác, kế hoạch mà Trainer-san đề xuất là hợp lý nhất rồi.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "確かに、私の脚質や他出走ウマ娘を鑑みると、\nトレーナーさんが提案してくださった\nこのプランが1番合理的ですね。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Cảm ơn đã tổng hợp giúp tôi. Trong khoảng thời gian còn lại, tôi xin phép được tập luyện theo bản mô phỏng này nhé?",
+      "jpname": "ドリームジャーニー",
+      "jptext": "まとめていただき、ありがとうございます。\n残る期間ではこのシミュレーションに沿って\nトレーニングさせてもらえませんか？",
+      "choice_data_list": [
+        "Được, tôi hiểu rồi......!",
+        "Ừm, tôi hiểu rồi......!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、わかった……！",
+        "うん、わかった……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi khẽ thở phào nhẹ nhõm. Đang định chia sẻ ngay kế hoạch tập luyện tiếp theo thì...",
+      "jpname": "モノローグ",
+      "jptext": "少し、ほっとした。\n早速このあとのトレーニングについて\nプランを共有しようとすると――"
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Xin lỗi vì đã làm phiền lúc hai người đang bận! Đây là Dream Journey-san và Trainer-san của cô ấy phải không ạ?",
+      "jpname": "記者",
+      "jptext": "――お忙しいところすみません！\nドリームジャーニーさんと、\nそのトレーナーさんですよね？"
+    },
+    {
+      "name": "",
+      "text": "Người vừa xuất hiện là một phóng viên. Trên cổ người đó có đeo thẻ tác nghiệp do học viện cấp.",
+      "jpname": "モノローグ",
+      "jptext": "現れたのは1人の記者だった。\nその首には学園で発行された\n取材の許可証が提げられている。"
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Thật ra tôi đang thực hiện một bài viết đặc biệt về các Mã Nương sắp ra mắt trong năm nay...",
+      "jpname": "記者",
+      "jptext": "実は私、今年デビューするウマ娘の皆さんの\n特集記事を組んでいるのですが――"
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Tôi rất muốn được phỏng vấn Dream Journey-san! Nếu được, cô có thể dành cho tôi một chút thời gian không ạ?",
+      "jpname": "記者",
+      "jptext": "ドリームジャーニーさんに\nぜひお話を伺いたく！　よろしければ、\n少しお時間をいただけないでしょうか？"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Vì vẫn chưa bắt đầu buổi tập nên tôi không ngại đâu. Miễn là Trainer-san thấy ổn thôi.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……まだトレーニングを始める前でしたし、\n私は構いませんよ。\nトレーナーさんさえよければ、ですが。",
+      "choice_data_list": [
+        "Tôi cũng vậy, nếu Journey thấy ổn thì cứ nhận lời đi.",
+        "Tôi cũng vậy, nếu Journey thấy ổn thì được thôi."
+      ],
+      "jpchoice_data_list": [
+        "俺も、ジャーニーが大丈夫ならOKだよ",
+        "私も、ジャーニーが大丈夫ならOKだよ"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Vậy thì quyết định thế nhé.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "では、決まりですね。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Mà nói thật, tôi cũng khá bất ngờ đấy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――それにしても、驚きました。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Không ngờ lại có người muốn phỏng vấn mình. ...Như quý vị thấy đấy, tôi chỉ là một Mã Nương trông chẳng có gì nổi bật mà.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "まさか私に取材してくださる方がいるとは。\n……ご覧のとおりパッとしないウマ娘なので。"
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Cô khiêm tốn quá rồi! Với tư cách cá nhân, trong số các Mã Nương sắp ra mắt, tôi chú ý đến cô nhất đấy!",
+      "jpname": "記者",
+      "jptext": "そんなご謙遜を！\n私としてはデビュー前のウマ娘で、\n1番注目していますよ！"
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Bởi vì chỉ cần liếc nhìn một cái là tôi đã nhận ra ngay lập tức mà......!",
+      "jpname": "記者",
+      "jptext": "なにせ、一目見て\nすぐにピンときましたからね……！"
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Lối chạy của Dream Journey-san đích thị là chịu ảnh hưởng từ \"Mã Nương đã nhìn thấy sắc vàng kim\" ấy — Stay Gold!",
+      "jpname": "記者",
+      "jptext": "ドリームジャーニーさんの走りはずばり、\nあの“黄金を見たウマ娘”――\nステイゴールドの影響を受けていると！",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Thật hân hạnh. Đúng như lời nhận xét, người đó chính là thần tượng tôi hằng ngưỡng mộ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……恐れ入ります。\nお察しのとおり、あの方は私の憧れなんです。"
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Quả nhiên là vậy! Thật ra tôi là fan cứng của cô ấy đấy! Tôi đã theo dõi các cuộc đua của cô ấy suốt bấy lâu nay......!",
+      "jpname": "記者",
+      "jptext": "やっぱり！\n実は私、彼女の大ファンなんですよ！\nずっとレースを追いかけていて……！"
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Thế nên với Dream Journey-san, người gợi nhớ đến hình bóng của Stay Gold-san, tôi nhất định muốn hỏi về quyết tâm sắp tới của cô!",
+      "jpname": "記者",
+      "jptext": "それでステイゴールドさんを彷彿とさせる\nドリームジャーニーさんには、ぜひぜひ\n今後の意気込みをお伺いしたかった訳です！"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Được vậy thì... ......Tôi lấy làm vinh hạnh lắm.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "それは――\n…………光栄です。"
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Vậy không vòng vo nữa, trước hết về Trận ra mắt...",
+      "jpname": "記者",
+      "jptext": "早速ですが、まずは\nデビュー戦について――"
+    },
+    {
+      "name": "",
+      "text": "...Buổi phỏng vấn sau đó diễn ra suôn sẻ nhờ khả năng ứng đối trôi chảy của Dream Journey.",
+      "jpname": "モノローグ",
+      "jptext": "……その後の取材は、ドリームジャーニーが\n澱みなく応対し、無事に終わったのだった。"
+    },
+    {
+      "name": "",
+      "text": "...Vài ngày sau. Bài báo dựa trên cuộc phỏng vấn được đăng tải...",
+      "jpname": "モノローグ",
+      "jptext": "……後日。\n取材をもとにした記事が公開され――"
+    },
+    {
+      "name": "Nội dung bài báo",
+      "text": "\"...Dream Journey tự nhận mình chịu ảnh hưởng ở nhiều khía cạnh từ Stay Gold\"",
+      "jpname": "記事の本文",
+      "jptext": "『――ドリームジャーニーは\n多くの部分でステイゴールドの影響を\n受けていると自称した』"
+    },
+    {
+      "name": "Nội dung bài báo",
+      "text": "\"Lối chạy đó quả thực đánh thức lại trong chúng ta hình bóng của Mã Nương từng chạm tới sắc vàng kim ấy...\"",
+      "jpname": "記事の本文",
+      "jptext": "『その走りは確かに、黄金にたどり着いた\nあのウマ娘の姿を、我々の中に蘇らせる――』"
+    },
+    {
+      "name": "Fan đua A",
+      "text": "...Hể, cô bé tên Dream Journey này đúng là có phong thái chạy giống Stay Gold thật đấy......!",
+      "jpname": "レースファンA",
+      "jptext": "――へぇ、このドリームジャーニーって子、\n確かにステイゴールドに\n走りの雰囲気似てるな……！"
+    },
+    {
+      "name": "Fan đua B",
+      "text": "\"Ngưỡng mộ\" à. Không biết cô ấy có chạy cùng lộ trình với Stego không nhỉ? Cũng đáng để trông đợi đấy chứ.",
+      "jpname": "レースファンB",
+      "jptext": "――『憧れ』かぁ。\nステゴと同じ路線で走ったりするのかな？\nちょっと期待したいね。",
+      "color_text_info_list": [
+        "Stego"
+      ],
+      "jpcolor_text_info_list": [
+        "ステゴ"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Phản ứng khá khả quan nhỉ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……反応は上々、か。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Chỉ có điều, đoạn này... hơi...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……ただ、この一節は……少々――"
+    },
+    {
+      "name": "",
+      "text": "Tại phòng Trainer, khi đang một mình đọc lại bài báo đã xuất bản, tôi bắt gặp một đoạn hơi gợn lên chút băn khoăn.",
+      "jpname": "モノローグ",
+      "jptext": "――トレーナー室にて、公開された記事を\n独りで確認していると、\n少しだけ気になる箇所があった。"
+    },
+    {
+      "name": "Nội dung bài báo",
+      "text": "\"...Nhắc đến Stay Gold, điều để lại ấn tượng sâu sắc nhất hẳn là hình ảnh cô ấy bền bỉ chạy suốt thời gian dài, tranh tài cùng bao Mã Nương huyền thoại\"",
+      "jpname": "記事の本文",
+      "jptext": "『――ステイゴールドといえばやはり、\n長く走り続け、多くの伝説的なウマ娘と\n競った姿が印象的ではなかろうか』"
+    },
+    {
+      "name": "Nội dung bài báo",
+      "text": "\"Dẫu không thể giành chiến thắng, đóng góp của cô ấy với tư cách một vai phụ xuất sắc giúp thổi bùng những trận đua danh tiếng mãi không thể nào quên\"",
+      "jpname": "記事の本文",
+      "jptext": "『勝つことはできずとも、その走りで\n名レースの盛り上げに一役買った\n名脇役としての活躍は忘れられない』"
+    },
+    {
+      "name": "Nội dung bài báo",
+      "text": "\"Những cuộc đua sắp tới của Dream Journey liệu có một lần nữa gợi nhớ cho chúng ta về cô ấy hay không. Không thể không dõi theo...\"",
+      "jpname": "記事の本文",
+      "jptext": "『ドリームジャーニーのこれからのレースは、\n再び我々に彼女を思い出させるものと\nなるのだろうか。注目せざるを得ない――』"
+    },
+    {
+      "name": "",
+      "text": "...Đánh giá về Stay Gold trong bài báo hoàn toàn không sai. Bản thân tôi cũng thấy có phần đúng là như vậy.",
+      "jpname": "モノローグ",
+      "jptext": "……記事にあるステイゴールドの評価は、\n決して間違いではない。\n自分にも、思い当たる節がある。"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng... tôi vẫn thấy lấn cấn khi đóng khung Stay Gold chỉ là một vai phụ xuất sắc.",
+      "jpname": "モノローグ",
+      "jptext": "けれど……ステイゴールドを\n名脇役として括ってしまうことに疑問はある。"
+    },
+    {
+      "name": "",
+      "text": "Nếu nhìn rộng ra cả lịch sử đường đua thì đúng là có khía cạnh đó... nhưng đó không phải tất cả. Bản thân tôi luôn tin chắc như vậy.",
+      "jpname": "モノローグ",
+      "jptext": "レースの歴史を大きく見れば\nその側面もあるが……それが全てではないと。\nそう強く思う自分もいるのだ。"
+    },
+    {
+      "name": "",
+      "text": "Và hơn hết, không chỉ là chuyện của Stay Gold...",
+      "jpname": "モノローグ",
+      "jptext": "それに何よりも、\nステイゴールドのことではなく――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Xin phép ạ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――失礼します。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Ồ. Hóa ra Trainer-san cũng đang xem bài báo đó sao.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……おや。トレーナーさんも\n例の記事をご覧になっていたのですか。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Vậy thì trùng hợp quá. Về bài báo này, tôi có một chuyện nho nhỏ muốn hỏi.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "でしたら、ちょうどよかった。\nこれについて、\n少々お伺いしたいことがあったので。",
+      "choice_data_list": [
+        "Chuyện muốn hỏi à?"
+      ],
+      "jpchoice_data_list": [
+        "伺いたいこと？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Vâng.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "はい。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Về cách họ viết về \"Anego\".",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――“アネゴ”の書かれ方について。",
+      "choice_data_list": [
+        "......"
+      ],
+      "jpchoice_data_list": [
+        "――――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "............Một làn hương thoang thoảng len lỏi vào khứu giác.",
+      "jpname": "モノローグ",
+      "jptext": "…………香りが、鼻孔をくすぐる。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――――"
+    },
+    {
+      "name": "",
+      "text": "Dream Journey cất lời hỏi tôi bằng chất giọng điềm tĩnh như mọi ngày. Lẽ ra là thế. Vậy mà...",
+      "jpname": "モノローグ",
+      "jptext": "ドリームジャーニーはいつもどおりに、\n落ち着いた声色で、こちらに問うてきた、\nはずだった。なのに――"
+    },
+    {
+      "name": "",
+      "text": "Không hiểu sao, trong khoảnh khắc vừa rồi... tôi lại có cảm giác giọng nói và biểu cảm của cô hoàn toàn khác nhau.",
+      "jpname": "モノローグ",
+      "jptext": "どうしてか、先の一瞬……\n彼女の声色と表情が、\nまったく違うように感じてしまった。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...À, không có hàm ý gì sâu xa đâu ạ? Chỉ là tò mò đơn thuần thôi. Cứ thoải mái đi.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……ああ、そんなに深い意味はありませんよ？\nただの興味本位ですから。気楽に。",
+      "choice_data_list": [
+        "...Chỉ là cảm nhận mơ hồ thôi có được không?"
+      ],
+      "jpchoice_data_list": [
+        "……漠然とした感想になるけどいいかな"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Không sao đâu. Xin hãy cứ chia sẻ đi ạ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "構いません。\n是非、お聞かせください。"
+    },
+    {
+      "name": "",
+      "text": "Tôi thẳng thắn nói cho Dream Journey nghe cảm giác gợn gợn của mình trước cách bài báo đánh giá về Stay Gold......",
+      "jpname": "モノローグ",
+      "jptext": "ドリームジャーニーに、\nステイゴールドの評価に対しての違和感を、\n覚えたまま話した……。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Ra là vậy. Trainer-san cũng cảm thấy như thế sao.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――そうですか。\nトレーナーさんもそのように感じたのですね。",
+      "choice_data_list": [
+        "...Chẳng lẽ, Journey cũng vậy à?"
+      ],
+      "jpchoice_data_list": [
+        "……もしかして、ジャーニーも？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Vâng. ...Đúng như nhận xét, những gì được viết không hề sai.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ええ。……仰るとおり\n書かれてることに間違いはありません。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Nhưng... đó không phải bản chất.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ですが……本質ではない。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Ví dụ như là...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "たとえばですが――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Một cuộc đua thế kỷ nọ. Trận chiến đỉnh cao nơi \"Bão Tố\" tụ hội tranh bá, đến tận ngày nay vẫn được truyền tụng.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ある世紀のレース。\n“嵐”が集い、覇を競った、\n今も語り継がれる至高の一戦。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Trong khi tất cả mọi người đều ca ngợi chiến tích của người thắng cuộc... và ai nấy đều đắm chìm trong dư âm hào quang...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "人々が皆、勝者の偉業を称え……\n誰しもが輝きの余韻に浸る中――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...\"Anego\" đã thua thảm hại.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――“アネゴ”は大敗した。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Hẳn là cô ấy đã phải thấm thía sâu sắc sự yếu ớt của bản thân hiện tại trước \"Bão Tố\". Vậy mà...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……きっと、“嵐”に対して今の己の\n非力さを痛感させられたはずでしょう。\nなのに――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............Người đó lại đang cười.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………あの方は、笑っていた。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Vang dội hơn bất kỳ Mã Nương tham gia nào. Vui vẻ hơn cả Mã Nương đã giành chiến thắng. Đôi mắt ánh lên sắc vàng kim ngây thơ như một đứa trẻ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "出走ウマ娘の誰よりも高らかに。\n勝利したウマ娘よりも楽しげに。\n子どものような黄金を瞳に宿して。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Tôi hoàn toàn không thể hiểu nổi.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……まったく理解できませんでした。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Rõ ràng là đã thua, tại sao lại có thể cười một cách vui sướng và hạnh phúc đến thế chứ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "負けたのにどうしてそんなに、\n楽しそうに、嬉しそうに笑えるのか。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Chính vì hoàn toàn không thể lý giải được, nên tôi đã...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "まるで理解できなかったからこそ、私は――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......Kính sợ, và ngưỡng mộ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――――畏れ、憧れた。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Có lẽ trong thâm tâm người đó, chẳng có khái niệm đấu tốt hay thua tiếc, cũng chẳng có vai chính hay vai phụ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……あの方の内には恐らく、\n善戦も惜敗も、主役も脇役もない。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Việc tìm thấy sự gắn bó hay vai trò trong thành tích thi đấu ấy, ắt hẳn chỉ là sự áp đặt từ góc nhìn của chúng ta mà thôi.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "その戦績に愛着を、役目を見出すのはきっと、\n我々見る側の都合なのでしょう。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Cách sống và bản chất của Mã Nương mang tên \"Anego\"... nằm ở một tầng cao vượt thoát khỏi những thứ đó...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "“アネゴ”というウマ娘の在り方、本質は……\nそれらを超越した部分にあると――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Tôi tin là như vậy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――私は、そう思っています。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Có vẻ tôi hơi để cảm xúc cá nhân xen vào nhiều quá rồi nhỉ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……少々、私情が入り過ぎましたね。",
+      "choice_data_list": [
+        "...Không đâu, cảm ơn cô đã chia sẻ với tôi.",
+        "...Không có gì đâu, cảm ơn cô đã kể cho tôi nghe."
+      ],
+      "jpchoice_data_list": [
+        "……いいや、聞かせてくれてありがとう",
+        "……ううん、聞かせてくれてありがとう"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Qua câu chuyện vừa rồi, sự phi thường mà tôi từng cảm nhận ở Stay Gold dường như đã được cụ thể hóa thành lời ở một khía cạnh nào đó.",
+      "jpname": "モノローグ",
+      "jptext": "今の話で、自分がステイゴールドに\nかつて感じていた凄み。\nその1つの側面が言語化されたように思える。"
+    },
+    {
+      "name": "",
+      "text": "Chỉ có điều, trong lòng tôi... vẫn còn một điều khác khiến tôi bận tâm, tách biệt khỏi câu chuyện về Stay Gold.",
+      "jpname": "モノローグ",
+      "jptext": "ただ、自分の中には……\nステイゴールドの話とは別で、\nまだ思うことがあった。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............Trainer-san có điều gì khác bận tâm trong bài báo này sao?",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………トレーナーさんはこの記事で、\n何か別のことが気になるのですか？",
+      "choice_data_list": [
+        "À thì......"
+      ],
+      "jpchoice_data_list": [
+        "えっと……――"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Nếu tiện thì hãy kể cho tôi nghe đi. Vừa nãy đã lắng nghe câu chuyện của tôi rồi, giờ đến lượt tôi chứ nhỉ.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "よければ聞かせてください。\n先ほどまでは私の話を聞いてもらったので。\n次は、私の番かと。"
+    },
+    {
+      "name": "Phóng viên",
+      "text": "\"Thế nên với Dream Journey-san, người gợi nhớ đến hình bóng của Stay Gold-san, tôi nhất định muốn hỏi về quyết tâm sắp tới của cô!\"",
+      "jpname": "記者",
+      "jptext": "『それでステイゴールドさんを彷彿とさせる\nドリームジャーニーさんには、ぜひぜひ\n今後の意気込みをお伺いしたかった訳です！』"
+    },
+    {
+      "name": "Nội dung bài báo",
+      "text": "\"Những cuộc đua sắp tới của Dream Journey liệu có một lần nữa gợi nhớ cho chúng ta về cô ấy hay không. Không thể không dõi theo...\"",
+      "jpname": "記事の本文",
+      "jptext": "『ドリームジャーニーのこれからのレースは、\n再び我々に彼女を思い出させるものと\nなるのだろうか。注目せざるを得ない――』"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Trainer-san?",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……トレーナーさん？",
+      "choice_data_list": [
+        "...Tôi muốn họ nhìn vào chính Journey nhiều hơn.",
+        "...Tôi muốn họ dõi theo chính Journey nhiều hơn."
+      ],
+      "jpchoice_data_list": [
+        "――もっとジャーニーを見てほしかったんだ",
+        "――もっとジャーニーを見てほしかったの"
+      ]
+    },
+    {
+      "name": "",
+      "text": "...Với tôi, bài báo lần này mang lại cảm giác như họ đang hoài niệm về Stay Gold thông qua một Mã Nương tên Dream Journey vậy.",
+      "jpname": "モノローグ",
+      "jptext": "……自分には今回の記事が、\nドリームジャーニーというウマ娘を通して\nステイゴールドを懐かしむものに感じられた。"
+    },
+    {
+      "name": "",
+      "text": "Với tư cách là Trainer của cô ấy... thú thực điều đó khiến tôi có chút không vui.",
+      "jpname": "モノローグ",
+      "jptext": "それが、彼女のトレーナーとして……\n正直少し気に入らなかったのだ。",
+      "choice_data_list": [
+        "...Có thể cô không thấy vậy, nhưng...",
+        "...Có lẽ cô không nghĩ thế đâu, nhưng..."
+      ],
+      "jpchoice_data_list": [
+        "……君は、そうじゃないかもしれないけど",
+        "……貴方は、そうじゃないかもしれないけど"
+      ]
+    },
+    {
+      "name": "",
+      "text": "...Hôm đó, khi thấy người ta lồng ghép hình ảnh Stay Gold vào mình, trông Dream Journey dường như không hề phật ý.",
+      "jpname": "モノローグ",
+      "jptext": "……ドリームジャーニーはあの日、\n自分にステイゴールドを重ねられて、\n悪い気はしていないように見えた。"
+    },
+    {
+      "name": "",
+      "text": "Chính vì thế, việc tôi nói ra nỗi bất mãn này chẳng khác nào dội gáo nước lạnh lên tâm trạng cô ấy, bản thân tôi cũng có phần nghĩ ngợi như vậy...",
+      "jpname": "モノローグ",
+      "jptext": "それゆえに、この不満を口にすることで\nどこか水を差してしまうのではないかと、\nそう思うところがあったのも事実だ――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............Ra là vậy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………なるほど。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Quả thật... việc bị gắn hình ảnh của \"Anego\" lên mình không làm tôi thấy khó chịu.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "確かに……\n“アネゴ”を重ねられたことについては、\n悪い気持ちはしませんでした。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Nhưng không vì thế mà nỗi bất mãn của Trainer-san lại bị coi là \"dội gáo nước lạnh\" đâu nhé.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "かといって、トレーナーさんがそれに対し\n不満を抱くことが『水を差す』とは\n決してなりませんよ。",
+      "choice_data_list": [
+        "...Vậy à.",
+        "...Ra vậy sao."
+      ],
+      "jpchoice_data_list": [
+        "……そうか",
+        "……そっか"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Hơn nữa...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……それに――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Chỉ cần từ giờ tôi tạo ra kết quả, chắc chắn mọi người sẽ nhìn nhận chính bản thân tôi thôi. Vậy nên, xin hãy yên tâm.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "これから結果を出せば、\n私自身をきっと見ていただけるはずです。\nなので、ご安心ください。",
+      "choice_data_list": [
+        "Journey......"
+      ],
+      "jpchoice_data_list": [
+        "ジャーニー……"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Vì vậy... trước hết hãy cùng cố gắng ở Trận ra mắt nhé.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ですので……\nまずはデビュー戦、頑張りましょう。",
+      "choice_data_list": [
+        "Phải......!",
+        "Ừm......!"
+      ],
+      "jpchoice_data_list": [
+        "ああ……！",
+        "うん……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi tự nhủ trong lòng phải nỗ lực nhiều hơn nữa, để từ nay về sau mọi người sẽ nhìn thấy chính con người Dream Journey...",
+      "jpname": "モノローグ",
+      "jptext": "これから先、\nドリームジャーニー自身を見てもらえるよう、\nよりいっそう励もうと心に誓った――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Muốn họ nhìn vào chính tôi nhiều hơn, sao.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……もっと私を見てほしかった、か。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Thật là... một người dịu dàng quá đỗi......",
+      "jpname": "ドリームジャーニー",
+      "jptext": "本当に……お優しい方だ……――"
+    }
+  ]
+}

@@ -1,0 +1,654 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Trên đường cùng Win Variation đi mua sắm vật tư dự phòng trở về.",
+      "jpname": "モノローグ",
+      "jptext": "ウインバリアシオンとともに\n備品の買い出しへ行った帰りのこと。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "......? Đằng kia là――",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……？　あれって――"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Nào nào, Lễ hội Bốc Thăm Đầu Xuân siêu lớn đang diễn ra đâyyy! Giải Đặc Biệt chính là 'Phiếu du lịch suối nước nóng' đấy!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Phiếu du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Giải Nhất là 'Hamburger Cà Rốt Thượng Hạng', Giải Nhì là 'Một Núi Cà Rốt', Giải Ba là '1 Củ Cà Rốt'!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Nào nào, bốc thăm trúng thưởng vui vẻ đây! Ai cũng có thể tham gia nào!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Ồ, bốc thăm trúng thưởng à. Hoài niệm thật đấy ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "へえ、福引かぁ。懐かしいっすね。",
+      "choice_data_list": [
+        "Hoài niệm sao?"
+      ],
+      "jpchoice_data_list": [
+        "懐かしい？"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "À, ngày trước ngay trước lớp học múa ba lê của em hay tổ chức cái này lắm. Thế nên lúc về em hay ghé qua cùng các em gái.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ、バレエのレッスン教室の前で\nよくやってたんす。だから帰りに、\n妹たちと寄ってくことがあって。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Nhưng rốt cuộc lần nào cũng chỉ trúng khăn giấy, cả đám đứa nào đứa nấy đều ỉu xìu hết cả.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "でも、結局いつもティッシュで、\nみんなでがっかりしてたっす。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "......Mà khoan đã, ơ? Nhắc mới nhớ, lúc nãy đi mua đồ――",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……っていうか、あれ？\nそういえば、さっきの買い物で――"
+    },
+    {
+      "name": "",
+      "text": "Win Variation lục lọi sờ soạng trong túi áo khoác...... rồi bỗng ngẩng phắt mặt lên.",
+      "jpname": "モノローグ",
+      "jptext": "ウインバリアシオンはコートの\nポケットをごそごそとまさぐり……\nパッと顔を上げた。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Em có được phát vé bốc thăm này......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "福引券、もらってたっす……！",
+      "choice_data_list": [
+        "Ồ! Tiện thể thử vận may xem sao đi em"
+      ],
+      "jpchoice_data_list": [
+        "お！せっかくだしやってみよう"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Vâng nhỉ. ......Nhưng liệu em có quay trúng nổi không đây.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "そうですね。\n……でもあたしが当てられるかなぁ。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "À, Trainer-san, anh quay hộ em được không ạ?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あの、トレーナーさん、\n代わりに回してもらえませんか？",
+      "choice_data_list": [
+        "Cơ hội hiếm có mà, em tự phục thù đi chứ"
+      ],
+      "jpchoice_data_list": [
+        "せっかくだから、リベンジしよう"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Phục thù...... ạ?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "リベンジ……？",
+      "choice_data_list": [
+        "Lần này nhất định phải trúng Giải Đặc Biệt thay vì khăn giấy nhé"
+      ],
+      "jpchoice_data_list": [
+        "次こそ、ティッシュじゃなくて特賞を"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "À......! À haha......! Ra thế, là chuyện ban nãy ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ……！　あはは……！\nそっか、さっきの話の。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Giải Đặc Biệt thay vì khăn giấy ấy ạ. ......Em hiểu rồi.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "ティッシュじゃなくて特賞っすか。\n……なるほど。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Nếu đã nói thế thì chắc em thử xem sao vậy. Nếu trúng được thì hẳn là vui lắm anh nhỉ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "そういうことなら、やってみようかな。\n獲れたらきっと嬉しい、ですよね。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "......Hì hì, đúng là chẳng hổ danh. Trainer-san khéo cổ vũ người khác thật đấy ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……ふふ、さすが。\n乗せるの上手いっすね、トレーナーさん。"
+    },
+    {
+      "name": "",
+      "text": "Win Variation hăng hái xoay tay quay của lồng quay số!",
+      "jpname": "モノローグ",
+      "jptext": "ウインバリアシオンが勇んで\n抽選器のレバーを回した！"
+    },
+    {
+      "name": "",
+      "text": "Kết quả là――",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Không thể tin nổi! Xin chúc mừngggggg!! Giải Đặc Biệt 'Phiếu du lịch suối nước nóng' đã lộ diện rồiiiii!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "............",
+      "jpname": "ウインバリアシオン",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "...... ............Hả.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……。\n………………えっ。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Hả, hả, hả!? Ối, ối giời ơi......!?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "えっ、えっ、えっ！？\nうわ、うわああ……！？"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Đùa đấy à!?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "うそだ！？",
+      "choice_data_list": [
+        "Không đùa đâu. Chúc mừng em nhé, Shion!"
+      ],
+      "jpchoice_data_list": [
+        "嘘じゃないよ。おめでとう、シオン！"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Á, em cảm ơn anh nhiều lắm......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "ああっ、ありがとうございます……！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Không ngờ, thật sự, em lại phục thù được...... Em mà lại trúng Giải Đặc Biệt cơ chứ......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "まさか、本当に、リベンジが……。\nあたしが、特賞を……！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "............Ư...... Vui quá đi mất......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……………………う……嬉しい……っ！"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Hahaha! Nhân tiện thì chiếc Phiếu du lịch suối nước nóng đó có thời hạn sử dụng đấy nhé. Nhớ chú ý đừng để quá hạn đấy!",
+      "jpname": "商店街の人",
+      "jptext": "はははっ！　ちなみにその温泉旅行券、\n一応期限がありますので。\n過ぎないように気を付けてくださいね！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "............Suối nước nóng? ......À, phải rồi, đây là phiếu du lịch suối nước nóng nhỉ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "…………温泉？\n……あ、そっかこれ温泉旅行券だったっけ。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "V-Vâng, em biết rồi ạ. Cảm ơn bác! Cơ mà quý quá mức thế này thì sao mà nỡ dùng được......",
+      "jpname": "ウインバリアシオン",
+      "jptext": "わ、わかりました。ありがとうございます！\nいやでも、もったいなさ過ぎて使えない……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Phải rồi! Trainer-san, nếu không chê thì anh rủ ai đó――",
+      "jpname": "ウインバリアシオン",
+      "jptext": "そうだ！\nトレーナーさん、よかったら誰かと――",
+      "choice_data_list": [
+        "Ấy đừng, nhận thế thì ngại chết mất!"
+      ],
+      "jpchoice_data_list": [
+        "いやいや、さすがに悪いよ！"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Ư. Cũng...... đúng nhỉ...... Phải làm sao đây ta.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "うっ。\nそ……っすよねぇ……。どうしようかな。"
+    },
+    {
+      "name": "",
+      "text": "Cuối cùng sau đó, chiếc Phiếu du lịch suối nước nóng tạm thời được đem về trưng bày trong phòng Trainer.",
+      "jpname": "モノローグ",
+      "jptext": "その後結局、温泉旅行券はとりあえず\nトレーナー室に飾られることになった。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "............Giải Đặc Biệt, à.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "…………特賞、かぁ。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "......À haha. Xin lỗi anh, em vẫn còn lâng lâng quá...... Đến cả đứa ngàn năm toàn trúng khăn giấy như em mà cũng quay trúng được cơ đấy.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……あはは。すみません、まだ余韻が……。\n万年ティッシュだったあたしでも、\n当てられたんだなって。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Nói là cảm động...... thì hơi quá anh nhỉ. Rõ ràng chỉ là thử vận may thôi mà.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "感動……って言ったら、大げさっすよね。\nただの運試しなのに。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Nhưng mà...... cảm ơn anh vì đã gợi ý cho em phục thù nhé.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "でも……リベンジ、提案してくださって\nありがとうございました。"
+    },
+    {
+      "name": "",
+      "text": "Trong suốt một thời gian kể từ hôm ấy, thỉnh thoảng tôi lại bắt gặp dáng vẻ em ấy ngước nhìn tấm Phiếu du lịch suối nước nóng rồi đắm chìm trong nỗi xúc động.",
+      "jpname": "モノローグ",
+      "jptext": "その日からしばらくは、\nたまに温泉旅行券を見上げては感動に浸る\n彼女の姿を見ることができたのだった。"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Xin chúc mừng, trúng Giải Nhất rồi! Phần thưởng là 'Hamburger Cà Rốt Thượng Hạng' nhé!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Oa, trúng rồi......! Tuy không phải...... Giải Đặc Biệt cơ mà!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "うわあ、やった……！\n特賞……じゃなかったけど！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Nhưng mà dù sao thì màn phục thù cũng thành công rồi đúng không ạ, Trainer-san!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "でもでも、リベンジは成功っすよね、\nトレーナーさん！",
+      "choice_data_list": [
+        "Chúc mừng em nhé, Shion!"
+      ],
+      "jpchoice_data_list": [
+        "おめでとう、シオン！"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Em cảm ơn anh ạ! Hì hì......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "ありがとうございます！\nえへへ……！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "'Hamburger Cà Rốt Thượng Hạng'...... Sử dụng hào phóng toàn nguyên liệu thượng hạng, theo đúng công thức của nhà hàng 3 sao luôn......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "『特上にんじんハンバーグ』……\n最高級の食材をふんだんに使用した、\n3つ星レストランのレシピをそのまま……！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Chắc chắn là hương vị hiếm có khó tìm lắm đây......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "きっとなかなか食べられない\nお味なんすね……！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Mà công nhận to thật đấy ạ. Hiếm khi mới có dịp, hay là rủ thêm một người nữa――",
+      "jpname": "ウインバリアシオン",
+      "jptext": "それにしても大きいっすね。\nせっかくだから誰かもう1人――"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Ưm......! Thịt dày mọng nước quá đi mất......!",
+      "jpname": "ナイスネイチャ",
+      "jptext": "んん～～～～～っ！\n肉厚ジューシー……！"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Ngon xỉu luôn......! Ôi chà ngại quá, phần của hai người mà tôi lại được ăn ké thế này!",
+      "jpname": "ナイスネイチャ",
+      "jptext": "美味すぎる……！　いやーすみませんね、\nお2人のもんアタシまでもらっちゃって！",
+      "choice_data_list": [
+        "Không có gì đâu"
+      ],
+      "jpchoice_data_list": [
+        "いえいえ"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Tại hai người bọn em ăn không hết nổi đâu ạ. Với lại, em cũng muốn Nature-san được thưởng thức nữa.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "2人じゃ食べきれませんでしたから。それに、\nネイチャさんにも食べてほしかったんす。",
+      "color_text_info_list": [
+        "Nature"
+      ],
+      "jpcolor_text_info_list": [
+        "ネイチャ"
+      ]
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Muốn tôi ăn á? Sao tự dưng lại――",
+      "jpname": "ナイスネイチャ",
+      "jptext": "アタシに？　なんで――"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Ưm!? Khoan đã, nửa bên này vị khác hẳn luôn nè!? Hình như là...... tiêu!? Vị gì đây trời!? Không biết nữa nhưng mà ngon đỉnh luôn!",
+      "jpname": "ナイスネイチャ",
+      "jptext": "んん！？　待って、こっち半分味違う！？\nなんか……ペッパー！？　何の味！？\nわかんないけどうんっま！"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Mà chà, chà chà, cà rốt cũng ngọt thanh tao ghê. Rim kiểu gì mà ra được vị thế này vậy trời? Hạnh phúc quá đi mất.",
+      "jpname": "ナイスネイチャ",
+      "jptext": "ってか、うはぁ、にんじんも上品な甘さ～。\nどう煮詰めたらこうなんの～？　ありがて～。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "......Tại em thấy kiểu gì cũng sẽ được chứng kiến phản ứng tuyệt vời lắm mà.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……なんだか、\nステキな反応が見られそうだなって。"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Hở? Nãy em nói gì à?",
+      "jpname": "ナイスネイチャ",
+      "jptext": "んえ？　なんか言いました？"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Nhân tiện em có làm thêm súp pot-au-feu với salad cà rốt bào nữa đấy. Nature-san ăn thêm không ạ?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "ついでにポトフとキャロット・ラペも\n作ったんす。食べますか？"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Thế thì đương nhiên là ăn chứ sao nữa!",
+      "jpname": "ナイスネイチャ",
+      "jptext": "そりゃもー、食べるに決まってるっしょ！"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, Win Variation vẫn cứ mãn nguyện dõi theo dáng vẻ tấm tắc khen ngon của Nice Nature.",
+      "jpname": "モノローグ",
+      "jptext": "その後も、舌鼓を打つナイスネイチャを\n満足げに見守るウインバリアシオンだった。",
+      "color_text_info_list": [
+        "Nice Nature"
+      ],
+      "jpcolor_text_info_list": [
+        "ナイスネイチャ"
+      ]
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Giải Nhì đâyyy!! Phần thưởng là 'Một Núi Cà Rốt' nhé!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Giải Nhì......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "2等賞……！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Không, nhưng mà...... vui thật đấy ạ! Dù sao cũng vượt qua được cảnh khăn giấy rồi mà.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "いや、でも……嬉しいっす！\nティッシュは超えましたから。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Mà nhiều khiếp thật đấy. Không biết có ăn hết nổi không nữa...... Hay là cho ai ăn khỏe một chút――",
+      "jpname": "ウインバリアシオン",
+      "jptext": "それにしてもすごい量ですね。\n食べきれるかどうか……。\n誰か、たくさん食べる子に――"
+    },
+    {
+      "name": "",
+      "text": "Vài ngày sau.",
+      "jpname": "モノローグ",
+      "jptext": "数日後。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "A lô, mẹ à? Cà rốt con gửi về nhà đã tới nơi chưa ạ?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ、もしもし？\nにんじん、届いたかな？"
+    },
+    {
+      "name": "Mẹ của Shion",
+      "text": "'Ừ. Cảm ơn con nhiều lắm, nhiều thật đấy. Mẹ đỡ được bao nhiêu việc luôn.'",
+      "jpname": "シオンの母親",
+      "jptext": "『うん。たっぷりありがとうね。\n本当助かるわ』"
+    },
+    {
+      "name": "Mẹ của Shion",
+      "text": "'Mấy đứa nhỏ dạo này càng ngày càng ăn khỏe hơn, đồ ăn trong nhà có bao nhiêu cũng chẳng đủ.'",
+      "jpname": "シオンの母親",
+      "jptext": "『あの子たち最近ますます食べるように\nなって、食材はあってもあっても\n足りないくらい』"
+    },
+    {
+      "name": "Win Variation",
+      "text": "May quá. Mẹ nhắn lại với mấy đứa là cứ ăn thật nhiều rồi mau lớn nhé.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "よかった。たくさん食べてうんと\n大きくなれって、伝えといてよ。"
+    },
+    {
+      "name": "Mẹ của Shion",
+      "text": "'......Ừ nhỉ. Mẹ nhắn hộ cũng được, nhưng thỉnh thoảng Shion cũng tự nói với mấy đứa đi chứ.'",
+      "jpname": "シオンの母親",
+      "jptext": "『……そうね。私が伝えてもいいけど、\nたまにはシオンからもね』"
+    },
+    {
+      "name": "Mẹ của Shion",
+      "text": "'Lúc nào muốn xả hơi thì cứ về nhà bất cứ khi nào nhé. Mẹ sẽ nấu thật nhiều món ngon chờ con.'",
+      "jpname": "シオンの母親",
+      "jptext": "『息抜きがてらいつでも帰ってきなさいね。\n美味しいもの作って待ってるから』"
+    },
+    {
+      "name": "Win Variation",
+      "text": "......Vâng, cảm ơn mẹ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……うん、ありがとう母さん。"
+    },
+    {
+      "name": "",
+      "text": "Sau đó một lúc lâu, Win Variation vẫn vui vẻ trò chuyện qua điện thoại với gia đình.",
+      "jpname": "モノローグ",
+      "jptext": "その後もしばらく、\n家族との電話を楽しんでいた\nウインバリアシオンだった。"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Giải Ba đây! Phần thưởng là '1 Củ Cà Rốt' nhé!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Giải...... Ba......",
+      "jpname": "ウインバリアシオン",
+      "jptext": "3、等、賞……っ。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Cái này...... đúng kiểu suýt soát sát nút luôn ấy nhỉ......",
+      "jpname": "ウインバリアシオン",
+      "jptext": "これは……\nギリギリ、すれすれってかんじっすね……。",
+      "choice_data_list": [
+        "Ấy nhưng mà, Giải Ba thì vẫn là Giải Ba mà em"
+      ],
+      "jpchoice_data_list": [
+        "いやでも、3等賞は3等賞だよ"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "......Đúng thật ạ. Em xin lỗi, nói thế là thất lễ với Giải Ba rồi. Xin trân trọng nhận 1 củ cà rốt này ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……確かに。すみません、\n3等賞に失礼でした。にんじん1本、\nありがたくいただきます。"
+    },
+    {
+      "name": "",
+      "text": "Và sau đó, khi mang 1 củ cà rốt về phòng Trainer――",
+      "jpname": "モノローグ",
+      "jptext": "そしてその後、にんじん1本を\nトレーナー室へ持ち帰ると――"
+    },
+    {
+      "name": "",
+      "text": "(Rột rột rột rột......)",
+      "jpname": "モノローグ",
+      "jptext": "（ゴリゴリゴリゴリ……）"
+    },
+    {
+      "name": "Win Variation",
+      "text": "......Xong rồi đấy. Nước ép cà rốt táo công thức đặc biệt đây ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……っし、できた。\n特製・にんじんりんごジュースっす。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Trân trọng thưởng thức phần thưởng Giải Ba để từ mai lại dốc hết sức cố gắng tiếp nào.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "3等賞をありがたくいただいて\n明日からも一生懸命頑張らなきゃ。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Nào, cạn ly nhé, Trainer-san.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "さ、乾杯っす。トレーナーさん。"
+    },
+    {
+      "name": "",
+      "text": "Ly nước ép cà rốt táo uống vào lúc ấy có vị ngọt đậm đà, thoang thoảng chút đăng đắng.",
+      "jpname": "モノローグ",
+      "jptext": "そうして飲んだにんじんりんごジュースは、\n甘くてこくがあり、ほんのり苦かった。"
+    },
+    {
+      "name": "Người ở khu mua sắm",
+      "text": "Tiếc quá, trượt rồi! Giải khuyến khích là 'Khăn giấy' nhé.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "......À, à haha. Em xin lỗi. Cuối cùng vẫn không được rồi.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……あ、あはは。すみません。\nやっぱりダメでした。",
+      "choice_data_list": [
+        "Không sao, lần sau nhất định sẽ trúng......!"
+      ],
+      "jpchoice_data_list": [
+        "いや、次こそ必ず……！"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Ư...... Đ-Đúng thế nhỉ. Không được nản chí......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "う……っ。\nそ、そうっすよね。くじけちゃダメだ……！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Lần sau mà có cơ hội, nhất định lần sau......! Nhất định phải giật Giải Đặc Biệt......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "次チャンスがあったら、次こそ……！\n次こそ特賞っす……！"
+    },
+    {
+      "name": "",
+      "text": "......Nói vậy thôi, chứ trông Win Variation vẫn có vẻ hơi ỉu xìu đôi chút.",
+      "jpname": "モノローグ",
+      "jptext": "……とはいえ、やはり少しだけ\n気落ちした様子のウインバリアシオンだった。"
+    }
+  ]
+}

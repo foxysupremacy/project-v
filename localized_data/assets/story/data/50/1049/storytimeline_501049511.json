@@ -1,0 +1,406 @@
+{
+  "title": "Bạn đồng khóa bên kia hàng rào",
+  "jptitle": "ラチの向こうの同期",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Tôi bắt gặp Nakayama Festa đang đứng gần cửa lớp học, đưa mắt ngắm nhìn các bạn cùng lớp.",
+      "jpname": "モノローグ",
+      "jptext": "教室の入り口近くに立ち、クラスメイトを\n眺めるナカヤマフェスタを見かけた。",
+      "choice_data_list": [
+        "Cậu đang làm gì ở đây thế?",
+        "Cậu đang làm gì ở đây vậy?"
+      ],
+      "jpchoice_data_list": [
+        "ここで何をしてるんだ？",
+        "ここで何をしてるの？"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Tôi đang chọn xem nên nhắm đứa lớp bên cạnh, hay là đứa cùng lớp đây này.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "隣のクラスのヤツにするか、\n同じクラスのヤツにするか、\n決めてるとこだよ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "――Cùng lớp à. Vậy thì......",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "――同じクラスか。\nなら……。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Acute, tôi nhờ cậu chút chuyện.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "アキュート、ちと頼みがある。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Ôi chà, chuyện gì thế nhỉ?",
+      "jpname": "ワンダーアキュート",
+      "jptext": "あらぁ、なにかしら？"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Cho tôi mượn vở ghi tiếng Anh với toán đi. Tuần sau có bài kiểm tra ngắn rồi nhỉ.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "英語と数学のノート、貸してくれ。\n来週、小テストがあるだろ。",
+      "choice_data_list": [
+        "......Nakayama, thế vở của cậu đâu?"
+      ],
+      "jpchoice_data_list": [
+        "……ナカヤマ、自分のノートは？"
+      ]
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Ùi chà chà, lúc nào cũng thấy ngủ ngon lành cả mà nhỉ. Được thôi, nếu vở của mình dùng được thì cậu cứ lấy mà xem nhé.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "うふふ、いつも気持ちよさそうに\n寝ちゃってたものねぇ。いいわよ、\nあたしのノートでよければ使ってちょうだい。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "――Cảm ơn nhé.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "――サンキューな。",
+      "choice_data_list": [
+        "Khoan đã, dừng lại ngay!",
+        "Khoan đã, đợi một chút!"
+      ],
+      "jpchoice_data_list": [
+        "いや、待った待った！",
+        "いや、待って待って！"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Ồn ào quá đấy, chính Acute đồng ý rồi còn gì. Đừng có xía vào chuyện người khác.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "っせぇな、アキュートがいいっつってんだ。\n余計な口出しすんな。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Không sao đâu mà, tại vì Nakayama-chan cũng bận rộn tập luyện với thi đấu lắm chứ bộ? Trong giờ học buồn ngủ là phải rồi.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "いいのよお、だって、ナカヤマちゃんも\nトレーニングやレースで忙しいでしょう？\n授業中は眠くなっちゃうわよね。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Ưu tiên các trận đua của Twinkle Series hơn là chuyện đương nhiên mà. Mình cũng thế thôi. Thế nên, chúng ta cùng giúp đỡ lẫn nhau nhé.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "トゥインクル・シリーズのレース優先に\nなっちゃうのは当然よお。あたしも\nそうだもの。だから、助け合いましょ。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "――Nhưng mà này...... không biết vở của mình có giúp ích được cho Nakayama-chan không nữa?",
+      "jpname": "ワンダーアキュート",
+      "jptext": "――でもねぇ……あたしのノート、\nナカヤマちゃんのお役に立てるかしら？"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Này, mấy dòng ký hiệu này là cái quái gì thế? \"PR.58... ★Thì Q\" nghĩa là sao......?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……おい、この記述なんだ？\n『PR.58～　★時制Q』って……？"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "À, chỗ đó nghĩa là liên quan đến bài tập về thì từ trang 58 trong sách bài tập đấy. ★ là bài luyện tập liên quan, còn ☆ là phần tham khảo.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "ああ、それはねぇ、問題集58ページからの\n時制の問題と関連してるって意味よ。\n★が関連する練習問題、☆が参照なの。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Chỗ khác cũng toàn ký hiệu chi chít thế này à.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……他も、記号だらけだな。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Đúng rồi đấy. Tại mình viết không được nhanh cho lắm nên đặt quy ước dấu riêng để dùng cho tiện. Quả nhiên là khó hiểu lắm nhỉ......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "そうなのよお。あたし、書くのがあんまり\n速くないから、印を決めて使っててね。\nやっぱりわからないわよねぇ……。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "――Vậy thì, chúng ta cùng học chung với nhau nhé.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "――じゃあ、いっしょにお勉強しましょうか。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Hả? ......Không, tôi chỉ cần mượn vở là――",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……は？　……いや、私は\nノートさえ貸してもらえたら――"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Quyển vở đó mình cũng dùng mà, nên học chung thế này vừa thong thả ôn bài vừa đỡ cho mình hơn nhiều đấy. ......Được không nào?",
+      "jpname": "ワンダーアキュート",
+      "jptext": "ノートはあたしも使うから、\nいっしょのほうがゆっくりお勉強できて\n助かるのよお。……ね？"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Biết rồi, chịu cậu đấy.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……わーったよ。",
+      "choice_data_list": [
+        "Tôi cũng phụ một tay nhé!",
+        "Tôi cũng giúp một tay nhé!"
+      ],
+      "jpchoice_data_list": [
+        "俺も手伝うよ！",
+        "私も手伝うよ！"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Ông đúng là chuyện gì cũng xía mũi vào được thật...... Thế thì chọn đi. Tiếng Anh với Toán, làm môn nào trước đây.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……アンタはホント、なんにでも\n首突っ込むよな……。んじゃ、選べ。\n英語と数学、どっちからやるか。",
+      "choice_data_list": [
+        "Tiếng Anh bắt buộc để phá vỡ bức tường thế giới!",
+        "Toán học giúp ích cho việc hiểu chiến thuật!"
+      ],
+      "jpchoice_data_list": [
+        "世界の壁をぶち破るために必須の英語！",
+        "戦略理解の助けになる数学"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Tiếng Anh à...... cứ nghe tới là tôi lại díp hết cả mắt......",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "英語な……聞いてると眠くなんだよな……。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Ồ, vậy thử áp dụng cách học của mình xem sao nhé? Đảm bảo cơn buồn ngủ bay biến hết ngay ấy mà.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "あら、それじゃあたしのお勉強法で\nやってみるかい？　眠気なんて吹っ飛ぶよ～。"
+    },
+    {
+      "name": "",
+      "text": "――Tôi vừa đối chiếu vở của Wonder Acute vừa đọc to đoạn văn tiếng Anh trong sách giáo khoa. Còn về phía Nakayama Festa và cậu ấy đang lắng nghe thì.",
+      "jpname": "モノローグ",
+      "jptext": "――ワンダーアキュートのノートを\n参照しながら、教科書の英文を読み上げる。\nそれを聴くナカヤマフェスタたちはというと。"
+    },
+    {
+      "name": "Cả hai",
+      "text": "......Hự...... hự......! ......Hô...... hô......!",
+      "jpname": "2人",
+      "jptext": "……ふっ……ふっ……！\n……ほっ……ほっ……！"
+    },
+    {
+      "name": "",
+      "text": "Phương pháp học của Wonder Acute hóa ra là vừa tập thể lực vừa giải bài tập!",
+      "jpname": "モノローグ",
+      "jptext": "ワンダーアキュートの勉強法とは、\nトレーニングを行いながら\n問題を解くというものだった！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Mấy trò này...... bình thường hự, chỉ khi nào trả lời sai mới phải làm phạt thôi chứ hả......!?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……こういうのは……普通ッ、\n誤答した場合だけやるモンじゃねぇか……！？"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Làm thế thì đâu còn gọi là tập luyện nữa đâu. Vốn dĩ đây là cách mình nghĩ ra để không bị hụt mất thời gian tập luyện đấy mà.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "それじゃトレーニングにならないからねぇ。\nもともと、トレーニング時間を減らさなくて\n済むように編み出した方法だもの～。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Để mình thắng được ở Twinkle Series thì ít nhất cũng phải cố tới mức này chứ.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "あたしがトゥインクル・シリーズで勝つには、\nこれくらいはやらなきゃ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "............hừ.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "…………っ。",
+      "choice_data_list": [
+        "Câu hỏi đây! Why was Stevie so angry?"
+      ],
+      "jpchoice_data_list": [
+        "問題！Why was Stevie so angry?"
+      ]
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Xin trả lời! \"He was in a bad mood to begin with\"!",
+      "jpname": "ワンダーアキュート",
+      "jptext": "はい！　『He was in a bad mood \nto begin with』！"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Ùi chà chà, chính xác rồi đâyy. Vậy thì phải gắn thêm cho Nakayama-chan quả tạ 20kg rồi nhỉ.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "うふふ、正解じゃあ～。\nそしたら、ナカヤマちゃんに\nバーベル20kg追加せんとねぇ。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Chậc...... ừ thì cũng là một cuộc thi mà.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "チッ……ま、勝負だしな。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Rồi, còn phần mình thì thêm tạ 30kg nhé.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "ほんで、あたしにはバーベル30kg追加っと。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hả? ......Sao người thắng như Acute lại gánh nặng hơn thế? Đây là hình phạt cơ mà?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "あ？　……なんで勝ったアキュートのほうが\n重いんだよ。罰ゲームだろ？"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Sao lại hỏi thế...... càng ép bản thân hơn nữa thì độ tập trung càng tăng lên chứ sao. Áp lực càng nặng thì hiệu quả càng cao mà lị.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "なんでって……より追い込んだほうが\n集中力も高まるでしょう。\n負荷が重いほど効果的だからよお。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Nào nào, bắt đầu câu tiếp theo đi chứ nhỉ. Lần này chuyển sang vừa gánh tạ ngồi xổm hết cỡ luôn nhé?",
+      "jpname": "ワンダーアキュート",
+      "jptext": "さあさ、次の問題を始めましょうか。\n今度はフルスクワットでやる？"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hà...... ha ha, ha ha ha ha ha! Thật đấy à...... Điên hết chỗ nói rồi đấy!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "はっ……ハハッ、ハハハハハハッ！\nマジか……イカれてるぜ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "――Nhưng mà, thú vị đấy! Tôi không bỏ bài (fold) đâu. Chiều cậu tới bến luôn nào!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "――だが、面白れぇ！　フォールドはしねぇ。\nとことん付き合おうじゃねぇか！"
+    },
+    {
+      "name": "",
+      "text": "Ngọn lửa bùng lên trong ánh mắt Nakayama Festa. ――Thế là không chỉ ôn luyện cho bài kiểm tra ngắn, sức mạnh của cậu ấy cũng được rèn giũa thêm, đúng là một mũi tên trúng hai đích!",
+      "jpname": "モノローグ",
+      "jptext": "ナカヤマフェスタの瞳に炎が宿る。\n――こうして小テスト対策だけでなく、\nパワーも鍛えられて一石二鳥の結果となった！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Hừ...... Toán thì cứ để tôi lo. Dạo gần đây, tôi đoán tủ đâu trúng phóc đấy suốt.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "フッ……数学なら任せな。\nここ最近、ヤマが的中しまくってんだ。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Ôi chà, thế thì đỡ quá đi mất. Cậu nhất định phải chỉ lại cho mình với nhé.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "まあ、それは助かるわ～。\nあたしにもぜひ教えてちょうだい。"
+    },
+    {
+      "name": "",
+      "text": "Cách học theo kiểu đoán tủ đề thi như vậy liệu có ổn không đây. ......Trước mắt, cả nhóm quyết định chuyển sang chỗ có thể thoải mái trò chuyện.",
+      "jpname": "モノローグ",
+      "jptext": "テストにヤマをはる勉強法で、果たして\nよいのだろうか。……ひとまず、気兼ねなく\n会話できる場所に移動することになった。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "――Bài kiểm tra tới sẽ là...... bất đẳng thức bậc hai! Tôi chốt kèo đặt cược vào phần này!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "――次の小テストは……2次不等式！\nこいつにヤマをはるぜ！"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Thế nên Acute, trong giờ học có bài nào được giáo viên nhấn mạnh thì kể lại cho tôi xem với.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "つーわけでアキュート、授業中、\n強調されてた問題とかあったら教えてくれ。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Để xem nào...... bài toán ném quả bóng lên cao này...... à, còn bảo phải xem cả phần hàm số bậc hai vì nó cũng có liên quan đấy.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "そうねぇ……ボールを投げ上げる問題と……\nあ、2次関数も関係するから\n見ておきなさいって言ってたわ。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Với cả bài toán vận tốc ở bên này nữa. Dạng này cũng dùng phương trình bậc hai để giải đấy nhỉ.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "あと、こっちの速度の問題ね。\nこれは2次方程式も使って解くのよね。",
+      "choice_data_list": [
+        "Tính toán vận tốc cũng áp dụng được vào cuộc đua đấy"
+      ],
+      "jpchoice_data_list": [
+        "速度の計算はレースにも応用がきくよ"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Ra vậy...... thế thì kiểm tra luôn chỗ đó nào.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "なるほど……んじゃ、そっちも確認すっか。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Ngoài ra còn nhiều bài toán đố về hình học nữa, nên cũng được dặn là ôn lại cả công thức hình học đấy.",
+      "jpname": "ワンダーアキュート",
+      "jptext": "それから図形の文章問題も多いから、\n図形の公式も見直しておきなさいですって。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Cộng thêm phần hình học nữa à.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……プラス図形ね。"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Với lại nhé, theo ghi chú trong vở của mình thì――",
+      "jpname": "ワンダーアキュート",
+      "jptext": "あとねぇ、ノートのメモによると――"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "――......Này. Rốt cuộc là ôn sạch sành sanh toàn bộ phạm vi thi luôn rồi còn gì nữa!",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "――……おい。結局\nテスト範囲全部復習しちまったじゃねぇか！",
+      "choice_data_list": [
+        "Thành buổi học nhóm bổ ích phết nhỉ!",
+        "Thành buổi học nhóm thật bổ ích nhỉ!"
+      ],
+      "jpchoice_data_list": [
+        "有意義な勉強会になったな！",
+        "有意義な勉強会になったね！"
+      ]
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Ông biết thừa từ đầu mà cố tình im thin thít đúng không?",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……アンタ、気づいてて黙ってたな？"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Xin lỗi nhé. Tại chỗ nào thấy băn khoăn mà không kiểm tra kỹ càng là mình lại thấy lo lắng không yên......",
+      "jpname": "ワンダーアキュート",
+      "jptext": "ごめんねぇ。あたし、気になったところは\nちゃんと確認しないと心配で……。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "......Mà thôi, cũng được. Nhìn Acute làm, tôi hiểu thấu được cách tư duy của những kẻ cẩn trọng chu toàn rồi.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "……まあ、いいさ。アキュートを見てて、\n周到なヤツの思考ってのがよく理解できた。"
+    },
+    {
+      "name": "Nakayama Festa",
+      "text": "Cũng coi như giúp tôi dễ đọc bài trong mấy ván cược hơn đấy.",
+      "jpname": "ナカヤマフェスタ",
+      "jptext": "賭けが読みやすくなったってもんさ。"
+    },
+    {
+      "name": "",
+      "text": "Qua buổi học nhóm ấy, Nakayama Festa cũng đã hiểu sâu sắc hơn về chiến thuật và những màn đấu trí trên đường đua!",
+      "jpname": "モノローグ",
+      "jptext": "ナカヤマフェスタは勉強会を経て、\nレースの戦術や駆け引きについても\nより理解を深められたのだった！"
+    }
+  ]
+}

@@ -1,0 +1,594 @@
+{
+  "title": "Quyết tâm năm mới",
+  "jptitle": "新年の抱負",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "――Tiếng chuông giao thừa vừa dứt, ngay lúc rạng sáng ngày đầu năm mới vừa điểm.",
+      "jpname": "モノローグ",
+      "jptext": "――除夜の鐘が鳴り、\n元旦を迎えたばかりの丑三つ時。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Em mang đống rác bên này đi đổ đây ạ! À, còn lau cửa sổ với khung cửa, rồi giặt luôn rèm nữa chứ ạ......!?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "こっちのゴミ出してきますね！\nえっと、あとは窓とサッシも拭いて\nカーテンも洗っちゃいますか……！？",
+      "choice_data_list": [
+        "Đã đến nước này thì làm hết luôn thôi!"
+      ],
+      "jpchoice_data_list": [
+        "もうこの際、全部やろう！"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Rõ, em hiểu rồi ạ!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "よし、わかりました！"
+    },
+    {
+      "name": "",
+      "text": "......Nếu hỏi vì sao giữa giờ này chúng tôi lại tất bật tổng vệ sinh thế này thì――",
+      "jpname": "モノローグ",
+      "jptext": "……なぜ、こんな時間にバタバタと\n大掃除をしているのかというと――"
+    },
+    {
+      "name": "Win Variation",
+      "text": "À...... Câu hỏi này hơi đường đột một chút nhưng mà......",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あの……\n不躾な質問になってしまうんすけど……。",
+      "choice_data_list": [
+        "Ừm?"
+      ],
+      "jpchoice_data_list": [
+        "うん？"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "......Phòng Trainer vẫn chưa tổng vệ sinh cuối năm đúng không ạ?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……トレーナー室って、まだ\n年末の大掃除してないっすよね？"
+    },
+    {
+      "name": "",
+      "text": "Vài tiếng trước, khi Win Variation ghé qua chào đón năm mới, em đã chỉ ra điều đó.",
+      "jpname": "モノローグ",
+      "jptext": "数時間前、年越しの挨拶に来てくれた\nウインバリアシオンからそんな指摘を受けた。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Không, hay đúng hơn là...... dạo gần đây anh hơi bận rộn ạ?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "いやむしろもしかして……\n最近ちょっとお忙しかったっすか。",
+      "choice_data_list": [
+        "Thật xấu hổ quá......"
+      ],
+      "jpchoice_data_list": [
+        "お恥ずかしい限りで……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Phải, thực ra công việc dạo này dồn dập quá nên ngay cả việc dọn dẹp hằng ngày tôi cũng bỏ bê mất.",
+      "jpname": "モノローグ",
+      "jptext": "そう、実は業務がたて込んでおり、\n日々の掃除すらもすっぽかしていたのだ。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Không, ý em là...... nếu như không phiền anh thì――",
+      "jpname": "ウインバリアシオン",
+      "jptext": "いえ、っていうかあの。\nもしご迷惑じゃなければなんすけど――"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Em dọn dẹp ngay bây giờ có được không ạ?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あたし、今から掃除していいっすか？"
+    },
+    {
+      "name": "",
+      "text": "Thế là cuộc tổng vệ sinh bất đắc dĩ đã bắt đầu như vậy đấy.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、急遽大掃除が始まったのだった。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Xin lỗi anh, rốt cuộc lại kéo anh làm cùng thế này.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "すみません、\n結局つき合わせることになっちゃって。",
+      "choice_data_list": [
+        "Không sao đâu, dù sao đây cũng là phòng Trainer của anh mà......",
+        "Không có gì, dù gì cũng là phòng Trainer của anh mà......"
+      ],
+      "jpchoice_data_list": [
+        "いやいや、俺のトレーナー室だからな……",
+        "いやいや、私のトレーナー室だからね……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dù sao cũng không thể để em ấy làm một mình được. Cơ mà việc dọn dẹp đúng là càng làm càng thấy lắm thứ phải dọn――",
+      "jpname": "モノローグ",
+      "jptext": "さすがに1人でやらせるわけにはいかない。\nとはいえ、掃除というのは\nやればやるほどやることが見つかるもので――"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Làm cái kia xong rồi làm cái này...... May mà xin phép ra ngoài trước rồi. Cơ mà không biết đến sáng có dọn xong kịp không ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あれやってこれやって……。\n……が、外出許可、取っといてよかった。\nにしても、夜明けまでに終わるっすかね。",
+      "choice_data_list": [
+        "Không biết nữa nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "どうかなぁ"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Không, không phải chuyện có xong được hay không! Mà là nhất định phải dọn xong ạ!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "いや、終わるかじゃないっすよね。\n終わらせなくちゃいけないっす！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Đã kéo cả Trainer-san vào cùng rồi thì em càng phải cố gắng hơn......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "トレーナーさんも巻き込んじゃったんすから、\nあたしが頑張らなきゃ……！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "À...... Vậy thì, Trainer-san! Mình chia việc ra làm cho hiệu quả nhé ạ......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "えっと……それじゃ、トレーナーさん！\n分業して効率よくいきましょう……！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Trước hết có ba việc là khiêng đống rác cồng kềnh này đi, ngồi sắp xếp lại giấy tờ, với mang rèm cửa đi giặt, anh chọn việc nào ạ?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "とりあえずこの粗大ごみを運ぶのと、\n座って書類の整理をするのと、\nカーテンを洗いに行くの、どれがいっすか？",
+      "choice_data_list": [
+        "Anh đi khiêng rác cồng kềnh đây",
+        "Anh sẽ sắp xếp lại giấy tờ",
+        "Anh mang rèm ra tiệm giặt tự động giặt nhé"
+      ],
+      "jpchoice_data_list": [
+        "粗大ごみを運んできます",
+        "書類を整理します",
+        "カーテンをコインランドリーで洗います"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Em rõ rồi ạ! Khá là nặng đấy nên anh cẩn thận nhé.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "わかりました！\n結構重いんで、気をつけてくださいね。",
+      "choice_data_list": [
+        "Cảm ơn em, anh đi đây"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう、いってくる"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Đống rác cồng kềnh lớn hơn tôi tưởng, thành ra việc vận chuyển tốn nhiều thời gian hơn dự kiến.",
+      "jpname": "モノローグ",
+      "jptext": "粗大ごみは思いのほか大きく、運ぶのに\n想像以上に時間がかかってしまった。"
+    },
+    {
+      "name": "",
+      "text": "Vội vã quay trở lại phòng Trainer thì――",
+      "jpname": "モノローグ",
+      "jptext": "急いでトレーナー室へ戻ると――"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Hự, xong! Ừm, sạch sẽ rồi đấy. Tiếp theo là...... bên kia nhỉ. Phải làm nhanh tay lên mới được!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "よい、しょっと！　うん、綺麗になったな。\nと、次は……あっちか。どんどんやらなきゃ！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "――Ồ!? Anh về rồi đấy ạ!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "――おお！？\nおかえりなさいっす！",
+      "choice_data_list": [
+        "Em chăm chỉ thật đấy",
+        "Em cố gắng quá nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "頑張ってるな",
+        "頑張ってるね"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "A...... Ối, anh nhìn thấy hết rồi ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ……。\nわ、見られちゃってたんすね。"
+    },
+    {
+      "name": "",
+      "text": "Tôi gật đầu rồi nhìn quanh. So với lúc tôi rời đi, công việc dọn dẹp đã tiến triển rất nhiều.",
+      "jpname": "モノローグ",
+      "jptext": "頷き、見渡す。出発する前に比べると、\nかなり掃除の作業が進んでいた。",
+      "choice_data_list": [
+        "Sạch bóng loáng rồi kìa",
+        "Sạch tinh tươm rồi nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "ピカピカになってるな",
+        "ピカピカになってるね"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "À, tại vì...... Trainer-san đang làm phần việc vất vả lắm, nên em nghĩ mình phải dọn dẹp bù vào phần đó mới được.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ、その……トレーナーさん、\nすごく大変な作業をしてくれてるから、\nその分掃除は進めとかなきゃなって。",
+      "choice_data_list": [
+        "Vậy à...... Cảm ơn em nhé!"
+      ],
+      "jpchoice_data_list": [
+        "そっか……ありがとう！"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "......E hèm. Em hơi hăng hái quá một chút ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……えへへ。\nちょっと頑張っちゃいました。"
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, nhờ công sức của cả hai, việc dọn dẹp đã hoàn tất suôn sẻ trước khi trời sáng.",
+      "jpname": "モノローグ",
+      "jptext": "そんなこんなで、努力の甲斐あり、\n掃除は無事、夜明け前に終わったのだった。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Em rõ rồi ạ! Nhờ anh vậy nhé!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "了解っす！\nよろしくお願いします！"
+    },
+    {
+      "name": "",
+      "text": "Tôi kiểm tra rồi phân loại từng tờ trong chồng giấy tờ chất cao như núi trên bàn.",
+      "jpname": "モノローグ",
+      "jptext": "机の上に山積みになった書類を\n一枚ずつ確認して仕分けていく。"
+    },
+    {
+      "name": "",
+      "text": "Thứ cần dùng, thứ bỏ đi. Thứ sau này mới cần. Thứ nên giữ lại, thứ phải kiểm tra kỹ. Thứ cần gửi đi――",
+      "jpname": "モノローグ",
+      "jptext": "いるもの、いらないもの。後々いるもの。\nとっておくべきもの、よく確認すべきもの。\n送る必要のあるもの――",
+      "choice_data_list": [
+        "(Nhiều quá......!)"
+      ],
+      "jpchoice_data_list": [
+        "（多い……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tất cả đều do lỗi của tôi cả thôi nhưng...... công việc đơn điệu khiến mí mắt tôi dần trĩu nặng.",
+      "jpname": "モノローグ",
+      "jptext": "全て自分のせいではあるのだが……\n単調な作業に、徐々に瞼が重くなってくる。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Trainer-san, mời anh dùng cái này ạ! Em đặt ở đằng kia nhé.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "トレーナーさん、これ、どうぞ！\n向こうに置いとくっすね。",
+      "choice_data_list": [
+        "!"
+      ],
+      "jpchoice_data_list": [
+        "！"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Em nghĩ chắc tầm này anh cũng mệt rồi ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "そろそろお疲れかなって思って。",
+      "choice_data_list": [
+        "À, cảm ơn em......!"
+      ],
+      "jpchoice_data_list": [
+        "あ、ありがとう……！"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Không có gì đâu ạ, chỉ còn một chút nữa thôi nên mình cùng cố lên nhé.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "いえ、\nもうひと息っすから、頑張りましょう。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "À...... Anh cẩn thận kẻo làm đổ ra giấy tờ đấy nhé.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ……書類にこぼさないように\n気をつけてくださいね。"
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, nhờ công sức của cả hai, việc dọn dẹp đã hoàn tất suôn sẻ trước khi trời sáng.",
+      "jpname": "モノローグ",
+      "jptext": "そんなこんなで、努力の甲斐あり、\n掃除は無事、夜明け前に終わったのだった。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Cảm ơn anh ạ! ......Cũng khá nhiều đấy, hay để em đi cùng anh nhé?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "ありがとうございます！\n……けっこう量あるんすけど、\nあたしも行きましょうか？",
+      "choice_data_list": [
+        "Không, anh lo được mà"
+      ],
+      "jpchoice_data_list": [
+        "いや、大丈夫だよ"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Vậy sao ạ...... Em hiểu rồi, vậy nhờ cả vào anh nhé.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "そうですか……。わかりました、\nそれじゃあよろしくお願いします。"
+    },
+    {
+      "name": "",
+      "text": "......Nói vậy thôi chứ đúng như em lo ngại, đống rèm cửa lớn này nặng hơn tôi tưởng rất nhiều.",
+      "jpname": "モノローグ",
+      "jptext": "……と、言ったものの、彼女の心配どおり\n大量のカーテンは想像以上に重かった。"
+    },
+    {
+      "name": "",
+      "text": "Đang vừa đi vừa nghỉ để khiêng thì......",
+      "jpname": "モノローグ",
+      "jptext": "休み休み運んでいると……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "A...... Đây rồi! A-anh có sao không ạ?",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ……いた！\nだ、大丈夫っすか？",
+      "choice_data_list": [
+        "Shion!"
+      ],
+      "jpchoice_data_list": [
+        "シオン！"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "Xin lỗi anh, tuy em tin anh làm được nhưng...... nghĩ lại thấy việc khuân vác hợp với mình hơn nên em lại chạy theo luôn.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "すみません、信じてはいたんすけど……、\n運んだりするのはあたしのほうが向いてたな\nって思ったら、つい追っちゃって。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Nếu được thì để em cầm một nửa cho nhé ạ? ......À, tất nhiên cầm hết luôn cũng được ạ!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "よかったら、半分持ってもいいっすか？\n……あ、もちろん全部でもいいんすけど！",
+      "choice_data_list": [
+        "Không...... cảm ơn em nhé, Shion"
+      ],
+      "jpchoice_data_list": [
+        "いや……ありがとう、シオン"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "A...... Hì hì. Không có gì đâu ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ……。えへへ。\nどういたしましてっす。"
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, nhờ công sức của cả hai, việc dọn dẹp đã hoàn tất suôn sẻ trước khi trời sáng.",
+      "jpname": "モノローグ",
+      "jptext": "そんなこんなで、努力の甲斐あり、\n掃除は無事、夜明け前に終わったのだった。"
+    },
+    {
+      "name": "",
+      "text": "......――",
+      "jpname": "モノローグ",
+      "jptext": "……――"
+    },
+    {
+      "name": "Phát thanh viên",
+      "text": "'......Tiếp theo là chuyên mục đặc biệt về các Mã Nương đáng chú ý trong năm nay! Dẫn đầu là Mã Nương được mệnh danh đại diện cho thời đại này, Buena Vista――'",
+      "jpname": "アナウンサー",
+      "jptext": "『……続いては今年注目のウマ娘特集です！\n今や時代を代表するとも言われている\nウマ娘、ブエナビスタを筆頭に――』",
+      "choice_data_list": [
+        "Hả!?"
+      ],
+      "jpchoice_data_list": [
+        "はっ！？"
+      ],
+      "color_text_info_list": [
+        "Buena Vista"
+      ],
+      "jpcolor_text_info_list": [
+        "ブエナビスタ"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "À, chào buổi sáng anh. Xin lỗi vì em tự ý bật TV lên nhé.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ、おはようございます。\nすみません、勝手にテレビつけちゃって。"
+    },
+    {
+      "name": "",
+      "text": "Tôi tỉnh dậy trên chiếc ghế sofa trong phòng Trainer. Hình như tôi đã ngủ thiếp đi lúc nào không hay.",
+      "jpname": "モノローグ",
+      "jptext": "トレーナー室のソファで目が覚めた。\nいつの間にか眠ってしまっていたようだ。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Có đồ ăn nhẹ đấy, anh ăn đi nhé. À, còn căn phòng cũng hơi...... cái đó......",
+      "jpname": "ウインバリアシオン",
+      "jptext": "軽食あるんで食べてください。\nあ、あと、部屋も少し……その……。"
+    },
+    {
+      "name": "",
+      "text": "Nghe em nói vậy tôi mới để ý. Phòng Trainer vốn đã được dọn dẹp sạch sẽ nay còn được trang trí thêm không khí năm mới.",
+      "jpname": "モノローグ",
+      "jptext": "そう言われてようやく気づく。\n綺麗に掃除したトレーナー室が、\nさらに正月っぽく飾り付けられていた。",
+      "choice_data_list": [
+        "Oa, cảm ơn em nhé!"
+      ],
+      "jpchoice_data_list": [
+        "うわ、ありがとう！"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "K-không có gì đâu ạ! Người đòi dọn dẹp vào cái giờ đó là em mà......",
+      "jpname": "ウインバリアシオン",
+      "jptext": "い、いえいえ！\nあんな時間に掃除したいなんて\n言いだしたの、あたしっすから……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Em chỉ nghĩ năm mới đến thì muốn đón năm mới thật sảng khoái thôi. Anh thấy vui là em mừng rồi......",
+      "jpname": "ウインバリアシオン",
+      "jptext": "新年が来るなら、スカッと迎えたいなって。\n喜んでもらえてよかった……。",
+      "choice_data_list": [
+        "Shion chu đáo thật đấy nhỉ......"
+      ],
+      "jpchoice_data_list": [
+        "シオンはちゃんとしているんだなぁ……"
+      ]
+    },
+    {
+      "name": "Win Variation",
+      "text": "A...... À, ừm, xin lỗi anh. ......Em hơi giấu giếm một chút rồi.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あ……。あぁ、ええと、ごめんなさい。\n……ちょっとごまかしちゃいました。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Năm nay dù sao cũng...... rất đặc biệt mà...... Vì chuỗi Classic sắp bắt đầu rồi......",
+      "jpname": "ウインバリアシオン",
+      "jptext": "今年はその……特別だから……。\nクラシック戦線が始まるから……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Tính em vốn hay suy nghĩ lung tung, trong đầu lúc nào cũng rối tung cả lên. Kiểu vậy nên em muốn ít nhất môi trường xung quanh phải thật gọn gàng ngăn nắp.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "あたし、結構ごちゃごちゃ考えちゃう質で、\n頭ん中も散らかりっぱなしで。そんな感じ\nなんで、環境だけでも整えたくって。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Làm vậy thì em cảm giác mình sẽ bình tâm lại phần nào để bắt đầu năm mới.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "そうすれば少しは落ち着いて\n新しい年を始められる気がしたんです。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Bình tĩnh lại đôi chút để có thể thách đấu với kẻ đó――",
+      "jpname": "ウインバリアシオン",
+      "jptext": "少しは落ち着いて、あいつに挑むことが――"
+    },
+    {
+      "name": "Phát thanh viên",
+      "text": "'Đúng vậy, chính là Orfevre!'",
+      "jpname": "アナウンサー",
+      "jptext": "『そう、オルフェーヴル！』"
+    },
+    {
+      "name": "Phát thanh viên",
+      "text": "'Tuy mới debut nhưng thực lực của em ấy hoàn toàn vượt trội và đang thu hút sự chú ý vô cùng lớn!'",
+      "jpname": "アナウンサー",
+      "jptext": "『デビューしたてでありながら、その実力は\n一線を画し、大きな注目を集めています！』"
+    },
+    {
+      "name": "Khách mời truyền hình",
+      "text": "'Thực lực thì khỏi bàn rồi, nhưng em ấy còn có khí chất rất riêng nữa. Kiểu như cách ăn nói hay dáng đứng ấy ạ'",
+      "jpname": "タレント",
+      "jptext": "『実力もそうですが、\n彼女は雰囲気ありますよね。\n語り方というか、立ち姿というか』"
+    },
+    {
+      "name": "Khách mời truyền hình",
+      "text": "'Dù sao thì cũng là một Mã Nương cực kỳ thu hút ánh nhìn. Thậm chí còn có tin đồn rằng năm nay em ấy sẽ thâu tóm trọn vẹn các giải đua cấp Classic nữa kia......'",
+      "jpname": "タレント",
+      "jptext": "『ともかく大変目を惹くウマ娘で。\n今年のクラシック戦線は総なめなんじゃ\nないか、なんて噂も……』"
+    },
+    {
+      "name": "Win Variation",
+      "text": "......A, a ha ha. Vừa nhắc Tào Tháo là thấy ngay đấy ạ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "……あ、あはは。\n噂をすれば、っすね。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Mới năm nhất thôi mà kẻ đó đã leo lên cao vùn vụt rồi nhỉ.",
+      "jpname": "ウインバリアシオン",
+      "jptext": "まだ1年だっていうのに、\nどんどん上に登ってってんすよね、あいつ。"
+    },
+    {
+      "name": "",
+      "text": "Quả thực, Orfevre đã phát huy trọn vẹn tố chất vượt trội của mình ngay từ Cấp Junior. Chính vì thế mới tạo nên tiếng vang lớn đến vậy.",
+      "jpname": "モノローグ",
+      "jptext": "たしかに、オルフェーヴルはジュニア級で\nその高い素質をいかんなく発揮していた。\nだからこそ、大きな話題を呼んでいるのだ。",
+      "color_text_info_list": [
+        "Cấp Junior"
+      ],
+      "jpcolor_text_info_list": [
+        "ジュニア級"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "とはいえ――",
+      "choice_data_list": [
+        "Không sao đâu, mọi chuyện mới bắt đầu thôi",
+        "Không sao đâu, từ giờ mới là lúc bắt đầu mà"
+      ],
+      "jpchoice_data_list": [
+        "大丈夫だ、これからだ",
+        "大丈夫、これからだよ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cấp Classic từ bây giờ mới chính thức khởi tranh. Chuyện gì sẽ xảy ra thì vẫn chưa ai biết trước được.",
+      "jpname": "モノローグ",
+      "jptext": "クラシック級はこれから始まるのだ。\n何が起こるのかはまだ誰にもわからない。"
+    },
+    {
+      "name": "",
+      "text": "Chắc chắn...... không, nhất định. Nếu là em, em hoàn toàn có thể vượt qua bóng lưng Orfevre để trở thành nhân vật chính.",
+      "jpname": "モノローグ",
+      "jptext": "きっと……いや、必ず。彼女なら、\nオルフェーヴルの背を追い越し主役となれる。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Trainer-san......",
+      "jpname": "ウインバリアシオン",
+      "jptext": "トレーナーさん……。"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Đ-đúng vậy nhỉ, màn còn chưa kéo lên mà đã ủ rũ thì chẳng giải quyết được gì......!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "そ、そっすよね、幕も上がってないのに、\nヘコんでても仕方ない……！"
+    },
+    {
+      "name": "Win Variation",
+      "text": "Em cảm ơn anh ạ! Ừm, quyết tâm cố gắng thôi! Năm nay cũng nỗ lực hết mình nào!",
+      "jpname": "ウインバリアシオン",
+      "jptext": "ありがとうございます！\nうん、よし頑張るぞ！　今年も、目いっぱい！"
+    },
+    {
+      "name": "",
+      "text": "Tương lai vẫn là ẩn số. Hãy cùng tiến bước thật tích cực. Cùng nhau thề nguyện như thế, chúng tôi đón chào năm mới.",
+      "jpname": "モノローグ",
+      "jptext": "未来は未知数。前向きに進んでいこう。\nそう誓い合い、新しい年を迎えたのだった。"
+    }
+  ]
+}

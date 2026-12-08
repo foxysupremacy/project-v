@@ -1,0 +1,708 @@
+{
+  "title": "Nhân duyên và minh ước",
+  "jptitle": "縁と盟約",
+  "text_block_list": [
+    {
+      "name": "Mejiro McQueen",
+      "text": "Nghe nói Journey-san cũng thưởng thức cà phê nên tôi đã chuẩn bị sẵn. Cô dùng trà hay cà phê ạ?",
+      "jpname": "メジロマックイーン",
+      "jptext": "――ジャーニーさんはコーヒーも嗜むと\n伺っておりますので、用意いたしました。\n紅茶とどちらになさいますか？"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Cảm ơn chị. Vậy thì quý hóa quá, tôi xin dùng cà phê...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ありがとうございます。\nではせっかくなので、コーヒーの方を――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Tôi rõ rồi ạ. Còn Trainer-san thì sao ạ?",
+      "jpname": "メジロマックイーン",
+      "jptext": "承知しましたわ。\nトレーナーさんの方はいかがなさいますか？",
+      "choice_data_list": [
+        "À, ừm. Cho tôi...",
+        "À, ừm. Tôi xin phép dùng..."
+      ],
+      "jpchoice_data_list": [
+        "あ、えっと。俺は――",
+        "あ、えっと。私は――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "...Lý do khiến tôi và Dream Journey được nhà Mejiro đón tiếp nồng hậu như thế này bắt nguồn từ chuyện xảy ra ít lâu trước...",
+      "jpname": "モノローグ",
+      "jptext": "……自分とドリームジャーニーが\nこうしてメジロ家で歓待を受けている理由は、\n少しばかり遡る――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………――"
+    },
+    {
+      "name": "",
+      "text": "Bức thư mà Mejiro McQueen mang đến cho Dream Journey hôm trước. Người gửi không ngờ lại chính là \"Anego\"...",
+      "jpname": "モノローグ",
+      "jptext": "先日メジロマックイーンが\nドリームジャーニーにもたらした手紙。\n送り主はまさかの“アネゴ”だったのだが――",
+      "choice_data_list": [
+        "...Rốt cuộc trong thư viết những gì vậy?",
+        "...Rốt cuộc trong thư có nội dung gì thế?"
+      ],
+      "jpchoice_data_list": [
+        "……いったい、どんな内容だったんだ？",
+        "……いったい、どんな内容だったの？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "\"Hãy thử nhờ cậy nhà Mejiro xem sao\".",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――『メジロ家を頼ってみろ』。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "............Tóm gọn lại thì nội dung là như thế đấy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "…………要約すると、そのような内容です。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Xem ra Anego vẫn âm thầm dõi theo hành trình của tôi đấy nhỉ....",
+      "jpname": "ドリームジャーニー",
+      "jptext": "どうやらアネゴは、密かに私の旅路を\n見てくれていたようですね……。"
+    },
+    {
+      "name": "",
+      "text": "Điều đó thật đáng mừng. Nhưng mặt khác, tại sao Stay Gold bỗng dưng lại đưa ra lời đề nghị như vậy? Một dấu hỏi lớn hiện ra ngay trước mắt.",
+      "jpname": "モノローグ",
+      "jptext": "それは喜ばしいと思う。だが一方で、\nステイゴールドが何故急にそんな提案を？\n大きな謎が目前に横たわっていた。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Hãy đến thăm nhà Mejiro một chuyến xem sao.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――――メジロ家に伺ってみましょう。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Nghĩ lại những lời của McQueen-san lúc chia tay, hẳn cô ấy cũng biết nội dung bức thư...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "別れ際のマックイーンさんの言葉を考えるに、\n恐らく彼女も手紙の内容を知っているはず――",
+      "color_text_info_list": [
+        "McQueen"
+      ],
+      "jpcolor_text_info_list": [
+        "マックイーン"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Tại sao Anego lại bảo hãy nhờ cậy nhà Mejiro. Tại sao McQueen-san lại giữ bức thư của Anego....",
+      "jpname": "ドリームジャーニー",
+      "jptext": "何故、アネゴがメジロ家を頼れと言うのか。\n何故、マックイーンさんがアネゴの手紙を\n預かっていたのか……。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Trực tiếp đến hỏi thì chắc chắn sẽ nhận được câu trả lời cho tất cả thôi.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "直接お尋ねすれば、\nきっと全て答えていただけるでしょう。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...McQueen-san và người ấy có mối quan hệ như thế nào vậy ạ?",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――……マックイーンさんと彼女は、\nどういったご関係なのでしょうか。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Để xem nào. Nếu phải gói gọn trong một từ thì...",
+      "jpname": "メジロマックイーン",
+      "jptext": "……そうですわね。\nあえて、一言でまとめるのならば――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "\"Đồng chí\", có lẽ vậy ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "“同志”、でしょうか。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Đồng chí sao...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……同志――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Thật ra, thuở người ấy còn đang rong ruổi trên tuyến đầu của Twinkle Series...",
+      "jpname": "メジロマックイーン",
+      "jptext": "……実は、あの方が\nトゥインクル・シリーズの最前線を\n駆けていた時――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Có một khoảng thời gian tôi đã đích thân giúp cô ấy tập luyện đấy ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "私が個人的に、彼女のトレーニングを\n手伝っていた時期があるのですよ。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Cô ấy còn đùa cợt đặt tên là \"Ẩn mật Đặc huấn McQueen\"...... gì gì đó nữa cơ ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "名付けて『隠密マックイーン特訓』……\nなどと、ふざけて仰っていましたわね。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Vì sao lại thành ra như thế ư. Nếu cố kể thành lời thì có quá nhiều khúc quanh trắc trở, chỉ riêng chuyện đó thôi cũng đủ thành cả một chuyến hành trình rồi.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……どうしてそのようになったのか。\n言葉にしようとすると、紆余曲折ありすぎて、\nそれだけで1つの旅のようになります。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Chỉ có điều, điều quan trọng là... người ấy đã tìm kiếm sức mạnh, và cùng tôi mài giũa bản thân.",
+      "jpname": "メジロマックイーン",
+      "jptext": "ただ、重要なのは……\nあの方が力を求め、\n私と共に研鑽をしたこと。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Và tôi đã thực sự rung động trước niềm tin tựa sắc vàng kim rực rỡ mà cô ấy mang trong mình...",
+      "jpname": "メジロマックイーン",
+      "jptext": "そして私は、\n彼女の持つ、輝く黄金の如き信念――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "\"Là một Mã Nương chạy trên đường đua, phải tiếp tục 'hành trình' lâu nhất có thể\", tôi đã tìm thấy sự đồng cảm sâu sắc với điều ấy...",
+      "jpname": "メジロマックイーン",
+      "jptext": "『レースを走るウマ娘として、\nできる限り長く“旅”を続けること』に、\n個人的に感じ入るものがあったということ――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Thất lễ rồi, nhưng tôi vẫn âm thầm dõi theo các cuộc đua từ trước tới nay của Journey-san đấy ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……失礼ながら、密かにジャーニーさんの\nこれまでのレースを追いかけておりました。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Cô đang dự cảm về sự trưởng thành sau này của bản thân, cũng như sức mạnh của những đối thủ sẽ xuất hiện trong tương lai, và lấy làm lo âu.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……貴方は、今後の自身の成長と、\n将来現れるであろうライバルの力を予見し、\n憂いていらっしゃる。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Nói cách khác... \"Nếu cứ thế này, mình sẽ không thể tiếp tục 'hành trình' được\".",
+      "jpname": "メジロマックイーン",
+      "jptext": "言い換えると――\n『このままでは、“旅”を続けられない』と。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Chẳng phải cô đang trăn trở vì điều đó hay sao?",
+      "jpname": "メジロマックイーン",
+      "jptext": "そう、思い悩んでいるのではありませんか？",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Không hổ danh là chị. Nhìn thấu hết cả rồi sao.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……さすがですね。\nお見通しというわけですか。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Nhưng... nhờ vậy mà tôi đã thông suốt một chuyện về hành động của Anego.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "しかし……これで1つ、\nアネゴの行動について合点がいきました。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Anego trong quá khứ cũng từng đối mặt với điều tương tự phải không ạ?",
+      "jpname": "ドリームジャーニー",
+      "jptext": "アネゴも、過去に向き合っていたのですね？\n同じものに。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Vâng. Trùng hợp thay, đó cũng là lúc cô ấy chuẩn bị thách thức Kikuka Sho đấy ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "ええ。奇しくも、\n彼女の方も『菊花賞』に挑む前の時でした。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Và rồi đã cùng McQueen-san mài giũa bản thân.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "そして、マックイーンさんと共に研鑽した。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Để có được \"sức mạnh giúp tiếp tục 'hành trình'\"...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "『“旅”を続けるための力』を得るべく――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "............Hay là chúng ta đổi chỗ một chút nhé. Phần tiếp theo tôi sẽ vừa đi vừa kể.",
+      "jpname": "メジロマックイーン",
+      "jptext": "…………場所を変えるといたしましょうか。\nここから先は、道すがらお話しいたします。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Sức mạnh mà người ấy cùng tôi rèn luyện.",
+      "jpname": "メジロマックイーン",
+      "jptext": "――……あの方が私と共に研鑽した力。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Cốt lõi nhất của nó... nằm ở \"sự bền bỉ kiên cường\" trong cuộc đua.",
+      "jpname": "メジロマックイーン",
+      "jptext": "その最たるは……\nレースにおける『頑強さ』にありました。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Nhà Mejiro chúng tôi luôn ôm ấp khát vọng đặc biệt mãnh liệt đối với chiến thắng ở các giải G1 đường dài, tiêu biểu là Tenno Sho Mùa Xuân.",
+      "jpname": "メジロマックイーン",
+      "jptext": "――私たちメジロ家は、『天皇賞（春）』を\nはじめとした長距離GⅠでの勝利に対し、\nこと強い想いを抱いております。",
+      "color_text_info_list": [
+        "Tenno Sho Mùa Xuân"
+      ],
+      "jpcolor_text_info_list": [
+        "天皇賞（春）"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Vì lẽ đó, chúng tôi tự hào đã tích lũy được bí quyết để xây dựng chiến thuật, thể chất và tinh thần cho những cuộc đua dài hơi đầy khắc nghiệt.",
+      "jpname": "メジロマックイーン",
+      "jptext": "それ故、長くタフなレースを戦うための戦術、\n肉体、メンタル。それらを構築するための\nノウハウを積み上げてきた自負がございます。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Người ấy đã hấp thụ tất cả những điều đó như cát khô hút lấy dòng nước mát, biến chúng thành hành trang để chạy trọn vẹn một hành trình dài.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……あの方はそれらを、乾いた砂に水が\n流し込まれるかのように吸収し、\n長い旅路を走りぬくための糧にしてみせた。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Hẳn là rất hợp rơ với nhau đấy ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……きっと、相性がよかったのでしょうね。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Cách làm của tôi... của nhà Mejiro, với bản chất con người cô ấy...",
+      "jpname": "メジロマックイーン",
+      "jptext": "私の……メジロ家のやり方と、\n彼女の在り方は――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Đây chính là một trong những đường tập của gia tộc mà người ấy từng dùng để đặc huấn.",
+      "jpname": "メジロマックイーン",
+      "jptext": "――こちらが、あの方も特訓に使った\n当家のトレーニングコースの1つになります。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Hiện tại thì... ngay cả trong nhà cũng ít được sử dụng rồi ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "今は……\n当家でもあまり使われてはおりませんが。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Hai người đang chạy ở thời đại hiện nay hẳn cũng biết rõ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……今を走るお2人ならば、ご存じでしょう。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Rằng nhà Mejiro chúng tôi hiện tại đang lâm vào cảnh sa sút.",
+      "jpname": "メジロマックイーン",
+      "jptext": "我々メジロ家は現在、\n低迷しておりますことを。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Chiến thuật truyền thống của Mejiro đặt trọng tâm vào các giải đường dài, lấy lượng sức bền dồi dào làm trụ cột.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……長距離レースに重きを置き、\nスタミナの多さを主軸に据えた、\nメジロの伝統ある戦術。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Thế nhưng chẳng biết từ lúc nào... lối đánh ấy không còn thích nghi được với xu hướng chủ đạo của thời đại mới như tốc độ hóa đường đua nữa.",
+      "jpname": "メジロマックイーン",
+      "jptext": "それはいつしか……\nレースの高速化など、新たな時代の主流に\n適応できなくなっていきました。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Và dẫu nói ra điều này cũng có chút ngần ngại, nhưng......",
+      "jpname": "メジロマックイーン",
+      "jptext": "そして、これを言葉にすることには\n些か躊躇いもありますが……――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Theo dòng chảy thời cuộc, trong mắt dư luận, giá trị của các giải G1 đường dài dường như đang có xu hướng giảm sút ít nhiều so với trước đây.",
+      "jpname": "メジロマックイーン",
+      "jptext": "レースの時流に合わせるように、世間では、\n長距離GⅠの価値が、以前に比べいくばくか\n下がっている傾向があります。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Dĩ nhiên, chiến thắng ở đó vẫn là vinh dự tột bậc không gì thay thế được.",
+      "jpname": "メジロマックイーン",
+      "jptext": "無論、その勝利は依然として、\n望外の栄誉であることは変わりはありません。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Nhưng... khi xét làm thước đo cho sức mạnh, ý nghĩa ẩn chứa trong nó đã đổi khác so với ngày xưa...",
+      "jpname": "メジロマックイーン",
+      "jptext": "ですが……強さの基準として見た際に、\n宿る意味合いが昔とは変わってしまった――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Những thực trạng ấy chồng chất lên nhau đã tạo nên tình cảnh hiện tại của gia tộc chúng tôi.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……そうした現状が合わさり、\n当家の今となってしまっているのです。"
+    },
+    {
+      "name": "",
+      "text": "...Sự thay đổi của xu hướng chủ đạo trên đường đua. Và sự biến chuyển về giá trị của các giải G1 đường dài đi kèm theo đó.",
+      "jpname": "モノローグ",
+      "jptext": "……レースにおける主流の変化。\nそれに合わせた、長距離GⅠの価値の変化。"
+    },
+    {
+      "name": "",
+      "text": "Những điều Mejiro McQueen vừa chia sẻ, với tư cách một Trainer, tôi quả thực cảm nhận rất rõ ràng. Thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "メジロマックイーンが話したそれらは、\n1人のトレーナーとして、確かに実感がある。\nだけれども――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Nhưng hiện tại mọi người vẫn mang trong mình niềm kiêu hãnh là người nhà Mejiro.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――ですが、貴方たちは今も、\nメジロ家であることに誇りを抱いている。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Và... sự thật là ở cự ly đường dài, nhà Mejiro hiện vẫn nắm giữ vô số tri thức quý báu.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "そして……長距離においてメジロ家が今も\n多くの知見を持っていることもまた、事実。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Trainer-san. Ngay tại đây và lúc này, tôi xin phép được chứ ạ?",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……トレーナーさん。\n今この場で、許可をいただけますか。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Như cách Anego từng làm năm xưa, tôi cũng muốn được mượn sức mạnh của McQueen-san.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "かつてアネゴがそうしたように、私も、\nマックイーンさんのお力をお借りすることを。"
+    },
+    {
+      "name": "",
+      "text": "Tôi gật đầu đáp lại. Đây là lối mở cho Dream Journey do chính nhân duyên với Stay Gold mang tới.",
+      "jpname": "モノローグ",
+      "jptext": "頷いて返す。\nこれはステイゴールドの縁がもたらした、\nドリームジャーニーにとっての活路だ。"
+    },
+    {
+      "name": "",
+      "text": "Một cơ hội ngàn năm có một để chạy những cuộc đua khắc nghiệt từ Kikuka Sho trở đi, để tiếp tục \"hành trình\" của Dream Journey...",
+      "jpname": "モノローグ",
+      "jptext": "『菊花賞』以降のタフなレースを走るための、\nドリームジャーニーの“旅”を続けるための、\n千載一遇の機会――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Tất nhiên, với điều kiện là McQueen-san và mọi người trong nhà Mejiro đồng ý.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……勿論、マックイーンさんや\nメジロ家の皆さんがよろしければ、\nという話ではありますが。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Đã đến tận đây rồi mà cô còn nói câu đó sao?",
+      "jpname": "メジロマックイーン",
+      "jptext": "ここまで来て今更だとは思いませんか？"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Trái lại... phía chúng tôi mới là bên muốn ngỏ lời.",
+      "jpname": "メジロマックイーン",
+      "jptext": "むしろ――\n伺いたいのは我々の方です。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Nhà Mejiro chúng tôi xin truyền thụ lại cho hai người tất cả kỹ thuật, ý chí, hết mức có thể trao truyền.",
+      "jpname": "メジロマックイーン",
+      "jptext": "――我々メジロ家は貴方たちに技術を、\n意志を、与えられる限りを継承いたします。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Và lấy đó làm nền tảng, tôi mong cô sẽ dùng lối chạy sau này của mình để \"chứng minh\".",
+      "jpname": "メジロマックイーン",
+      "jptext": "それをもって、今後の貴方の走りで、\n“証明”いただきたく存じます。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Sức mạnh của nhà Mejiro chúng tôi. Niềm kiêu hãnh. Sự tồn tại. Tất cả mọi thứ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "我々メジロ家の強さ。誇り。存在。\nその全てを。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Cô có thể nhận lời không? Dream Journey-san.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……お引き受けいただけますか？\nドリームジャーニーさん。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......Tôi xin kính cẩn tiếp nhận.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――――謹んで、お受けいたしましょう。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Và nhất định tôi sẽ chứng minh cho thấy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "そして、必ず証明してみせます。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Xin thề trên nhân duyên vàng kim đã mang đến cuộc gặp gỡ này.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "この出会いをもたらした、\n黄金の縁に誓って。"
+    },
+    {
+      "name": "",
+      "text": "Thế là một minh ước mới lại được kết giao giữa Dream Journey và nhà Mejiro...",
+      "jpname": "モノローグ",
+      "jptext": "こうして新たに、ドリームジャーニーと\nメジロ家の間で盟約が結ばれ――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Yaaaaaaahhh!!!",
+      "jpname": "メジロマックイーン",
+      "jptext": "――やぁぁぁぁぁぁっ！！！"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Hự......",
+      "jpname": "ドリームジャーニー",
+      "jptext": "くッ……――"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Không hổ danh. Cô đã bám đuổi được ngay rồi đấy ạ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "――さすがです。\n早くも喰らいついてきましたわね。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Hì hì. Chạy thế này mà vẫn được khen ngợi thì... chị thật dịu dàng quá.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ふふッ。今のをそう言っていただけるとは……\nお優しいのですね。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Chị cứ việc nghiền nát tôi nhiều hơn nữa cũng không sao đâu. Đến mức khiến chị phát chán luôn ấy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "もっと蹂躙していただいても構いませんよ。\n貴方が退屈になってしまうほどに。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Làm vậy... mới trở thành chất dinh dưỡng cho tôi được.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "その方が……\n私の糧になりますから。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "...Cô cũng thuộc kiểu nói chuyện bằng đường chạy dễ hiểu hơn lời nói nhỉ.",
+      "jpname": "メジロマックイーン",
+      "jptext": "……貴方も、言葉より\n走りの方がわかりやすい方ですのね。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Thứ gần như cơn khát ẩn chứa trong con người cô, vừa khiến người ta yên tâm... lại vừa đáng sợ thay.",
+      "jpname": "メジロマックイーン",
+      "jptext": "その内に宿す渇望にも似たものは、\n頼もしくあり……恐ろしくもあります。"
+    },
+    {
+      "name": "",
+      "text": "Dream Journey liên tục tập luyện khắc nghiệt cùng Mejiro McQueen...",
+      "jpname": "モノローグ",
+      "jptext": "ドリームジャーニーは、\nメジロマックイーンと猛特訓を重ね――"
+    },
+    {
+      "name": "Bác sĩ riêng nhà Mejiro",
+      "text": "Như vậy đấy, trong các cuộc đua đường dài, độ chính xác của việc hồi phục ngay sau trận đấu sẽ quyết định trực tiếp đến tốc độ hồi phục về sau.",
+      "jpname": "メジロ家の主治医",
+      "jptext": "このように、長距離レースでは\nレース直後のリカバリーの精度が、\nその後の回復速度に直結します。"
+    },
+    {
+      "name": "Bác sĩ riêng nhà Mejiro",
+      "text": "Tỷ lệ giữa cơ nhanh và cơ chậm cũng ảnh hưởng đến tốc độ hồi phục này, nên hãy chú ý cả đến thành phần cơ thể nữa nhé.",
+      "jpname": "メジロ家の主治医",
+      "jptext": "速筋と遅筋の割合もこの回復速度に\n影響しますので、体組成についても\n意識をしてください。",
+      "choice_data_list": [
+        "Ra là vậy......"
+      ],
+      "jpchoice_data_list": [
+        "なるほど……"
+      ]
+    },
+    {
+      "name": "Trainer nhà Mejiro",
+      "text": "Đây là dữ liệu của tiểu thư McQueen trước và sau giải Kikuka Sho và Tenno Sho Mùa Xuân. Hãy kết hợp với lời vừa rồi để tham khảo nhé.",
+      "jpname": "メジロ家のトレーナー",
+      "jptext": "こちらはマックイーンお嬢様の『菊花賞』、\n『天皇賞（春）』前後のデータです。\n今の話を加味して参考になさってください。",
+      "choice_data_list": [
+        "Xin cảm ơn rất nhiều......!"
+      ],
+      "jpchoice_data_list": [
+        "ありがとうございます……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Về phần tôi, đội ngũ nhân sự nhà Mejiro đã tận tình truyền đạt lại những kinh nghiệm mà họ dày công tích lũy...",
+      "jpname": "モノローグ",
+      "jptext": "自分の方は、メジロ家のスタッフから\n彼らの積み重ねてきたものを\n学ばせてもらっていた――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "McQueen-san quả nhiên là một Mã Nương đáng sợ thật đấy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――マックイーンさんはやはり、\n恐ろしいウマ娘ですね。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Sức mạnh ý chí ẩn chứa bên trong chị ấy chính là ánh sáng hiện thân cho cả gia tộc Mejiro....",
+      "jpname": "ドリームジャーニー",
+      "jptext": "彼女の内に宿す意志の強さは、\nまさにメジロ家を体現する輝き……。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Lối chạy được xưng tụng là stayer mạnh nhất lịch sử thuở nào đã từng tung hoành dữ dội trên thảm cỏ đến mức nào.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "史上最強のステイヤーと謳われる走りが、\nターフでかつてどれほどの猛威を振るったか。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Việc được trực tiếp nếm trải một phần của nó thực sự... là trải nghiệm vô giá.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "その一端を直に味わうことができたのは、\n本当に……貴重な体験でした。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Chỉ cần nhớ lại lúc chạy song hành cùng chị ấy thôi mà tôi đã bất giác run lên rồi.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……併走を思い出すだけで\n震えてしまう自分がいますよ。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Ôi chao, thật thảm hại quá đi mất...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ああ、まったく情けないですね――",
+      "choice_data_list": [
+        "...Với tôi, trông cô có vẻ rất vui đấy.",
+        "...Tôi lại thấy trông cô đang rất vui mà."
+      ],
+      "jpchoice_data_list": [
+        "……俺には、君がすごく嬉しそうに見える",
+        "……私には、貴方がすごく嬉しそうに見える"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――――"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Quả thật. Nhân duyên luôn đơm hoa kết trái theo những cách chẳng thể ngờ tới.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……本当に。\n縁とは思わぬ形で結実するものです。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "...Chúng ta hãy kế thừa thật trọn vẹn nhé.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……しっかり継承していきましょうね。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Niềm kiêu hãnh của chị ấy, và của mọi người nhà Mejiro. Vào trong \"hành trình\" của chúng ta.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "彼女の、彼らの、誇りを。\n私たちの“旅”に。"
+    },
+    {
+      "name": "",
+      "text": "Và sau đó nữa, đợt đặc huấn tại nhà Mejiro vẫn tiếp tục...",
+      "jpname": "モノローグ",
+      "jptext": "そうしてその後も、\nメジロ家での特訓は続き――"
+    },
+    {
+      "name": "",
+      "text": "......Vài ngày sau.",
+      "jpname": "モノローグ",
+      "jptext": "――――数日後。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Thực sự đã làm phiền mọi người quá nhiều rồi.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "――本当に、お世話になりました。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Nhờ ơn mọi người, tôi nghĩ mình đã học hỏi được rất nhiều điều cho chặng đường sắp tới.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "おかげさまで、今後に向けて多くのことを\n学べたと思っています。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Người phải nói lời cảm ơn là chúng tôi mới đúng ạ. Nhờ có hai người, trong lòng chúng tôi cũng như được thắp lên ngọn lửa một lần nữa.",
+      "jpname": "メジロマックイーン",
+      "jptext": "お礼を言うのはこちらの方ですわ。\n貴方たちのおかげで、私どもはまた\n火がついた心地ですの。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Sau khi trở lại học viện, nhà Mejiro sẽ tiếp tục hết lòng hỗ trợ hai người.",
+      "jpname": "メジロマックイーン",
+      "jptext": "学園に戻ってからも、引き続きメジロ家は\n貴方たちをサポートする所存です。"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Xin hãy cho chúng tôi được dõi theo \"hành trình\" của cô đến cùng nhé.",
+      "jpname": "メジロマックイーン",
+      "jptext": "貴方の“旅”を、\nどうか見届けさせてくださいまし。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Thật vinh hạnh. ...Nhất định tôi sẽ cho mọi người được chiêm ngưỡng.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "光栄です。\n……必ずや、お見せいたしましょう。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "\"Hành trình\" của chúng tôi. Và thứ đang chờ đợi ở nơi tận cùng của nó...",
+      "jpname": "ドリームジャーニー",
+      "jptext": "我々の“旅”。\nその果てに待つものを――"
+    },
+    {
+      "name": "",
+      "text": "Mùa hè đang tới gần. Cùng với hương gió biển mặn mòi.",
+      "jpname": "モノローグ",
+      "jptext": "夏が迫る。\n潮の香りと共に。"
+    }
+  ]
+}

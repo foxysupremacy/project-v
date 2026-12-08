@@ -1,0 +1,710 @@
+{
+  "title": "Un nuovo battito",
+  "jptitle": "Un nuovo battito",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Giữa lúc đất trời năm nay lại đang dần chuyển mình từ đông sang xuân--",
+      "jpname": "モノローグ",
+      "jptext": "今年も冬から春へ、\n少しずつ移り変わろうとする中――"
+    },
+    {
+      "name": "Người hâm mộ A",
+      "text": "--Trận \"Kyodo News Hai\" của Duramente tuy bước chạy vẫn còn hơi thô mộc, nhưng tôi cảm nhận được tiềm năng cực lớn đấy. \"Satsuki Sho\" kiểu gì cũng bùng nổ cho xem!",
+      "jpname": "レースファンA",
+      "jptext": "――ドゥラメンテの『共同通信杯』、\nまだ粗削りな走りだったけど、俺はかなり\n可能性感じたな。『皐月賞』は来るぞ！",
+      "color_text_info_list": [
+        "Duramente",
+        "Kyodo News Hai"
+      ],
+      "jpcolor_text_info_list": [
+        "ドゥラメンテ",
+        "共同通信杯"
+      ]
+    },
+    {
+      "name": "Người hâm mộ B",
+      "text": "Tôi thì chắc chắn đặt trọn niềm tin vào Satono Crown rồi. Nếu thắng luôn giải \"Yayoi Sho\" sắp tới, coi như nắm chắc phần thắng ở các trận Classic trong tay luôn đấy!",
+      "jpname": "レースファンB",
+      "jptext": "俺は断然、サトノクラウンだな。\n今度の『弥生賞』に勝てたら、\nもうクラシックレースは勝ったも同然だぞ！",
+      "color_text_info_list": [
+        "Satono Crown",
+        "Yayoi Sho"
+      ],
+      "jpcolor_text_info_list": [
+        "サトノクラウン",
+        "弥生賞"
+      ]
+    },
+    {
+      "name": "Người hâm mộ C",
+      "text": "Quả nhiên vì mang mác tinh anh nên người ta không thể không chú ý nhỉ, Duramente ấy. Mong cô ấy thắng giải \"Satsuki Sho\" quá......!",
+      "jpname": "レースファンC",
+      "jptext": "やっぱエリートってことで\n注目しちゃうんだよね、ドゥラメンテ。\n『皐月賞』で勝ってほしいな……！"
+    },
+    {
+      "name": "Người hâm mộ D",
+      "text": "Tớ thì nghĩ người thắng giải \"Kyodo News Hai\" cũng sẽ làm nên chuyện ở \"Satsuki Sho\" đấy.",
+      "jpname": "レースファンD",
+      "jptext": "あたしは『共同通信杯』勝った子が\n『皐月賞』も来ると思うな～。"
+    },
+    {
+      "name": "Duramente",
+      "text": "----Haaaa!!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――――ハァァッ！！"
+    },
+    {
+      "name": "Duramente",
+      "text": "--Phù......!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――ふぅッ……！"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Ở các khúc cua vẫn còn nhiều vấn đề quá...... ...Làm lại một lần nữa.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……まだコーナーでの課題が多い……。\n……もう一度だ。"
+    },
+    {
+      "name": "Phóng viên A",
+      "text": "--Duramente có vẻ chẳng hề bị kết quả \"Kyodo News Hai\" làm lung lay chút nào. Trái lại, cô ấy còn trở nên mạnh mẽ hơn nữa......!",
+      "jpname": "記者A",
+      "jptext": "――ドゥラメンテ、『共同通信杯』を\n引きずってはいなそうだな。\nそれどころか、更に力強くなっている……！"
+    },
+    {
+      "name": "Phóng viên B",
+      "text": "Kiểu này thì Satono Crown cũng chẳng thể chủ quan được đâu. Mọi chuyện bắt đầu thú vị rồi đây......!",
+      "jpname": "記者B",
+      "jptext": "こりゃあサトノクラウンも\nうかうかしてられないぞ。\n面白くなってきた……！",
+      "choice_data_list": [
+        "(......Được chú ý dữ dội thật đấy)"
+      ],
+      "jpchoice_data_list": [
+        "（……すごく注目されているな）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "--Sinh ra trong một gia tộc vận động viên siêu tinh anh, và dạo gần đây đang dần bộc lộ tài năng xuất chúng, Mã Nương mang tên Duramente.",
+      "jpname": "モノローグ",
+      "jptext": "――アスリートとして超エリートな家柄に\n生まれ、最近頭角を現しつつあるウマ娘、\nドゥラメンテ。"
+    },
+    {
+      "name": "",
+      "text": "Và Satono Crown, Mã Nương của nhà Satono, người hiện đang được đánh giá là ứng cử viên sáng giá nhất cho các trận Classic.",
+      "jpname": "モノローグ",
+      "jptext": "サトノ家のウマ娘にして、今現在\nクラシックレース最有力候補と\n目されているサトノクラウン。"
+    },
+    {
+      "name": "",
+      "text": "Tôi cảm nhận rõ sự chú ý đổ dồn về hai người họ dạo gần đây đang tăng lên đặc biệt mạnh mẽ.",
+      "jpname": "モノローグ",
+      "jptext": "2人への注目度がここ最近、\n特に上がってきているのを感じる。"
+    },
+    {
+      "name": "",
+      "text": "Mỗi khi mùa giải G1 mùa xuân tới gần, việc lứa Cấp Classic năm đó thu hút sự chú ý vốn là chuyện thường tình như mọi năm, thế nhưng--",
+      "jpname": "モノローグ",
+      "jptext": "春のGⅠシーズンが近づくにつれ、\nその年のクラシック級が注目を集めるのは、\n例年どおりではあるのだが――"
+    },
+    {
+      "name": "",
+      "text": "Sự quan tâm dành cho thế hệ lấy hai người họ làm trung tâm này, so với thế hệ của Sounds of Earth năm ngoái, rõ ràng mang sức nóng nồng nhiệt hơn hẳn.",
+      "jpname": "モノローグ",
+      "jptext": "2人を中心とした、この世代への関心は、\n昨年のサウンズオブアースの世代と比べると、\n明らかに熱がこもっているように思えた。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "--Molto bene!!",
+      "jpname": "サウンズオブアース",
+      "jptext": "――モルト・ベネッ！！",
+      "choice_data_list": [
+        "Oa! Cô tới từ lúc nào thế!?"
+      ],
+      "jpchoice_data_list": [
+        "わっ！いつの間に！？"
+      ]
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Ấy, xin lỗi nhé. Tôi làm cậu giật mình rồi à.",
+      "jpname": "サウンズオブアース",
+      "jptext": "おっと、すまない。\n驚かせてしまったね。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Chẳng qua là tôi lại một lần nữa bị tố chất của cô ấy-- của Duramente-san làm cho xúc động quá thôi.",
+      "jpname": "サウンズオブアース",
+      "jptext": "彼女――ドゥラメンテさんの素質に、\n改めて感動してしまって、ついね。",
+      "choice_data_list": [
+        "...Earth cũng để mắt tới cô ấy nhỉ",
+        "...Earth cũng chú ý tới cô ấy sao"
+      ],
+      "jpchoice_data_list": [
+        "……アースも注目しているんだな",
+        "……アースも注目しているんだね"
+      ]
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Phải! Bởi lẽ ngay trong năm nay thôi, khả năng tôi được hòa tấu cùng họ là hoàn toàn có thể xảy ra mà.",
+      "jpname": "サウンズオブアース",
+      "jptext": "ああ！　彼女たちとは、今年の内に\nセッションすることも十分にあり得るからね。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Tôi muốn tìm hiểu kỹ hơn nữa. Cả bước chạy của họ, lẫn dáng vẻ của họ với tư cách một người nghệ sĩ.",
+      "jpname": "サウンズオブアース",
+      "jptext": "もっと知っておきたいのさ。\nその走りも、演奏者としての顔も。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Nếu một ngày nào đó được hòa tấu cùng những con người ngay từ bây giờ đã thu hút bao ánh nhìn như họ, không biết sẽ tạo nên thứ âm nhạc tuyệt diệu thế nào đây--",
+      "jpname": "サウンズオブアース",
+      "jptext": "今からこんなにも注目を集めている\n彼女たちといつかセッションをしたら、\nどんな音楽になるのか――"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Ôi......! Benissimo......!! Chỉ cần tưởng tượng thôi mà tim tôi đã rạo rực cả lên......!!",
+      "jpname": "サウンズオブアース",
+      "jptext": "ああ……！　ベニッシモ……！！\n想像するだけで心躍る……！！",
+      "choice_data_list": [
+        "Ra là vậy......"
+      ],
+      "jpchoice_data_list": [
+        "なるほど……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sounds of Earth đón nhận sự chú ý dành cho thế hệ đàn em theo cách tích cực rất riêng của cô ấy. Về điểm này thì xem ra không cần phải lo lắng rồi.",
+      "jpname": "モノローグ",
+      "jptext": "サウンズオブアースは下世代への注目を、\n彼女らしくポジティブに捉えている。\nこの点について、心配はいらなそうだ。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "...Direttore. Chuyện này tôi muốn bàn với cậu một chút--",
+      "jpname": "サウンズオブアース",
+      "jptext": "……ディレットレ。\nここからは少し相談になるのだけれど――"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "...Direttrice. Chuyện này tôi muốn bàn với cậu một chút--",
+      "jpname": "サウンズオブアース",
+      "jptext": "……ディレットリチェ。\nここからは少し相談になるのだけれど――"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Song song với việc tập luyện, tôi dành chút thời gian giao lưu hòa âm cùng họ có được không?",
+      "jpname": "サウンズオブアース",
+      "jptext": "トレーニングと並行して、\n彼女たちと少しばかり音を重ねても\n構わないかな？"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Quả nhiên để thấu hiểu giai điệu của từng người thì cách tốt nhất vẫn là trực tiếp lắng nghe tận tai mà.",
+      "jpname": "サウンズオブアース",
+      "jptext": "やはりそれぞれの旋律を知るには、\n実際に聞いてみるのが1番だからね。",
+      "choice_data_list": [
+        "Tất nhiên rồi, cứ tự nhiên đi!"
+      ],
+      "jpchoice_data_list": [
+        "もちろん、構わないよ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Quãng thời gian qua đã chứng minh rằng việc giao lưu với các Mã Nương khác luôn trở thành nguồn sức mạnh cho Sounds of Earth.",
+      "jpname": "モノローグ",
+      "jptext": "他のウマ娘たちと交流することが\nサウンズオブアースの力になることは、\nこれまでの時間が証明している。"
+    },
+    {
+      "name": "",
+      "text": "Hơn nữa, điều mà Sounds of Earth tìm kiếm cũng thực sự nằm ở nơi vượt lên trên ranh giới thế hệ. Chẳng có lý do gì để tôi ngăn cản cô ấy cả.",
+      "jpname": "モノローグ",
+      "jptext": "それにサウンズオブアースの求めるものが\n世代を超えた所にあるのも事実だろう。\n止める理由はなんら存在しなかった。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Grazie! Tôi xin hứa trong tương lai nhất định sẽ mang đến cho cậu một bản nhạc tuyệt vời!",
+      "jpname": "サウンズオブアース",
+      "jptext": "グラッツィエ！　未来で必ず、\n君に素晴らしい音楽を届けると約束するよ！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hự......! Hự......!! ----Rồi, thế là xong nhé......!",
+      "jpname": "サトノクラウン",
+      "jptext": "ふッ……！　ふッ……！！\n――――好、これで終わりっと……！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Phù......! Nào nào, bài tập tiếp theo là--",
+      "jpname": "サトノクラウン",
+      "jptext": "ふーっ……！\nさてさて、お次のメニューは――"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "----Buongiorno, Satono Crown.",
+      "jpname": "サウンズオブアース",
+      "jptext": "――――ボンジョルノ、サトノクラウン。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Ơ, Earth-san! Cảm ơn chị đã vất vả ạ.",
+      "jpname": "サトノクラウン",
+      "jptext": "咦、アースさん！\nお疲れ様です。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Buổi tập đầy nhiệt huyết của cậu làm tôi cũng bị lây hơi nóng mất rồi......! Nếu không phiền, cho tôi tập cùng với nhé?",
+      "jpname": "サウンズオブアース",
+      "jptext": "君の情熱的なトレーニングで、\n熱にあてられてしまったよ……！\nよければご一緒しても？"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Không sao đâu ạ! Chúng ta cùng nhau đổ mồ hôi nhé.",
+      "jpname": "サトノクラウン",
+      "jptext": "構いませんよ！\n一緒に汗、流しましょうか。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "--Hự......! Hự......! Ra là vậy...... Thay vì chỉ là \"Satsuki Sho\"--",
+      "jpname": "サウンズオブアース",
+      "jptext": "――ふッ……！　ふッ……！\nなるほど……『皐月賞』というよりは――"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Nhiệt huyết của cậu đang hướng thẳng về bản thân việc giành chiến thắng tại G1 cơ đấy......!",
+      "jpname": "サウンズオブアース",
+      "jptext": "GⅠに勝利することそれ自体に……！\n君の情熱は強く向いているのだね……！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Vâng......! Bởi vì đó là tâm nguyện khắc khoải...... của nhà Satono mà......!",
+      "jpname": "サトノクラウン",
+      "jptext": "はいッ……！\nサトノの、悲願……ですからッ……！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Hiện tại chính tôi là người......! Đang tiến gần tới \"nơi đó\"...... nhất......!! Phù--",
+      "jpname": "サトノクラウン",
+      "jptext": "私が今、1番……！\n“そこ”に……近いのでッ……！！　ふぅ――"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Âm thanh vừa uyển chuyển mềm mại, nhưng bên trong lại mang một cốt lõi vô cùng vững chãi-- Ừm. Rất đúng chất của cậu, thực sự tuyệt vời......!",
+      "jpname": "サウンズオブアース",
+      "jptext": "しなやかでいて、その実強固な芯のある音――\nうん。君らしくて、実に素敵だ……！"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "À, chẳng lẽ cái đó là...... chuyện \"kể về đường đua bằng âm nhạc\" đang đồn ầm lên dạo này sao ạ?",
+      "jpname": "サトノクラウン",
+      "jptext": "あ、もしかしてそれ……\n噂の『音楽でレースを語る』ってやつですか？"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Sì! Tôi cũng muốn một ngày nào đó được hòa quyện giai điệu cùng cậu mà......! Thế nên giờ mới dỏng tai lên lắng nghe như thế này đây.",
+      "jpname": "サウンズオブアース",
+      "jptext": "スィ！　君ともいつか、\n互いの旋律を重ねたくてね……！\n今もこうして耳を澄ませているというわけさ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Nếu vậy thì xin chị hãy chờ đón nhé. Tôi sẽ gửi tặng chị một bản nhạc thật tuyệt vời.",
+      "jpname": "サトノクラウン",
+      "jptext": "でしたら、楽しみに待っていてください。\nあなたに素敵な音楽を届けてあげますよ。"
+    },
+    {
+      "name": "Satono Crown",
+      "text": "Giai điệu thượng hạng của Mã Nương đã hoàn thành tâm nguyện bấy lâu, Satono Crown!",
+      "jpname": "サトノクラウン",
+      "jptext": "悲願を達成したウマ娘、\nサトノクラウンの極上のメロディーを！"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "--Molto bene!! Cậu làm người ta sôi sục lên rồi đấy......!",
+      "jpname": "サウンズオブアース",
+      "jptext": "――モルト・ベネ！！\n沸かせてくれるじゃあないか……！"
+    },
+    {
+      "name": "Duramente",
+      "text": "--...Được rồi. Có vẻ vẫn còn thời gian để tập luyện thêm.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――……よし。\nまだトレーニングをする時間はありそうだ。"
+    },
+    {
+      "name": "",
+      "text": "♪♪...... ♪ ♪ ♪ ♪♪...... ♪ ♪ ♪",
+      "jpname": "モノローグ",
+      "jptext": "～～♪　♪　♪\n～～～～♪　♪　♪"
+    },
+    {
+      "name": "Duramente",
+      "text": "...? Đây là...... tiếng violin......?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……？\nこれは……ヴァイオリン……？"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Kỹ thuật thật điêu luyện......--",
+      "jpname": "ドゥラメンテ",
+      "jptext": "…………見事な技術だ……――"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "----Đầy hoang dại và mãnh liệt.",
+      "jpname": "サウンズオブアース",
+      "jptext": "――――荒々しく。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "...Đây là bản nhạc tôi lấy cảm hứng từ chính cái tên của cậu đấy. Cậu có thích nó không?",
+      "jpname": "サウンズオブアース",
+      "jptext": "……これは、君の名から着想を得た曲なんだ。\n気に入ってくれたかな？"
+    },
+    {
+      "name": "Duramente",
+      "text": "Màn trình diễn tuyệt vời lắm. Giai điệu dữ dội và đầy uy lực đó cũng rất hay.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "素晴らしい演奏だった。\n激しく力強い旋律も、すごくよかった。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Grazie!! Lời khen ngợi thẳng thắn đó đúng là phong cách của cậu nhỉ......!",
+      "jpname": "サウンズオブアース",
+      "jptext": "グラッツィエ！！\nその真っ直ぐな称賛、君らしいね……！"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Tại sao lại cho tôi nghe bản nhạc này?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……何故私に、この曲を聴かせてくれたんだ？"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Bởi vì tôi muốn hiểu về cậu hơn, Duramente-san. Khi đứng trước âm nhạc, bản chất của chúng ta sẽ tự khắc bộc lộ ra mà.",
+      "jpname": "サウンズオブアース",
+      "jptext": "君を知りたかったからさ、ドゥラメンテさん。\n音楽を前にした時、\n私たちはその在り方を自ずと示すからね。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Vậy sao. ......Thế đã nhìn ra được điều gì chưa?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "そうなのか。\n…………何か、わかったか？"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Tôi đã nhận ra cậu là một người vô cùng thuần khiết.",
+      "jpname": "サウンズオブアース",
+      "jptext": "君がとても純粋だということがわかったよ。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Ánh sáng nơi đáy mắt...... từng lời nói thốt ra...... lẫn cách cậu đối diện với âm nhạc--",
+      "jpname": "サウンズオブアース",
+      "jptext": "瞳の光も……紡ぐ言葉も……\n音楽への向き合い方も――"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "----Và cả bước chạy nữa. Cả sức mạnh ấy.",
+      "jpname": "サウンズオブアース",
+      "jptext": "――――そして、走りも。\nその強さも。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Tôi bỗng rất muốn được chứng kiến đấy. Thứ sức mạnh thuần khiết đến tột độ ẩn giấu bên trong cậu kia sẽ hóa thành giai điệu gì trên thảm cỏ xanh!",
+      "jpname": "サウンズオブアース",
+      "jptext": "見てみたくなったよ。\n君の内に秘める、その純粋すぎる強さが、\nターフの上でどのような旋律となるかを！"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Vậy thì cứ nhìn cho kỹ vào.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……ならば、見ているといい。"
+    },
+    {
+      "name": "Duramente",
+      "text": "\"Kẻ mạnh nhất\" mà tôi sẽ chứng minh trong những trận đua sắp tới.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "私がこれからのレースで証明する、\n“最強”を。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Ồ......! Đẹp đẽ làm sao......!!",
+      "jpname": "サウンズオブアース",
+      "jptext": "おお……！　美しい……！！"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "--Tôi sẽ mong chờ lắm đấy, Duramente-san. Bước chạy vừa hoang dại vừa thuần khiết ấy của cậu.",
+      "jpname": "サウンズオブアース",
+      "jptext": "――楽しみにしているよ、ドゥラメンテさん。\n君のその、荒々しくも純粋な走りを。"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "--Nàooo! Dia-chan, chúng ta hăng hái chạy thêm một lượt nữa nhé!",
+      "jpname": "キタサンブラック",
+      "jptext": "――よ～っし！\nダイヤちゃん、もう1本はりきっていこう！",
+      "color_text_info_list": [
+        "Dia"
+      ],
+      "jpcolor_text_info_list": [
+        "ダイヤ"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Ừ! Chúng ta vẫn phải chạy luyện tập nhiều hơn nữa mới được!!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "うん！　まだまだ走り込まないとね！！"
+    },
+    {
+      "name": "Kitasan & Dia",
+      "text": "--Hự!!",
+      "jpname": "キタサン＆ダイヤ",
+      "jptext": "――ふッ！！"
+    },
+    {
+      "name": "Kitasan & Dia",
+      "text": "--Haaaaaa!!! --Yaaaaaa!!!",
+      "jpname": "キタサン＆ダイヤ",
+      "jptext": "――はぁぁぁぁぁぁっ！！！\n――やぁぁぁぁぁぁっ！！！"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "----Benissssimo!!! Bản armonia cùng nhau nâng bước tiến lên!! Tuyệt vời quá đi!!",
+      "jpname": "サウンズオブアース",
+      "jptext": "――――ベニッッッッシモ！！！\n高め合うアルモニア！！　最高だね！！"
+    },
+    {
+      "name": "Kitasan & Dia",
+      "text": "Hảaa!? Earth-san!? Ơ!? Earth-san!?",
+      "jpname": "キタサン＆ダイヤ",
+      "jptext": "でぇっ！？　アースさん！？\nえっ！？　アースさん！？"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Đừng bận tâm tới tôi!! Nào, cứ chạy tiếp đi!!",
+      "jpname": "サウンズオブアース",
+      "jptext": "お気になさらず！！\nさぁ、行って！！"
+    },
+    {
+      "name": "Kitasan & Dia",
+      "text": "V-vâng ạ! V-vâng!",
+      "jpname": "キタサン＆ダイヤ",
+      "jptext": "は、はーいっ！\nは、はいっ！"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "--Hộc, hộc, hộc......! S-sao Earth-san lại ở đây......?",
+      "jpname": "キタサンブラック",
+      "jptext": "――ハァッ、ハァッ、ハァッ……！\nど、どうしてアースさんが……？"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "(--Kitasan Black. Mã Nương thuộc thế hệ đàn em của tôi, người mang trong mình thanh âm rộn rã tươi vui như ngày lễ hội)",
+      "jpname": "サウンズオブアース",
+      "jptext": "（――キタサンブラック。\n祭りのように溌剌とした音を宿す、\n私の下の世代のウマ娘）",
+      "color_text_info_list": [
+        "Kitasan Black"
+      ],
+      "jpcolor_text_info_list": [
+        "キタサンブラック"
+      ]
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "...Xin lỗi vì đã làm phiền khoảng thời gian quý giá của hai cậu. Nhưng tôi chẳng thể nào ngồi yên được nữa.",
+      "jpname": "サウンズオブアース",
+      "jptext": "……君たちの大切な時間を邪魔してすまない。\nけれど、居ても立っても居られなくなってね。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Bởi vì hai cậu-- đang tấu lên một bản hòa âm quá đỗi tuyệt đẹp cơ mà!",
+      "jpname": "サウンズオブアース",
+      "jptext": "だって君たちが――\nあまりにも美しい調和を奏でるから！"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Một giai điệu tươi vui của sợi dây gắn kết bền chặt......! Bất giác tôi chỉ muốn lại gần để nghe cho rõ, thành ra mới có cảnh như bây giờ đấy!",
+      "jpname": "サウンズオブアース",
+      "jptext": "とても強い絆の、快活な旋律……！\nついつい近くで聴きたくなって、\nご覧のとおりというワケだよ！"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Ờm...... armonia á? Cái đó thì tôi không rành lắm đâu, nhưng mà--",
+      "jpname": "キタサンブラック",
+      "jptext": "えーっと……あるもにあ？　は、\nちょっとよくわからないんですけど、でも――"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Được chị nói rằng giữa tôi và Dia-chan có mối liên kết bền chặt, tôi vui lắm ạ!",
+      "jpname": "キタサンブラック",
+      "jptext": "あたしとダイヤちゃんに強い絆があるって\n言ってくれたのは、嬉しいです！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Đúng nhỉ. Bây giờ bọn mình cũng đang cùng nhau rèn giũa thi đua như thế này mà......!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "そうだね。今もこうして、\n2人で切磋琢磨してたから……！"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "(--Satono Diamond. Giống như Crown, cô ấy cũng là Mã Nương của nhà Satono, mang trong mình âm sắc của ý chí kiên định nhằm thực hiện tâm nguyện bấy lâu......)",
+      "jpname": "サウンズオブアース",
+      "jptext": "（――サトノダイヤモンド。クラウンと同じ\nサトノ家のウマ娘で、彼女もまた悲願を\n成就すべく堅固な意志の音を宿している……）",
+      "color_text_info_list": [
+        "Satono Diamond",
+        "Crown"
+      ],
+      "jpcolor_text_info_list": [
+        "サトノダイヤモンド",
+        "クラウン"
+      ]
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Hình như hai cậu là bạn thanh mai trúc mã từ nhỏ phải không?",
+      "jpname": "サウンズオブアース",
+      "jptext": "確か2人は、幼馴染だったね？"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Vâng! Từ hồi còn nhỏ xíu tôi đã luôn ở bên Kita-chan rồi--",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "はい！\nキタちゃんとは、小さい頃から一緒で――",
+      "color_text_info_list": [
+        "Kita"
+      ],
+      "jpcolor_text_info_list": [
+        "キタ"
+      ]
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Để theo đuổi hình mẫu hằng ngưỡng mộ...... và biến giấc mơ của mỗi đứa thành hiện thực, bọn tôi đã cùng nhau bước vào Học viện Tracen này đấy ạ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "憧れを追って……\nそれぞれの夢を叶えるために、\n一緒にこのトレセン学園に入ったんです。"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Một ngày nào đó được cùng nhau chạy trên một đường đua cũng là một trong những giấc mơ của chúng tôi...... nên hôm nay và cả sau này nữa, tôi đều quyết tâm cố gắng hết mình!",
+      "jpname": "キタサンブラック",
+      "jptext": "いつか一緒のレースを走ることも、\n夢の1つで……\n今日もこの先も、頑張るつもりです！"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Ừm......! Đẹp làm sao......!!",
+      "jpname": "サウンズオブアース",
+      "jptext": "んん……！　美しい……！！"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Khi con đường phía trước của hai cậu giao nhau...... thứ âm nhạc sinh ra tại khoảnh khắc đó sẽ tuyệt vời đến nhường nào, tôi thật sự muốn được thưởng thức ngay từ hàng ghế đầu......!",
+      "jpname": "サウンズオブアース",
+      "jptext": "君たちの駆ける先が交わる時……\nそこに生まれる音楽がどのようなものか、\n最前列で聴きたいものだよ……！"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Không, đúng hơn là-- tôi muốn được cùng hòa tấu với hai cậu......!!",
+      "jpname": "サウンズオブアース",
+      "jptext": "いや、むしろ――\n共に演奏したい……！！"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "À ừm, ý chị nói là...... một ngày nào đó muốn được cùng chạy chung một trận đua với tụi tôi...... kiểu vậy đúng không ạ?",
+      "jpname": "キタサンブラック",
+      "jptext": "ええっと、それはつまり……\nあたしたちといつか一緒に\nレースをしたい……的な？"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Chính xác! Tôi vô cùng mong chờ đấy......! Xem hai cậu sẽ nở rộ thành những nghệ sĩ như thế nào!",
+      "jpname": "サウンズオブアース",
+      "jptext": "そのとおり！　私はとても楽しみなんだ……！\n君たちがどのような演奏家として花開くか！"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "--Sau này cứ cho phép tôi tự ý cổ vũ cho hai cậu nhé! Làm phiền rồi, hẹn gặp lại!",
+      "jpname": "サウンズオブアース",
+      "jptext": "――今後も勝手に応援させてもらうよ！\nお邪魔したね、また会おう！"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "......Chị ấy đi mất rồi.",
+      "jpname": "キタサンブラック",
+      "jptext": "…………行っちゃった。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Hì hì-- Earth-san lúc nào trông cũng có vẻ vui vẻ hết sức ấy nhỉ.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "ふふっ――\nアースさんってなんだか、\nいつもすごく楽しそうだよね。"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "À, tớ hiểu cảm giác đó! Kiểu như đứng cạnh chị ấy là mình cũng thấy tràn trề năng lượng theo luôn ấy--",
+      "jpname": "キタサンブラック",
+      "jptext": "あ、わかる！\nなんかこっちが元気になっちゃうみたいな――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "......--",
+      "jpname": "シュヴァルグラン",
+      "jptext": "…………――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Haizz. Mình đang làm cái gì thế không biết. Dù hồ bơi đâu phải là biển cả cơ chứ......--",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……はぁ。何やってるんだろう、僕。\nプールは海じゃないってのに……――"
+    },
+    {
+      "name": "Cheval Grand",
+      "text": "...Đâu phải lúc ngồi làm mấy chuyện thế này chứ.",
+      "jpname": "シュヴァルグラン",
+      "jptext": "……こんなことしてる場合じゃないのに。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "...Xem ra vẫn còn đang mang nặng nỗi khổ tâm trong lòng.",
+      "jpname": "サウンズオブアース",
+      "jptext": "……いまだ苦しみを宿しているかのようだ。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "(Cheval Grand. Một Mã Nương mang âm sắc khiêm nhường nhưng ẩn sâu bên trong vẫn phảng phất nhịp đập hùng tráng--)",
+      "jpname": "サウンズオブアース",
+      "jptext": "（シュヴァルグラン。控え目な音と共に、\nどこか勇壮な拍動も感じさせる、ウマ娘――）",
+      "color_text_info_list": [
+        "Cheval Grand"
+      ],
+      "jpcolor_text_info_list": [
+        "シュヴァルグラン"
+      ]
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "(Cô ấy vô cùng nhạy cảm. Không được tùy tiện để giai điệu của mình lấn át mất chủ đề của cô ấy......)",
+      "jpname": "サウンズオブアース",
+      "jptext": "（彼女は非常に繊細だ。\nいたずらに私の旋律を聞かせて、\n彼女の主題をかき消してはいけない……）"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "...Bây giờ vẫn chưa phải lúc.",
+      "jpname": "サウンズオブアース",
+      "jptext": "……今はまだその時ではないね。"
+    },
+    {
+      "name": "Sounds of Earth",
+      "text": "Dừng lại đúng lúc cũng rất quan trọng trong cấu trúc của một bản nhạc. ...Hãy kiên nhẫn chờ đợi vậy.",
+      "jpname": "サウンズオブアース",
+      "jptext": "停止することも、音楽の構成には重要だ。\n……待つとしよう、じっくりと。"
+    },
+    {
+      "name": "",
+      "text": "Giữa lúc giải \"Nikkei Sho\" đang cận kề, Sounds of Earth vẫn cứ thế nâng niu lắng nghe thanh âm của thế hệ mới--",
+      "jpname": "モノローグ",
+      "jptext": "『日経賞』が迫る中、サウンズオブアースは\nそうやって新たな世代の音を\n慈しむのだった――"
+    }
+  ]
+}

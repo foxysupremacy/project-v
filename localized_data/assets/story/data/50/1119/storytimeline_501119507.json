@@ -1,0 +1,168 @@
+{
+  "title": "Thư fan",
+  "jptitle": "ファンレター",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Tôi đưa cho Dream Journey bức thư của người hâm mộ vừa gửi tới. Cô ấy đọc thư một lúc, rồi dừng lại trầm ngâm khi cầm một phong thư trong số đó trên tay.",
+      "jpname": "モノローグ",
+      "jptext": "ドリームジャーニーに届いたファンレターを\n渡した。彼女はしばらく手紙を読んでいたが、\nその中の1通を手に考え込んでいる様子だ。",
+      "choice_data_list": [
+        "Có chuyện gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "どうかした？"
+      ]
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......Vâng, là bức thư này đây. Thư của một cậu bé học tiểu học gửi tới. Bên trong còn kẹp cả thiệp mời nữa.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……ええ、この手紙。\n小学生の男の子からのものなのですが。\n招待状が同封されていました。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Nghe nói bức tranh cậu bé vẽ tôi đã đoạt giải. Tôi được mời đến dự buổi lễ trao giải đó đấy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "彼が私を描いた絵が、賞を獲ったそうです。\nその授賞イベントに招待されました。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Đã có nhã ý mời thì chúng ta đến chung vui một chuyến nhé. Tôi cũng muốn gửi lời chúc mừng và cảm ơn vì cậu bé đã luôn cổ vũ mình.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "せっかくです、\nお邪魔させていただきましょう。\nお祝いと、応援への感謝も伝えたいですしね。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Nếu tiện thì Trainer-san cũng đi cùng nhé? Đây cũng là dịp tốt để giao lưu với người hâm mộ mà.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "よろしければ、トレーナーさんもいかがです？\nファンの方々と交流できるいい機会ですから。",
+      "choice_data_list": [
+        "Nhất định hãy cho tôi đi cùng nhé"
+      ],
+      "jpchoice_data_list": [
+        "ぜひ同行させて"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Địa điểm tổ chức sự kiện nằm bên trong bảo tàng mỹ thuật. Bức tranh đoạt giải lần này cũng được trưng bày tại đó.",
+      "jpname": "モノローグ",
+      "jptext": "美術館の中にあるイベント会場。\nそこには今回受賞した絵も飾られていた。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Đây là bức tranh vẽ tôi nhỉ. Ra vậy, là hình ảnh tôi đang chạy trên đường đua.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "これが私を描いた絵ですね。\nなるほど、レース中の私ですか。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Sắc đen thẫm nổi bật giữa nền xanh tươi rực rỡ...... Cậu bé đã tô chồng nhiều lớp màu để tạo chiều sâu cho sắc độ. Cách thể hiện sự sống động cũng rất mới mẻ...... thật tuyệt vời.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "鮮やかな緑の中に浮かぶ深い黒……\n幾度も色を重ね、深みのある色にしています。\n躍動感の表現も斬新で……素晴らしい。"
+    },
+    {
+      "name": "Đứa trẻ",
+      "text": "Oa, Dream Journey-san kìa! Chị đã xem tranh của em rồi sao ạ!?",
+      "jpname": "子ども",
+      "jptext": "わあ、ドリームジャーニーさんだ！\nぼくの絵、見てくれてたんだ！？"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Vâng, tôi thật sự bất ngờ đấy. Em sở hữu đôi mắt quan sát thật sắc bén. Cách thể hiện tự do và táo bạo cũng mang đậm nét độc đáo, rất đáng khen.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ええ、驚きました。貴方は鋭い観察眼を\nお持ちなのですね。自由で大胆な表現も、\nオリジナリティがあって素晴らしいです。"
+    },
+    {
+      "name": "Đứa trẻ",
+      "text": "Hì hì, được chị khen rồi! Em muốn vẽ dáng chạy thật bén và ngầu lòi nên đã cố gắng hết sức đấy ạ!",
+      "jpname": "子ども",
+      "jptext": "えへへ、ほめられちゃった！\nキレキレのカッコイイ走りを描きたくて、\nがんばったんだ！"
+    },
+    {
+      "name": "Đứa trẻ",
+      "text": "Với lại, em muốn vẽ trông thật mạnh mẽ như hố đen vũ trụ, nhưng đồng thời cũng phải ngầu rực rỡ như mặt trời nữa cơ......!",
+      "jpname": "子ども",
+      "jptext": "あのね、ブラックホールみたいに強くて、\nでも、太陽みたいにカッコいい感じにも\nしたくて……！"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Là vệt sáng đen tựa như đang bay lên này đây nhỉ. Quả thật...... rất giống tôi đấy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "この飛んでいるような黒い光ですね。\n確かに……私らしいですね。"
+    },
+    {
+      "name": "Người mẹ",
+      "text": "À, xin lỗi Dream Journey-san. Không biết cô có thể chụp cùng cháu một tấm ảnh được không ạ? Tôi muốn đăng lên mạng xã hội......",
+      "jpname": "母親",
+      "jptext": "あの、ドリームジャーニーさん。\nこの子と写真をお願いしてもよろしいですか？\nSNSに載せたいのですが……。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Tất nhiên rồi, không có vấn đề gì đâu ạ. Nếu có thể góp thêm chút niềm vui vào ngày đặc biệt này, tôi rất lấy làm hân hạnh.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "勿論、かまいませんよ。\n特別な日に花を添えられるのなら、\n嬉しく思います。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "......Một lần nữa, xin chúc mừng em đã đoạt giải. Và cảm ơn em vì bức tranh tuyệt vời cùng cuộc hội ngộ này.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "……改めて、受賞おめでとうございます。\nそして、素晴らしい絵と出会いを\nありがとうございます。"
+    },
+    {
+      "name": "Người tham gia",
+      "text": "A, xin lỗi ạ. Tôi cũng xin chụp cùng được không? Tôi là fan của cô từ lâu rồi......!",
+      "jpname": "参加者",
+      "jptext": "あ、あの、すみません。自分もいいですか？\nずっとファンで……！"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Vâng, rất sẵn lòng. Cả mọi người bên kia nữa ạ? Vậy xin mời xếp hàng lần lượt nhé.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ええ、喜んで。\nそちらの皆さんもですか？　では順番に。"
+    },
+    {
+      "name": "",
+      "text": "Dream Journey giữ nụ cười trên môi suốt buổi và vui vẻ đáp lại từng người hâm mộ...... Và rồi, vài ngày sau――",
+      "jpname": "モノローグ",
+      "jptext": "ドリームジャーニーは終始笑顔で、\nファンたちに快く応じたのだった……。\nそして、後日――"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Trời ơi, cái này đỉnh thật sự luôn......",
+      "jpname": "トーセンジョーダン",
+      "jptext": "うわぁ、パねーわコレ……。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Á, Journey-san. Cái này đang viral rầm rộ luôn nè!",
+      "jpname": "トーセンジョーダン",
+      "jptext": "あ、ジャーニーさん。\nこれ、バズりまくってんねー！"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Viral...... sao? À, bức ảnh chụp ở lễ trao giải hôm trước đấy nhỉ. Cậu bé trong ảnh đã mời tôi đến tham dự đấy.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "バズり……？\nああ、先日の授賞式の写真ですね。\nこちらの少年にご招待いただいたのですよ。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Không phải chuyện đó. Người ta cứ khen nức nở nào là 'thần fan service' rồi 'chốt đơn làm oshi luôn' ầm ầm kia kìa.",
+      "jpname": "トーセンジョーダン",
+      "jptext": "じゃなくて。\n『ファンサ神』とか『推しに決めた』とか\n言われまくってんじゃん。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Ồ, tôi chỉ nhận lời chụp ảnh kỷ niệm thôi mà. Không ngờ lại được bàn tán sôi nổi đến thế.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "おや、私は記念撮影に応じただけですよ。\nこれほど話題にしていただけるなんて。"
+    },
+    {
+      "name": "Dream Journey",
+      "text": "Fufu...... người hâm mộ thấy vui là tôi mừng rồi.",
+      "jpname": "ドリームジャーニー",
+      "jptext": "ふふ……ファンの皆さんに喜んでいただけて\nよかったです。"
+    }
+  ]
+}
