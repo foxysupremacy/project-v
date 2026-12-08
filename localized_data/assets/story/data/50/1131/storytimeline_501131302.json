@@ -1,0 +1,634 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Trên đường đi mua sắm đồ dùng phục vụ tập luyện cùng Gran Alegria trở về.",
+      "jpname": "モノローグ",
+      "jptext": "グランアレグリアと一緒に、\nトレーニング関係の買い物をした帰り道。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Trainer-san, mình chơi trò kia đi anh?",
+      "jpname": "グランアレグリア",
+      "jptext": "トレーナーさん、\nあれやりませんかっ？"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, Lễ hội bốc thăm đầu xuân đang diễn ra tưng bừng đây! Giải Đặc Biệt chính là 'Phiếu du lịch suối nước nóng'!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Phiếu du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải Nhất là 'Bít tết cà rốt thượng hạng', giải Nhì là 'Cà rốt chất đầy núi', giải Ba là '1 củ cà rốt'!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, trò chơi bốc thăm vui nhộn đây! Mời mọi người tới tham gia nào!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！",
+      "choice_data_list": [
+        "À, quay số trúng thưởng hả em?"
+      ],
+      "jpchoice_data_list": [
+        "ああ、福引？"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Vâng, bốc thăm đấy ạ! Tại em rất muốn đi du lịch suối nước nóng mà!",
+      "jpname": "グランアレグリア",
+      "jptext": "そう、福引です！\nだってほら、温泉旅行、行きたくって！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Vừa được ngâm suối nước nóng, vừa được đi máy bay tích thêm dặm bay, đúng là một công đôi việc còn gì ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "温泉入れて、飛行機でマイルも貯まって\n一石二鳥じゃないですか！"
+    },
+    {
+      "name": "",
+      "text": "Gran Alegria nói chuyện cứ như thể chắc chắn sẽ trúng thưởng đến nơi vậy. Tuy nhiên......",
+      "jpname": "モノローグ",
+      "jptext": "と、まるで当たるのは前提かのように話を\n進めていくグランアレグリア。とはいえ――",
+      "choice_data_list": [
+        "......'Du lịch suối nước nóng' là giải Đặc Biệt đấy nhé em?",
+        "......'Du lịch suối nước nóng' là giải Đặc Biệt đó nha?"
+      ],
+      "jpchoice_data_list": [
+        "……『温泉旅行』は特賞だぞ？",
+        "……『温泉旅行』は特賞だよ？"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "? Vâng ạ! Em sẽ quay trúng ngay cho xem!",
+      "jpname": "グランアレグリア",
+      "jptext": "？　はい！\n当てますよ、あたし！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Đặc biệt hôm nay em còn làm được món salad buổi sáng theo luật dặm bay, nghe được cả buổi truyền hình trực tiếp quốc hội, rồi bao nhiêu chuyện khác nữa!",
+      "jpname": "グランアレグリア",
+      "jptext": "特に今日はマイルールの朝サラダができて、\n国会中継も聴けて、ほかにもいろいろ！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Các combo dặm bay cứ chồng lên nhau khiến tâm trạng em đang cực kỳ sung sức luôn. Em nhất định sẽ quay trúng cho anh xem!",
+      "jpname": "グランアレグリア",
+      "jptext": "マイルコンボが重なって気分は絶好調\nなんです。ぜーったい、当ててみせますよ～！",
+      "choice_data_list": [
+        "Đỉnh, đỉnh thật đấy!"
+      ],
+      "jpchoice_data_list": [
+        "さ、さすが！"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Thế nên, em dùng phiếu bốc thăm nhé?",
+      "jpname": "グランアレグリア",
+      "jptext": "ってわけで福引券、\n使っちゃってもいいです？"
+    },
+    {
+      "name": "",
+      "text": "Nhắc mới nhớ lúc mua đồ chúng tôi có nhận được một phiếu. Tôi lấy ra và đưa cho em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "そういえば買い物で1枚もらっていた。\n取り出し、彼女に手渡す。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Em cảm ơn ạ! Fiuuu!",
+      "jpname": "グランアレグリア",
+      "jptext": "ありがとうございます！\nピューッ！",
+      "choice_data_list": [
+        "Đó là......"
+      ],
+      "jpchoice_data_list": [
+        "それは――"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Luật dặm bay! 'Đến lúc quyết định là phải huýt sáo để lấy khí thế!' đấy ạ. Em lên đường đây!",
+      "jpname": "グランアレグリア",
+      "jptext": "マイルール！\n『勝負どころは口笛で気合いを入れる！』\nですっ。行ってきまーす！"
+    },
+    {
+      "name": "",
+      "text": "Gran Alegria hăng hái bước tới xoay cần quay của lồng bốc thăm!",
+      "jpname": "モノローグ",
+      "jptext": "グランアレグリアは勇んで\n抽選器のレバーを回した！"
+    },
+    {
+      "name": "",
+      "text": "Kết quả là......",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Trời ơi!! Xin chúc mừng quý khách!! Giải Đặc Biệt 'Phiếu du lịch suối nước nóng' đã nổ rồi đâyyyyy!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Oa!! Ahaha, trúng rồi anh ơi! Vui sướng 100 dặm luôn!!",
+      "jpname": "グランアレグリア",
+      "jptext": "わあ～～っ！　あははっ、やったあ！\n嬉しさ100マイル～ッ！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hừm, em làm được rồi nhé! Em quay trúng thật rồi nè, Trainer-san!",
+      "jpname": "グランアレグリア",
+      "jptext": "えへん、やりました！\n当てましたよー、トレーナーさん！",
+      "choice_data_list": [
+        "Quá đỉnh luôn, Gran!"
+      ],
+      "jpchoice_data_list": [
+        "さっすが、グラン！"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ahaha! Thế là tụi mình đi 'Du lịch suối nước nóng' được rồi ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "あははっ！\nこれで『温泉旅行』、行けますね！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Có vẻ lữ quán thì được chỉ định sẵn, nhưng các lịch trình khác đều tự do đấy ạ.",
+      "jpname": "グランアレグリア",
+      "jptext": "旅館は決まってるみたいですけど、\n他はフリーなんですねー。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nhân dịp này, hay là em tự tay lên kịch bản cho một chuyến du lịch dặm bay đỉnh cao nhất luôn nhé!",
+      "jpname": "グランアレグリア",
+      "jptext": "せっかくだから、完全あたしプロデュースの\n最高マイル旅にしちゃおっかな！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Trainer-san, anh cứ chờ đón xem nhé♪",
+      "jpname": "グランアレグリア",
+      "jptext": "トレーナーさん、乞うご期待～♪"
+    },
+    {
+      "name": "",
+      "text": "......Nghe em ấy nói một hồi, tôi chợt nhận ra. Hóa ra em ấy định đi cùng với tôi.",
+      "jpname": "モノローグ",
+      "jptext": "……話を聞いているうちに気づく。\nどうやら彼女は自分と行くつもりのようだ。",
+      "choice_data_list": [
+        "Đi với anh có ổn không em? Hiếm khi có dịp thế này......",
+        "Chọn anh thật chứ? Dù hiếm khi mới trúng được......"
+      ],
+      "jpchoice_data_list": [
+        "俺でいいのか？せっかくだし――",
+        "私でいいの？せっかくだし――"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Vì hiếm khi có dịp nên mới thế đấy ạ. Trainer-san!",
+      "jpname": "グランアレグリア",
+      "jptext": "せっかくだから、ですよ。\nトレーナーさん！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Em muốn dùng 'cơ hội hiếm có' này để gửi lời cảm ơn tới anh cơ.",
+      "jpname": "グランアレグリア",
+      "jptext": "『せっかくの機会』を、\nあたしはあなたへの感謝に使いたいんですっ。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "......Nhé? Không được sao ạ?",
+      "jpname": "グランアレグリア",
+      "jptext": "……ね？　ダメですか？",
+      "choice_data_list": [
+        "!"
+      ],
+      "jpchoice_data_list": [
+        "！"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "À, nhưng mà nếu Trainer-san không thấy hứng thú thì tất nhiên không sao đâu ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "あ、でもトレーナーさんの\n気が向かないならもちろんいいんですけど！",
+      "choice_data_list": [
+        "Kh-không, không hề! Anh rất muốn đi cùng em đấy!"
+      ],
+      "jpchoice_data_list": [
+        "い、いやいや！ぜひ行きたいよ！"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Thật vậy sao ạ!? May quá, em cảm ơn anh nhiều!",
+      "jpname": "グランアレグリア",
+      "jptext": "本当ですか！？\nよかった、ありがとうございます！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hì hì. Suối nước nóng, suối nước nóng, du lịch suối nước nóng♪ Để ăn một quả chà là ăn mừng luôn mới được!",
+      "jpname": "グランアレグリア",
+      "jptext": "えっへへ～。温泉、温泉、温泉旅行～♪\nナツメヤシ一粒食べちゃお～っと！"
+    },
+    {
+      "name": "",
+      "text": "Thế là tôi và Gran Alegria đã hẹn nhau sẽ cùng đi 'Chuyến du lịch suối nước nóng'.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、『温泉旅行』へ行く約束を\nグランアレグリアと交わしたのだった。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Xin chúc mừng, giải Nhất đây! Phần thưởng là 'Bít tết cà rốt thượng hạng' nhé!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ối chà, suýt chút nữa là trúng giải lớn rồi!",
+      "jpname": "グランアレグリア",
+      "jptext": "ありゃ、惜しいなー！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nhưng mà 'Bít tết cà rốt thượng hạng' trông ngon thế này thì cũng ổn rồi nhỉ♪",
+      "jpname": "グランアレグリア",
+      "jptext": "でも、『特上にんじんハンバーグ』、\nおいしそうだからいっか～♪"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "À đúng rồi, tiện thể mình làm thêm salad hay gì đó rồi hai anh em mở tiệc nhỏ luôn đi anh!",
+      "jpname": "グランアレグリア",
+      "jptext": "そだ、ついでにサラダとか作って、\nふたりでプチパーティーしましょーよ！"
+    },
+    {
+      "name": "",
+      "text": "Thế là bất đắc dĩ, chúng tôi cùng nhau trổ tài nấu bữa tối ngay tại phòng Trainer!",
+      "jpname": "モノローグ",
+      "jptext": "そんなわけで、急遽トレーナー室で\n夕飯を作ることになった！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Xoẹt xoẹt xoẹt xoẹt......! Ưm, xong rồi ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "ザクザクザクザク……！\nんーっ、できた！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ahaha! Anh nhìn xem nè! Cà rốt hình trái tim đấy ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "あははっ！　見てください！\nハート型のにんじ～ん！",
+      "choice_data_list": [
+        "Dễ thương ghê ha"
+      ],
+      "jpchoice_data_list": [
+        "かわいいね～"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hì hì, đúng không ạ! Lát nữa phải chụp ảnh lưu niệm mới được!",
+      "jpname": "グランアレグリア",
+      "jptext": "えへ、ですよね～！\nあとで写真撮っとこ！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ờm, tiếp theo là...... Trainer-san, anh có bột ớt paprika không ạ?",
+      "jpname": "グランアレグリア",
+      "jptext": "えーっと次は……トレーナーさん、\nパプリカパウダーってあります？",
+      "choice_data_list": [
+        "Xin lỗi, anh không có rồi!"
+      ],
+      "jpchoice_data_list": [
+        "ごめん、ない！"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Em hiểu rồi ạ! ......Cái này chắc không cần nhiều lắm đâu nhỉ.",
+      "jpname": "グランアレグリア",
+      "jptext": "わかりました！\n……これ、どれくらい必要なんでしょう。",
+      "choice_data_list": [
+        "......Không có chắc cũng chẳng khác mấy đâu em nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "……なくてもあまり変わらなそうな？"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Vậy thì bỏ qua luôn ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "じゃあ無しで～！",
+      "choice_data_list": [
+        "Ok! Anh thái xong cà chua rồi đây!"
+      ],
+      "jpchoice_data_list": [
+        "オッケー！トマト切れたよ！"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hoan hô, em cảm ơn anh! Vậy thì tiếp theo......",
+      "jpname": "グランアレグリア",
+      "jptext": "わーい、ありがとうございます！\nそれじゃあ、次は――"
+    },
+    {
+      "name": "",
+      "text": "Thế là hai người chúng tôi cùng nhau làm món salad thật rôm rả...... chuẩn bị cho một bữa tiệc nho nhỏ!",
+      "jpname": "モノローグ",
+      "jptext": "こうして、ふたりで賑やかにサラダを作り……\n小さなパーティーの準備をしたのだった！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải Nhì đây!! Phần thưởng là 'Cà rốt chất đầy núi' nhé!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ối giời, giải Nhì! Ừm, không sao không sao!",
+      "jpname": "グランアレグリア",
+      "jptext": "ありゃー、2等賞！\nうーん、どんまいあたし！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nhưng mà được tặng nhiều thế này cơ mà! Vui ghê đi!",
+      "jpname": "グランアレグリア",
+      "jptext": "でも、こんなにたっぷりもらえるなんて！\n嬉しいな～！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nhận được cả đống thế này rồi...... đúng rồi! Em vừa nghĩ ra một ý hay lắm!",
+      "jpname": "グランアレグリア",
+      "jptext": "これだけもらえちゃったし……そうだ！\nいいこと思いつきました！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "'Quầy cà rốt nướng Gran' xuất hiện! Quà tiếp tế đây ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "『にんじん屋台ぐらん』参上！\n差し入れで～す！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Quầy hàng rong...... ồ, nhiều cà rốt nướng quá!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "屋台――\nあら、すごい数の焼きにんじん！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hì hì! Tại kiếm được nhiều quá nên tớ muốn chia sẻ cho mọi người cùng ăn ấy mà!",
+      "jpname": "グランアレグリア",
+      "jptext": "えへ！　いっぱい手に入っちゃったから、\nみんなにもおすそ分けしたくって！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Có các vị muối, bơ, và đường! Còn độ chín thì có ba mức tái, chín vừa và chín kỹ nha!",
+      "jpname": "グランアレグリア",
+      "jptext": "お味はソルト、バター、シュガー！\n焼き方はレア、ミディアム、ウェルダンの\n3種類でーす！"
+    },
+    {
+      "name": "Chrono Genesis",
+      "text": "Đến, đến cả độ chín cũng chia loại luôn sao!? Chuẩn bị chắc vất vả lắm nhỉ......?",
+      "jpname": "クロノジェネシス",
+      "jptext": "や、焼き方まで！？\n準備、大変でしたよね……？"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Không hề luôn! Vừa làm vừa vui nên loáng cái là xong hết trơn à!",
+      "jpname": "グランアレグリア",
+      "jptext": "ぜーんぜん！\n楽しくやってたら終わっちゃったよ～！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nào nào, đừng ngại, cứ lấy thật nhiều vào nhé! Ăn lúc còn nóng hổi mới ngon!",
+      "jpname": "グランアレグリア",
+      "jptext": "さあさ、遠慮せずガンガン取ってっちゃって！\nあったかいうちに！"
+    },
+    {
+      "name": "Curren Bouquetd'or",
+      "text": "À ừm, vậy thì...... cho tớ xin một phần vị muối chín vừa nhé.",
+      "jpname": "カレンブーケドール",
+      "jptext": "ええと、それでは……\n私はミディアムのソルトを1本お願いします。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Có ngay đây! Một phần vị muối, chờ chút nhé!",
+      "jpname": "グランアレグリア",
+      "jptext": "はいよ～！\nソルト1本、お待ちぃ！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Vậy tớ lấy một phần vị đường nướng tái nha!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "じゃあ、私はレアのシュガー1本！"
+    },
+    {
+      "name": "Chrono Genesis",
+      "text": "V-vậy thì...... cho tớ vị bơ chín kỹ nhé, làm phiền cậu.",
+      "jpname": "クロノジェネシス",
+      "jptext": "じゃ、じゃあ……\nウェルダンのバターで、お願いします。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Vâng vâng! Có ngay, có ngay đây!",
+      "jpname": "グランアレグリア",
+      "jptext": "はいはーい！\nお待ち、お待ち～！"
+    },
+    {
+      "name": "",
+      "text": "Số cà rốt khổng lồ ấy đã hóa thân thành quầy cà rốt nướng Gran, mang lại bầu không khí rộn ràng cho một góc sân tập.",
+      "jpname": "モノローグ",
+      "jptext": "大量のにんじんは、\nにんじん屋台ぐらんに変身を遂げ、\nグラウンドの一角を賑わしたのだった。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải Ba đây! Phần thưởng là '1 củ cà rốt' nhé!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ái chà! Giải Ba mất rồi! Tiếc quá đi!",
+      "jpname": "グランアレグリア",
+      "jptext": "あちゃっ！　3等賞でしたか！\nざーんねん！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ưm, nhưng cũng nhận được một củ cà rốt rồi nhỉ! Vẫn lời chán, vẫn lời chán♪",
+      "jpname": "グランアレグリア",
+      "jptext": "ん、でもにんじん1本もらえましたもんね！\nもうけもん、もうけもん♪"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nhân tiện có nó thì...... đúng rồi! Em sẽ tạo ra một luật dặm bay về cà rốt mới được!",
+      "jpname": "グランアレグリア",
+      "jptext": "これでなにか……そうだ！\nにんじんのマイルールを作っちゃお！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nhắc tới việc gì giúp lên tinh thần khi ăn cà rốt thì......",
+      "jpname": "グランアレグリア",
+      "jptext": "にんじんを食べるときに\nテンションが上がることといえば……。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ưm, 'Ăn luôn cả vỏ!' ......Hơi sai sai nhỉ?",
+      "jpname": "グランアレグリア",
+      "jptext": "んー、『皮まで食べちゃう！』\n……ちょっと違う？"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "'Đầu tiên phải cắn một miếng sống cái rộp!' ............",
+      "jpname": "グランアレグリア",
+      "jptext": "『まずはひと口、生でガブリ！』\n…………。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Cảm giác có thể nghĩ ra cái gì đó hay hơn nữa ấy! Mình đi dạo tìm một chút đi anh, Trainer-san!",
+      "jpname": "グランアレグリア",
+      "jptext": "なんだかもっといいのがありそう！\nちょっと探しに行きましょ、トレーナーさん！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Giáng trần đi nào, luật dặm bay ơi!",
+      "jpname": "グランアレグリア",
+      "jptext": "降りておいで～、マイルール！"
+    },
+    {
+      "name": "",
+      "text": "Thế là để tìm ra một luật dặm bay về cà rốt, hai chúng tôi đã đi dạo quanh khu phố mua sắm một lúc lâu.",
+      "jpname": "モノローグ",
+      "jptext": "そうして、にんじんのマイルールを探すため、\nふたりでしばらく商店街を散歩したのだった。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Tiếc quá, trượt mất rồi! Quà tham gia là 'Khăn giấy' nhé.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ôi trời ơi! Sốc quá!",
+      "jpname": "グランアレグリア",
+      "jptext": "ががーん！　ショック！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "......Aha! Đùa chút thôi ạ! Khăn giấy à, hơi tiếc một tẹo!",
+      "jpname": "グランアレグリア",
+      "jptext": "――あは！　なーんちゃって！\nティッシュか～、ちょっと残念！",
+      "choice_data_list": [
+        "Lần tới em chắc chắn sẽ quay trúng giải Đặc Biệt thôi"
+      ],
+      "jpchoice_data_list": [
+        "次はきっと、特賞が引けるよ"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Vâng ạ, tất nhiên rồi! Lần tới chắc chắn em sẽ rút cái rẹt là trúng ngay thôi nhỉ!",
+      "jpname": "グランアレグリア",
+      "jptext": "はいっ、もちろん！\n次はきっと、さくっと引けちゃいますよね！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "......À! Anh chờ em một chút được không ạ?",
+      "jpname": "グランアレグリア",
+      "jptext": "……っと！　ちょっといいですか？"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "'Khi nào thấy phong độ không tốt thì nhìn về hướng quê nhà.' Là luật dặm bay đấy ạ! Phòng hờ thôi, phòng hờ thôi......",
+      "jpname": "グランアレグリア",
+      "jptext": "『調子の悪いときは実家のほうを見る』\nマイルールです！　一応、一応……。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Phù......",
+      "jpname": "グランアレグリア",
+      "jptext": "ふ～……。"
+    },
+    {
+      "name": "",
+      "text": "Dù ngoài miệng nói thế này thế kia...... nhưng trông Gran Alegria vẫn có chút xíu thất vọng.",
+      "jpname": "モノローグ",
+      "jptext": "なんだかんだ言いつつも……少しだけ\nがっかりした様子のグランアレグリアだった。"
+    }
+  ]
+}

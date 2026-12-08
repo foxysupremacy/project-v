@@ -1,0 +1,600 @@
+{
+  "title": "Valentine",
+  "jptitle": "バレンタイン",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm nay là Valentine! Nói vậy thôi chứ chẳng có lịch hẹn gì đặc biệt cả!",
+      "jpname": "モノローグ",
+      "jptext": "今日はバレンタイン！\nとはいっても、特に予定はない！"
+    },
+    {
+      "name": "",
+      "text": "...Đáng lẽ phải là như thế.",
+      "jpname": "モノローグ",
+      "jptext": "……はずだったのだが。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Chủ đề ghi hình video hôm nay là... đây! \"Giải Vô Địch Tỏ Tình Xao Xuyến Valentine\"♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "本日収録の動画企画は～……こちら！\n『バレンタインきゅんきゅん告白選手権』～♪"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ngoài ra, phần chấm điểm sẽ do 65 vị khán giả được mời đến đây đảm nhiệm ạ! Mong mọi người hợp tác giúp đỡ nhé!",
+      "jpname": "キセキ",
+      "jptext": "なお審査は、ご招待した\nファンの方65名にご担当いただきます！\nみなさんご協力お願いしますね～！"
+    },
+    {
+      "name": "Khán giả",
+      "text": "\"Vâng ạ♪\" \"Love-chan ơi♡\" \"Tụi mình sẽ giữ bí mật tới tận ngày lên sóng luôn!\"",
+      "jpname": "観客",
+      "jptext": "『は～い♪』『ラヴちゃーん♡』\n『配信日まで内緒にしまーす！』",
+      "choice_data_list": [
+        "(N-Nổi tiếng dữ dội thật đấy...!)",
+        "(N-Nổi tiếng thật đấy...!)"
+      ],
+      "jpchoice_data_list": [
+        "（す、すごい人気だな……！）",
+        "（す、すごい人気……！）"
+      ],
+      "color_text_info_list": [
+        "Love"
+      ],
+      "jpcolor_text_info_list": [
+        "ラヴ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "...Chẳng hiểu sao hôm nay tôi lại ngồi ở hàng ghế khán giả để xem Kiseki tham gia chương trình của Mã Nương hệ phát trực tuyến Loves Only You.",
+      "jpname": "モノローグ",
+      "jptext": "……この日はなぜか、\n配信系ウマ娘ラヴズオンリーユーの企画に\n参加するキセキを観覧席から見ていた。",
+      "color_text_info_list": [
+        "Loves Only You"
+      ],
+      "jpcolor_text_info_list": [
+        "ラヴズオンリーユー"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Các dự án của Loves-chan giúp em học hỏi được nhiều lắm đấy anh! Cả cách lôi cuốn mọi người xung quanh để khuấy động không khí, lẫn cách tung hứng nữa!",
+      "jpname": "キセキ",
+      "jptext": "ラヴズちゃんの企画は勉強になりますから！\n周りを巻き込んで盛り上げる方法に、ノリも！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "--Nhưng đã tham gia thì em sẽ nghiêm túc nhắm tới ngôi vô địch đấy nhé!!",
+      "jpname": "キセキ",
+      "jptext": "――出るからには、\n本気で優勝を狙いますけど！！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Em cũng sẽ mang đến một màn tỏ tình khiến tim đập thình thịch luôn cho xem!!",
+      "jpname": "キセキ",
+      "jptext": "あたしもきゅんきゅんする、\n告白をしちゃいますよー！！",
+      "choice_data_list": [
+        "(Cố lên nhé, Kiseki!)"
+      ],
+      "jpchoice_data_list": [
+        "（頑張れ、キセキ！）"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Nào, người điều phối chương trình sẽ do tôi—Lucky Lilac—đảm nhiệm nhé. Còn những người tham gia khác là...",
+      "jpname": "ラッキーライラック",
+      "jptext": "さて、仕切りは私、\nラッキーライラックが務めます。\nほかの参加者は……。"
+    },
+    {
+      "name": "Chrono Genesis",
+      "text": "Em, em sẽ cố gắng hết sức... để thi đấu thật tốt ạ...!",
+      "jpname": "クロノジェネシス",
+      "jptext": "せ、精一杯……健闘します……！"
+    },
+    {
+      "name": "Curren Bouquetd'or",
+      "text": "Tỏ tình--trong đại hội nơi tình yêu lan tỏa...... nếu tôi có thể trở thành một sắc màu tô điểm thêm--thì thật lấy làm vinh hạnh.",
+      "jpname": "カレンブーケドール",
+      "jptext": "告白――愛が巡る大会に――――……\n彩りを加える一人になれたら――幸いです。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Khúc khích, dễ thương quá đi à nghen. Vậy thì chúng ta bắt đầu \"Giải Vô Địch Tỏ Tình Xao Xuyến Valentine\" nha.",
+      "jpname": "ラッキーライラック",
+      "jptext": "ふふ、かわいらしいなあ。\nでは『バレンタインきゅんきゅん告白選手権』\nスタートしましょか。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Vậy trước hết, với tư cách người tổ chức, mình xin phép làm mẫu trước một lượt nhé♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "じゃあまず、主催者の私が\nお手本代わりに失礼しますね♪"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "...Mình hiểu mà. Thứ mà cậu đang mong muốn.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "……わかってるよ。\n君のほしいもの。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "...Mình hiểu mà. Thứ mà bạn đang mong muốn.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "……わかってるよ。\nあなたのほしいもの。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Thế nên mình mới nâng niu làm ra nó đấy. --Chỉ một Love duy nhất mà thôi.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "だから大事に作ったんだもん。\n――たったひとつのラヴを。"
+    },
+    {
+      "name": "Khán giả",
+      "text": "Kyaaaa! Cho mình đi, cho mình đi, cho mình điiii! Love-chan ơi thích cậu quá điiii!!",
+      "jpname": "観客",
+      "jptext": "きゃ～～っ！\nそれちょうだいちょうだいちょうだ～～い！\nラヴちゃん大好き～～！！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Khoan đã, đạp ga hết cỡ ngay từ đầu luôn à!?)",
+      "jpname": "キセキ",
+      "jptext": "（いや、アクセル全開じゃん！？）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Đó là làm mẫu đấy đúng không!? Không hề nương tay chút nào luôn hả!? Đẩy tiêu chuẩn lên cao ngất ngưởng thế này thì...)",
+      "jpname": "キセキ",
+      "jptext": "（お手本だよね！？　容赦ないね！？\nこんなにハードルガン上げされるなんて……）"
+    },
+    {
+      "name": "Chrono Genesis",
+      "text": "Tiếp theo, C-Chrono Genesis xin... ...xin phép lên sân khấu ạ...!",
+      "jpname": "クロノジェネシス",
+      "jptext": "次は、く、クロノジェネシスが……！\n……参ります……っ！",
+      "color_text_info_list": [
+        "C-Chrono Genesis"
+      ],
+      "jpcolor_text_info_list": [
+        "く、クロノジェネシス"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Á, tiếp theo là Chrono-chan sao!? Lên ngay sau màn đó liệu có ổn không đấy!? Cố lên nhé!?)",
+      "jpname": "キセキ",
+      "jptext": "（わっ、次はクロノちゃん～！？\nこのあとで大丈夫！？　頑張ってねー！？）",
+      "color_text_info_list": [
+        "Chrono"
+      ],
+      "jpcolor_text_info_list": [
+        "クロノ"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Chrono-chan là người mê đua ngựa thứ thiệt, nên chắc chắn màn tỏ tình cũng sẽ--... ......Hửm?)",
+      "jpname": "キセキ",
+      "jptext": "（クロノちゃんはレースマニアだから、\nきっと告白も――……。…………ん？）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Màn tỏ tình của người mê đua thì là kiểu gì ta? Kiểu nhồi nhét thật nhiều thông tin? Thuyết trình? Hay là tặng ảnh chụp siêu nét tuyệt đẹp...?",
+      "jpname": "キセキ",
+      "jptext": "レースマニアの告白ってなに？\n情報量多めとか？　プレゼン？\n超美麗な写真をくれるとか……？"
+    },
+    {
+      "name": "Chrono Genesis",
+      "text": "...À thì, .........cái đó............!",
+      "jpname": "クロノジェネシス",
+      "jptext": "……あの、…………その…………！"
+    },
+    {
+      "name": "Chrono Genesis",
+      "text": "Mình... thích lắm ạ...!",
+      "jpname": "クロノジェネシス",
+      "jptext": "す……、好きです……！"
+    },
+    {
+      "name": "",
+      "text": "(Xao xuyến dạt dàoooo...!!)",
+      "jpname": "モノローグ",
+      "jptext": "（キューーーーーン……！！）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Ôi chà, tuyệt vời quá đi! Cố tình đánh thẳng bằng lối chính đạo thật đơn giản mà hiệu quả ghê ha, Chrono-chan!",
+      "jpname": "ラッキーライラック",
+      "jptext": "あら～、素敵！　あえての王道で\nシンプルに攻めました、クロノちゃん！",
+      "choice_data_list": [
+        "(Mọi người xung quanh đều đang ôm ngực kìa!?)"
+      ],
+      "jpchoice_data_list": [
+        "（周りが全員、胸を抑えてる！？）"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hả, Chrono-chan cũng đỉnh quá vậy trời...? Cậu ấy nắm thóp được bí quyết làm tim rung rinh luôn rồi à...?",
+      "jpname": "キセキ",
+      "jptext": "えっ、クロノちゃんもすごくない……？\nドキドキのコツ掴んでるっぽくない……？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Chẳng lẽ trong giải đấu này, người còn non kinh nghiệm chỉ có mỗi mình thôi sao...!?)",
+      "jpname": "キセキ",
+      "jptext": "（もしかしてこの大会、\n初心者寄りなのはあたしだけ……！？）",
+      "choice_data_list": [
+        "(Kiseki--lâm nguy rồi sao!?)",
+        "(Kiseki--lâm nguy rồi à!?)"
+      ],
+      "jpchoice_data_list": [
+        "（キセキ――ピンチなのか！？）",
+        "（キセキ――ピンチなの！？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Rè, rè)",
+      "jpname": "モノローグ",
+      "jptext": "（ヴー、ヴー）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...!? Tin nhắn này là--",
+      "jpname": "キセキ",
+      "jptext": "……！？　この連絡は――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Khoảnh khắc ấy, hai chữ hiện lên trong tâm trí Kiseki chính là--\"Thiên Khải\".",
+      "jpname": "キセキ",
+      "jptext": "そのとき、キセキの脳裏に浮かんだのは\n――『天啓』の二文字。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nếu đây là trong manga, thì tin nhắn nhận được ngay giữa lúc lâm vào bước đường cùng chính là \"cứu rỗi\"... gợi ý cho nước cờ lật ngược tình thế.",
+      "jpname": "キセキ",
+      "jptext": "これが漫画なら、\n窮地に立たされた状態で受け取る連絡は、\n“救済”……逆転の一手のヒントだ。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Có lẽ, đây cũng--",
+      "jpname": "キセキ",
+      "jptext": "恐らく、これも――"
+    },
+    {
+      "name": "Cesario",
+      "text": "\"Bộ manga thiếu nữ mà mình mượn của cậu đọc hay lắm luôn ấy!\"",
+      "jpname": "シーザリオ",
+      "jptext": "『お借りした少女漫画、\nとっても面白かったです！』"
+    },
+    {
+      "name": "Cesario",
+      "text": "\"Kiểu tsundere ấy à? Cũng dễ thương quá trời luôn♪\" \"Thấy xao xuyến trước sự đối lập tính cách ghê\"",
+      "jpname": "シーザリオ",
+      "jptext": "『ツンデレ？　もかわいいんですね♪』\n『ギャップにきゅんです』"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hừ, hừm...! Cảm ơn vì cảm nhận nhé...!",
+      "jpname": "キセキ",
+      "jptext": "ん、んん゛……！　感想ありがとう……！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Làm gì có chuyện lối thoát tự dưng rơi xuống đầu một cách tiện lợi thế được chứ!)",
+      "jpname": "キセキ",
+      "jptext": "（そんな都合よく、\n突破口がやってくるわけないよね～！）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "--Khoan đã...!? ...--Manga thiếu nữ...? Sự đối lập tính cách--?",
+      "jpname": "キセキ",
+      "jptext": "――いや……！？\n……――少女漫画……？　ギャップ――？"
+    },
+    {
+      "name": "Kiseki",
+      "text": ".........--!",
+      "jpname": "キセキ",
+      "jptext": "…………――！",
+      "choice_data_list": [
+        "(--!? Kiseki, em ấy vừa lóe sáng ý tưởng gì sao!?)",
+        "(--!? Kiseki, em ấy vừa nghĩ ra gì à!?)"
+      ],
+      "jpchoice_data_list": [
+        "（――！？キセキ、閃いたのか！？）",
+        "（――！？キセキ、閃いたの！？）"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Nào, tiếp theo là tới lượt Kiseki-san rồi nha, mời em bước vào buồng tỏ tình.",
+      "jpname": "ラッキーライラック",
+      "jptext": "さあ次はキセキさんの出番ですよ、\n告白ブースへどうぞ。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Vâng ạ! ...Khúc khích, ổn rồi đấy...! Mình vẫn còn lá bài tẩy này trong tay cơ mà...!",
+      "jpname": "キセキ",
+      "jptext": "はいっ！　……ふふふ、オッケーだよ……！\nあたしにはこの手もあったからねぇ……！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Phù...",
+      "jpname": "キセキ",
+      "jptext": "……ふーー……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(...Tập trung nào. Đừng hừng hực quá mức. Mình của hôm nay không phải là \"manga thiếu niên\"...)",
+      "jpname": "キセキ",
+      "jptext": "（……集中しろ。熱くなりすぎるな。\n今日のあたしは“少年漫画”じゃない……）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Thứ mình sắp thể hiện là--Kiseki của \"manga thiếu nữ\"!!)",
+      "jpname": "キセキ",
+      "jptext": "（やるのは――“少女漫画”のキセキだ！！）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Này☆ Chậm quá đấy! <username>-kun!",
+      "jpname": "キセキ",
+      "jptext": "もー☆　おっそーい！\n<username>くんっ！",
+      "choice_data_list": [
+        "Hả!? Tên tôi sao!?",
+        "Hả!? Tên tôi sao!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ！？俺の名前！？",
+        "えっ！？私の名前！？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Này☆ Chậm quá đấy! <username>-chan!",
+      "jpname": "キセキ",
+      "jptext": "もー☆　おっそーい！\n<username>ちゃんっ！",
+      "choice_data_list": [
+        "Hả!? Tên tôi sao!?",
+        "Hả!? Tên tôi sao!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ！？俺の名前！？",
+        "えっ！？私の名前！？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hôm nay rõ ràng đã hẹn cùng nhau đi học rồi mà. Chẳng lẽ cậu quên mất rồi sao hả!?",
+      "jpname": "キセキ",
+      "jptext": "今日は一緒に登校しようって、\n約束してたのに。もしかして忘れてたのー！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hứ, tớ không nghe giải thích đâu nhé! Tớ giận rồi đấy!",
+      "jpname": "キセキ",
+      "jptext": "ふーんだ、言い訳は聞かないから！\n怒っちゃったんだからね！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Tớ giận thật luôn đấy.",
+      "jpname": "キセキ",
+      "jptext": "…………怒っちゃうもん。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Rõ ràng tớ đã \"đặt chỗ\" trước vì muốn là người đầu tiên trong ngày Valentine của cậu cơ mà.",
+      "jpname": "キセキ",
+      "jptext": "……きみのバレンタインに、\n一番乗りしたくて“予約”してたのに。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Ôi chà, dễ thương quá chừng luôn nè. Ngoài mặt hờn dỗi mà bên trong lại ngọt ngào dễ thương hết biết. Phản ứng của khán giả cũng tốt quá trời ha.",
+      "jpname": "ラッキーライラック",
+      "jptext": "あら、かわいらしいですね～。\nプンプンの裏にあるデレデレ。\nお客さんの反応もよろしいようで。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Ơ... khoan đã? Loves-chan? Em bị sao vậy? Sao tự dưng hớt hải thế...",
+      "jpname": "ラッキーライラック",
+      "jptext": "って……あら？　ラヴズちゃん？\nどないしたん？　そんな慌てて……。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Th-Thông tin cá nhân...! Rõ ràng vừa nãy là thông tin cá nhân rồi...!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "こ、個人情報……！\n明らかな個人情報がさっき……！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hảaaa--!?",
+      "jpname": "キセキ",
+      "jptext": "はッッ――！？"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, tôi đã ký giấy đồng ý cho phép tên mình xuất hiện trong video, và buổi ghi hình cũng kết thúc êm đẹp.",
+      "jpname": "モノローグ",
+      "jptext": "その後、\n動画に名前が登場することに了承する\n署名を行い、撮影はなんなく終了した。",
+      "choice_data_list": [
+        "Thế nên em đâu cần phải ủ rũ như thế"
+      ],
+      "jpchoice_data_list": [
+        "だからへこまないでいいのに"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Tại em đã gây thêm phiền phức không đáng có cho cả Loves-chan lẫn Trainer-san mà...",
+      "jpname": "キセキ",
+      "jptext": "ラヴズちゃんにも、トレーナーさんにも、\n余計な迷惑をかけちゃいましたから……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hà... Em sẽ học hỏi thêm nhiều thứ nữa... Cả cách làm, lẫn những điểm cần lưu ý...",
+      "jpname": "キセキ",
+      "jptext": "はぁ～……もう少しいろいろ勉強します……。\nやり方も、気をつける点も……。"
+    },
+    {
+      "name": "",
+      "text": "Và thế là tôi vừa an ủi Kiseki—người bỗng nhiên ỉu xìu lạ thường—vừa cùng em ấy ra về...",
+      "jpname": "モノローグ",
+      "jptext": "妙にへこんでしまったキセキを\n慰めながら、帰るのだった……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": ".........",
+      "jpname": "キセキ",
+      "jptext": "…………。",
+      "choice_data_list": [
+        "(...?)"
+      ],
+      "jpchoice_data_list": [
+        "（……？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chẳng hiểu sao tôi có cảm giác ánh mắt mình và Kiseki cứ chạm nhau một cách kỳ lạ. Cứ như ánh nhìn của em ấy đang ghim thẳng về phía này...",
+      "jpname": "モノローグ",
+      "jptext": "なぜか妙にキセキと、\n目が合うような気がする。\n彼女からの視線がこちらに刺さるような……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Nhìn bên này đi.",
+      "jpname": "キセキ",
+      "jptext": "……こっち。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hãy nhìn em đi. ...Chỉ riêng khoảnh khắc này thôi, thật nghiêm túc nhé.",
+      "jpname": "キセキ",
+      "jptext": "見てください。\n……今だけは真剣に。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "He he...",
+      "jpname": "キセキ",
+      "jptext": "へへっ……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Trong bộ manga thiếu nữ mà em đọc dạo trước có viết thế này.",
+      "jpname": "キセキ",
+      "jptext": "……前に読んだ、\n少女漫画に描いてあったんです。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "\"Khi hai trái tim hòa nhịp với nhau, một sự rung động cuốn theo cả những người xung quanh sẽ được sinh ra\".",
+      "jpname": "キセキ",
+      "jptext": "『心が通じ合ったときに、\n周りも巻き込むドキドキが生まれる』って。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nếu vậy thì ngoài anh ra em chẳng nghĩ được ai khác nữa! Người mà em có thể thấu hiểu hòa nhịp nhất ấy.",
+      "jpname": "キセキ",
+      "jptext": "なら、あなた以外に考えられません！\n一番に通じ合える相手なんて。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Kiseki—người hùng của anh--",
+      "jpname": "キセキ",
+      "jptext": "あなたのヒーローのキセキは――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Cũng chính là Kiseki—nữ chính của anh đấy.",
+      "jpname": "キセキ",
+      "jptext": "あなたのヒロインのキセキでもあるんです。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Đừng nhường vị trí số một trong em cho ai anh nhé.",
+      "jpname": "キセキ",
+      "jptext": "……譲らないでください、あたしの一番を。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Bởi vì em cũng sẽ chẳng buông tay vị trí số một trong anh đâu.",
+      "jpname": "キセキ",
+      "jptext": "あなたの一番も離しませんから。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nào--hãy đưa tay ra đi!",
+      "jpname": "キセキ",
+      "jptext": "さあ――手を伸ばして！",
+      "choice_data_list": [
+        "...--"
+      ],
+      "jpchoice_data_list": [
+        "……――"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Em thích anh nhiều lắm!",
+      "jpname": "キセキ",
+      "jptext": "……大好きです！"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Ồ, một màn tỏ tình tuyệt vời quá đi nghen. Vừa sâu lắng dịu dàng lại vừa nồng cháy chân thành nữa.",
+      "jpname": "ラッキーライラック",
+      "jptext": "おや、いい告白でしたねぇ。\nしっとりとされながらも情熱的で。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "He he he, điểm mấu chốt chính là khác với vẻ thường ngày của em đấy ạ! Đây chính là chiến thuật đánh vào sự đối lập!",
+      "jpname": "キセキ",
+      "jptext": "へへへ、いつものあたしっぽくないのが\nミソです！　これぞ、ギャップ狙い！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Dù đúng là vẫn có những chỗ chẳng thể nào làm khác đi được.",
+      "jpname": "キセキ",
+      "jptext": "……ギャップにできないとこも、\nありましたけど。"
+    },
+    {
+      "name": "",
+      "text": "Và buổi ghi hình kết thúc. Kết quả bình chọn... ngôi vị quán quân giải đấu đã thuộc về Chrono Genesis.",
+      "jpname": "モノローグ",
+      "jptext": "そして動画撮影は終了。投票の結果……\n選手権1位はクロノジェネシスが射止めた。",
+      "choice_data_list": [
+        "...Vậy mà anh cứ nghĩ Kiseki sẽ giành hạng nhất cơ đấy",
+        "...Thế mà anh cứ tưởng Kiseki hạng nhất chứ"
+      ],
+      "jpchoice_data_list": [
+        "……キセキが1位だと思ったんだけどな",
+        "……キセキが1位だと思ったのに"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "A ha ha ha, nhưng mà em học hỏi được rất nhiều nên không sao đâu ạ!",
+      "jpname": "キセキ",
+      "jptext": "あはははっ、\nでも勉強できたからいいですよ！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ngoài manga thiếu niên ra, em vẫn còn rất nhiều thể loại khác có thể làm được mà! Phải tận dụng triệt để mới được!",
+      "jpname": "キセキ",
+      "jptext": "少年漫画以外にも、\nあたしにはできるジャンルがまだまだある！\nそれをバッチリ活かしていかないとなーって！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hơn nữa, nếu là hai chúng ta--",
+      "jpname": "キセキ",
+      "jptext": "それに、あたしたちなら――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "--Nếu là hai chúng ta, em chắc chắn hoàn toàn có thể cuốn tất cả mọi người vào câu chuyện của mình!!",
+      "jpname": "キセキ",
+      "jptext": "――あたしたちなら絶対、\n周りを巻き込めるって確信できましたから！！"
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "title": "Tố chất của nhân vật chính",
+  "jptitle": "主人公の資質",
+  "text_block_list": [
+    {
+      "name": "Kiseki",
+      "text": "Hôm nay cũng cảm ơn anh vì buổi tập luyện ạ!",
+      "jpname": "キセキ",
+      "jptext": "今日もトレーニング、\nありがとうございました！",
+      "choice_data_list": [
+        "Vất vả rồi, đừng quên chườm đá đấy nhé",
+        "Vất vả rồi, nhớ chườm đá nữa nhé"
+      ],
+      "jpchoice_data_list": [
+        "お疲れ様、アイシングも忘れずにな",
+        "お疲れ様、アイシングも忘れずにね"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Vâng ạ!",
+      "jpname": "キセキ",
+      "jptext": "はいっ！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Kể từ khi bắt đầu \"Chương Tu Luyện\", đã hơn hai tháng trôi qua rồi)",
+      "jpname": "キセキ",
+      "jptext": "（“修行編”を開始してから、\n2か月と少しがたった）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Buổi phát tờ rơi hôm nay đạt kỷ lục mới rồi ạ! Trong hai tiếng mà em phát hết tận 520 tờ luôn!!",
+      "jpname": "キセキ",
+      "jptext": "今日のチラシ配り、新記録達成です！\n2時間で520部もさばけました！！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Độ khó của bài tập đặc biệt tăng lên từng ngày. Trong đó còn có những hạng mục em đã chạm tới mức tối đa luôn rồi)",
+      "jpname": "キセキ",
+      "jptext": "（特訓のレベルは日に日に上がっている。\nなかには、上限に来た科目もあるくらいで）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ơ. Không tập bài tâng bóng nữa sao ạ?",
+      "jpname": "キセキ",
+      "jptext": "え。リフティング特訓はもうしない？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nói vậy nghĩa là... sức mạnh cần mài giũa qua bài tập này em đã lĩnh hội được rồi đúng không ạ!?",
+      "jpname": "キセキ",
+      "jptext": "ということは――\nこのメニューで磨くべき力は\nあたしに備わったってことですか！？",
+      "choice_data_list": [
+        "Ừ, từ lần sau mình sẽ chuyển sang bài tập khác",
+        "Ừm, từ lần sau mình sẽ chuyển sang bài tập khác"
+      ],
+      "jpchoice_data_list": [
+        "ああ、次からは別のメニューにしよう",
+        "うん、次からは別のメニューにしよう"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Yahoo! Vậy em xin được mong chờ bài tập đặc biệt tiếp theo ạ!",
+      "jpname": "キセキ",
+      "jptext": "やっほう！\nでは次の特訓をお待ちしていますっ！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Trải qua Chương Tu Luyện này, năng lực của mình đang tiến bộ vững chắc!)",
+      "jpname": "キセキ",
+      "jptext": "（この修行編を経て、\nあたしの能力は着実に向上している！）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(......Đáng lẽ là thế, nhưng mà)",
+      "jpname": "キセキ",
+      "jptext": "（…………はず、で）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hà... phù... Trainer-san, thành tích chạy 200m của em thế nào ạ...!",
+      "jpname": "キセキ",
+      "jptext": "はぁ……ふぅ――\nトレーナーさん、200m走のタイムは……！",
+      "choice_data_list": [
+        "Không, vẫn chưa đạt được thời gian mục tiêu..."
+      ],
+      "jpchoice_data_list": [
+        "いや、目標タイムにはまだ……"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": ".........",
+      "jpname": "キセキ",
+      "jptext": "…………――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(......Ủa......?)",
+      "jpname": "キセキ",
+      "jptext": "（…………あれーー…………？）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Trainer-san! Hôm nay mình kết hợp đeo \"tạ cổ chân\" khi chạy trên máy chạy bộ đi ạ!?",
+      "jpname": "キセキ",
+      "jptext": "トレーナーさん！\n今日はランニングマシンで、\n『パワーアンクル』を併用しませんかっ！？",
+      "choice_data_list": [
+        "Ừm... cái đó em khoan đã được không?",
+        "Ừm... chuyện đó để sau được không em?"
+      ],
+      "jpchoice_data_list": [
+        "うーん……それは待ってくれないか？",
+        "うーん……それは待ってくれない？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tạ cổ chân là vật nặng dùng để tăng cường độ vận động. Nếu tùy tiện đeo vào lúc chạy ngoài bài tập tăng cơ, dáng chạy sẽ bị phá vỡ và còn dẫn đến chấn thương nữa.",
+      "jpname": "モノローグ",
+      "jptext": "パワーアンクルは運動強度を高める重しだ。\n筋トレ以外で不用意につけて走れば、\nフォームが崩れ、故障にも繋がる。",
+      "choice_data_list": [
+        "Lúc không cần thiết thì phải tháo ra. Đây là vì em đấy",
+        "Khi không cần thiết thì phải tháo ra. Tất cả là vì em đấy"
+      ],
+      "jpchoice_data_list": [
+        "不必要な時は外す。これは君のためだよ",
+        "不必要な時は外す。これは貴方のためだよ"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Vââng. Em hiểu rồi ạ.",
+      "jpname": "キセキ",
+      "jptext": "…………は～い。\nわかりました～。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Phù... hà...",
+      "jpname": "キセキ",
+      "jptext": "ふぅ……はぁ……――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(A......)",
+      "jpname": "キセキ",
+      "jptext": "（あ～………………――）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Phải làm sao bây giờ đây hả trời!?",
+      "jpname": "キセキ",
+      "jptext": "どうしたらいいんだ～～っ！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Đã hai tháng rồi! Trôi qua tận hai tháng rồi đấy nhé!? Thế mà sao thành tích vẫn không rút ngắn được chút nào vậy!?",
+      "jpname": "キセキ",
+      "jptext": "もう2か月！　2か月もたったんだよ！？\nなのにどぉーしてタイムが縮まないの！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Tạ cổ chân cũng bị cấm đeo suốt! Bài tập đặc biệt toàn những thứ bình dị không tưởng! Nếu đây là manga thì...",
+      "jpname": "キセキ",
+      "jptext": "パワーアンクルもつけっぱなし禁止だし！\n特訓も意外と地味なものばっかだし！\nこれが漫画なら――"
+    },
+    {
+      "name": "Sư phụ của nhân vật chính",
+      "text": "Nào, hãy tháo vòng tay nặng kia ra và tung một cú đấm xem. Khi đó con sẽ...",
+      "jpname": "主人公の師匠",
+      "jptext": "さあ、そのリストを外して\nパンチを打つのじゃ。さすればお主は……。"
+    },
+    {
+      "name": "Nhân vật chính trong manga",
+      "text": "!? Kh-Không thể tin nổi...! Nắm đấm của ta đã nghiền nát cả tảng đá lớn...!?",
+      "jpname": "漫画の主人公",
+      "jptext": "――！？　し、信じらんねぇ……！\n俺の拳が大岩を砕いた……！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Ngay cả mình cũng thế.",
+      "jpname": "キセキ",
+      "jptext": "…………――あたしだって。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nếu ở trong thế giới manga thì chỉ trong 19 trang là mình đã tạo ra kết quả rồi cơ mà.",
+      "jpname": "キセキ",
+      "jptext": "漫画の世界にいたら、\n19Pで結果を出せるもん。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hà...... Ngưỡng mộ thật đấy.",
+      "jpname": "キセキ",
+      "jptext": "はぁーー………………\n………………いいなぁ。"
+    },
+    {
+      "name": "",
+      "text": "Hôm nay, để rèn luyện cơ tăng tốc, chúng tôi đang tập chạy nước rút lên bậc thang ở ngôi đền gần đó.",
+      "jpname": "モノローグ",
+      "jptext": "この日はアクセル筋を鍛えるため、\n近所の神社で階段ダッシュを行っていた。"
+    },
+    {
+      "name": "Fan của Kiseki",
+      "text": "A, Kiseki kìa! Kiseki ơi! Trận đua tới tụi anh cũng sẽ đi xem đấy!",
+      "jpname": "キセキのファン",
+      "jptext": "あっ、キセキだ！　キセキー！\n次のレースも観に行くよー！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Oái. A, em cảm ơn rất nhiều ạ!",
+      "jpname": "キセキ",
+      "jptext": "わっ。あ、ありがとうございますー！"
+    },
+    {
+      "name": "",
+      "text": "Kể từ sau Trận ra mắt, lượng fan của Kiseki ngày càng tăng lên. Quả nhiên, dáng chạy của em ấy có sức hút rất riêng.",
+      "jpname": "モノローグ",
+      "jptext": "デビュー戦以降、\nキセキのファンは増えている。\nやはり、彼女の走りは魅力的なのだ。",
+      "choice_data_list": [
+        "(Thế nhưng......)"
+      ],
+      "jpchoice_data_list": [
+        "（だけど……）"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "...À này, Trainer-san.",
+      "jpname": "キセキ",
+      "jptext": "……あの、トレーナーさん。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ừm thì, hay là cho em ra sân thi đấu nhiều hơn nữa đi ạ!?",
+      "jpname": "キセキ",
+      "jptext": "そのっ、\nもっとレースに出てみるのはどうでしょう！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Em biết thực lực là thứ tăng lên từng chút một! Nhưng mà cũng sắp đến lúc em...",
+      "jpname": "キセキ",
+      "jptext": "実力は少しずつ上向くものですけど！\nでもそろそろ、あたしも――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...em cũng muốn...",
+      "jpname": "キセキ",
+      "jptext": "――……あたしも。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Em hiểu rõ là không thể nào tiến bộ chỉ trong một sớm một chiều đâu ạ.",
+      "jpname": "キセキ",
+      "jptext": "…………一朝一夕で、\n伸びるわけないってわかってますけど。"
+    },
+    {
+      "name": "",
+      "text": "Tôi cảm nhận được nỗi sốt ruột đang âm ỉ bủa vây lấy em ấy. Dù có tích lũy bao nhiêu bài tập đi nữa, vạch đích vẫn cứ như xa vời vợi... cả nỗi bức bối ấy nữa.",
+      "jpname": "モノローグ",
+      "jptext": "じりじりと彼女を包む焦りが伝わってくる。\nどれだけトレーニングを積もうとも、\nゴールが遠く感じる……もどかしさも含めて。",
+      "choice_data_list": [
+        "(Thế nhưng... em ấy vẫn cần phải tập luyện thêm nữa)"
+      ],
+      "jpchoice_data_list": [
+        "（けれど……彼女には特訓がまだ必要だ）"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Vậy nếu không được thì ít nhất!! Anh hãy ép em tập tới mức không đứng dậy nổi luôn đi ạ!?",
+      "jpname": "キセキ",
+      "jptext": "……っ、ダメならせめて！！\n立ち上がれなくなるくらいに、\nとことん追い込んでくれませんか！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Những suy nghĩ thừa thãi hay những điều chẳng giống nhân vật chính chút nào trong đầu em... em chỉ muốn lấp đầy nó bằng việc tu luyện thôi.",
+      "jpname": "キセキ",
+      "jptext": "余計なこととか、\n主人公っぽくないことを考える頭を……\n……修行だけで、いっぱいにしたくて。",
+      "choice_data_list": [
+        "......Ra là vậy",
+        "......Vậy à"
+      ],
+      "jpchoice_data_list": [
+        "…………そうか",
+        "…………そっか"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng Kiseki vẫn chỉ đang ở Cấp Junior. Không thể để em ấy hủy hoại cơ thể bằng những bài tập liều lĩnh được.",
+      "jpname": "モノローグ",
+      "jptext": "しかしキセキはまだジュニア級。\n無茶なメニューで、体を壊してはいけない。",
+      "color_text_info_list": [
+        "Cấp Junior"
+      ],
+      "jpcolor_text_info_list": [
+        "ジュニア級"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dù vậy, vì em ấy cũng đang dần kiệt sức, tôi muốn tìm một bước đột phá. Và người tôi chuẩn bị cho lần này chính là!",
+      "jpname": "モノローグ",
+      "jptext": "そうだとしても疲弊しつつある\n彼女のためにも、打開策を打ちたかった。\nそして用意したのが――！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Trainer-san. Bài tập hôm nay là...",
+      "jpname": "キセキ",
+      "jptext": "トレーナーさん。\n今日の特訓は……。"
+    },
+    {
+      "name": "???",
+      "text": "Là tập cùng với tớ đấy! Cùng hăng hái lên nào!!",
+      "jpname": "？？？",
+      "jptext": "あたしと一緒です！\n張り切っていきましょー！！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hả!?",
+      "jpname": "キセキ",
+      "jptext": "えっ！？"
+    },
+    {
+      "name": "Các Mã Nương xung quanh",
+      "text": "Ááá, Kita-chan kìa! Kita-chan cố lênnn!",
+      "jpname": "周りのウマ娘",
+      "jptext": "きゃーーーっ、キタちゃーーん！\nキタちゃん、ファイト～～！",
+      "color_text_info_list": [
+        "Kita"
+      ],
+      "jpcolor_text_info_list": [
+        "キタ"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Kitasan Black-chan!?",
+      "jpname": "キセキ",
+      "jptext": "――キタサンブラックちゃん！？",
+      "color_text_info_list": [
+        "Kitasan Black"
+      ],
+      "jpcolor_text_info_list": [
+        "キタサンブラック"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Kitasan Black. Nữ đại tướng trợ giúp vô song thiên hạ, luôn sẵn sàng đưa tay ra mỗi khi thấy ai gặp khó khăn.",
+      "jpname": "モノローグ",
+      "jptext": "キタサンブラック。\n困っている人がいればすぐに手を差し伸べる、\n天下無双のお助け大将。"
+    },
+    {
+      "name": "",
+      "text": "Năm nay cô ấy về nhất ở Tenno Sho Mùa Xuân và hạng 3 ở Takarazuka Kinen. Có cả độ nổi tiếng lẫn thực lực, quả thực là gương mặt đại diện của thời đại.",
+      "jpname": "モノローグ",
+      "jptext": "今年は『天皇賞（春）』1着、\n『宝塚記念』で3着。人気も実力もある、\n――まさに時代の顔だ。",
+      "color_text_info_list": [
+        "Tenno Sho Mùa Xuân",
+        "Takarazuka Kinen"
+      ],
+      "jpcolor_text_info_list": [
+        "天皇賞（春）",
+        "宝塚記念"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hảảả, sao lại thế được!? Giờ đáng lẽ cậu phải đang bận chuẩn bị cho mùa thu chứ...",
+      "jpname": "キセキ",
+      "jptext": "ええええっ、どうして！？\n今は秋に向けて忙しいはずじゃ……。"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Chuyện đó không cần lo đâu ạ! Ngược lại có thêm bạn tập cùng thì tớ cũng thấy vững tâm hơn nhiều!",
+      "jpname": "キタサンブラック",
+      "jptext": "その心配はご不要です！\nむしろあたしも、仲間が増えて心強いので！",
+      "choice_data_list": [
+        "Từ giờ em sẽ tập theo cùng thực đơn với cô ấy",
+        "Từ giờ em sẽ tập chung thực đơn với cô ấy nhé"
+      ],
+      "jpchoice_data_list": [
+        "これから君は、彼女と同じメニューをする",
+        "これから貴方は、彼女と同じメニューをする"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hả, em được tập cùng thực đơn với nhân vật chính của thời đại sao ạ...!?",
+      "jpname": "キセキ",
+      "jptext": "っ、時代の主人公と、\n同じトレーニングをあたしが……！？"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Vâng! Mà bài tập tớ làm cũng chỉ là những bài tập bình thường hằng ngày thôi...",
+      "jpname": "キタサンブラック",
+      "jptext": "はいっ！　ちなみにあたしがするのは、\n普段通りのトレーニングですけど……。"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Như vậy có ổn không ạ?",
+      "jpname": "キタサンブラック",
+      "jptext": "それでも平気ですか？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Tất nhiên là ổn rồi!!",
+      "jpname": "キセキ",
+      "jptext": "もちろんっっ！！"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Hô, hô, phù, phù... Dô ta! Dô ta!!",
+      "jpname": "キタサンブラック",
+      "jptext": "ほっ、ほっ、ふっ、ふっ――\nワッショイ！　ワッショイ！！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hà, hà, phù, phù phù...! Dô ta! Dô ta!!",
+      "jpname": "キセキ",
+      "jptext": "はっ、はっ、ふっ、ふふっ……！\nわっしょい！　わっしょい！！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Mình...... biết thừa mà!!)",
+      "jpname": "キセキ",
+      "jptext": "（あたし……――知ってるんだ！！）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Kita-chan là Mã Nương nổi tiếng với những bài tập khắc nghiệt như chạy đường dốc 3 lượt liên tiếp đấy!",
+      "jpname": "キセキ",
+      "jptext": "キタちゃんは坂路3本なんて、\nハードで有名なトレーニングをするウマ娘！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Chắc chắn những bài tập khác cũng toàn là thực đơn nghiêm khắc, tàn khốc và bá đạo ngang ngửa manga chiến đấu luôn rồi!",
+      "jpname": "キセキ",
+      "jptext": "きっとほかのトレーニングも、\n厳しく、過酷で、バトル漫画級にやばい\nメニューに違いないって！"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Phù, vất vả rồi ạ Kiseki-san! Có bị nặng quá không ạ?",
+      "jpname": "キタサンブラック",
+      "jptext": "ふぅ、お疲れさまですキセキさん！\nキツくありませんでした？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Không hề! Theo kịp ngon ơ, cứ tới hết đi!",
+      "jpname": "キセキ",
+      "jptext": "……全然っ！\nついていける、どんと来いだ！"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Tớ hiểu rồi! Vậy mình chạy thêm một vòng nữa nhé.",
+      "jpname": "キタサンブラック",
+      "jptext": "わかりました！\nじゃあもう一周しますねっ。"
+    },
+    {
+      "name": "",
+      "text": "...Tôi thở phào nhẹ nhõm. Với Kiseki, việc tập luyện cùng Kitasan Black có vẻ sẽ là một dịp đổi gió rất tốt.",
+      "jpname": "モノローグ",
+      "jptext": "……ホッと胸をなでおろす。\nキセキにとってキタサンブラックとの\nトレーニングはいい気分転換になりそうだ。"
+    },
+    {
+      "name": "",
+      "text": "Và tôi cũng mong em ấy sẽ học hỏi được \"thứ cần thiết\" để trở nên mạnh mẽ hơn từ Kitasan Black. Tôi vừa thầm cầu chúc điều đó vừa dõi theo hai người.",
+      "jpname": "モノローグ",
+      "jptext": "そして、強くなるために“必要なもの”を\nキタサンブラックから学び取ってほしい。\nそう願いながら、彼女たちを見守る。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hà, hà... Kita-chan! Khởi động thế là ngon lành rồi đấy! Tiếp theo mình ra đường dốc...",
+      "jpname": "キセキ",
+      "jptext": "はっ、はっ……キタちゃん！\nいいアップになったよ！　次は坂路へ……。"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "...Hửm? Đường dốc á?",
+      "jpname": "キタサンブラック",
+      "jptext": "……？　坂路？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hả? ...Ủa? ...Không tập sao?",
+      "jpname": "キセキ",
+      "jptext": "へ？　……ん？\n……やらない、の？"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Vâng, mùa thu này ưu tiên xây dựng thể lực mà! Vào trận chính tớ muốn phát huy được 120% sức mạnh nữa!",
+      "jpname": "キタサンブラック",
+      "jptext": "はい、この秋は体作りが優先なので！\n本番では120％の全力を出したいですし！"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Hôm nay tớ định cứ giữ nhịp độ này chạy chậm rãi thêm nửa vòng nữa là kết thúc thôi!",
+      "jpname": "キタサンブラック",
+      "jptext": "今日はじっくりこのペースで、\n半周走って終わりにしようかと！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "À...... Vậy... vậy à! Chạy kiểu thong thả nhẹ nhàng thế này...",
+      "jpname": "キセキ",
+      "jptext": "――ぁ……。そ……そうなんだ！\nそんな、ゆっくりな感じで……。"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "...Có phải Kiseki-san đang nghĩ \"nên ép bản thân hơn nữa\" không?",
+      "jpname": "キタサンブラック",
+      "jptext": "……もっと追い込んだ方が～とか\n思っちゃいました？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "!",
+      "jpname": "キセキ",
+      "jptext": "！"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "Nhưng thay vì cố quá một ngày rồi nghỉ mất hai ngày, nỗ lực đều đặn ba ngày liên tiếp có khi còn tốt hơn đấy ạ. Với nỗ lực thì điều quan trọng là không nóng vội mà duy trì đều đặn nhé!",
+      "jpname": "キタサンブラック",
+      "jptext": "でも一日無理して二日休むより、\n三日続けた努力が優ることもありますっ。\n努力は、焦らず続けることが大事なんですよ！"
+    },
+    {
+      "name": "Kiseki",
+      "text": ".........!",
+      "jpname": "キセキ",
+      "jptext": "……――――！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Đúng lúc đó, em có cảm giác ánh mắt mình vừa chạm phải Trainer-san đang dõi theo trên khán đài)",
+      "jpname": "キセキ",
+      "jptext": "（そのとき、観客席で見守っている\nトレーナーさんと目が合った気がして）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Em ấy à... Em là!!)",
+      "jpname": "キセキ",
+      "jptext": "（あたしは。……あたしは――！！）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Dù có nói thế đi nữa thì bản thân em cũng hiểu điều đó thừa rồi mà!!)",
+      "jpname": "キセキ",
+      "jptext": "（そんなこと言われても、\nあたしだってわかってますってーーーー！！）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Trainer-san trông cũng vẻ hài lòng lắm kìa! Có vẻ mãn nguyện lắm đấy! Nhưng vốn dĩ em cũng hiểu sơ sơ chuyện đó rồi mà!)",
+      "jpname": "キセキ",
+      "jptext": "（トレーナーさんもなんかいい顔してるけど！\n満足そうだけど！\n元からそれなりに理解しているんです！）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nỗ lực bền bỉ mới là quan trọng! Cơ bắp cũng chẳng thể mọc lên chỉ sau một đêm! Thực tế khác với manga mà!",
+      "jpname": "キセキ",
+      "jptext": "地道な努力こそが大事！\n筋肉も一晩じゃつかない！\n――現実は漫画と違うって！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Em biết thừa điều đó chứ! Nhưng mà!",
+      "jpname": "キセキ",
+      "jptext": "わかっているんです！　でも――！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Kita-chan chẳng hề than vãn một lời nào)",
+      "jpname": "キセキ",
+      "jptext": "（キタちゃんは、文句も言わない）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Cậu ấy cứ cần mẫn tiếp tục nỗ lực từng bước một. Với nụ cười rạng rỡ hợp với những giọt mồ hôi sảng khoái, chẳng mảy may tỏ vẻ khó chịu gì cả...)",
+      "jpname": "キセキ",
+      "jptext": "（地道な努力を丁寧に続けるんだ。\n爽やかな汗が似合うような笑顔で、\n嫌な顔ひとつもしない――）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Giống hệt nhân vật chính trong manga vậy.",
+      "jpname": "キセキ",
+      "jptext": "……漫画の主人公みたいで。"
+    },
+    {
+      "name": "Kitasan Black",
+      "text": "...Có chuyện gì vậy ạ, Kiseki-san?",
+      "jpname": "キタサンブラック",
+      "jptext": "……どうしましたか、キセキさん？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Á! Không, ừm thì...",
+      "jpname": "キセキ",
+      "jptext": "あっ――！\nいや、ええと……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Hiện tại mình đang được nhận khoảng thời gian quý giá của Kita-chan. Với lại...)",
+      "jpname": "キセキ",
+      "jptext": "（今のあたしは、\nキタちゃんの貴重な時間をもらってる。\nそれに……）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Trainer-san cũng vì nghĩ cho mình nên mới tạo cho mình cơ hội này nữa)",
+      "jpname": "キセキ",
+      "jptext": "（トレーナーさんも、\nあたしを思ってこの機会をくれたんだから）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Phù, không có gì đâu! Hôm nay tớ đã quyết định sẽ chạy theo cậu rồi mà!",
+      "jpname": "キセキ",
+      "jptext": "……ふぅ～～っ、なんでもないっ！\n今日はついていくって決めたもんね！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Dù đầu hiểu nhưng lòng vẫn không cam tâm... chẳng qua chỉ là vấn đề tâm lý thôi mà)",
+      "jpname": "キセキ",
+      "jptext": "（わかっているのに納得できないのは……\n…………ただの、気持ちの問題じゃん）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Bởi vì Kita-chan luôn tập trung vào những việc trước mắt, vào cả những nỗ lực thầm lặng kia)",
+      "jpname": "キセキ",
+      "jptext": "（キタちゃんは目の前のことにも、\n地道なことにも、集中しているんだから）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(...Đừng nghĩ lung tung nữa)",
+      "jpname": "キセキ",
+      "jptext": "（……余計なことを考えるな）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Trước tiên cứ tiếp tục làm giống hệt như vậy đã. ...Thử làm theo, bắt chước theo.",
+      "jpname": "キセキ",
+      "jptext": "まずは続けるんだ、同じことを。\n……やってみて、真似てみて。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Nếu cứ kiên trì giống như Kita-chan thì... nỗi bứt rứt này rồi cũng sẽ tan biến thôi)",
+      "jpname": "キセキ",
+      "jptext": "（キタちゃんみたいに続ければ、\n……このモヤモヤだってなくなるよ）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(......Chắc thế)",
+      "jpname": "キセキ",
+      "jptext": "（…………多分）"
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "title": "Viếng đền đầu năm",
+  "jptitle": "初詣",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Cuối cùng cũng đã bước sang năm Cấp Senior của Lucky Lilac.",
+      "jpname": "モノローグ",
+      "jptext": "ついに迎えた、\nラッキーライラックのシニア級の年。"
+    },
+    {
+      "name": "",
+      "text": "Theo lời mời của em ấy, tôi đang cùng em ấy đi viếng đền đầu năm……",
+      "jpname": "モノローグ",
+      "jptext": "自分は彼女からの誘いで、\n初詣に一緒に来ていた……。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "May quá ở đây không đông lắm anh nhỉ. Lễ bái cũng xong nhanh hơn dự tính nhiều luôn.",
+      "jpname": "ラッキーライラック",
+      "jptext": "混んでなくてよかったですね。\n参拝、思ったよりずっと早く終わりましたし。",
+      "choice_data_list": [
+        "Đúng nhỉ. Vậy mình quay về học viện thôi"
+      ],
+      "jpchoice_data_list": [
+        "そうだね。じゃあ、学園に戻ろうか"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Ơ.",
+      "jpname": "ラッキーライラック",
+      "jptext": "えっ。",
+      "choice_data_list": [
+        "Ơ?"
+      ],
+      "jpchoice_data_list": [
+        "えっ？"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "……Sao tự dưng lại quay về học viện vậy anh?",
+      "jpname": "ラッキーライラック",
+      "jptext": "……なんで学園に戻るんです？",
+      "choice_data_list": [
+        "Không, tại anh nghĩ Rack muốn dành thời gian tự do riêng tư"
+      ],
+      "jpchoice_data_list": [
+        "いや、ラックが自由に過ごしたいかと思って"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "…………Trainer-san. Mảng miếng tấu hài đó nhạt quá nha.",
+      "jpname": "ラッキーライラック",
+      "jptext": "…………トレーナーさん。\nそのボケはおもろないです。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Tốn công ra ngoài tận đây rồi mà mới tới đã quay về thì lãng phí quá đi mất. Hơn nữa――",
+      "jpname": "ラッキーライラック",
+      "jptext": "わざわざ外に出たんですよ。\n来てすぐに帰るとか、\nもったいないじゃないですか。それに――"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Hôm nay em rủ Trainer-san nhân tiện đi viếng đền đầu năm rồi đi chơi luôn đấy chứ bộ?",
+      "jpname": "ラッキーライラック",
+      "jptext": "うちは今日、トレーナーさんと初詣ついでに\n遊びに来ているつもりだったんですけど？",
+      "choice_data_list": [
+        "Hả? À, ra là vậy à……!",
+        "Hả? À, hóa ra là thế sao……!"
+      ],
+      "jpchoice_data_list": [
+        "え？あ、そうだったのか……！",
+        "え？あ、そうだったんだ……！"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Chà, đúng là phong cách của Trainer-san rồi. Nghiêm túc quá, hay nói sao đây nhỉ――",
+      "jpname": "ラッキーライラック",
+      "jptext": "まぁ、トレーナーさんらしいですわ。\n真面目というか、なんというか――"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "……Năm ngoái Trainer-san từng nói rồi đúng không ạ. \"Giữ kỷ luật rất quan trọng, nhưng nghỉ ngơi hay ăn mừng cũng quan trọng không kém\" ấy.",
+      "jpname": "ラッキーライラック",
+      "jptext": "……去年、トレーナーさん言いましたよね。\n『気を引き締めるのも大事だけど、\n休んだり祝ったりも同じくらい大事』って。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Để năm nay dốc hết sức chiến đấu, ít ra dịp đầu năm mình cũng nên nghỉ ngơi đàng hoàng để tích lũy năng lượng chứ ạ?",
+      "jpname": "ラッキーライラック",
+      "jptext": "今年気張っていくためにも、\n年始くらいはしっかり休んで、\n力ためるのもええと思いません？",
+      "choice_data_list": [
+        "Ra là vậy, nếu đã thế thì……"
+      ],
+      "jpchoice_data_list": [
+        "なるほど、そういうことなら……"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "……Vậy xin phép nói lại nha. Khoảng thời gian sau đây, anh đi chơi cùng em nhé?",
+      "jpname": "ラッキーライラック",
+      "jptext": "……ほな、改めて。\nこの後の時間、うちに付き合ってもらえます？",
+      "choice_data_list": [
+        "Ok, vậy hôm nay mình thư giãn một bữa nào!"
+      ],
+      "jpchoice_data_list": [
+        "オーケー、じゃあ今日はゆっくりしよう！"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Hì hì, cảm ơn anh nhiều ạ.",
+      "jpname": "ラッキーライラック",
+      "jptext": "ふふっ、ありがとうございます。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "……Cơ mà thực ra em chưa lên kế hoạch gì hết trơn. Em định lát nữa bàn bạc với Trainer-san rồi mới quyết.",
+      "jpname": "ラッキーライラック",
+      "jptext": "……とはいえ、\n実はうち、ノープランなんですよね。\nトレーナーさんと相談して決めよう思ってて。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Sau đây đi đâu làm gì thì được nhỉ. Phía Trainer-san có nghĩ ra ý tưởng gì hay không ạ?",
+      "jpname": "ラッキーライラック",
+      "jptext": "この後どうするか。\nトレーナーさんの方でなにか、\n思いつくものあります？",
+      "choice_data_list": [
+        "Hay mình đi ăn đồ ngọt gì đó nhé",
+        "Vừa đi dạo vừa nghĩ nhé",
+        "Đi xem phim hay gì đó không?"
+      ],
+      "jpchoice_data_list": [
+        "甘いものでも食べようか",
+        "散歩しながら考えよう",
+        "映画とか観にいく？"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Ồ, nghe hay quá ạ! Nếu chọn ăn gì đó thì tâm trạng của em nãy giờ cũng đang thèm đồ ngọt đấy.",
+      "jpname": "ラッキーライラック",
+      "jptext": "あら、ええですね！　なにか食べるなら、\nうちもそんな気分でしたわ。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Anh biết quán nào đáng gợi ý không ạ?",
+      "jpname": "ラッキーライラック",
+      "jptext": "どこかお薦めのお店、ご存じなんです？",
+      "choice_data_list": [
+        "Có một quán bánh pancake xốp mềm ngon lắm đấy"
+      ],
+      "jpchoice_data_list": [
+        "ふわふわパンケーキの美味しい店ならあるよ"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Chà. Nghe tuyệt quá nhỉ. Vậy mình tới đó thôi ạ.",
+      "jpname": "ラッキーライラック",
+      "jptext": "まぁ。素敵ですねぇ。\nほな、そこにしましょ。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Thèm muốn xỉu luôn rồi trời ơi!!! Bánh pancake xốp mềm, mình muốn ăn quá đi mất thôi!!）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（食べたーーーーーーーーいっ！！！\nふわふわパンケーキ、\nめっちゃ食べたーーーーーーい！！）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Mình khoái món đó lắm luôn á, cái loại vừa cho vào miệng là tan chảy ra ấy! Xốp mềm đến mức tưởng chừng uống luôn được ấy chứ!）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（あれ好っきやねん、\n口に入れるともう溶ける感じのやつ！\nもはや飲めるぐらいふっわふわの！）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Á chết rồi! Mới tưởng tượng thôi mà đã thấy đói cồn cào!! Trong bụng mình đang mở đoàn diễu hành chào đón nồng nhiệt Ngài Pancake rồi đây này!）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（あ～、あかん！　想像しただけで\nもう食べたなってる！！　お腹ん中で\nパンケーキ様熱烈歓迎パレード始まっとる！）"
+    },
+    {
+      "name": "Nhân viên quán",
+      "text": "Xin lỗi đã để quý khách đợi lâu ạ! Hai phần bánh pancake giấc mơ bông xốp của quý khách đây ạ!",
+      "jpname": "店員",
+      "jptext": "お待たせしました～！\nもこふわドリームパンケーキ、\nおふたつで～す！"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Hô hô…… chiếc bánh pancake trông dễ thương ghê nhỉ. Vậy em xin phép dùng nhé.",
+      "jpname": "ラッキーライラック",
+      "jptext": "ほほ……かわいらしいパンケーキですね。\nほな、いただきます。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Hawa! Đúng vị này rồi!! Chết mất thôi! Sắp chìm đắm trong độ bông xốp này mất rồi!!）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（はわ～～～～！　これこれ～～～～！！\nあかんて～！　ふわふわに溺れる～～！！）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Haa………… Hạnh phúc quá đi…………）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（はぁ…………幸せ…………）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "……Trainer-san. Thật sự cảm ơn anh rất nhiều vì đã chỉ cho em quán này ạ.",
+      "jpname": "ラッキーライラック",
+      "jptext": "……トレーナーさん。\nこの店、教えてくださって、\n本当にありがとうございます。"
+    },
+    {
+      "name": "",
+      "text": "Nhìn Lucky Lilac trông vô cùng hạnh phúc, tôi thật sự cảm thấy may mắn vì đã giới thiệu quán này cho em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "ラッキーライラックがとても幸せそうで、\nこの店を教えてよかったと\n心から思える食事になったのだった。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Ý đó cũng hay ạ. Mình vẫn còn nhiều thời gian mà, cứ từ từ suy nghĩ nhé.",
+      "jpname": "ラッキーライラック",
+      "jptext": "それもええですね。\n時間ありますし、ゆっくり考えましょか。"
+    },
+    {
+      "name": "",
+      "text": "Không định sẵn đích đến, chúng tôi vừa trò chuyện vu vơ vừa rảo bước trong trung tâm thương mại gần đó thì――",
+      "jpname": "モノローグ",
+      "jptext": "特にあてもなく、雑談をしながら\n近くのショッピングモールを歩いていると――"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Ơ kìa. Thứ bày trên cái kệ đằng kia chẳng phải là……",
+      "jpname": "ラッキーライラック",
+      "jptext": "あら。\nあそこの棚にあるのって……。",
+      "choice_data_list": [
+        "Đồ lưu niệm của Orfevre nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "オルフェーヴルのグッズだね"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Haa…… đúng là Orfe-san có khác. Số lượng nhiều mà còn nổi bật nhất cả khu nữa chứ.",
+      "jpname": "ラッキーライラック",
+      "jptext": "は～……さすがオルフェさん。\n数も多くて、ひと際目立ってますね。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Mất công tới rồi, mình ghé qua ngắm một chút được không anh?",
+      "jpname": "ラッキーライラック",
+      "jptext": "せっかくですから、\n少し見ていってもええですか？",
+      "choice_data_list": [
+        "Tất nhiên rồi!"
+      ],
+      "jpchoice_data_list": [
+        "もちろん！"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "……",
+      "jpname": "ラッキーライラック",
+      "jptext": "……――",
+      "choice_data_list": [
+        "Chi tiết trang trí cũng tinh xảo và đẹp mắt ghê nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "装飾も細かくてできがいいね"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Vâng, thật sự là――",
+      "jpname": "ラッキーライラック",
+      "jptext": "ええ、ほんまに――"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Dễ thương quá trời quá đất luôn á!!!!!!!!!!!!）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（かわいすぎるわ！！！！！！！！！！！！）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Hoa văn trang trí thì khỏi bàn rồi, độ bồng bềnh của mái tóc nữa chứ! Cả cái biểu cảm mà chính chủ đời nào thèm làm kia nữa! Rồi cái kích cỡ cầm vừa vặn trong lòng bàn tay nữa!!）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（装飾もそうやけど、髪のボリュームとか！\n本人が絶対しなそうなこの表情とか！\nええ感じに手におさまる具合とか！！）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Thú thật là vừa ngầu vừa dễ thương xỉu luôn……!! Muốn rinh về chưng trong phòng quá đi……!!）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（正直めっっっちゃかっこかわいい……！！\n部屋に飾りたい……！！）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Nhưng làm vậy có ổn không ta……? Cơ mà cũng có mấy đứa sưu tầm đồ của đàn chị mà…… Á, sao đây ta! Khó nghĩ quá đi!!）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（でもそれってアリなんか……？\nいやでも、先輩のグッズ集める子もおるし……\nあ～、どないしよ～～！　悩む～～！！）",
+      "choice_data_list": [
+        "Em mua về trưng trong phòng đi?"
+      ],
+      "jpchoice_data_list": [
+        "買って部屋に飾ったら？"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "…………",
+      "jpname": "ラッキーライラック",
+      "jptext": "――――"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "……Anh nghĩ em mua về trưng bày cũng ổn sao ạ?",
+      "jpname": "ラッキーライラック",
+      "jptext": "……うちが買って飾っても、ええと思います？",
+      "choice_data_list": [
+        "? Anh thấy có gì kỳ lạ đâu……"
+      ],
+      "jpchoice_data_list": [
+        "？何もおかしいことはないと思うけど……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Đối với em ấy, Orfevre là người em ấy hằng ngưỡng mộ. Việc mua những món đồ lưu niệm thế này là chuyện hết sức tự nhiên thôi.",
+      "jpname": "モノローグ",
+      "jptext": "彼女にとってオルフェーヴルは\n憧れの存在だ。こうしたファングッズを\n購入することは、自然なことだと思う。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "…………Vậy thì, em quyết định mua bé này về ạ.",
+      "jpname": "ラッキーライラック",
+      "jptext": "…………ほな、この子買おうと思います。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Hì hì, từ nay mong được giúp đỡ nha.",
+      "jpname": "ラッキーライラック",
+      "jptext": "ふふっ、これからよろしゅうね。"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, tôi cùng Lucky Lilac đang vui phơi phới dạo quanh thêm nhiều nơi và có một ngày thật trọn vẹn.",
+      "jpname": "モノローグ",
+      "jptext": "その後、どこかご機嫌な\nラッキーライラックと色々なところを巡り、\n楽しく過ごしたのだった。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Nghe hay đấy ạ. Trainer-san có bộ phim nào muốn xem sẵn chưa ạ?",
+      "jpname": "ラッキーライラック",
+      "jptext": "ええですね。トレーナーさんはなにか\n観たい作品があるんですか？",
+      "choice_data_list": [
+        "Anh định tới rạp rồi mới chọn xem sao"
+      ],
+      "jpchoice_data_list": [
+        "実際に行ってから決めようかなって"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Vậy mình làm thế đi ạ. Biết đâu lại tình cờ gặp được tác phẩm hay bất ngờ thì sao.",
+      "jpname": "ラッキーライラック",
+      "jptext": "ほな、そうしましょうか。\n思わぬ出会いがあるかもしれませんね。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "À xem nào, phim có suất chiếu ngay bây giờ là――",
+      "jpname": "ラッキーライラック",
+      "jptext": "ええと、すぐに観られそうなんは――",
+      "choice_data_list": [
+        "Hình như là \"Âm Dương Sư Chung Cư Cao Tầng! Thức Tỉnh Cổ Đại\" thì phải"
+      ],
+      "jpchoice_data_list": [
+        "『タワマン陰陽師！～太古の目覚め～』かな"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Nghe cái tên đúng là không tài nào tưởng tượng nổi nội dung luôn ạ…… khoan đã――",
+      "jpname": "ラッキーライラック",
+      "jptext": "た、タイトルからは\nまるで内容が想像できないですね……って――"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Có nghệ sĩ hài mình biết đóng nữa kìa! Hô, hóa ra cũng nhận đóng cả phim kiểu này cơ đấy）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（知ってる芸人さん出てるやん！\nへ～、こんな仕事やってたんや）",
+      "choice_data_list": [
+        "……Mình xem thử phim này nhé?"
+      ],
+      "jpchoice_data_list": [
+        "……これ観てみる？"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Vào xem thử xem sao ạ. Nhỡ đâu lại là kiệt tác để đời thì sao.",
+      "jpname": "ラッキーライラック",
+      "jptext": "行ってみますか。\nもしかしたら、すごい名作かもしれませんし。"
+    },
+    {
+      "name": "",
+      "text": "Thế là chúng tôi quyết định vào xem thử bộ phim có cái tên đầy bí ẩn ấy, nào ngờ――",
+      "jpname": "モノローグ",
+      "jptext": "そうして謎のタイトルの映画を\n観てみることになったのだが――"
+    },
+    {
+      "name": "Nhân vật chính",
+      "text": "\"Phải rồi, nãy giờ quên chưa xưng tên. Tôi là Yamada=Heiandou=Ichiro. Mọi người hay gọi tôi là George.\"",
+      "jpname": "主人公",
+      "jptext": "『そういえば、名乗るのが遅れていたな。\n俺は山田＝ヘイアンドウ＝一郎だ。\nみんなはジョージと呼んでる』"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Ủa chữ George móc từ chỗ nào ra vậy hả!?）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（いやジョージ要素どこやねん！？）"
+    },
+    {
+      "name": "Nữ chính",
+      "text": "\"Thời tiết hôm nay………………………… …………………………………………………… ………………………………trời nhiều mây nhỉ.\"",
+      "jpname": "ヒロイン",
+      "jptext": "『今日の天気は………………………………\n……………………………………………………\n…………………………………………曇りね』"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Khoảng nghỉ!! Dài lê thê quá rồi đó!! Nội dung cũng đâu có gì cần dồn nén cảm xúc đâu chứ!!! Máy quay cũng đừng có đảo loạn lên một cách vô nghĩa nữa!!）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（間ァ！！　長すぎやて！！\n全然ためる内容でもないし！！！\nカメラも無駄に動かしすぎや！！）"
+    },
+    {
+      "name": "Nhân vật chính",
+      "text": "\"Nói cách khác, con quái vật như ngươi chính là căn nguyên của hiện tượng kỳ dị trong tòa chung cư cao tầng này……!\"",
+      "jpname": "主人公",
+      "jptext": "『つまりバケモノであるお前こそが、\nこのタワマンの怪異の原因……！』"
+    },
+    {
+      "name": "Quái vật",
+      "text": "\"……Đúng vậy đó. Tui chính là kẻ giật dây toàn bộ chuyện này nè. Ngươi có trừ tà nổi ta hông?\"",
+      "jpname": "バケモノ",
+      "jptext": "『――――せやねん。ワイ全ての黒幕やねん。\nオマエに俺、祓えるか～？』"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "（Sao tự dưng không đầu không cuối lại nhảy ra nói sõi thế hả!? Với lại cái giọng Kansai nửa mùa đầy khả nghi kia là cái quái gì vậy trời!!）",
+      "jpname": "ラッキーライラック",
+      "jptext": "（なにフリなくいきなり喋っとんねん！？\nしかもなんやその胡散臭い関西弁はーーッ！）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "…………",
+      "jpname": "ラッキーライラック",
+      "jptext": "…………――",
+      "choice_data_list": [
+        "……Bộ phim bá đạo thật đấy",
+        "……Bộ phim đỉnh thật đấy nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "……すごい映画だったな",
+        "……すごい映画だったね"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Vâng, thật sự luôn…… không có ai bắt bẻ nên phim cứ thế lao băng băng bằng mấy mảng miếng siêu thực――",
+      "jpname": "ラッキーライラック",
+      "jptext": "ええ、ほんまに……ツッコミ不在のまま、\nシュールなギャグで駆け抜けて――",
+      "choice_data_list": [
+        "Trước hết cái biệt danh của nam chính lấy từ đâu ra vậy nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "まず主人公の愛称はどこから？っていう"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Chuẩn luôn!! Em cũng thắc mắc y chang câu đó luôn đấy ạ. Chữ George ở đâu chui ra không biết nữa! Ngoài ra còn mấy chỗ em để ý nữa là――",
+      "jpname": "ラッキーライラック",
+      "jptext": "そう！！　ほんまにそうなんですよ。\nジョージ要素どこにあったんやっていう！\n他にも、うちが気になったのは――"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, cả hai vừa cùng nhau bắt bẻ nội dung bộ phim vừa trò chuyện rôm rả, thế mà lại vui đến lạ.",
+      "jpname": "モノローグ",
+      "jptext": "その後も映画の内容に\nふたりでツッコみながら、\nなんやかんや、楽しく会話をしたのだった。"
+    }
+  ]
+}

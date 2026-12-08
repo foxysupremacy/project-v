@@ -1,0 +1,612 @@
+{
+  "title": "Với tư cách là Cầu Nối",
+  "jptitle": "架け橋として",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, khi tôi cùng Loves Only You đi tới đường chạy để tập luyện thì――",
+      "jpname": "モノローグ",
+      "jptext": "ある日、トレーニングをするために\nラヴズオンリーユーとコースに向かうと――",
+      "choice_data_list": [
+        "Ủa, chưa đặt được lịch đường chạy sao!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ、コースの予約が取れていない！？"
+      ]
+    },
+    {
+      "name": "Trainer của học viện",
+      "text": "Chắc thế rồi. Trên ứng dụng ghi giờ này bên tôi dùng mà. ...Thấy chưa. Kín lịch rồi đấy?",
+      "jpname": "学園のトレーナー",
+      "jptext": "じゃないかなぁ。アプリだとこの時間は\nうちのほうで使うことになってるし。\n……ほら。もう埋まってるだろ？",
+      "choice_data_list": [
+        "Th-Thật luôn. Không có tên mình...!"
+      ],
+      "jpchoice_data_list": [
+        "ほ、本当だ。名前がない……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chẳng hay khâu thủ tục đã sót ở đâu rồi. Dù sao nếu cứ thế này thì toàn bộ lịch tập hôm nay sẽ đổ bể mất...!",
+      "jpname": "モノローグ",
+      "jptext": "どこかで手続きに漏れがあったのだろうか。\nとにかくこのままだと、今日一日の\nトレーニングの予定が崩れてしまう……！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "――Trainer-kun ơi. Mình kiểm tra lại lịch trình hôm nay một chút nhé?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "――トレーナーくんっ。\n一回、今日のスケジュールを確認しよ？",
+      "choice_data_list": [
+        "Hả...?"
+      ],
+      "jpchoice_data_list": [
+        "えっ……？"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "――Trainer-chan ơi. Mình kiểm tra lại lịch trình hôm nay một chút nhé?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "――トレーナーちゃんっ。\n一回、今日のスケジュールを確認しよ？",
+      "choice_data_list": [
+        "Hả...?"
+      ],
+      "jpchoice_data_list": [
+        "えっ……？"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Cùng nhau xem lại thì em tin chắc sẽ nghĩ ra cách hay thôi mà. ――Nào, đi thôi♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "一緒に確認すれば、\nきっといい方法が思いつくと思うの。\n――ほら、行こ♪"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Á――Nhìn kìa, Trainer-kun! Tầm giờ này thì hồ bơi dùng được ngay luôn đấy!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "あっ――見て、トレーナーくん！\n今からだと、プールならすぐに使えそう！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Á――Nhìn kìa, Trainer-chan! Tầm giờ này thì hồ bơi dùng được ngay luôn đấy!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "あっ――見て、トレーナーちゃん！\n今からだと、プールならすぐに使えそう！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Nếu vậy, mình đẩy bài tập bơi vốn định làm lên trước, rồi nối thẳng sang tập gym... Đấy, vừa giảm được thời gian di chuyển, nghe ổn quá còn gì?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "だったら、元々予定していたプールトレを\n前倒しにして、ジムトレに接続させたら……\nほら、移動時間も減らせてよさそうじゃない？",
+      "choice_data_list": [
+        "Ồ, đúng thật...!"
+      ],
+      "jpchoice_data_list": [
+        "おぉ、確かに……！"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Với lại, khung giờ chiều tối này hình như đường chạy dăm gỗ vẫn còn trống sát nút đấy. Mình đăng ký trước từ giờ luôn đi♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "あとあと、夕方のこの枠はまだギリギリ\nウッドチップコースが空いてるみたいよ。\n今から申請しておきましょ♪"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Xong nếu giữ được suất đó thì mình tập chạy như dự định ban đầu, còn không được thì chuyển sang chạy vòng ngoài, vậy có ổn không nhỉ?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "で、押さえられたら最初にやる予定だった\nラントレをして、ダメそうだったら\n外周にする感じとかはどうかな？",
+      "choice_data_list": [
+        "Ừ, như vậy có vẻ cũng khớp với mục tiêu hôm nay đấy!",
+        "Ừ, như vậy cũng hợp với mục tiêu hôm nay đấy!"
+      ],
+      "jpchoice_data_list": [
+        "うん、それなら今日の目標にも合いそうだ！",
+        "うん、それなら今日の目標にも合いそう！"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Tuyệt♪ Vậy thì hôm nay mình cứ triển khai theo hướng đó nha♡",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "やった♪　それじゃあ、\n今日はそんな感じでいきましょ♡",
+      "choice_data_list": [
+        "Cảm ơn em, Loves...!"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう、ラヴズ……！"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Không có gì đâu, em cũng mừng vì giúp được một tay mà. Lúc khó khăn thì đúng là phải yêu thương giúp đỡ nhau nhỉ♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "ううん、私のほうも力になれてよかったわ。\n困ったときはやっぱり、助け愛よね♪"
+    },
+    {
+      "name": "",
+      "text": "...Dù em ấy nói vậy, nhưng thực tế là tôi chỉ đơn phương được em ấy cứu nguy mà thôi. Thân là Trainer mà thấy thẹn quá đi mất.",
+      "jpname": "モノローグ",
+      "jptext": "……彼女はそう言うものの、実際のところ、\n自分がただ一方的に助けられただけである。\nトレーナーとしては情けない限りだ。",
+      "choice_data_list": [
+        "Mà công nhận... em xử lý nhanh nhạy thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "それにしても……すごい手際だったよ"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hì hì, cảm ơn nhé♪ Lần này thói quen thường ngày có ích thật đấy.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "ふふっ、ありがと♪\n今回は習慣が役に立ったみたいね。",
+      "choice_data_list": [
+        "Thói quen ư?"
+      ],
+      "jpchoice_data_list": [
+        "習慣？"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "――Khi điều hành cộng đồng ấy, em phải nhìn chằm chằm vào lịch trình suốt luôn.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "――コミュの運営をしているとね、\nスケジュールとにらめっこすることが\nすごく多いの。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Từ quỹ thời gian có thể phát sóng mỗi ngày, em tính toán số buổi, cân nhắc thời điểm đăng bài lên mạng xã hội, rồi chuẩn bị cập nhật blog hay các nội dung nữa...",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "一日に配信できる時間から、枠数を計算して、\nSNSの投稿タイミングを考えたり、\nブログとかコンテンツ更新の準備して……。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Chưa kể lúc đang làm thì gặp trục trặc thiết bị, hay phát sinh vài việc vặt mới――chuyện ngoài dự tính nhiều vô kể luôn ấy.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "とかいってたら、機材トラブルだったり、\nちょっとした新しい用事ができたり――\n想定外なんて、たくさんあるわ。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Chính vì vậy, để dù có chuyện gì xảy ra cũng xoay xở được, em luôn tập thói quen tính sẵn trong đầu.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "だからこそ、\nどんなことが起きてもいいように、\n常に頭の中で考えるようにしているの。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "――Làm vậy thì em và mọi người lúc nào cũng có thể tận hưởng khoảng thời gian cực kỳ loves bên nhau, đúng không nào?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "――そうしたら、私とみんなが\nいつだって一番ラヴい時間を過ごせるでしょ？",
+      "choice_data_list": [
+        "Ra vậy, đó chính là 'thói quen'..."
+      ],
+      "jpchoice_data_list": [
+        "なるほど、それが『習慣』……"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Chính xác luôn♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "そういうこと♪"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "...Nhưng mà này, Trainer-kun. Em mong anh đừng quên điều này――",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "……でもね、トレーナーくん。\n忘れないでほしいんだけど――"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "...Nhưng mà này, Trainer-chan. Em mong chị đừng quên điều này――",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "……でもね、トレーナーちゃん。\n忘れないでほしいんだけど――"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hôm nay em có thể phụ giúp điều chỉnh lịch trình là nhờ Trainer-kun đã lập sẵn một kế hoạch tập luyện thật bài bản đó biết không?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "今日私が調整の手助けをできたのは、\nトレーナーくんがしっかりとした\nトレーニング計画を作ってくれたからだよ？"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hôm nay em có thể phụ giúp điều chỉnh lịch trình là nhờ Trainer-chan đã lập sẵn một kế hoạch tập luyện thật bài bản đó biết không?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "今日私が調整の手助けをできたのは、\nトレーナーちゃんがしっかりとした\nトレーニング計画を作ってくれたからだよ？"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Kiểu như không có nguyên liệu thì chẳng thể nấu ăn ấy? Nhờ có định hướng chung nên em không bị phân vân khi quyết định, và nhờ có kế hoạch gốc nên mới sắp xếp lại được.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "素材がないと料理はできない、みたいな？\n共有された方針があるから判断に迷わないし、\n元々の計画があるから組み換えができるの。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Nghĩ vậy thì thấy chưa nào! Hai đứa mình đúng là đã yêu thương hỗ trợ nhau quá ăn ý còn gì?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "そう思ったら、ほら！\n私たち、しっかり助け愛してるでしょ？",
+      "choice_data_list": [
+        "Loves..."
+      ],
+      "jpchoice_data_list": [
+        "ラヴズ……"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Nào, đi thôi♪ Em đang ngứa ngáy chân tay muốn vận động ngay lắm rồi đây!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "さ、行きましょ♪\n私、早く体動かしたくて\nウズウズしてるんだから！"
+    },
+    {
+      "name": "",
+      "text": "――Buổi tập sau đó, nhờ có Loves Only You mà đã diễn ra suôn sẻ và đầy ý nghĩa...",
+      "jpname": "モノローグ",
+      "jptext": "――その後のトレーニングは、\nラヴズオンリーユーのおかげで\n無事有意義なものにすることができた……。"
+    },
+    {
+      "name": "",
+      "text": "――Đêm hôm đó.",
+      "jpname": "モノローグ",
+      "jptext": "――その日の夜。"
+    },
+    {
+      "name": "Cô Nàng Hay Bỏ Dở",
+      "text": "\"――Ra là thế. Vậy là cậu được Loves-chan cứu một bàn thua trông thấy luôn à\"",
+      "jpname": "三日坊主系女子",
+      "jptext": "『――なるほどね～。\nそれでラヴズちゃんにすっかり\n助けられちゃったと』"
+    },
+    {
+      "name": "Ông Chú Tập Tạ",
+      "text": "\"Em ấy vốn tháo vát lắm mà. Chà, về phía Cầu Nối-san thì chắc vừa mừng lại vừa có chút ấm ức nhỉ...\"",
+      "jpname": "筋トレ中年",
+      "jptext": "『彼女はしっかり者ですからね。\nまぁ架け橋さんとしては、\n嬉しいやら悔しいやらでしょうけど……』",
+      "choice_data_list": [
+        "\"Vâng, đúng y như vậy luôn ạ...\""
+      ],
+      "jpchoice_data_list": [
+        "『いや、本当にそのとおりで……』"
+      ]
+    },
+    {
+      "name": "",
+      "text": "...Tôi đã kể lại với mọi người trong cộng đồng về chuyện xảy ra hôm nay.",
+      "jpname": "モノローグ",
+      "jptext": "……自分はコミュメンのみんなに、\n今日起きたことについて共有していた。"
+    },
+    {
+      "name": "",
+      "text": "Hành động này có một lý do rất rõ ràng. Đó là――",
+      "jpname": "モノローグ",
+      "jptext": "この行動には、明確な理由がある。\nそれは――",
+      "choice_data_list": [
+        "\"Tôi muốn trở thành chỗ dựa vững chắc hơn nữa cho em ấy\""
+      ],
+      "jpchoice_data_list": [
+        "『もっと、彼女の助けになりたいんです』"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trước đây tôi từng tuyên bố trước mặt mọi người rằng sẽ 'đưa Loves Only You vươn ra thế giới'. Tôi ý thức rất rõ đó là vai trò của mình.",
+      "jpname": "モノローグ",
+      "jptext": "『ラヴズオンリーユーを世界に届ける』と、\n以前にみんなの前で宣言した。\nそれが自分の役目だと強く自覚してはいる。"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng, điều thực sự quan trọng là ước mơ của Loves Only You trở thành hiện thực. Chứ không phải việc bản thân tôi có tự mình làm tròn bổn phận hay không.",
+      "jpname": "モノローグ",
+      "jptext": "だが、真に大切なのは、\nラヴズオンリーユーの夢が叶うことだ。\n自分が役目を果たせるかどうかではない。"
+    },
+    {
+      "name": "",
+      "text": "Bởi vậy, tuyệt đối không được cố chấp ôm đồm giải quyết mọi thứ một mình. Tôi nên nhờ cậy đến những người đồng chí luôn dõi theo em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "故に、ひとりで全てを解決することに\n決して拘ってはいけない。頼るべきなのだ。\n彼女を見守る同志たちに。",
+      "choice_data_list": [
+        "\"Xin mọi người hãy cho tôi mượn chút ý kiến được không ạ\""
+      ],
+      "jpchoice_data_list": [
+        "『どうか、知恵を貸してくれませんか』"
+      ]
+    },
+    {
+      "name": "Dân Cày@Công Tác Nước Ngoài",
+      "text": "\"――Hay quá chứ lị. Cậu chịu mở lời nhờ bọn này thế thì lúc nào cũng hoan nghênh hết mình\"",
+      "jpname": "働き者＠海外赴任",
+      "jptext": "『――いいじゃんか。\nそうやって頼ってくれるのは、大歓迎だぜ』"
+    },
+    {
+      "name": "Thầy Giáo Nhiệt Huyết",
+      "text": "\"Bọn tôi cũng chung một tấm lòng thôi. Vì lúc nào cũng muốn giúp sức cho em ấy mà\"",
+      "jpname": "熱血先生",
+      "jptext": "『俺たちも気持ちは同じ。\nいつだって彼女の助けになりたいからな』"
+    },
+    {
+      "name": "Cô Nàng Hay Bỏ Dở",
+      "text": "\"Đã quyết thế thì cùng nhau nghĩ ngay đi nào! Cách để 'Cầu Nối' có thể giúp Loves-chan nhiều hơn nữa ấy!\"",
+      "jpname": "三日坊主系女子",
+      "jptext": "『そうと決まれば、早速みんなで考えよ？\n“架け橋”がもっとラヴズちゃんの\n助けになれる方法をさ！』",
+      "choice_data_list": [
+        "\"Xin cảm ơn mọi người rất nhiều...!\""
+      ],
+      "jpchoice_data_list": [
+        "『ありがとうございます……！』"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, tôi nhờ cậy trí tuệ của các thành viên cộng đồng, nhận được những lời khuyên để giúp ích nhiều hơn cho Loves Only You――",
+      "jpname": "モノローグ",
+      "jptext": "こうしてコミュメンの知恵を借りて、\n自分がもっとラヴズオンリーユーの\n役に立つためのアドバイスをもらい――"
+    },
+    {
+      "name": "",
+      "text": "――Vài ngày sau.",
+      "jpname": "モノローグ",
+      "jptext": "――後日。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hả!? Được phép phát sóng cả buổi tập trên đường chạy luôn sao?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "えっ！？\nコースでのトレーニングも配信していいの？",
+      "choice_data_list": [
+        "Ừ, anh đã xin được giấy phép rồi đấy"
+      ],
+      "jpchoice_data_list": [
+        "うん、許可はもらってきたよ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tuy bị giới hạn về thời gian và đoạn đường, nhưng tôi đã thương lượng được với phía học viện để xin phép phát sóng cảnh em ấy tập luyện cho cộng đồng xem.",
+      "jpname": "モノローグ",
+      "jptext": "時間と区間は限られるが、彼女の\nコミュニティに対しトレーニングの様子を\n配信する許可を、学園側に交渉できた。"
+    },
+    {
+      "name": "",
+      "text": "Bằng việc chuẩn bị thiết bị và tự mình quay phim, tôi có thể truyền tải hình ảnh của em ấy tới các thành viên cộng đồng theo một cách chưa từng có. Điều đó chắc chắn――",
+      "jpname": "モノローグ",
+      "jptext": "機材を用意し自分が撮影することで、\nこれまでにない形で彼女の姿を\nコミュメンに届けられる。それはきっと――"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Áaaaaa! Quá ư là loves luôn!!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "～～～～～～っ！\nラヴい！！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Trainer-kun, cảm ơn anh nhiều thật nhiều luôn ấy! Dáng vẻ lúc chạy ấy mà, có cố thế nào một mình em cũng khó mà tự quay được...!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "トレーナーくん、ほんっとにありがとう！\n走ってる姿って、ど～してもひとりじゃ\n撮影が難しくて……！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Trainer-chan, cảm ơn chị nhiều thật nhiều luôn ấy! Dáng vẻ lúc chạy ấy mà, có cố thế nào một mình em cũng khó mà tự quay được...!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "トレーナーちゃん、ほんっとにありがとう！\n走ってる姿って、ど～してもひとりじゃ\n撮影が難しくて……！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hơn nữa để lọt hình các bạn khác đang tập vào khung hình là điều tối kỵ nên rào cản cao lắm, vậy mà không ngờ lại xin được phép giúp em luôn chứ!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "それに他の子のトレーニングが映り込むのは\nNGだからハードル高かったんだけど、\nまさか許可をとりつけてくれるなんて～！",
+      "choice_data_list": [
+        "Mọi người cũng đang mong được thấy dáng vẻ nỗ lực của em lắm đấy",
+        "Mọi người cũng đang mong được thấy dáng vẻ nỗ lực của em lắm đó"
+      ],
+      "jpchoice_data_list": [
+        "みんなも、君の頑張る姿を見たがってるよ",
+        "みんなも、貴方の頑張る姿を見たがってるよ"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Vâng, vâng! Em cũng muốn khoe với mọi người lắm luôn ấy!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "うん、うん！\n私もすっごくみんなに見せたかった！",
+      "choice_data_list": [
+        "Với lại, anh sẽ bình luận giải thích bài tập luôn cho",
+        "Với lại, chị sẽ bình luận giải thích bài tập luôn cho"
+      ],
+      "jpchoice_data_list": [
+        "あと、トレーニングの解説を俺がするよ",
+        "あと、トレーニングの解説を私がするよ"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Oa...! Hay quá đi mất! Như vậy mọi người chắc chắn sẽ càng hào hứng xem buổi tập của em hơn nữa...!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "わぁっ……！　いいわね、それ！\nみんなもっと私のトレーニングを\n楽しんで見てくれそう……！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Ôi trời ơi, em nôn nóng muốn phát sóng ngay chẳng chịu nổi nữa rồi! Chuẩn bị thôi nào, Trainer-kun.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "ああもう、早く配信したくて\n我慢できなくなってきちゃった！\n準備しましょ、トレーナーくんっ。",
+      "choice_data_list": [
+        "(Được rồi, trông em ấy hừng hực khí thế rồi đấy...!)"
+      ],
+      "jpchoice_data_list": [
+        "（よし、燃えてるみたいだ……！）"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Ôi trời ơi, em nôn nóng muốn phát sóng ngay chẳng chịu nổi nữa rồi! Chuẩn bị thôi nào, Trainer-chan.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "ああもう、早く配信したくて\n我慢できなくなってきちゃった！\n準備しましょ、トレーナーちゃんっ。",
+      "choice_data_list": [
+        "(Được rồi, trông em ấy hừng hực khí thế rồi đấy...!)"
+      ],
+      "jpchoice_data_list": [
+        "（よし、燃えてるみたいだ……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Ý tưởng phát sóng trực tiếp buổi tập hay giải thích nội dung cho người xem đều là thành quả từ buổi bàn bạc với các thành viên cộng đồng.",
+      "jpname": "モノローグ",
+      "jptext": "トレーニングの生配信や、\n内容をリスナーに解説するアイディアは、\n全てコミュメンとの相談で生まれたものだ。"
+    },
+    {
+      "name": "",
+      "text": "Và những điều ấy ngay lúc này đang trở thành nguồn động lực to lớn giúp nâng cao tinh thần cho Loves Only You...!",
+      "jpname": "モノローグ",
+      "jptext": "そしてこれらは、今まさに\nラヴズオンリーユーのモチベーションを\n高める大きな助けとなっている……！",
+      "choice_data_list": [
+        "...Thật tốt vì đã nhờ mọi người giúp sức"
+      ],
+      "jpchoice_data_list": [
+        "……みんなの力を借りて、よかった"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hả? Mọi người là sao cơ――",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "えっ？　みんなって――"
+    },
+    {
+      "name": "",
+      "text": "Vì cũng chẳng có lý do gì phải giấu giếm, tôi bèn nói thật với em ấy rằng đề xuất lần này được nảy ra sau khi bàn bạc cùng mọi người trong cộng đồng.",
+      "jpname": "モノローグ",
+      "jptext": "特に隠す理由もないので、今回の提案は\nコミュメンのみんなとの相談で\n思いついたことを彼女に明かした。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "――...Thì ra là thế.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "――……そうだったんだ。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "...Quả nhiên, Trainer-kun tuyệt vời thật đấy.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "……やっぱり、\nトレーナーくんはすごいね。",
+      "choice_data_list": [
+        "Không, anh đâu có――",
+        "Không, chị đâu có――"
+      ],
+      "jpchoice_data_list": [
+        "いや、俺はそんな――",
+        "いや、私はそんな――"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "...Quả nhiên, Trainer-chan tuyệt vời thật đấy.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "……やっぱり、\nトレーナーちゃんはすごいね。",
+      "choice_data_list": [
+        "Không, anh đâu có――",
+        "Không, chị đâu có――"
+      ],
+      "jpchoice_data_list": [
+        "いや、俺はそんな――",
+        "いや、私はそんな――"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Không đâu. Tuyệt thật mà.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "ううん。すごいよ。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Bởi vì anh luôn suy nghĩ thấu đáo cho những điều em trân trọng, những điều em muốn làm, rồi biến chúng thành hiện thực――",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "だって君は、\n私の大事なもの、したいこと、\nちゃんと考えてくれて、叶えてくれる――"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Bởi vì chị luôn suy nghĩ thấu đáo cho những điều em trân trọng, những điều em muốn làm, rồi biến chúng thành hiện thực――",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "だってあなたは、\n私の大事なもの、したいこと、\nちゃんと考えてくれて、叶えてくれる――"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Đã kết nối sức mạnh của tất cả mọi người lại với nhau. Và sẵn sàng nỗ lực vì điều đó...!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "みんなの力を繋げてくれる。\nそのために努力ができる……！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Đó là điều... không phải ai cũng làm được đâu. Em nghĩ đó chính là thế mạnh của Trainer-kun đấy.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "それは……誰にでもできることじゃない。\nトレーナーくんの、強みだと思うわ。",
+      "choice_data_list": [
+        "――――"
+      ],
+      "jpchoice_data_list": [
+        "――――"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Đó là điều... không phải ai cũng làm được đâu. Em nghĩ đó chính là thế mạnh của Trainer-chan đấy.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "それは……誰にでもできることじゃない。\nトレーナーちゃんの、強みだと思うわ。",
+      "choice_data_list": [
+        "――――"
+      ],
+      "jpchoice_data_list": [
+        "――――"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Cho nên hãy tự tin lên nữa nhé♪ Sau này em vẫn sẽ trông cậy thật nhiều đấy♡",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "だから、もっと自信もって♪\nこれからも、いっぱい頼りにしているから♡",
+      "choice_data_list": [
+        "...! Ừ!",
+        "...! Ừm!"
+      ],
+      "jpchoice_data_list": [
+        "……！ああ！",
+        "……！うん！"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "――Yaaa!!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "――やぁぁッ！！"
+    },
+    {
+      "name": "Khung bình luận",
+      "text": "\"Khí thế ghê...!\" \"Ngầu quá đi\" \"Cảm giác chân thực đỉnh thật!\" \"Cố lên nào!!\" \"Tuyệt vời lắm, Loves-chan!\"",
+      "jpname": "コメント欄",
+      "jptext": "『すごい迫力……！』『かっこいい～』\n『臨場感やば！』『がんばれー！！』\n『ステキだよ、ラヴちゃん！』",
+      "color_text_info_list": [
+        "Loves"
+      ],
+      "jpcolor_text_info_list": [
+        "ラヴ"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hì hì♪ Vẫn còn tiếp tục nữa đây!!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "ふふっ♪\nまだまだいくわよ～っ！！"
+    },
+    {
+      "name": "",
+      "text": "...Với tư cách là Trainer của em ấy, tôi sẽ hợp sức cùng các thành viên cộng đồng để nâng đỡ cho em.",
+      "jpname": "モノローグ",
+      "jptext": "……彼女のトレーナーとして、\nコミュメンと力を合わせて、支えよう。"
+    },
+    {
+      "name": "",
+      "text": "Nhìn Loves Only You sải bước đầy hào hứng, tôi một lần nữa tự nhủ lòng mình như thế――",
+      "jpname": "モノローグ",
+      "jptext": "楽しげに駆けるラヴズオンリーユーを見て、\nそう改めて決意したのだった――"
+    }
+  ]
+}

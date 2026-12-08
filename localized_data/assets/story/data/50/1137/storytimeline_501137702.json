@@ -1,0 +1,396 @@
+{
+  "title": "Ngưỡng mộ \"Chương 1\"",
+  "jptitle": "『第1話』に憧れて",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Trên đường đi chơi, chúng tôi ghé vào một quán cà phê nhà cổ để nghỉ chân --",
+      "jpname": "モノローグ",
+      "jptext": "お出かけの途中で、\n休憩に古民家カフェに立ち寄った――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ồ, không gian có nét cổ kính quá anh nhỉ! Sự kết hợp giữa xưa và nay...... y như một kiệt tác được làm lại vậy đó!",
+      "jpname": "キセキ",
+      "jptext": "へ～、趣がありますね！　新旧の融合……\nまるでリメイクされた名作みたいです！",
+      "choice_data_list": [
+        "Đồ bài trí cũng đẹp thật đấy em",
+        "Những món đồ trang trí cũng đẹp em nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "調度品も素敵だな",
+        "調度品も素敵だね"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Vâng! Từ tranh cuộn treo tường, bình gốm...... đến cả chú mèo thần tài kia nữa! À, cho em chụp ảnh lại làm tư liệu vẽ có được không ạ!?",
+      "jpname": "キセキ",
+      "jptext": "はい！　掛け軸に、壺に……あの招き猫も！\nあのっ、資料用に写真撮っていいですか！？"
+    },
+    {
+      "name": "Chủ quán cà phê",
+      "text": "Xin mời xin mời, cứ tự nhiên nhé. Thật ra lúc tôi mua lại căn nhà cổ này, mấy món đó đều được tìm thấy từ nhà kho phía sau đấy.",
+      "jpname": "カフェのオーナー",
+      "jptext": "どうぞどうぞ、構いませんよ。\n実は、この古民家を買い取った時に、\n裏にあった蔵から出てきたものでしてね。",
+      "choice_data_list": [
+        "Ngoài ra còn nhiều món đồ như thế này nữa ạ?"
+      ],
+      "jpchoice_data_list": [
+        "他にも、こういう品がいろいろと？"
+      ]
+    },
+    {
+      "name": "Chủ quán cà phê",
+      "text": "Đúng vậy đấy, vẫn còn nhiều đến mức chưa bày hết ra được cơ...... Nếu hai vị không phiền, có muốn vào xem thử không?",
+      "jpname": "カフェのオーナー",
+      "jptext": "そうなんですよ、\nまだまだ飾り切れないくらいあって……。\nよろしければ、見ていかれますか？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hả, được thế thật sao ạ!? Nhất định rồi ạ!",
+      "jpname": "キセキ",
+      "jptext": "えっ、いいんですか！？\nぜひ！"
+    },
+    {
+      "name": "Chủ quán cà phê",
+      "text": "Đây là nhà kho đấy. Hai người chú ý bước chân nhé. Tại dù sao tôi cũng chưa dọn dẹp xong xuôi hẳn.",
+      "jpname": "カフェのオーナー",
+      "jptext": "ここが蔵です。足元に気をつけて下さいね。\nなにぶん、まだ整理しきれてないものでして。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Oa...... Á, cái này là dụng cụ ngày xưa từng thấy trong sách giáo khoa này! Trông hoành tráng thật đấy ạ! Cứ như sắp tìm thấy báu vật gia truyền có lịch sử lâu đời tới nơi rồi!",
+      "jpname": "キセキ",
+      "jptext": "うわぁ～……あ、これ、教科書に載ってた\n昔の道具だ！　なんか、壮観ですね！\n由緒正しいお宝とかありそう！"
+    },
+    {
+      "name": "Chủ quán cà phê",
+      "text": "Haha, đúng là vậy thật. Biết đâu trong này lại có món đồ nên đem quyên góp cho bảo tàng cũng nên.",
+      "jpname": "カフェのオーナー",
+      "jptext": "あはは、確かに。もしかしたら、\n博物館に寄贈したほうがいい物も\nあるかもしれません。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Á, ui da!",
+      "jpname": "キセキ",
+      "jptext": "あっ、いて！",
+      "choice_data_list": [
+        "Sao thế em, có sao không!?"
+      ],
+      "jpchoice_data_list": [
+        "どうしたの、大丈夫！？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ưm, vừa nãy tự dưng có cái gì...... rơi trúng đầu em --",
+      "jpname": "キセキ",
+      "jptext": "んっ、なんか今……\n頭に降ってきて――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Cái này, là......",
+      "jpname": "キセキ",
+      "jptext": "……これ、は……。",
+      "choice_data_list": [
+        "......Ngọc Magatama à?"
+      ],
+      "jpchoice_data_list": [
+        "……勾玉？"
+      ]
+    },
+    {
+      "name": "Chủ quán cà phê",
+      "text": "Ủa, thứ như thế này...... lần trước tôi xem qua có thấy đâu nhỉ?",
+      "jpname": "カフェのオーナー",
+      "jptext": "えっ、そんなもの……\n前に見た時、あったかな？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Một viên ngọc Magatama kỳ lạ được cất giấu trong nhà kho. Thế mà hôm nay lại vô tình được tìm thấy......",
+      "jpname": "キセキ",
+      "jptext": "……蔵にしまわれていた、不思議な勾玉。\nそれが、今日、偶然見つかった……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "C-cái này là --",
+      "jpname": "キセキ",
+      "jptext": "こ、これは――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Câu chuyện...... bắt đầu chuyển động rồi!",
+      "jpname": "キセキ",
+      "jptext": "物語が――動くッ！",
+      "choice_data_list": [
+        "Ý em là sao cơ?"
+      ],
+      "jpchoice_data_list": [
+        "どういうこと？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Mô-típ kinh điển trong manga đó anh! Kiểu như từ báu vật cất trong nhà kho có linh hồn trú ngụ chui ra, hoặc gặp gỡ yêu quái từng bị phong ấn trong kho chẳng hạn!",
+      "jpname": "キセキ",
+      "jptext": "漫画あるあるですよ！　蔵にしまわれていた\nお宝から、憑いていたものが出てきたり！\n蔵に封印されていた妖怪と出会ったり！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Khoảnh khắc nhân vật chính gặp gỡ thứ đang ngủ yên trong nhà kho -- chính là lúc câu chuyện mở màn đấy ạ!",
+      "jpname": "キセキ",
+      "jptext": "蔵で眠っていたものと主人公が出会ったとき\n――物語が、始まるんです！",
+      "choice_data_list": [
+        "Đúng là diễn biến hay gặp thật nhưng mà..."
+      ],
+      "jpchoice_data_list": [
+        "たしかによくある展開だけど"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Không thể nào nhầm đi đâu được đâu ạ! Một viên ngọc Magatama mà ngay cả ông chủ quán cũng chưa từng thấy lại rơi trúng đầu em cơ mà!?",
+      "jpname": "キセキ",
+      "jptext": "そうとしか思えないですよー！\nオーナーさんも見たことがない勾玉が、\n頭上に降ってきたんですよ！？"
+    },
+    {
+      "name": "Chủ quán cà phê",
+      "text": "Công nhận cũng lạ thật đấy nhỉ...... Nếu em thích thì tôi xin tặng lại cho em đấy.",
+      "jpname": "カフェのオーナー",
+      "jptext": "そうですねぇ、確かに。\n……よろしければ、そちらは差し上げます。",
+      "choice_data_list": [
+        "Ấy, biết đâu đó lại là đồ quý giá thì sao ạ......!"
+      ],
+      "jpchoice_data_list": [
+        "そんな、貴重なものかもしれないのに……！"
+      ]
+    },
+    {
+      "name": "Chủ quán cà phê",
+      "text": "Hì hì, nhìn hai vị vui vẻ hào hứng thế này, tự dưng tôi cũng thấy thú vị lây theo rồi. Nếu không chê thì cứ giữ lấy làm kỷ niệm nhé.",
+      "jpname": "カフェのオーナー",
+      "jptext": "ふふ、こんなに楽しそうな様子を見ていたら、\n私もなんだか、面白くなっちゃいました。\nよろしければ、記念にお持ちください。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Oa...... Em xin cảm ơn nhiều lắm ạ!",
+      "jpname": "キセキ",
+      "jptext": "わあぁ……ありがとうございますっ！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hì hì, hì hì......♪",
+      "jpname": "キセキ",
+      "jptext": "えへっ、えへへ……♪",
+      "choice_data_list": [
+        "Trông em vui ra mặt luôn kìa",
+        "Em có vẻ tâm đắc lắm nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "ご機嫌だな",
+        "ご機嫌だね"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Anh nhìn ra luôn ạ? Hì, tại vì...... chuyện này vui lắm chứ bộ!",
+      "jpname": "キセキ",
+      "jptext": "わかります？　いやぁ、だって……\n楽しくないですかっ？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Những thứ bị phong ấn từ ngàn xưa, hay cuộc chạm trán với thế lực bí ẩn...... Nhỡ đâu nhờ một cơ duyên nào đó mà thành sự thật thì sao!",
+      "jpname": "キセキ",
+      "jptext": "古から封印されたものとか、未知との遭遇……\nもし、なんかのきっかけで実現しちゃったら！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nếu gặp được thì đầu tiên nên nói câu gì đây ta? Phải có màn gặp gỡ thật kịch tính mới được. Đã mất công thế này rồi mà! Tất cả phụ thuộc vào câu mở lời đầu tiên đấy......!",
+      "jpname": "キセキ",
+      "jptext": "会ったら、まずなにを言おうかな～？\n劇的な出会いがいいなぁ。せっかくだもん！\n第一声に全部かかってるぞ～……！",
+      "choice_data_list": [
+        "(Trông em ấy vui thật đấy......)"
+      ],
+      "jpchoice_data_list": [
+        "（楽しそうだなぁ……）"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Mà khoan, chuyện đang lẩm bẩm một mình rồi bất ngờ có tiếng đáp lại cũng là mô-típ quen lắm đúng không nhỉ?",
+      "jpname": "キセキ",
+      "jptext": "……そういえば、ひとりごとに\n不意に返事があるとか、あるあるだよね？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Chà, tự dưng lại được tặng một viên ngọc Magatama xịn xò quá đi mất. Cảm giác cứ như có điều gì đó ghê gớm lắm ấy nhỉ......?",
+      "jpname": "キセキ",
+      "jptext": "……あーあ、すごい勾玉もらっちゃったな～。\nなんか、すごい気がするな～……？",
+      "choice_data_list": [
+        "Em vừa nói gì à?"
+      ],
+      "jpchoice_data_list": [
+        "何か言った？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hả? À, không có gì ạ! ......Ấy!",
+      "jpname": "キセキ",
+      "jptext": "え？　あ、いや！\n……あっ！"
+    },
+    {
+      "name": "",
+      "text": "(Tủm)",
+      "jpname": "モノローグ",
+      "jptext": "（ぽちゃんっ）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Áá!? Viên ngọc Magatama rơi xuống hồ nước mất rồi!?",
+      "jpname": "キセキ",
+      "jptext": "あーー！？\n勾玉が池の中に！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "À, nhưng mà khoan! Biết đâu lại có mô-típ vô tình rơi xuống nước rồi thức tỉnh sức mạnh thì sao......!",
+      "jpname": "キセキ",
+      "jptext": "あ、でもでも！\n偶然、水の中に落ちて復活パターンとか……！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Không có gì nhỉ! Trainer-san, em xin lỗi! Anh tìm giúp em với ạ!",
+      "jpname": "キセキ",
+      "jptext": "……。ないか！\nトレーナーさん、すみません！\n一緒に捜してください！",
+      "choice_data_list": [
+        "Hảả!?"
+      ],
+      "jpchoice_data_list": [
+        "ええ！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau đó nữa, Kiseki cứ nghĩ ra trò gì là lại thử ngay trò nấy, thử hết lần này đến lần khác --",
+      "jpname": "モノローグ",
+      "jptext": "その後も、キセキは思いついては試し、\n思いついては試し……――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ưm, mãi mà chẳng thấy có hiện tượng gì xảy ra cả nhỉ.",
+      "jpname": "キセキ",
+      "jptext": "う～ん、なかなか起きないですねぇ。",
+      "choice_data_list": [
+        "Không có chuyện gì xảy ra tức là......"
+      ],
+      "jpchoice_data_list": [
+        "何もないってことは……"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Không, nhưng mà! Bỏ cuộc bây giờ vẫn còn sớm lắm! Mấy chuyện kiểu này phải đợi tới đêm khuya khi mọi người ngủ say hết. Lúc không ai hay biết thì tình thế mới bắt đầu chuyển biến......!",
+      "jpname": "キセキ",
+      "jptext": "いや、でも！　諦めるのは早いです！\nこういうのは、夜、寝静まったとき。\n人知れず事態が動くこともあって……！"
+    },
+    {
+      "name": "Chủ quán cà phê",
+      "text": "-- À, may quá, hai vị vẫn còn ở đây! Xin lỗi nhé, về viên ngọc Magatama lúc nãy, có chuyện này tôi phải báo lại ngay......!",
+      "jpname": "カフェのオーナー",
+      "jptext": "――ああ、よかった、ここにいらっしゃった！\nすみません、先ほどの勾玉につきまして、\nお伝えするべきことが……！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ông chủ quán ơi! Ủa, ông vừa phát hiện ra bí mật gì sao ạ!?",
+      "jpname": "キセキ",
+      "jptext": "オーナーさん！\nえっ、なにかわかったんですか！？"
+    },
+    {
+      "name": "Chủ quán cà phê",
+      "text": "Chà, chuyện là thế này...... Hóa ra thứ đó là do vợ tôi tự tay làm ra......",
+      "jpname": "カフェのオーナー",
+      "jptext": "いやぁ、それが……\nあれは妻が手作りしたものらしく……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hả, đồ tự làm ạ! Đỉnh quá, không ngờ lại có thể mài đẹp được đến mức này luôn ấy!",
+      "jpname": "キセキ",
+      "jptext": "えっ、手作り！　すごいっ、\nこんなに綺麗にできるものなんですね～！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "............Hả? Tự làm......?",
+      "jpname": "キセキ",
+      "jptext": "…………ん？　手作り……？"
+    },
+    {
+      "name": "Chủ quán cà phê",
+      "text": "Ừ. Nghe bảo bà ấy mua chiếc giũa về dùng thử nên tiện tay lấy nguyên liệu thừa làm ra. Rồi cất vào nhà kho, bỏ quên ở đó luôn tới giờ......",
+      "jpname": "カフェのオーナー",
+      "jptext": "ええ。買ったやすりの試しに、余った材料で\n作ったそうで。蔵にしまって、そのまま放置\nしていたらしく……。",
+      "choice_data_list": [
+        "Tức là món đồ đó chỉ vô tình rơi xuống thôi...... à"
+      ],
+      "jpchoice_data_list": [
+        "それが偶然落ちてきただけ……と"
+      ]
+    },
+    {
+      "name": "Chủ quán cà phê",
+      "text": "À thì, nhà tôi bảo cứ tặng luôn cho em cũng không sao, nên nếu không chê thì...... Dù chỉ là đồ tay ngang làm ra thôi nhưng mà......",
+      "jpname": "カフェのオーナー",
+      "jptext": "その、妻はそのままあなたに差し上げても\n構わないと言っていたので、よろしければ……\n素人の作品で恐縮ですが……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Ra, là, vậy ạ......! ......Em cảm ơn ông chủ nhiều...... ạ!",
+      "jpname": "キセキ",
+      "jptext": "……なるっ、ほどぉ……！\n……ありがとうございます……っ！",
+      "choice_data_list": [
+        "Thôi nào, đừng buồn nhé!",
+        "Không có gì cũng đâu sao, đúng không em?"
+      ],
+      "jpchoice_data_list": [
+        "まあ、気を落とさず！",
+        "何もなくてもいいじゃん、ね？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "V-vâng ạ! Đúng rồi. Dù sao nó đến tay em cũng chắc chắn là do duyên số sắp đặt rồi. Em sẽ trân trọng nó thật kỹ!",
+      "jpname": "キセキ",
+      "jptext": "え、ええ！　はい。なんかの運命で手元に\n来たのは間違いないですし。\n大事にしますよ！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Nhưng mà thật sự chẳng có gì sao ạ? Không có linh hồn vất vưởng trong nhà kho nào nhập vào đó hả anh?",
+      "jpname": "キセキ",
+      "jptext": "……でも、本当になにもない？\n蔵をさまよう魂とか、乗り移ってない？"
+    },
+    {
+      "name": "",
+      "text": "Trông Kiseki vẫn còn chưa chịu từ bỏ hy vọng chút nào.",
+      "jpname": "モノローグ",
+      "jptext": "まだ諦められない様子の、キセキであった。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "............Không, nhưng mà vẫn chưa hết đâu. Vẫn còn ban đêm nữa mà!",
+      "jpname": "キセキ",
+      "jptext": "…………いや、でも、まだ。\nまだ夜があります！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Biết đâu lúc đó lại có chuyện gì xảy ra thật cũng nên......!",
+      "jpname": "キセキ",
+      "jptext": "もしかしたら、\nなにかあるかもしれません……っ！"
+    },
+    {
+      "name": "",
+      "text": "Trông Kiseki vẫn còn chưa chịu từ bỏ hy vọng chút nào.",
+      "jpname": "モノローグ",
+      "jptext": "まだ諦められない様子の、キセキであった。"
+    }
+  ]
+}

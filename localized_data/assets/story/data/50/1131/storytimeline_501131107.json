@@ -1,0 +1,690 @@
+{
+  "title": "Valentine",
+  "jptitle": "バレンタイン",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một tháng trôi qua kể từ tuyên bố giải nghệ của sư phụ. ......Tôi vẫn luôn suy nghĩ về một chuyện.",
+      "jpname": "モノローグ",
+      "jptext": "師の勇退宣言からひと月。\n……ずっと、考えていることがあった。"
+    },
+    {
+      "name": "",
+      "text": "――Chúng tôi đã tiếp nhận lời dạy của ông, và kế thừa giấc mơ chinh phục ba hạng cự ly đầy tâm huyết ấy.",
+      "jpname": "モノローグ",
+      "jptext": "――自分たちは彼の教えを受けた。\nそして彼の悲願、三階級制覇の夢を継いだ。"
+    },
+    {
+      "name": "",
+      "text": "Nhưng liệu chỉ hoàn thành chinh phục ba hạng cự ly thôi thì đã đủ chưa.",
+      "jpname": "モノローグ",
+      "jptext": "だが、三階級制覇を達成するだけでよいのか。",
+      "choice_data_list": [
+        "(Là đệ tử, chẳng phải tôi còn có việc cần làm hay sao?)"
+      ],
+      "jpchoice_data_list": [
+        "（弟子として、成すべきことがあるのでは）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Triết lý 'Mã Nương là trên hết' mà sư phụ luôn trân trọng. Phía trước điều ông hướng tới chính là――",
+      "jpname": "モノローグ",
+      "jptext": "師が大切にしていた『ウマ娘ファースト』。\nその先に彼が目指していたのは――"
+    },
+    {
+      "name": "",
+      "text": "Xây dựng nên một tương lai hạnh phúc cho các Mã Nương.",
+      "jpname": "モノローグ",
+      "jptext": "ウマ娘たちの幸せな未来を築いてゆくこと。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "......Xin lỗi, Gran-san. Tôi nói chuyện một chút được không?",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "……あの、グランさん。\n少しよろしいでしょうか。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ừ, sao thế? Dia-san.",
+      "jpname": "グランアレグリア",
+      "jptext": "うん、なぁに？\nダイヤさん。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Lúc nãy tôi thấy Trainer-san của Gran-san đang ngồi ở bàn trong góc với vẻ mặt đăm chiêu suy nghĩ gì đó căng thẳng lắm......",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "グランさんのトレーナーさんが、奥の席で、\n難しい顔で考えこまれていたのですが……。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ối giời, lại nữa rồi.",
+      "jpname": "グランアレグリア",
+      "jptext": "ありゃりゃ、またかー。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "......Chỉ thế thôi sao? Gran-san không thấy lo cho Trainer-san à?",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "……それだけ、ですか？\nトレーナーさんのこと、気にならないのです？"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ừm, chắc lại liên quan đến chuyện giải nghệ của sư phụ rồi...... À nhưng mà nói không bận tâm thì cũng không phải.",
+      "jpname": "グランアレグリア",
+      "jptext": "んー、たぶん勇退関連のことだろうし……\nあ、でも、気にはなるかも。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Cơ mà đúng hơn là mình thấy bứt rứt cỡ 3 dặm ấy.",
+      "jpname": "グランアレグリア",
+      "jptext": "ていうか、3マイルもやっとした。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "......Này, Dia-san có rành về ngày Valentine không?",
+      "jpname": "グランアレグリア",
+      "jptext": "……ねえ、ダイヤさんって、\nバレンタインとか詳しい？"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Oa, viên sô-cô-la nào nhìn cũng xinh hết! Lấp lánh tận 5 dặm luôn♪",
+      "jpname": "グランアレグリア",
+      "jptext": "わぁ～、どのチョコもかわいい！\nキラキラ5マイルだねっ♪"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Hì hì, nếu có loại sô-cô-la nào hợp ý thì Gran-san cứ nói nhé.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "ふふ、お気に召したチョコがありましたら\n教えてくださいね。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Tôi sẽ gọi đầu bếp bánh ngọt đến để hướng dẫn trực tiếp cách làm cho.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "シェフパティシエを呼んで、\n作り方をレクチャーしていただきましょう。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Được học thẳng từ chuyên gia luôn á! Hì hì, kiểu này Trainer-san bất ngờ to cho xem!",
+      "jpname": "グランアレグリア",
+      "jptext": "プロに習えちゃうんだ！\nふふっ、トレーナーさん驚きそう！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Á! Đằng kia chẳng phải là――",
+      "jpname": "グランアレグリア",
+      "jptext": "あっ！　あれって――"
+    },
+    {
+      "name": "",
+      "text": "Xong việc giấy tờ, tôi ghé phòng nghỉ định chợp mắt thư giãn một chút. Nơi này hiếm khi đông đúc và náo nhiệt như hôm nay.",
+      "jpname": "モノローグ",
+      "jptext": "事務仕事を終え、一服しようと休憩室を\n訪れる。珍しく混雑しており、賑やかだ。"
+    },
+    {
+      "name": "Trainer Kiryuin",
+      "text": "Vất vả rồi, Trainer <username>.",
+      "jpname": "桐生院トレーナー",
+      "jptext": "お疲れ様です、\n<username>トレーナー。"
+    },
+    {
+      "name": "Trainer Kiryuin",
+      "text": "Chủ tịch và Tazuna-san vừa gửi tặng sô-cô-la cho toàn thể đội ngũ Trainer chúng ta đấy ạ.",
+      "jpname": "桐生院トレーナー",
+      "jptext": "理事長とたづなさんから、\nトレーナー陣にチョコをいただきました。",
+      "choice_data_list": [
+        "Oa! Số lượng này chẳng lẽ là đủ cho tất cả mọi người luôn sao?"
+      ],
+      "jpchoice_data_list": [
+        "わっ！この数、もしかして全員分ですか？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trên mặt bàn chất đầy những hộp sô-cô-la trông vô cùng cao cấp!",
+      "jpname": "モノローグ",
+      "jptext": "テーブルの上には、高級そうな\nチョコレートの箱が積み重ねられていた！",
+      "choice_data_list": [
+        "Xin cảm ơn và nhận lấy tấm lòng này ạ!"
+      ],
+      "jpchoice_data_list": [
+        "ありがたくいただきます！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Lát nữa nhất định tôi phải đi cảm ơn Chủ tịch Akikawa và Tazuna-san mới được!",
+      "jpname": "モノローグ",
+      "jptext": "あとで、秋川理事長とたづなさんには\nお礼を言わなくては！",
+      "color_text_info_list": [
+        "Akikawa"
+      ],
+      "jpcolor_text_info_list": [
+        "秋川"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau buổi tập, khi tôi đang tổng hợp lại dữ liệu thu thập được hôm nay thì――",
+      "jpname": "モノローグ",
+      "jptext": "トレーニング後、\n今日とったデータをまとめていると――"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "May quá, anh vẫn chưa về!",
+      "jpname": "グランアレグリア",
+      "jptext": "よかった、まだ帰ってなかった！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Trainer-san, đi xả hơi cùng em một chút không ạ?",
+      "jpname": "グランアレグリア",
+      "jptext": "トレーナーさん、\nあたしとリフレッシュしませんか？"
+    },
+    {
+      "name": "",
+      "text": "Bảo là đi xả hơi, thế mà nơi em ấy dẫn tôi tới lại là―― sân tập lạnh thấu xương.",
+      "jpname": "モノローグ",
+      "jptext": "リフレッシュと言われて案内されたのは――\n底冷えのする、グラウンドだった。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Anh chờ em 0.001 dặm nhé. Em chuẩn bị món làm ấm người ngay đây ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "0.001マイル待っててください。\n温まるもの、用意しますので！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Đây, mời anh dùng!",
+      "jpname": "グランアレグリア",
+      "jptext": "はい、どうぞ！",
+      "choice_data_list": [
+        "Cảm ơn em"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi dùng hai tay ôm lấy chiếc cốc ấm nóng và thưởng thức ngay. Vị ngọt dịu dàng sánh mịn lập tức lan tỏa trong khoang miệng.",
+      "jpname": "モノローグ",
+      "jptext": "温かいカップを両手で包み、早速いただく。\nとろりと優しい甘さが口の中に広がる。"
+    },
+    {
+      "name": "",
+      "text": "Không quá ngọt gắt, lại thoảng hương sữa dịu nhẹ. Cuối cùng chút vị đắng nhẹ đọng lại giúp hậu vị thêm phần thanh thoát.",
+      "jpname": "モノローグ",
+      "jptext": "甘すぎず、ミルクの風味が仄かに香る。\n最後に少しばかりの苦みが後味を引き締める。"
+    },
+    {
+      "name": "",
+      "text": "Nhấp một ngụm rồi hai ngụm, tôi cảm thấy cả cơ thể như ấm bừng lên từ tận bên trong.",
+      "jpname": "モノローグ",
+      "jptext": "ひと口、ふた口飲むと、\n体の芯から温まる心地がした。",
+      "choice_data_list": [
+        "Cái này...... là sô-cô-la à?"
+      ],
+      "jpchoice_data_list": [
+        "これ……チョコレート？"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Là sô-cô-la nóng đấy ạ! Món quen thuộc mỗi mùa đông của nhà em đấy♪",
+      "jpname": "グランアレグリア",
+      "jptext": "ホットチョコレートです！\nあたしの家の、冬の定番です♪",
+      "choice_data_list": [
+        "Là luật dặm bay mùa đông của em hả?"
+      ],
+      "jpchoice_data_list": [
+        "冬のマイルールなんだ？"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Không ạ. Chẳng liên quan gì tới luật dặm bay đâu, đây đơn thuần là món sô-cô-la em thích nhất đấy!",
+      "jpname": "グランアレグリア",
+      "jptext": "いいえ。マイルールとは関係なく、\nあたしが一番好きなチョコレートです！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "――Đã mất công chuẩn bị thì em cũng muốn Trainer-san được nếm thử món sô-cô-la em yêu thích nhất mà.",
+      "jpname": "グランアレグリア",
+      "jptext": "――せっかくなら、あたしの好きなチョコを\nトレーナーさんにも味わってほしいなって。",
+      "choice_data_list": [
+        "Ừ, ngon lắm luôn"
+      ],
+      "jpchoice_data_list": [
+        "うん、おいしいよ"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "............Trainer-san này. Anh vẫn chưa nhận ra tại sao lại là sô-cô-la đúng không.",
+      "jpname": "グランアレグリア",
+      "jptext": "…………トレーナーさん。\nどうしてチョコなのか、わかってないでしょ。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hôm nay là! Ngày Valentine đó!!",
+      "jpname": "グランアレグリア",
+      "jptext": "今日は！　バレンタイン！！",
+      "choice_data_list": [
+        "――Á à!?"
+      ],
+      "jpchoice_data_list": [
+        "――ああっ！？"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Uây, gương mặt kiểu nãy giờ hoàn toàn không để ý luôn kìa!",
+      "jpname": "グランアレグリア",
+      "jptext": "うわ～っ、本当に気づいてなかった顔だ！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Khắp cả học viện người ta tặng sô-cô-la rầm rộ thế mà! À, chắc anh lại mải mê suy nghĩ chuyện gì rồi chứ gì!",
+      "jpname": "グランアレグリア",
+      "jptext": "学園中でチョコのやりとりしてたのに！\nあ、また考えごとに没頭してたんでしょー！"
+    },
+    {
+      "name": "",
+      "text": "......Đúng là đầu óc tôi đang bận rộn toàn chuyện liên quan đến lễ giải nghệ của sư phụ nên không hề để ý......",
+      "jpname": "モノローグ",
+      "jptext": "……まさに、師匠の勇退に関連することで\n頭がいっぱいで気づいていなかった……。",
+      "choice_data_list": [
+        "(Hóa ra hộp sô-cô-la tiếp tế lúc nãy cũng là quà Valentine à!)"
+      ],
+      "jpchoice_data_list": [
+        "（差し入れのチョコも、バレンタインか！）"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Mà thôi, thế mới đúng là Trainer-san chứ......",
+      "jpname": "グランアレグリア",
+      "jptext": "まあ、トレーナーさんらしいですけど……。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "......Nhưng mà hóa ra anh chẳng hề mong chờ gì từ em cả. Hứ.",
+      "jpname": "グランアレグリア",
+      "jptext": "……でも、期待しててくれなかったんだ。\nむぅー。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Em giận tận 76 dặm luôn rồi đấy.",
+      "jpname": "グランアレグリア",
+      "jptext": "76マイル怒ったかも。",
+      "choice_data_list": [
+        "A-Anh xin lỗi mà......"
+      ],
+      "jpchoice_data_list": [
+        "ご、ごめん……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "76 dặm là con số không nhỏ đâu. Tôi cũng chẳng biết nói gì để bào chữa...... Được ánh mắt em ấy thúc giục, tôi lại đưa cốc sô-cô-la nóng lên miệng nhấp tiếp.",
+      "jpname": "モノローグ",
+      "jptext": "76マイルは相当だ。返す言葉もない……。\n視線に促され、ホットチョコレートを\n口へ運ぶ。",
+      "choice_data_list": [
+        "Món này dễ uống ghê. Đúng gu của anh luôn",
+        "Món này dễ uống thật đấy. Hợp khẩu vị của anh lắm"
+      ],
+      "jpchoice_data_list": [
+        "これ、すごく飲みやすいな。俺好みの味だ",
+        "これ、すごく飲みやすいね。私好みの味"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "E he he, phải không ạ! Em đã cân chỉnh độ đậm nhạt cực kỳ kỹ lưỡng đấy!",
+      "jpname": "グランアレグリア",
+      "jptext": "えへへっ、でしょ！\n味のバランス、こだわりましたから！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Giống như việc Trainer-san hiểu rất rõ về em――",
+      "jpname": "グランアレグリア",
+      "jptext": "トレーナーさんがあたしのことを\nよく知っているように――"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Em cũng hiểu rõ về Trainer-san chẳng kém gì đâu nhé!",
+      "jpname": "グランアレグリア",
+      "jptext": "あたしだって同じくらい、\nトレーナーさんのこと、わかるんですよ！",
+      "choice_data_list": [
+        "......Ra là vậy sao......!",
+        "......Vậy à, em hiểu anh đến thế cơ à......!"
+      ],
+      "jpchoice_data_list": [
+        "……そうなんだ……！",
+        "……そうだったの……！"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Đúng thế ạ! Đến cả Dia-san nhìn vào còn thấy rành rành ra nữa là.",
+      "jpname": "グランアレグリア",
+      "jptext": "そうですよ！\nダイヤさんから見ても、明らかなんですから。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Ư hì hì...... Nhớ lần trước gặp nhau, trông Gran-san còn phân vân không biết nên chọn món gì tặng cơ mà.",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "うふふっ。……以前お見かけした時は、\n何を差し入れようか、迷われていましたのに。"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Giờ đây thì đã nắm chắc mười mươi thứ khiến Trainer-san vui rồi nhỉ♪",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "トレーナーさんが喜ばれるもの、\n今は確信していらっしゃるのですね♪"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Thế nên chuyện dạo này Trainer-san cứ mãi trầm ngâm suy nghĩ, em cũng biết tỏng luôn.",
+      "jpname": "グランアレグリア",
+      "jptext": "だから、最近トレーナーさんが\n考え込んでることも、わかってます。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Mà thực ra chính em cũng nghĩ giống hệt anh thôi.",
+      "jpname": "グランアレグリア",
+      "jptext": "というか、あたしも同じです。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "......Những bài tập luyện và tư duy mà sư phụ đã dạy cho tụi mình.",
+      "jpname": "グランアレグリア",
+      "jptext": "……お師匠さんに教えてもらった\nトレーニングや、そのマインド。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Chỉ nhận lấy rồi để đó thì không được anh nhỉ!",
+      "jpname": "グランアレグリア",
+      "jptext": "受け取って終わりじゃ、ダメですよね！",
+      "choice_data_list": [
+        "Chúng ta phải tiếp nối cho những người đi sau nữa!",
+        "Anh em mình phải truyền tiếp cho thế hệ sau nữa!"
+      ],
+      "jpchoice_data_list": [
+        "俺たちのあとへ、繋いでいかないと！",
+        "私たちのあとへ、繋いでいかないと！"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Vâng! Thế nên mình hãy cùng nhau nghĩ cách xem làm thế nào để nối tiếp được nó nhé!",
+      "jpname": "グランアレグリア",
+      "jptext": "はい！　だから、どうしたら\nつないでいけるか、一緒に考えましょう！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hai anh em mình cùng nghĩ thì chắc chắn sẽ nảy ra ý tưởng hay thôi ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "ふたりで考えれば、\nきっといいアイディアが浮かびますよ！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Vậy nên giờ phải nạp đường bổ sung năng lượng đã. Mời anh uống thêm ly nữa!",
+      "jpname": "グランアレグリア",
+      "jptext": "てことで、糖分補給です。\nおかわりどうぞ！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Trong bầu không khí mùa đông trong lành thế này, đầu óc cũng dễ thông suốt hơn hẳn anh nhỉ!",
+      "jpname": "グランアレグリア",
+      "jptext": "冬の澄んだこの空気で、\n頭も働きやすくなりますよね！"
+    },
+    {
+      "name": "",
+      "text": "......Sau đó, tôi và Gran Alegria đã cùng nhau bàn bạc về rất nhiều phương án khác nhau.",
+      "jpname": "モノローグ",
+      "jptext": "……それから、グランアレグリアと\n様々な方法について検討したのだった。"
+    },
+    {
+      "name": "",
+      "text": "Hiện tại vẫn chưa nảy ra phương án nào thật sự tối ưu. Tuy nhiên, việc xác nhận được cả hai cùng chung một tấm lòng đã là bước tiến lớn.",
+      "jpname": "モノローグ",
+      "jptext": "これという案は、今はまだ浮かばない。だが、\n心は同じだと確かめられたのは大きかった。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Thực ra là em còn một món quà nữa dành cho anh đấy!",
+      "jpname": "グランアレグリア",
+      "jptext": "実は、もうひとつプレゼントがあるんです！",
+      "choice_data_list": [
+        "Hở, ngoài sô-cô-la ra còn có nữa à......?"
+      ],
+      "jpchoice_data_list": [
+        "え、チョコの他にも……？"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Vâng. Anh nhận lấy đi nhé♪",
+      "jpname": "グランアレグリア",
+      "jptext": "はい。受け取ってください♪"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Là Paka Puchi Gran đấy ạ! Tặng anh!",
+      "jpname": "グランアレグリア",
+      "jptext": "ぱかプチグランです！\nどうぞ！",
+      "choice_data_list": [
+        "Em gắp ở khu trò chơi mang về cho anh à?"
+      ],
+      "jpchoice_data_list": [
+        "ゲーセンで取ってきてくれたの？"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Vâng. Em gắp một phát ăn ngay luôn!",
+      "jpname": "グランアレグリア",
+      "jptext": "はい。一発で取れました！",
+      "choice_data_list": [
+        "Đỉnh thật đấy! Kỹ năng đó làm anh ghen tị quá......"
+      ],
+      "jpchoice_data_list": [
+        "さすが！そのスキル、うらやましい……"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Tại Trainer-san rất hay ngồi đăm chiêu suy nghĩ nên bé này sẽ làm giám sát viên.",
+      "jpname": "グランアレグリア",
+      "jptext": "トレーナーさんは、すぐ考えこんじゃうから。\nこの子が監視役です。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hễ có chuyện gì phiền muộn thì anh nhớ tâm sự với em hoặc bé này ngay nhé.",
+      "jpname": "グランアレグリア",
+      "jptext": "悩んだら、あたしかこの子に\n相談してくださいね。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Cấm anh tự suy nghĩ chuyện gì ngoài chuyện của em đấy nhé? Em mà biết là em bứt rứt 3 dặm luôn.",
+      "jpname": "グランアレグリア",
+      "jptext": "あたしのこと以外で悩むのはNGですよ？\n3マイルもやっとしちゃうんで。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Paka Puchi Gran sẽ giải quyết mọi âu lo giúp anh! Đùa chút thôi☆",
+      "jpname": "グランアレグリア",
+      "jptext": "ぱかプチグランが、お悩み解決します！\nなんちゃって☆",
+      "choice_data_list": [
+        "Giám sát viên vừa dễ thương lại vừa đáng tin cậy nhỉ",
+        "Có giám sát viên vừa đáng yêu vừa bản lĩnh thế này yên tâm quá"
+      ],
+      "jpchoice_data_list": [
+        "かわいいのに頼もしい監視役だな",
+        "かわいいのに頼もしい監視役だね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Quả thực, cứ nhìn bé Paka Puchi mỉm cười tươi rói thế này, lòng lại thấy dịu lại và có thêm sức sống.",
+      "jpname": "モノローグ",
+      "jptext": "確かに、笑顔のぱかプチを見ていると、\n癒されるし、元気が出てくる。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Anh nhớ yêu thương bé ấy dài lâu nhé!",
+      "jpname": "グランアレグリア",
+      "jptext": "末永く、かわいがってくださいね！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Đây là 'Gối ngủ ngon tức thì' đấy ạ! Tặng anh!",
+      "jpname": "グランアレグリア",
+      "jptext": "『即寝落ち安眠枕』です！\nどうぞ！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Tại Trainer-san hay làm việc tới khuya lắm đúng không.",
+      "jpname": "グランアレグリア",
+      "jptext": "トレーナーさん、遅くまで\nお仕事してること多いでしょ。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Căng thẳng quá độ không tốt đâu, nên thỉnh thoảng anh nhớ chợp mắt ngủ trưa chút nhé!",
+      "jpname": "グランアレグリア",
+      "jptext": "根の詰めすぎはよくないから、\nときどきお昼寝してください！",
+      "choice_data_list": [
+        "Gran......!"
+      ],
+      "jpchoice_data_list": [
+        "グラン……！"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nào, anh dùng thử ngay đi! Nằm êm ái tận 5 dặm luôn đấy ạ♪",
+      "jpname": "グランアレグリア",
+      "jptext": "ほら、試してみてください！\n5マイル気持ちいいんですよっ♪"
+    },
+    {
+      "name": "",
+      "text": "Lòng tràn ngập sự ấm áp trước tấm lòng dịu dàng của Gran Alegria, tôi ngả lưng nằm xuống.",
+      "jpname": "モノローグ",
+      "jptext": "グランアレグリアの優しさに、\n胸がいっぱいになりながら、横になった。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hì hì, ngon thật anh nhỉ!",
+      "jpname": "グランアレグリア",
+      "jptext": "ふふっ、おいしいですね！",
+      "choice_data_list": [
+        "Em lại pha cho anh sô-cô-la nóng nữa à"
+      ],
+      "jpchoice_data_list": [
+        "ホットチョコレート、また入れてくれたんだ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi đưa chiếc cốc đang cầm trên tay lên miệng. Thứ thức uống đậm đặc này có vị đắng nồng hơn hẳn vị ngọt.",
+      "jpname": "モノローグ",
+      "jptext": "持っていたマグカップを口に運ぶ。\nそれは濃厚で、甘さよりも苦みが強かった。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Kìa, Trainer-san ngố ghê! Món sô-cô-la nóng này là để chấm bánh churro ăn kèm cơ mà!",
+      "jpname": "グランアレグリア",
+      "jptext": "やだ、トレーナーさんったら！\nこのホットチョコ、チュロをつけて\n食べるんですよ！",
+      "choice_data_list": [
+        "Churro à?"
+      ],
+      "jpchoice_data_list": [
+        "チュロ？"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Chính Trainer-san bảo là đã sang Tây Ban Nha thì phải thưởng thức đặc sản còn gì?",
+      "jpname": "グランアレグリア",
+      "jptext": "スペインに来たら、名物食べなきゃって。\nトレーナーさんが言ったんですよ？",
+      "choice_data_list": [
+        "Ủa, anh nói thế bao giờ nhỉ......?"
+      ],
+      "jpchoice_data_list": [
+        "そうだったかな……？"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Chính xác rồi đấy! Chẳng phải mình định ăn churro rồi ăn cả giăm bông muối, cơm paella với trứng chiên tortilla nữa sao?",
+      "jpname": "グランアレグリア",
+      "jptext": "そうですよ！　チュロ食べて、生ハムと\nパエリヤとトルティージャ食べるんでしょう？"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Với lại cả......",
+      "jpname": "グランアレグリア",
+      "jptext": "それから……。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Á, anh dậy rồi.",
+      "jpname": "グランアレグリア",
+      "jptext": "あ、起きた。",
+      "choice_data_list": [
+        "――Hở! Mơ à...... Lợi hại thật, ngủ thiếp đi tức thì luôn!",
+        "――Hơ! Hóa ra là mơ à...... Gối ngủ tức thì đỉnh thật sự!"
+      ],
+      "jpchoice_data_list": [
+        "――はっ！夢か……。すごいな、即寝落ち！",
+        "――はっ！夢か……。すごいね、即寝落ち！"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Anh vừa mơ thấy gì thế ạ?",
+      "jpname": "グランアレグリア",
+      "jptext": "どんな夢を見てたんですか？",
+      "choice_data_list": [
+        "Anh mơ thấy mình đang ăn bánh churro ở Tây Ban Nha cùng em",
+        "Anh mơ thấy đang đi ăn churro cùng em ở Tây Ban Nha đấy"
+      ],
+      "jpchoice_data_list": [
+        "君とスペインでチュロを食べてた",
+        "貴方とスペインでチュロを食べてた"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Cùng với em ạ?",
+      "jpname": "グランアレグリア",
+      "jptext": "あたしと？"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hì hì, ra thế ạ♪",
+      "jpname": "グランアレグリア",
+      "jptext": "ふふっ、そうなんだ～♪"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Cứ như vậy nhé, lúc nào trong đầu anh cũng hãy nghĩ thật nhiều về mỗi mình em thôi.",
+      "jpname": "グランアレグリア",
+      "jptext": "そうやって、いつもあたしで\n頭をいっぱいにしておいてください。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nếu anh cứ mải suy nghĩ chuyện khác là em sẽ thấy bứt rứt 3 dặm đấy.",
+      "jpname": "グランアレグリア",
+      "jptext": "他のことばかり考えてたら、\n3マイルもやっとしちゃうから。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Còn mấy chuyện khác thì đừng tự ủ dột mà bàn bạc ngay với em nhé! Em sẽ nghĩ cùng anh mà. Nhé?",
+      "jpname": "グランアレグリア",
+      "jptext": "その他のことは、悩まずあたしに即相談！\n一緒に考えますから。ねっ？"
+    }
+  ]
+}

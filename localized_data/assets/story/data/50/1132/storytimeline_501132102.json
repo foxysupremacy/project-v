@@ -1,0 +1,600 @@
+{
+  "title": "Viếng đền đầu năm",
+  "jptitle": "初詣",
+  "text_block_list": [
+    {
+      "name": "Phát thanh viên bản tin",
+      "text": "'——Tiếp theo là bản tin về một căn bệnh truyền nhiễm mới——'",
+      "jpname": "ニュースキャスター",
+      "jptext": "『――続いては、昨年より\n世界に広まりつつある――』"
+    },
+    {
+      "name": "Phát thanh viên bản tin",
+      "text": "'đang dần lan rộng trên thế giới kể từ năm ngoái.'",
+      "jpname": "ニュースキャスター",
+      "jptext": "『新型の感染症についてのニュースです』"
+    },
+    {
+      "name": "Tiếng tivi",
+      "text": "'——Ở thời điểm hiện tại, dấu hiệu lây lan trong nước vẫn còn yếu——'",
+      "jpname": "テレビの音声",
+      "jptext": "『――現時点では、\n国内で感染拡大の兆候は弱く――』"
+    },
+    {
+      "name": "Tiếng tivi",
+      "text": "'——Tuy nhiên vẫn cần tiếp tục theo dõi sát tình hình ở nước ngoài——'",
+      "jpname": "テレビの音声",
+      "jptext": "『――引き続き国外での状況を\n注視する必要が――』"
+    },
+    {
+      "name": "",
+      "text": "Giữa lúc Loves Only You cuối cùng cũng chuẩn bị bước sang cấp Senior từ năm nay, ngoài xã hội đang bàn tán ngày càng nhiều về một căn bệnh truyền nhiễm.",
+      "jpname": "モノローグ",
+      "jptext": "ラヴズオンリーユーがいよいよ今年から\nシニア級を迎える中、世間では\nある感染症についての話題が多くなっていた。"
+    },
+    {
+      "name": "Người chăm chỉ＠Công tác nước ngoài",
+      "text": "'Haiz, đang phân vân ghê xem có nên về nước một chuyến từ chỗ công tác nước ngoài không nữa. Mong là chuyện đừng ầm ĩ thêm.'",
+      "jpname": "働き者＠海外赴任",
+      "jptext": "『は～、海外から一回戻ったほうがいいか\n悩みどころだな～。\n騒ぎが大きくならなきゃいいんだけど』"
+    },
+    {
+      "name": "Thầy giáo nhiệt huyết",
+      "text": "'À thì hiện tại vẫn ổn mà, khéo cứ thế rồi tự lắng xuống thôi ấy chứ? Mấy vụ thế này phần lớn đều vậy cả.'",
+      "jpname": "熱血先生",
+      "jptext": "『まぁ今のところは大丈夫だし、\n案外このままおさまったりするんじゃないか？\nこういうのって、大体そういうもんだろ』"
+    },
+    {
+      "name": "Cô gái cả thèm chóng chán",
+      "text": "'Dù vậy mọi người cũng nhớ giữ gìn sức khỏe nhé. Mùa này dễ cảm cúm lắm đấy.'",
+      "jpname": "三日坊主系女子",
+      "jptext": "『とはいえみんな健康には注意しなよ～。\nこの時期、風邪が多いから』"
+    },
+    {
+      "name": "",
+      "text": "Ngay trong cộng đồng của Loves Only You cũng bắt đầu lác đác xuất hiện những câu chuyện xoay quanh căn bệnh truyền nhiễm ấy.",
+      "jpname": "モノローグ",
+      "jptext": "ラヴズオンリーユーのコミュニティ内でも、\nちらほらと感染症についての話題が\n見受けられるようになってきた。"
+    },
+    {
+      "name": "",
+      "text": "Đang tự nhủ bản thân cũng phải chú ý giữ gìn sức khỏe cẩn thận hơn nữa thì——",
+      "jpname": "モノローグ",
+      "jptext": "自分も体調管理を\nしっかりしないとと気を引き締めていると――",
+      "choice_data_list": [
+        "(Chuông cửa à? Ai thế nhỉ......)"
+      ],
+      "jpchoice_data_list": [
+        "（インターホン？誰だろう……）"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Trainer-kun, chúc mừng năm mới nhé♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "トレーナーくんっ、\nあけましておめでとう♪",
+      "choice_data_list": [
+        "Loves!? Ờ, chúc mừng năm mới em......"
+      ],
+      "jpchoice_data_list": [
+        "ラヴズ！？あ、あけましておめでとう……"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Trainer-chan, chúc mừng năm mới nhé♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "トレーナーちゃんっ、\nあけましておめでとう♪",
+      "choice_data_list": [
+        "Loves!? Ờ, chúc mừng năm mới em......"
+      ],
+      "jpchoice_data_list": [
+        "ラヴズ！？あ、あけましておめでとう……"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Ehehe, em tới chơi rồi đây♪ Sao nào? Bất ngờ chưa?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "えっへへ～、来ちゃった♪\nどう？　ビックリした？",
+      "choice_data_list": [
+        "Đầu năm em đáng lẽ đang nghỉ phép chứ......"
+      ],
+      "jpchoice_data_list": [
+        "年始はオフのはずじゃ……"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Câu đó năm ngoái cũng hỏi y chang rồi nha! Chính vì đang nghỉ phép nên em mới tới đây nè♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "それ、去年もやった～！\n今オフだから来たんだってば♪"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Này, Trainer-kun đã đi viếng đền đầu năm chưa?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "ね、トレーナーくんは初詣もう行った？",
+      "choice_data_list": [
+        "Chưa, nhưng mà......"
+      ],
+      "jpchoice_data_list": [
+        "まだだけど……"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Này, Trainer-chan đã đi viếng đền đầu năm chưa?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "ね、トレーナーちゃんは初詣もう行った？",
+      "choice_data_list": [
+        "Chưa, nhưng mà......"
+      ],
+      "jpchoice_data_list": [
+        "まだだけど……"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Tuyệt♪ Vậy thì mình đi cùng nhau nhé♡",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "やった♪\nそれじゃあ、一緒に行きましょ♡"
+    },
+    {
+      "name": "",
+      "text": "Thế là bất đắc dĩ, tôi bỗng được rủ đi viếng đền đầu năm cùng Loves Only You——",
+      "jpname": "モノローグ",
+      "jptext": "こうして急きょ、ラヴズオンリーユーと\n初詣に行くことになり――"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "——Đền vắng hơn em tưởng nên khỏe quá nhỉ. Nhờ vậy mà mình còn dư khối thời gian luôn♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "――思っていたよりすいててよかったわね。\nおかげで時間、たくさん空いちゃった♪",
+      "choice_data_list": [
+        "Vậy thì mình về lại học viện nhé"
+      ],
+      "jpchoice_data_list": [
+        "それじゃあ、学園に帰ろうか"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "......Khoan đã. Nói thật đấy à?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "……ちょっと。\nそれ、本気で言ってる？"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Về luôn như thế thì tuyệt đối, KHÔNG ĐỜI NÀO!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "このまま帰るなんてぜ～ったい、ヤダ！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hôm nay mình đang đi hẹn hò đấy nên cứ thế đi chơi tiếp luôn đi♪ Nha?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "今日はデートに来てるんだから、\nこのまま遊びに行こ♪　ね？",
+      "choice_data_list": [
+        "Đây là hẹn hò đấy à!?",
+        "Đây là buổi hẹn hò sao!?"
+      ],
+      "jpchoice_data_list": [
+        "これデートだったのか！？",
+        "これデートだったの！？"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hà, thiệt tình. Trainer-kun đúng là chỉ được cái ngây thơ mấy chỗ đó thôi đấy? ......À thì, cũng là điểm dễ thương đấy chứ.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "はー、もう。トレーナーくんほんと、\nそういうところだよ？\n……まぁ、いいところでもあるけど。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hà, thiệt tình. Trainer-chan đúng là chỉ được cái ngây thơ mấy chỗ đó thôi đấy? ......À thì, cũng là điểm dễ thương đấy chứ.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "はー、もう。トレーナーちゃんほんと、\nそういうところだよ？\n……まぁ、いいところでもあるけど。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Tóm-lại-là! Hôm nay chốt kèo hẹn hò nhé♪ Đây là 'lần làm nũng đầu năm' của em đấy♡",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "と・に・か・く！\n今日はもうデートで決まり♪\nこれ、私の“初甘え”だから♡",
+      "choice_data_list": [
+        "......Hiểu rồi! Vậy thì đi chơi nào!"
+      ],
+      "jpchoice_data_list": [
+        "……わかった！じゃあ、遊びに行こう！"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Phải thế chứ nè♪ Vậy mình đi đâu đây?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "そうこなくっちゃ～♪\nそれで、どこ行く？"
+    },
+    {
+      "name": "",
+      "text": "Nghĩ nhanh trong đầu, tôi liền nảy ra vài chỗ——",
+      "jpname": "モノローグ",
+      "jptext": "とりあえず思いついたのは――",
+      "choice_data_list": [
+        "Karaoke",
+        "Trung tâm trò chơi",
+        "Mua sắm"
+      ],
+      "jpchoice_data_list": [
+        "カラオケ",
+        "ゲームセンター",
+        "ショッピング"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hay đấy♪ Hát karaoke đầu năm cho sảng khoái nào!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "いいわね♪\n初カラで気持ちよくなりましょ！"
+    },
+    {
+      "name": "Nhân viên quán karaoke",
+      "text": "Xin lỗi đã để quý khách đợi lâu. Món Bánh mì nướng mật ong đặc biệt bản Love Heart Deluxe đây ạ.",
+      "jpname": "カラオケ店員",
+      "jptext": "お待たせしました～。\nスペシャルハニートーストの\nラブハートデラックスで～す。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Oa! Đỉnh quá! Y hệt ảnh thấy trên Umasta luôn, dễ thương ghê♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "わぁ～！　すごい！\nウマスタで見たとおり、かわいい～♪",
+      "choice_data_list": [
+        "Hình trái tim lên ảnh đẹp ghê nhỉ (mà phần ăn cũng nhiều quá......)"
+      ],
+      "jpchoice_data_list": [
+        "ハートが映えてるね（量もすごいな……）"
+      ],
+      "color_text_info_list": [
+        "Umasta"
+      ],
+      "jpcolor_text_info_list": [
+        "ウマスタ"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Đúng không! Đúng không! Thật sự luôn ấy! Nhìn loves muốn xỉu chẳng biết nên ăn từ đâu luôn nè!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "ね！　ね！　本当にそう！\nラヴくてどこから食べるか迷う～！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Vậy để em cắt chia sẵn cho, còn Trainer-kun chọn bài hát đi nhé! Chỉ được chọn bài song ca thôi đấy!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "じゃあ、私が切り分けておくから\nトレーナーくんは曲入れておいて！\nデュエット曲限定ね！",
+      "choice_data_list": [
+        "Chỉ chọn bài song ca thì khó thật đấy nhỉ......!?",
+        "Chỉ chọn bài song ca thì khó quá đi mất......!?"
+      ],
+      "jpchoice_data_list": [
+        "デュエット限定って難しいな……！？",
+        "デュエット限定って難しいね……！？"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Vậy để em cắt chia sẵn cho, còn Trainer-chan chọn bài hát đi nhé! Chỉ được chọn bài song ca thôi đấy!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "じゃあ、私が切り分けておくから\nトレーナーちゃんは曲入れておいて！\nデュエット曲限定ね！",
+      "choice_data_list": [
+        "Chỉ chọn bài song ca thì khó thật đấy nhỉ......!?",
+        "Chỉ chọn bài song ca thì khó quá đi mất......!?"
+      ],
+      "jpchoice_data_list": [
+        "デュエット限定って難しいな……！？",
+        "デュエット限定って難しいね……！？"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Ơ kìa? Có cả khối bài luôn ấy chứ! Không nghĩ ra thì cứ mở màn bằng bài tủ 'Umapyoi Densetsu' đi nào♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "え～？　いっぱいあるわよ～！\n思いつかなかったら、とりあえずテッパンの\n『うまぴょい伝説』を歌いましょ♪",
+      "choice_data_list": [
+        "Bài đó làm bài tủ thì khó quá sức luôn ấy......!"
+      ],
+      "jpchoice_data_list": [
+        "あれはテッパンにするには難しすぎる……！"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Chỗ đó cứ giao cho em! Em sẽ kèm cặp bài bản cho Trainer-kun hát chuẩn đét luôn♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "そこは任せて！　私がトレーナーくんに\nばっちりレッスンしてあげる♪"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Chỗ đó cứ giao cho em! Em sẽ kèm cặp bài bản cho Trainer-chan hát chuẩn đét luôn♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "そこは任せて！　私がトレーナーちゃんに\nばっちりレッスンしてあげる♪"
+    },
+    {
+      "name": "",
+      "text": "Cứ như thế, tôi đã có khoảng thời gian đầu năm vô cùng vui vẻ bên Loves Only You——",
+      "jpname": "モノローグ",
+      "jptext": "そうしてラヴズオンリーユーと、\n年始から楽しい時間を過ごしたのだった――"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hay đấy♪ Mình cùng tận hưởng chuyến đi chơi trung tâm trò chơi đầu năm thật hết mình nhé♡",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "いいわね♪\n初ゲーセンをエンジョイするとしましょ♡"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "......Ủa? Đằng kia có vẻ đông người tụ tập ghê nhỉ.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "……ん？\nなんか向こうに、人がいっぱいいるわね。",
+      "choice_data_list": [
+        "Hình như là khu máy game đối kháng thì phải",
+        "Có vẻ là khu máy game đối kháng đấy"
+      ],
+      "jpchoice_data_list": [
+        "格ゲーのところみたいだな",
+        "格ゲーのところみたいだね"
+      ]
+    },
+    {
+      "name": "Game thủ đối kháng giọng to",
+      "text": "Ôi giồi ôi! Trình game thủ đối kháng khu này chỉ có thế thôi à!? Chán phèo thế này thì đánh đấm gì nữa hả!?",
+      "jpname": "声の大きな格ゲーマー",
+      "jptext": "おいおいおォい！\nこの街の格ゲーマーはこんなもんですかぁ！？\nったく張り合いがないですなァ！？"
+    },
+    {
+      "name": "Khách quen A",
+      "text": "Khụ...... Thái độ lẫn cái giọng đều láo toét, nhưng thực lực là hàng thật......! Chuỗi 23 trận thắng liên tiếp rồi......! Mạnh quá......!",
+      "jpname": "常連客A",
+      "jptext": "くっ……態度も声もデカいが、\n実力は本物だ……！　現在23連勝……！\n強い……！"
+    },
+    {
+      "name": "Khách quen B",
+      "text": "Không ngờ đến cả 'Tatsu Trà Xanh' cũng gục luôn......! Cứ đà này sự bình yên của tiệm game này sẽ......!",
+      "jpname": "常連客B",
+      "jptext": "まさか『緑茶のタツ』までやられるとは……！\nこのままじゃ、このゲーセンの平穏が……！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "——Trainer-kun. Giữ giùm em cái áo khoác nhé?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "――トレーナーくん。\n上着、預かっててもらえる？",
+      "choice_data_list": [
+        "Loves......?"
+      ],
+      "jpchoice_data_list": [
+        "ラヴズ……？"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "——Trainer-chan. Giữ giùm em cái áo khoác nhé?",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "――トレーナーちゃん。\n上着、預かっててもらえる？",
+      "choice_data_list": [
+        "Loves......?"
+      ],
+      "jpchoice_data_list": [
+        "ラヴズ……？"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Em không thể làm ngơ được. Tiệm game ở đây nổi tiếng là nơi từ người chơi giải trí tới cao thủ chuyên nghiệp đều hòa đồng chơi vui vẻ.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "見逃せないわ。ここのゲーセンは、\nライト勢からガチ勢まで幅広いのがウリなの。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Không thể để một vài cao thủ ý thức kém phá hỏng sự cân bằng đó được!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "一部のマナ悪ガチ勢でそのバランスが\n崩されちゃうなんて、あってはならないのよ！"
+    },
+    {
+      "name": "Game thủ đối kháng giọng to",
+      "text": "Ồ ồ ồ? Cô em học sinh Mã Nương định ra tiếp chiêu anh đấy à!?",
+      "jpname": "声の大きな格ゲーマー",
+      "jptext": "おやおやおやァ？　ウマ娘の学生さんが\n相手をしてくれるんですかァ！？"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Xin được chỉ giáo ạ. Nếu tôi thắng, phiền anh ngừng thái độ khiêu khích và chơi một cách vui vẻ nhé♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "よろしくお願いします。\n私が勝ったら、煽り行為はやめて\n楽しくプレイしてくださいね♪"
+    },
+    {
+      "name": "Game thủ đối kháng giọng to",
+      "text": "Được thôi!? Nếu cô em thắng nổi!! Xin được chỉ giáo nhá!!",
+      "jpname": "声の大きな格ゲーマー",
+      "jptext": "いいよォ！？　勝てるもんならねェ！！\nよろしくお願いしまァす！！"
+    },
+    {
+      "name": "Âm thanh trò chơi",
+      "text": "'——K.O. PLAYER 2 WIN! PERFECT!!'",
+      "jpname": "ゲーム音声",
+      "jptext": "『――K.O.\nPLAYER 2 WIN!　PERFECT!!』"
+    },
+    {
+      "name": "Game thủ đối kháng giọng to",
+      "text": "Ơ, ơ......? Hả......?? Tôi mà lại, thua......!?",
+      "jpname": "声の大きな格ゲーマー",
+      "jptext": "あ、あ……？　あ……？？\n俺が、負け……！？"
+    },
+    {
+      "name": "Khách quen A",
+      "text": "Khoan, kỹ năng canh nhịp và ép góc đứng dậy đỉnh quá mức rồi...... Cô bé đó là thần thánh phương nào vậy......!?",
+      "jpname": "常連客A",
+      "jptext": "いや、差し合いと起き攻めが上手すぎだろ……\nあの子、何者だよ……！？"
+    },
+    {
+      "name": "Khách quen B",
+      "text": "Không ngờ khóa chết hoàn hảo luôn chứ......! Khả năng đọc bài ghê gớm quá......!",
+      "jpname": "常連客B",
+      "jptext": "まさか完璧に封殺するなんて……！\n読みがエグすぎる……！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Cảm ơn vì trận đấu nhé♪ Nhớ giữ lời hứa đấy nha♡",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "対戦、ありがとうございました♪\n約束、守ってくださいね♡"
+    },
+    {
+      "name": "Game thủ đối kháng giọng nhỏ",
+      "text": "Vâng...... tôi xin lỗi...... tôi sẽ chơi đàng hoàng vui vẻ ạ......",
+      "jpname": "声の小さな格ゲーマー",
+      "jptext": "はい……ごめんなさい……\n楽しくプレイします……。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Không biết em có hơi lo chuyện bao đồng quá không nữa......? Đánh xong tự dưng lại thấy ngại ghê.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "ちょっと出しゃばり過ぎたかしら……？\n終わってから恥ずかしくなってきちゃった。",
+      "choice_data_list": [
+        "Không đâu, ngầu lắm đấy!"
+      ],
+      "jpchoice_data_list": [
+        "いや、カッコよかったよ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi vốn xem stream suốt nên thừa biết Loves Only You là quái vật game đối kháng. Cơ mà chứng kiến tận mắt vẫn phải choáng ngợp trước trình độ của em ấy......!",
+      "jpname": "モノローグ",
+      "jptext": "ラヴズオンリーユーが格闘ゲームの鬼なのは\n配信で何度も見ていて知っていた。\nしかし生で見るとその腕前に圧倒された……！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Thật sao? ......Trainer-kun đã nói thế thì chắc ổn rồi nhỉ♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "そう？\n……トレーナーくんがそう言うならいっか♪"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Thật sao? ......Trainer-chan đã nói thế thì chắc ổn rồi nhỉ♪",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "そう？\n……トレーナーちゃんがそう言うならいっか♪"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Vậy thì gạt chuyện đó sang một bên, lần này mình sang chơi trò nào mà em với Trainer-kun có thể chơi cùng nhau đi♡",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "それじゃあ気を取り直して、\n今度はトレーナーくんと一緒にできる\nゲームをやりましょ♡"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Vậy thì gạt chuyện đó sang một bên, lần này mình sang chơi trò nào mà em với Trainer-chan có thể chơi cùng nhau đi♡",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "それじゃあ気を取り直して、\n今度はトレーナーちゃんと一緒にできる\nゲームをやりましょ♡"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, tôi đã có khoảng thời gian vui vẻ cùng Loves Only You tại trung tâm trò chơi——",
+      "jpname": "モノローグ",
+      "jptext": "その後、ラヴズオンリーユーと\nゲームセンターで楽しく過ごすのだった――"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Hay đấy♪ Vậy thì hiếm khi có dịp, mình tới——",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "いいわね♪\nそれじゃあ、せっかくなら――"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "......Ừm. Chiếc này cũng loves ghê......!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "……うん。\nこれもラヴい……！",
+      "choice_data_list": [
+        "À ừm, Loves ơi. Sắp tới lúc......"
+      ],
+      "jpchoice_data_list": [
+        "あの～、ラヴズ。そろそろ……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Từ lúc bước vào tiệm quần áo tới giờ, buổi thử đồ triền miên với những bộ trang phục do Loves Only You chọn lựa vẫn cứ tiếp diễn mãi......",
+      "jpname": "モノローグ",
+      "jptext": "服屋に着いてから、\nラヴズオンリーユーの見立てた服を\n自分がひたすら試着する会が続いていた……。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Chờ chút chờ chút! Thêm đúng 1 bộ nữa thôi! Đúng 1 bộ nữa thôi mà!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "待って待って！\nあともう1着！　1着だけ！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Lúc nãy em mới tìm thấy một chiếc áo khoác ngoài hợp với Trainer-kun cực kỳ luôn! Chắc chắn siêu loves luôn đấy! Năn nỉ mà!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "さっき、トレーナーくんに\nすっごく合いそうなアウター見つけたの！\n絶対ラヴいと思うから！　お願い！",
+      "choice_data_list": [
+        "Đ-Được rồi. Vậy bộ cuối cùng nữa nhé......"
+      ],
+      "jpchoice_data_list": [
+        "わ、わかった。じゃあ最後に1着……"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Lúc nãy em mới tìm thấy một chiếc áo khoác ngoài hợp với Trainer-chan cực kỳ luôn! Chắc chắn siêu loves luôn đấy! Năn nỉ mà!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "さっき、トレーナーちゃんに\nすっごく合いそうなアウター見つけたの！\n絶対ラヴいと思うから！　お願い！",
+      "choice_data_list": [
+        "Đ-Được rồi. Vậy bộ cuối cùng nữa nhé......"
+      ],
+      "jpchoice_data_list": [
+        "わ、わかった。じゃあ最後に1着……"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Haaa, quả nhiên siêu đỉnh loves luôn!! Ôi, xuất sắc! Đẹp hết chỗ chê!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "は～～っ、やっぱり超ラヴい！！\nえ、すご！　とってもいい！",
+      "choice_data_list": [
+        "Th-Thế sao......?"
+      ],
+      "jpchoice_data_list": [
+        "そ、そう……？"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Ừm, ừm! Vậy tiếp theo mình thử phối với cái quần bên kia xem sao! Món đó chắc chắn cũng siêu loves lắm đó!!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "うん、うん！　じゃあ次は、\nあっちのボトムスに合わせてみようよ！\nそれも絶対ラヴいと思うから！！",
+      "choice_data_list": [
+        "Thế chuyện còn đúng 1 bộ nữa đâu rồi!?"
+      ],
+      "jpchoice_data_list": [
+        "あと1着って話は！？"
+      ]
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Ừm, ừm! Vậy tiếp theo mình thử phối với cái quần bên kia xem sao! Món đó chắc chắn cũng siêu loves lắm đó!!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "うん、うん！　じゃあ次は、\nあっちのボトムスに合わせてみようよ！\nそれも絶対ラヴいと思うから！！",
+      "choice_data_list": [
+        "Thế chuyện còn đúng 1 bộ nữa đâu rồi!?"
+      ],
+      "jpchoice_data_list": [
+        "あと1着って話は！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau đó nữa, tôi vẫn tiếp tục vui vẻ dạo quanh đủ mọi cửa hàng cùng Loves Only You đang vô cùng phấn khích——",
+      "jpname": "モノローグ",
+      "jptext": "その後も、テンションが高くなった\nラヴズオンリーユーと色々なお店を\n楽しく巡ったのだった――"
+    }
+  ]
+}

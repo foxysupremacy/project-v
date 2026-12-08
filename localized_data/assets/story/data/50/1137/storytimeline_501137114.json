@@ -1,0 +1,634 @@
+{
+  "title": "Thử và sai",
+  "jptitle": "トライアル・アンド・エラー",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Kể từ đầu năm mới, thành tích của Kiseki tiến bộ vượt bậc!",
+      "jpname": "モノローグ",
+      "jptext": "正月以来、キセキの成績は\nめきめきと上がっていた！"
+    },
+    {
+      "name": "Mã Nương ở gần đó",
+      "text": "Kiseki-chan lại thắng liên tiếp ở trận đấu tập nữa à!? Dạo này phong độ cậu ấy đỉnh thật đấy chứ!?",
+      "jpname": "周りにいたウマ娘",
+      "jptext": "キセキちゃんまた模擬レースで連勝！？\n最近めっちゃ調子よくない！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hì hì...!",
+      "jpname": "キセキ",
+      "jptext": "へへっ……！"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "\"Giải Đấu Theo Hạng Mục\" chặng thứ 8, đường cỏ 2000m! Người về nhất là Kiseki!",
+      "jpname": "実況",
+      "jptext": "『種目別競技大会』第8レース、芝2000m！\n1着はキセキです！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Tuyệt vờiii!",
+      "jpname": "キセキ",
+      "jptext": "――よぉっしゃーっ！"
+    },
+    {
+      "name": "Phóng viên",
+      "text": "Ồ Kiseki, sau các trận đấu tập gần đây, em lại tiếp tục ghi dấu ấn ở đây nữa à.",
+      "jpname": "記者",
+      "jptext": "おっキセキ、直近の模擬レースに続いて\nここでも成果を残したか。"
+    },
+    {
+      "name": "Người quay phim",
+      "text": "Cảnh quay cũng bắt nét cực chuẩn luôn rồi đấy. Lát nữa xin phép thương lượng để đăng lên kênh UmaTube bên tôi nữa nhé.",
+      "jpname": "カメラマン",
+      "jptext": "映像もバッチリ撮れましたよ。\n後で交渉して、うちのウマチューブにも\nアップさせてもらいますか。",
+      "color_text_info_list": [
+        "UmaTube"
+      ],
+      "jpcolor_text_info_list": [
+        "ウマチューブ"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Trainer-san. Nhìn cái này đi ạ! Video đua của em nhiều lượt xem phết rồi đấy!",
+      "jpname": "キセキ",
+      "jptext": "トレーナーさんっ。見てくださいっ、これ！\nあたしのレース動画、結構再生回ってて！",
+      "choice_data_list": [
+        "Ồ, phong độ tốt đấy chứ!",
+        "Ồ, phong độ tốt quá nhỉ!"
+      ],
+      "jpchoice_data_list": [
+        "おおっ、いい調子だな！",
+        "おおっ、いい調子だね！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhìn gương mặt tự tin rạng rỡ khoe video chiến thắng của em ấy, bản thân tôi cũng thấy tự hào lây.",
+      "jpname": "モノローグ",
+      "jptext": "自信満々に勝利したレース動画を見せてくる\n彼女の顔を見ると、こちらまで誇らしい。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nhưng mà sao bình luận lại ít lạ thường thế nhỉ. Rõ ràng lượt xem nhiều đến vậy mà...",
+      "jpname": "キセキ",
+      "jptext": "でもやけにコメントが少ないんですよね～。\nこれだけ再生されているのに……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Chắc do em nghĩ nhiều quá thôi...",
+      "jpname": "キセキ",
+      "jptext": "気にしすぎかなぁ～……。"
+    },
+    {
+      "name": "Blast Onepiece",
+      "text": "...Ki-Kiseki? Tiết học sắp bắt đầu rồi đấy. Cất điện thoại đi thôi.",
+      "jpname": "ブラストワンピース",
+      "jptext": "……キ、キセキ？　授業が始まるぞ。\nスマホはしまわないと。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nh-Nhưng mà lạ lắm! Tình trạng bất thường! Bí ẩn thực sự luôn đấy, cái lượt xem video này ấy!!",
+      "jpname": "キセキ",
+      "jptext": "でっ、でもおかしいんだ！\n異常事態！　ミステリーだよ！\n動画の再生数が！！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Một tháng trước còn đạt tận 10 nghìn lượt xem, thế mà video mới nhất chỉ có 800 lượt xem thôi là sao...!",
+      "jpname": "キセキ",
+      "jptext": "1か月前は1万回再生されてたのに、\n最新の動画だと、800回再生って……！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Bình luận cũng ít hẳn đi nữa... ááá... không biết có gợi ý nào tham khảo được không nhỉ...!?",
+      "jpname": "キセキ",
+      "jptext": "コメントもさらに減ってる……あああ……\n参考になるヒントが書いてないかなぁ……！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "\"Kiseki mạnh thật đấy. Giờ ổn định hẳn rồi\" \"Cách thắng cũng bắt đầu đi vào lối mòn rồi nhỉ\"",
+      "jpname": "キセキ",
+      "jptext": "『キセキ、普通に強いな。安定してきた』\n『勝ち方もパターン化してきたね』"
+    },
+    {
+      "name": "Kiseki",
+      "text": "............Hửm?",
+      "jpname": "キセキ",
+      "jptext": "………………ん？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Áááááá!?",
+      "jpname": "キセキ",
+      "jptext": "あ～～～～～～！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nguy rồi, toang rồi, Trainer-san ơi! Không chấn chỉnh lại ngay thì gay to mất!",
+      "jpname": "キセキ",
+      "jptext": "マズいです、ヤバイです、トレーナーさん！\nテコ入れしないと大変です！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Em đang vướng phải một xu hướng tệ hại hết chỗ nói rồi! Tệ thế nào thì... để em vẽ bản phác thảo (name) ngay cho anh xem!!",
+      "jpname": "キセキ",
+      "jptext": "あたしに今、最悪にマズイ傾向が出てて！\nどうマズイかは……、\nネーム書きますから見てください！！"
+    },
+    {
+      "name": "",
+      "text": "Kiseki bắt đầu viết phương án tác chiến ngay trước mắt tôi. Xem ra đây là tình huống cực kỳ khẩn cấp.",
+      "jpname": "モノローグ",
+      "jptext": "キセキは目の前で作戦案を書き始めた。\nどうやら、かなりの緊急事態らしい。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Bản phương án tác chiến mới xong rồi đây ạ! Nhờ anh kiểm tra giúp em!",
+      "jpname": "キセキ",
+      "jptext": "新作作戦案ができました！\n確認お願いします！",
+      "choice_data_list": [
+        "À, ừ! Để anh kiểm tra ngay!",
+        "Ừm! Để anh xem cho em nhé!"
+      ],
+      "jpchoice_data_list": [
+        "あ、ああ！確認するよ！",
+        "う、うん！確認するよ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tính khả thi: Tuyệt đối. Độ hiệu quả về mặt chiến thuật: Tuyệt đối. Với tư cách là Trainer, chẳng có điểm nào để chê trách cả.",
+      "jpname": "モノローグ",
+      "jptext": "実現性◎。作戦としての有効性◎。\nトレーナーとして文句をつける箇所は\nなさそうだ。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Bản tiếp theo cũng xong rồi ạ! Anh kiểm tra giúp em với!",
+      "jpname": "キセキ",
+      "jptext": "次もできました！\nチェックお願いします！"
+    },
+    {
+      "name": "",
+      "text": "Bản này tính khả thi cũng tuyệt đối. Độ hiệu quả chiến thuật cũng tuyệt đối. Đều là những chiến thuật có thể thắng trong trận đua thật...!",
+      "jpname": "モノローグ",
+      "jptext": "こちらも実現性◎。作戦としての有効性◎。\n実際のレースで勝てそうな作戦で……！",
+      "choice_data_list": [
+        "Cái này là.........!!"
+      ],
+      "jpchoice_data_list": [
+        "これは…………！！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Từ nãy đến giờ, những chiến thuật Kiseki vẽ ra đều \"không có vấn đề gì\". Đó là điều tốt, thế nhưng nói cách khác thì...",
+      "jpname": "モノローグ",
+      "jptext": "先ほどからキセキが描く作戦は\n“問題がない”。よいことなのだが、\nつまり……。",
+      "choice_data_list": [
+        "...Kiseki cũng bắt đầu chạy chắc chắn hơn rồi nhỉ?",
+        "...Dạo này Kiseki cũng chọn lối đánh an toàn hơn rồi nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "……キセキも手堅くなったな？",
+        "……キセキも手堅くなったね？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Đúng không ạ!? Bị ổn định quá mức luôn rồi đúng không ạ!?",
+      "jpname": "キセキ",
+      "jptext": "ですよね！？　安定しちゃってますよねぇ！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Với một người sáng tạo thì đây là chí mạng đấy ạ! Tại sao, tại sao tự dưng em lại...",
+      "jpname": "キセキ",
+      "jptext": "これは創作者として致命的ですよ！\nなんで、どうして、急にあたし――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Lại đi để tâm tới tỷ lệ thắng vậy chứ...!?",
+      "jpname": "キセキ",
+      "jptext": "勝率を意識しちゃってるの……！？"
+    },
+    {
+      "name": "",
+      "text": "\"Tỷ lệ thắng\" — đó là điều tối quan trọng đối với một vận động viên luôn hướng tới chiến thắng. Bình thường thì chẳng có vấn đề gì cả, thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "“勝率”――それは勝ちにこだわる\nアスリートにとって最も重要視すべきものだ。\n普通であれば問題など一切ないはずだが……。",
+      "choice_data_list": [
+        "Anh hỏi xem tại sao như vậy lại không ổn được không?",
+        "Anh nghe thử lý do vì sao thế lại không ổn nhé?"
+      ],
+      "jpchoice_data_list": [
+        "なぜそれだとダメなのか、聞いていいか？",
+        "なぜそれだとダメなのか、聞いていい？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Cứ để em giải thích cho ạ! Việc \"ổn định hóa tỷ lệ thắng\" sẽ dẫn đến tư duy cầu toàn cho ý tưởng!",
+      "jpname": "キセキ",
+      "jptext": "任されました、解説いたしましょう！\n『勝率の安定化』はアイディアに\n安定志向をもたらします！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nghĩa là không dám mạo hiểm, không còn sự mới mẻ nữa! Sự kích thích khiến độc giả mê mẩn bị mất đi, và thế là mời gọi sự \"nhàm chán\" ập tới đấy ạ!",
+      "jpname": "キセキ",
+      "jptext": "つまり冒険せずに、代わり映えもしなくなる！\n読者をわしづかみにする刺激が消えて、\n――“飽き”を呼んでしまったんです！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "\"À, cái này xem rồi\", \"Thôi khỏi xem cũng được\"... Không được! No! Nooo! Em không chịu đâu!",
+      "jpname": "キセキ",
+      "jptext": "『あ、これも見たな～』『もういっか～』\n……ダメッ！　ノー！　ノォー！　嫌だーー！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Phải phá vỡ tình cảnh này ngay lập tức! Nếu vì sự thú vị thì dù có phải khóc ra máu vì thua em cũng sẵn sàng... Cơ mà thắng mới là nhân vật chính chứ nhỉ!? Gừaaa!?",
+      "jpname": "キセキ",
+      "jptext": "今すぐ打開しましょう！　面白さのためなら、\n血の涙を流してでも負ける覚悟をして……。\n勝つのが主人公なのに……！？　ぐわーー！？",
+      "choice_data_list": [
+        "Bình tĩnh lại đi, Kiseki!",
+        "Bình tĩnh lại nào, Kiseki!"
+      ],
+      "jpchoice_data_list": [
+        "落ち着け、キセキ！",
+        "落ち着いて、キセキ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế là trong trạng thái rối bời chưa dứt, Kiseki lại chúi mũi vào chiếc máy tính bảng. Lịch ra sân tiếp theo của em ấy là...",
+      "jpname": "モノローグ",
+      "jptext": "こうして混乱状態が解けないまま、\nキセキはタブレットと向き合い始めた。\n彼女の次の出走予定は――"
+    },
+    {
+      "name": "Nhân viên sự kiện",
+      "text": "Vâng, trong trận đua sự kiện tổ chức vào tháng 3 tới, chúng tôi rất mong em sẽ tham gia với tư cách tuyển thủ tâm điểm!",
+      "jpname": "イベントスタッフ",
+      "jptext": "はいっ、3月に行う次のイベントレースでは、\nぜひ目玉出走者として出走をお願いしたく！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Em làm tâm điểm á!? Oái, oái oái... Trainer-san!",
+      "jpname": "キセキ",
+      "jptext": "あたしが目玉！？\nわっ、わわっ――トレーナーさん！"
+    },
+    {
+      "name": "",
+      "text": "...Tự dưng thấy có điềm chẳng lành.",
+      "jpname": "モノローグ",
+      "jptext": "……なんだか嫌な予感がする。"
+    },
+    {
+      "name": "",
+      "text": "Và rồi ngày diễn ra trận đua sự kiện cũng tới.",
+      "jpname": "モノローグ",
+      "jptext": "そしてイベントレース当日。"
+    },
+    {
+      "name": "Khán giả",
+      "text": "\"A, Kiseki-chan kìa!\" \"Chào mừng tới với Lễ hội Sôi Động!\"",
+      "jpname": "観客",
+      "jptext": "『あっ、キセキちゃんだ～！』\n『いきいきフェスティバルにようこそー！』"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Vââng, xin chào mọi ngườiiiii! .........Được rồi được rồi được rồi!",
+      "jpname": "キセキ",
+      "jptext": "はーい、こんにちはーーーっ！\n…………よしよしよしっ！"
+    },
+    {
+      "name": "",
+      "text": "Việc Kiseki có tinh thần quyết tâm cao là điều rất đáng mừng. Thế nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "キセキのモチベーションが高いことは、\n非常に喜ばしいことだ。しかし……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Với phương án này nhất định sẽ ổn! Chắc chắn ổn mà!! Trước tiên cứ cho em thử làm một lần đi ạ!!",
+      "jpname": "キセキ",
+      "jptext": "この案ならいけます！　いけますから！！\nひとまず一度やらせてください！！"
+    },
+    {
+      "name": "",
+      "text": "Kể từ dạo đó, Kiseki hăng hái tới mức xoay vòng, khiến việc bàn bạc thống nhất ý kiến trở nên khó khăn một cách kỳ lạ.",
+      "jpname": "モノローグ",
+      "jptext": "あれ以来、キセキは気合いが空回り、\n意見のすり合わせが異様に難しくなっていた。"
+    },
+    {
+      "name": "",
+      "text": "Ngay lúc này đây cũng thấy rõ đôi vai em ấy đang gồng cứng lên. Tôi rất muốn tìm cách dàn xếp lại một lần nữa, nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "今も見るからに肩に力が入っている。\nどうにも一度折り合いをつけたいのだが……。",
+      "choice_data_list": [
+        "Kiseki, hay là hai anh em mình bàn lại lần nữa được không?",
+        "Kiseki, mình trao đổi lại thêm một lần nữa nhé?"
+      ],
+      "jpchoice_data_list": [
+        "キセキ、やっぱりもう一度話し合わないか？",
+        "キセキ、やっぱりもう一度話し合わない？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Không sao đâu ạ! Em ổn mà!",
+      "jpname": "キセキ",
+      "jptext": "いーえっ！　大丈夫です！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Nào, tiếp theo sẽ là cuộc đua 1800m đúng chuẩn của các Mã Nương!! Nhân vật tâm điểm không ai khác chính là... Mã Nương này đây, Kiseki!",
+      "jpname": "イベント実況",
+      "jptext": "さあ次はウマ娘さんたちによる、\n本格1800mレースです！！\n目玉といえば……このウマ娘、キセキ！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Với lại người ta cũng xướng tên em mất rồi!",
+      "jpname": "キセキ",
+      "jptext": "それにもう、呼ばれちゃいましたし！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Cứ giao cho em! Em là Mã Nương có thể tạo nên sự thú vị mà!!",
+      "jpname": "キセキ",
+      "jptext": "――任せてください！\nあたしは面白いを創れるウマ娘です！！"
+    },
+    {
+      "name": "",
+      "text": "Và chiến thuật mà Kiseki lựa chọn lần này là...",
+      "jpname": "モノローグ",
+      "jptext": "こうしてキセキが取った作戦は……。"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Ối chà chà!? Kiseki mãi chẳng chịu tiến lên phía trước sao!? Đến khúc cua thứ 4 mà còn bị vượt mặt thêm nữa kìa!?",
+      "jpname": "イベント実況",
+      "jptext": "あらら～～っ！？\nキセキ、なかなか前に行かない！？\n第4コーナーでさらに抜かれてしまった！？"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Từ vị trí này liệu có kịp bứt tốc chặng cuối không đây!? Này, Kiseki-san!? Kiseki-sannn!?",
+      "jpname": "イベント実況",
+      "jptext": "ここからでも、\nラストスパートは間に合うんですか！？\nあの、キセキさん！？　キセキさーーーん！？"
+    },
+    {
+      "name": "",
+      "text": "...Chiến thuật của Kiseki là nhắm tới cú vượt mặt thần tốc từ vị trí cuối đoàn trong 150m cuối cùng. Một chiến thuật liều lĩnh không tưởng.",
+      "jpname": "モノローグ",
+      "jptext": "……キセキの作戦は、最後の150mで、\n最後方からのごぼう抜きを狙う。\nそんな無茶な作戦だった。"
+    },
+    {
+      "name": "Khán giả",
+      "text": "\"Kiseki-chan làm sao thế...?\" \"Sao tự dưng lại chạy kỳ quặc thế kia...?\"",
+      "jpname": "観客",
+      "jptext": "『キセキちゃん、どうしたの……？』\n『なんであんな変なことを急に……？』"
+    },
+    {
+      "name": "Kiseki",
+      "text": "A... á á á............",
+      "jpname": "キセキ",
+      "jptext": "あ……あわわ………………。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ph-Phải làm sao bây giờ ạ... Gõ tìm kiếm \"Kiseki\" là thấy... á á á á...",
+      "jpname": "キセキ",
+      "jptext": "ど、どうしましょう……。\n『キセキ』で検索すると……わわわわ……。",
+      "choice_data_list": [
+        "......Giờ đừng lên mạng xem nữa"
+      ],
+      "jpchoice_data_list": [
+        "……今ネットを見るのはよそう"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Vâng ạ......",
+      "jpname": "キセキ",
+      "jptext": "はい……。"
+    },
+    {
+      "name": "",
+      "text": "Kiseki có vẻ đã chịu đả kích không hề nhỏ. Tôi vừa xoa lưng cho em ấy vừa suy nghĩ bước đi tiếp theo.",
+      "jpname": "モノローグ",
+      "jptext": "キセキはかなりダメージを\n負ってしまったようだ。彼女の背を\nさすりながら次の一手を考える。"
+    },
+    {
+      "name": "",
+      "text": "...Điều em ấy muốn làm là một trận đua thú vị. Chỉ chiến thắng thôi không phải mục đích duy nhất.",
+      "jpname": "モノローグ",
+      "jptext": "……彼女が行いたいのは、面白いレース。\n勝利することだけが目的ではない。"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng khi bắt tay vào vẽ nên sự thú vị đó, lúc này trong đầu em ấy lại chẳng hiện ra được khung hình nào.",
+      "jpname": "モノローグ",
+      "jptext": "けれどいざ面白さを描こうとしても、\n今の彼女にはその画が浮かんでいない。"
+    },
+    {
+      "name": "",
+      "text": "...Nếu cứ tiếp tục lạc lối như lần này, trước khi tìm ra manh mối giải quyết thì trái tim em ấy sẽ héo mòn mất.",
+      "jpname": "モノローグ",
+      "jptext": "……今回のような迷走を続ければ\n解決の糸口を見つけるより前に、\n彼女の心がしなびてしまうだろう。",
+      "choice_data_list": [
+        "Hay là thử nghỉ ngơi một thời gian xem sao?"
+      ],
+      "jpchoice_data_list": [
+        "一度休んでみるのはどうかな？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ơ, ngh-nghỉ ngơi á...",
+      "jpname": "キセキ",
+      "jptext": "えっ、やっ、休むって――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Anh tha cho em đi mà? Giờ mà đặt bút xuống thì em.........",
+      "jpname": "キセキ",
+      "jptext": "……勘弁してくれませんか？\n今筆をおいたら、あたし…………。"
+    },
+    {
+      "name": "",
+      "text": "...Kiseki là Mã Nương mang tư duy và niềm tin của một người sáng tạo. Với em ấy, \"vì không sáng tác được nên đi nghỉ\" có lẽ là điều tối kỵ.",
+      "jpname": "モノローグ",
+      "jptext": "……キセキは創作者の思考と信念を持つ\nウマ娘だ。彼女にとって『モノづくりが\nできないから休む』は禁句なのかもしれない。",
+      "choice_data_list": [
+        "Xin lỗi em, vậy mình không nghỉ nữa"
+      ],
+      "jpchoice_data_list": [
+        "ごめん、じゃあ休養はなし"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": ".........Phù......",
+      "jpname": "キセキ",
+      "jptext": "…………ほっ……。",
+      "choice_data_list": [
+        "Nhưng cũng đừng cố quá sức đấy nhé",
+        "Nhưng đừng ép bản thân quá sức đấy nha"
+      ],
+      "jpchoice_data_list": [
+        "でも無理はしすぎないようにな",
+        "でも無理はしすぎないようにね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Không phối hợp ăn ý được với Kiseki để rồi dẫn đến kết quả này cũng là trách nhiệm của bản thân tôi.",
+      "jpname": "モノローグ",
+      "jptext": "キセキと連携をとれずに、\nこの結果を招いたのは自分の責任でもある。"
+    },
+    {
+      "name": "",
+      "text": "...Hơn hết, người đã lâng lâng trước những chiến thắng của Kiseki chính là tôi. Tôi đã quá vui sướng trước việc em ấy giành thắng lợi.",
+      "jpname": "モノローグ",
+      "jptext": "……なんといっても、\nキセキの勝利に浮かれていたのは自分だ。\n彼女が勝つことを嬉しく思いすぎていた。"
+    },
+    {
+      "name": "",
+      "text": "Đối với Kiseki, việc tạo ra \"những trận đua thú vị\" cũng quan trọng không kém. Tôi không được phép quên điều đó.",
+      "jpname": "モノローグ",
+      "jptext": "キセキにとっては、\n『面白いレース』を創ることも重要だ。\n――それを忘れてはいけない。",
+      "choice_data_list": [
+        "......Xin lỗi em nhé. Ngày mai mình lại cố gắng tiếp nào",
+        "......Anh xin lỗi nhé. Mai mình lại cố gắng tiếp thôi"
+      ],
+      "jpchoice_data_list": [
+        "……ごめんな。明日からまた頑張ろう",
+        "……ごめんね。明日からまた頑張ろう"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "............",
+      "jpname": "キセキ",
+      "jptext": "………………。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "...Vâng ạ.",
+      "jpname": "キセキ",
+      "jptext": "……はい。"
+    },
+    {
+      "name": "",
+      "text": "Năm nay là Cấp Classic, một năm vô cùng quan trọng với Kiseki.",
+      "jpname": "モノローグ",
+      "jptext": "今年はクラシック級、\nキセキにとっては大切な1年だ。"
+    },
+    {
+      "name": "",
+      "text": "Bằng mọi giá trước khi toàn bộ các trận đua thuộc chuỗi Tam Miện Classic khép lại, tôi muốn tìm cách giải quyết vấn đề này...",
+      "jpname": "モノローグ",
+      "jptext": "なんとかクラシック三冠のレースが\n全て終わる前に、問題の解決を図りたい……。"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Kiseki-chan.",
+      "jpname": "アーモンドアイ",
+      "jptext": "――キセキちゃん。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ơ. Ai-chan?",
+      "jpname": "キセキ",
+      "jptext": "え。アイちゃん？"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Đúng lúc quá. Mình có chuyện muốn hỏi cậu đây.",
+      "jpname": "アーモンドアイ",
+      "jptext": "ちょうどよかったわ。\n貴方に尋ねたいことがあって。"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Nghe nói dạo gần đây tỷ lệ thắng của cậu cao lắm phải không.",
+      "jpname": "アーモンドアイ",
+      "jptext": "――最近の貴方、\n勝率がとてもいいと聞いたから。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hả...",
+      "jpname": "キセキ",
+      "jptext": "え――"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Này, tiếp theo cậu định chạy với ai thế? Đã chốt lịch đua sắp tới chưa?",
+      "jpname": "アーモンドアイ",
+      "jptext": "ねえ、次は誰と走る予定なの？\nもうレースの予定は決まっているのかしら？"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Chắc cậu lại đang nghĩ ra chiến thuật nào thú vị lắm đúng không? Cậu vốn dĩ giàu ý tưởng thế cơ mà.",
+      "jpname": "アーモンドアイ",
+      "jptext": "また面白い作戦を考えているんでしょう？\n発想が豊かな貴方だもの。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Kh-Không có đâu... chuyện đó thì...",
+      "jpname": "キセキ",
+      "jptext": "い、いや～……それは――"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "...Đừng có làm ra vẻ bí hiểm thế chứ.",
+      "jpname": "アーモンドアイ",
+      "jptext": "……もったいぶらないで。"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Nói cho mình biết đi mà.",
+      "jpname": "アーモンドアイ",
+      "jptext": "――教えてもらいたいの。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "!!",
+      "jpname": "キセキ",
+      "jptext": "――！！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(......Đó là ánh mắt đầy kỳ vọng)",
+      "jpname": "キセキ",
+      "jptext": "（――……期待の目だ）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "(Cậu ấy đang mong chờ \"sự thú vị\". Chết thật... mong chờ ở mình......!)",
+      "jpname": "キセキ",
+      "jptext": "（『面白い』を期待してくれてる。\nっ、……あたしに――……！）"
+    },
+    {
+      "name": "Kiseki",
+      "text": "À, ừm......... ừm thì...",
+      "jpname": "キセキ",
+      "jptext": "え、えと…………えっとね……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Bí mật nhé......!!",
+      "jpname": "キセキ",
+      "jptext": "内緒ッ……！！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hà... hà... phù... hà............",
+      "jpname": "キセキ",
+      "jptext": "はぁ……はぁ……ふぅ……はぁ…………。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ááááá............!",
+      "jpname": "キセキ",
+      "jptext": "あぁぁぁぁ～～………………！"
+    }
+  ]
+}

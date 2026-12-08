@@ -1,0 +1,388 @@
+{
+  "title": "Đoán trước, đoán trước, lại đoán trước",
+  "jptitle": "先読み、先読み、また先読み",
+  "text_block_list": [
+    {
+      "name": "Kiseki",
+      "text": "Tới nơi rồi! Phù, không khí trong lành quá đi! Ở giữa rừng đúng là tuyệt đỉnh!",
+      "jpname": "キセキ",
+      "jptext": "着いたー！　ふーっ、空気がおいしい！\n森の中、サイコー！"
+    },
+    {
+      "name": "",
+      "text": "Sau buổi đi chơi, cả hai chúng tôi ghé tới nghỉ ở một căn nhà gỗ sâu trong rừng.",
+      "jpname": "モノローグ",
+      "jptext": "お出かけのあと、森の奥にあるコテージに\nふたりで遊びに来た。",
+      "choice_data_list": [
+        "Chỗ này giúp đổi gió tốt lắm đây em",
+        "Chỗ này chắc giúp đổi gió tốt lắm em nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "いい気分転換になりそうだな",
+        "いい気分転換になりそうだね"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Vâng ạ vâng ạ! À, đằng kia kìa. Hình như cũng có những vị khách khác nữa đó anh!",
+      "jpname": "キセキ",
+      "jptext": "ですねですね！　あ、あそこ。\n他のお客さんもいるみたいですよ！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Thật á!? Thích quá vậy ạ! Hai người đi chơi cùng nhau được nhiều nơi thế rồi cơ à!?",
+      "jpname": "キセキ",
+      "jptext": "ええーっ！　いいですね！\nカップルでそんなにあちこち行ったんだ！？"
+    },
+    {
+      "name": "Chị gái",
+      "text": "Hì hì, cũng tạm thôi. Nhưng hai đứa cũng vậy mà. Trông đúng kiểu cặp bài trùng ăn ý luôn đấy.",
+      "jpname": "お姉さん",
+      "jptext": "ふふっ、まあね。\nでも、そっちこそ。二人三脚って感じ。"
+    },
+    {
+      "name": "Anh trai",
+      "text": "......Ấy chà, mải buôn chuyện quá quên cả giờ giấc rồi. Ngoài trời tối om luôn kìa.",
+      "jpname": "お兄さん",
+      "jptext": "……っと、すっかり話しこんじゃったな。\n外がもう暗い。",
+      "choice_data_list": [
+        "Vâng, hay là mình giải tán thôi nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "ああ、そろそろ解散しますか？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Reng reng reng rẹt)",
+      "jpname": "モノローグ",
+      "jptext": "（じりりりッリ）"
+    },
+    {
+      "name": "",
+      "text": "Đúng lúc ấy, điện thoại trong nhà nghỉ bỗng đổ chuông vang dội -- rồi đứt ngang giữa chừng.",
+      "jpname": "モノローグ",
+      "jptext": "その時、突如コテージの電話が鳴り響き――\n途中で切れた。",
+      "choice_data_list": [
+        "......Gọi nhầm số à?"
+      ],
+      "jpchoice_data_list": [
+        "……間違い電話？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Phụp --)",
+      "jpname": "モノローグ",
+      "jptext": "（ブツン――）",
+      "choice_data_list": [
+        "Mất điện rồi!?"
+      ],
+      "jpchoice_data_list": [
+        "停電！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Phành phạch phành phạch Quạaa quạaa quạaa)",
+      "jpname": "モノローグ",
+      "jptext": "（バサバサバサッ　かぁ　かぁ　かぁ）"
+    },
+    {
+      "name": "",
+      "text": "Đèn điện sáng trở lại. Giữa căn phòng bỗng chốc lặng ngắt như tờ, vang lên tiếng ai đó hít vào một hơi lạnh.",
+      "jpname": "モノローグ",
+      "jptext": "電気が戻る。ふいに静まり返った室内で、\n誰かの息を呑む音がした。",
+      "choice_data_list": [
+        "Chuyện gì vừa xảy ra vậy nhỉ......"
+      ],
+      "jpchoice_data_list": [
+        "なんだったんだろう……"
+      ]
+    },
+    {
+      "name": "Anh trai",
+      "text": "Điện thoại...... đứt liên lạc luôn rồi. Rốt cuộc là ai đã...... --",
+      "jpname": "お兄さん",
+      "jptext": "電話は……切れたままだ。\n一体だれが……――"
+    },
+    {
+      "name": "Chị gái",
+      "text": "N-này, đừng có nói mấy lời gở miệng như thế chứ! Là ai cái gì chứ......?",
+      "jpname": "お姉さん",
+      "jptext": "ね、ねえ変なこと言わないで！\n誰って、なに……？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Cuộc gọi bất thường, sự cố mất điện, rồi đàn quạ bay tán loạn đầy quái dị. Những người xa lạ tình cờ tụ họp, một nơi chẳng khác nào ốc đảo cô lập trên cạn --",
+      "jpname": "キセキ",
+      "jptext": "……不自然な電話、停電、\nそして不気味に飛び立つカラス。\nたまたま集った面々、実質陸の孤島――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Đêm nay...... không khéo sẽ có án mạng xảy ra mất......!",
+      "jpname": "キセキ",
+      "jptext": "今晩……事件が起きるかもしれません……！",
+      "choice_data_list": [
+        "Hả......!?"
+      ],
+      "jpchoice_data_list": [
+        "えっ……！？"
+      ]
+    },
+    {
+      "name": "Ông chú",
+      "text": "Xì, nhảm nhí. Đọc manga nhiều quá lú rồi đấy à. Tôi về phòng đây.",
+      "jpname": "おじさん",
+      "jptext": "けっ、くだらねぇ。マンガの読みすぎだ。\n俺は部屋に戻るぜ。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "DỪNG LẠIII!!",
+      "jpname": "キセキ",
+      "jptext": "ストーーップ！！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Những lúc thế này, ai tách lẻ đi một mình là người bị hạ đầu tiên đấy ạ! Tuyệt đối cấm hành động đơn lẻ!",
+      "jpname": "キセキ",
+      "jptext": "こういうとき、ひとりになった人から\nやられます！　単独行動、ダメ絶対です！",
+      "choice_data_list": [
+        "Đúng là trước khi nắm rõ tình hình thì vẫn rất nguy hiểm ạ"
+      ],
+      "jpchoice_data_list": [
+        "たしかに、状況がわかるまでは危険です"
+      ]
+    },
+    {
+      "name": "Ông chú",
+      "text": "C-có nói vậy đi nữa thì......",
+      "jpname": "おじさん",
+      "jptext": "そ、そんなこと言ったってよ……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Không sao đâu ạ. Những vụ thế này đều có quy luật cả. Mình cứ chặn đứng từng cái một là được!",
+      "jpname": "キセキ",
+      "jptext": "大丈夫です。\nこういうのはセオリーがあります。\nそれを片っ端から防ぎましょう！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Dù chưa biết kẻ nào đang âm mưu chuyện gì, nhưng đừng hòng thực hiện được!",
+      "jpname": "キセキ",
+      "jptext": "誰が、なにを企んでいるかは知りませんが、\nそうはさせません！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Thề trên danh dự của bà nội!",
+      "jpname": "キセキ",
+      "jptext": "バッチャンの名に懸けて！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Mọi người ơi! Trước tiên hãy bịt hết các lối xâm nhập lại đã! Gác mái, cửa sổ, dưới sàn nhà! À, kiểm tra luôn cả mặt sau tranh treo tường nhé ạ!",
+      "jpname": "キセキ",
+      "jptext": "みなさん！　まずは侵入経路を塞ぎましょう！\n屋根裏、窓、床下！　あと、額の裏も確認を！"
+    },
+    {
+      "name": "Chị gái",
+      "text": "Hả, dưới sàn...... ủa, chỗ này nghe tiếng cọt kẹt này! Chẳng lẽ, có thật sao......!?",
+      "jpname": "お姉さん",
+      "jptext": "え、床下……って、ここ、なんかきしんでる！\nまさか、本当に……！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Phán đoán xuất sắc ạ! May mà mình phát hiện ra ngay tại đây rồi!",
+      "jpname": "キセキ",
+      "jptext": "ナイス判断です！\nここで見つけられたのは幸いでした！",
+      "choice_data_list": [
+        "Để chắc ăn thì đặt đồ nặng lên trên chặn lại nhé?"
+      ],
+      "jpchoice_data_list": [
+        "念のため、上にものを置いて塞ぐ？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Vâng! Chỉ cần phá hỏng đường xâm nhập từ bên ngoài và lối tẩu thoát sau khi gây án, thì hung thủ sẽ không thể ra tay được nữa!",
+      "jpname": "キセキ",
+      "jptext": "はい！　外からの侵入、事件後の\n脱走経路が台無しになれば、\n犯人は事件を起こせません！"
+    },
+    {
+      "name": "Ông chú",
+      "text": "......Làm thật luôn hả trời. Chết tiệt.",
+      "jpname": "おじさん",
+      "jptext": "……マジなのかよ。\nくそっ。"
+    },
+    {
+      "name": "Ông chú",
+      "text": "......Này, thế tôi phải làm gì đây? Chỉ xem việc gì làm được đi.",
+      "jpname": "おじさん",
+      "jptext": "……おい、俺は何すりゃいいんだ？\nできること教えてくれ。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "......! Em cảm ơn chú ạ! Tiếp theo thì, để xem nào...... --",
+      "jpname": "キセキ",
+      "jptext": "……！　ありがとうございます！\nあとは、そうですね……――"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Nếu xâm nhập từ khe sàn lúc nãy...... thì để tránh tai mắt mọi người, chắc chắn là quanh khu vực này! Rất có thể đã gài sẵn cạm bẫy tinh vi nào đó rồi!",
+      "jpname": "キセキ",
+      "jptext": "さっきの床下から侵入したら……\n人目を避けて、きっとこの辺り！\nおそらく凝ったトリックがあります！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Mọi người cẩn thận kẻo vô tình kích hoạt đấy nhé! Dây cước, nút bấm bí mật, các khe hở giữa đồ vật đều phải cảnh giác cao độ! Ngoài ra còn --",
+      "jpname": "キセキ",
+      "jptext": "うっかり発動させないよう気をつけて！\nワイヤー、隠しボタン、ものの隙間は\n要注意です！　あとは――",
+      "choice_data_list": [
+        "Mấy con búp bê hay đồ trang trí trưng bày thì sao?"
+      ],
+      "jpchoice_data_list": [
+        "飾ってある人形や置き物とか？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "......! Chính nó đấy ạ, Trainer-san! Được rồi! Mình kiểm tra sạch mọi ngóc ngách khả nghi luôn!",
+      "jpname": "キセキ",
+      "jptext": "……！　それですよ、トレーナーさん！\nよーーし！　怪しいところ、全部いきますよ！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hộc, hộc...... Mọi người vẫn ở đây đủ cả chứ ạ?",
+      "jpname": "キセキ",
+      "jptext": "はぁ、はぁ……みなさん、いますね？"
+    },
+    {
+      "name": "Chị gái",
+      "text": "Ừ, mọi người đều ở đây! Chẳng có chuyện gì xảy ra hết!",
+      "jpname": "お姉さん",
+      "jptext": "うん、みんないる！　なにも起きてないよ！"
+    },
+    {
+      "name": "Ông chú",
+      "text": "Hè hè, hoạt động một trận toát hết cả mồ hôi rồi đây này......!",
+      "jpname": "おじさん",
+      "jptext": "へへっ、すっかりいい汗かいちまったぜ……！",
+      "choice_data_list": [
+        "Vâng, đúng thật ạ!"
+      ],
+      "jpchoice_data_list": [
+        "ですね！"
+      ]
+    },
+    {
+      "name": "Chủ nhà nghỉ",
+      "text": "Xin thất lễ...... À, mọi người lúc nãy bị mất điện có sao không ạ? Xin lỗi nhé, tôi đi kiểm tra sự cố nên thành ra về muộn thế này......",
+      "jpname": "オーナー",
+      "jptext": "失礼します……ああ、みなさん停電、\n大丈夫でしたか？　すみません、トラブルの\n確認をしていたら、すっかり遅く……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Ông chủ ơi, ông vẫn bình an vô sự ạ......!",
+      "jpname": "キセキ",
+      "jptext": "オーナーさん、無事だったんですね……！"
+    },
+    {
+      "name": "Chủ nhà nghỉ",
+      "text": "À vâng. Chả là do lũ quạ đấy mà. Trong tổ quạ có lẫn mảnh kim loại, thế là nó chạm vào đường dây điện gây mất điện diện rộng luôn.",
+      "jpname": "オーナー",
+      "jptext": "ええ。いやぁ、カラスですね。カラスの巣に\n金属片が混ざってて、それが電線に\n触れちゃったみたいで大規模停電ですよ。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hả?",
+      "jpname": "キセキ",
+      "jptext": "え？",
+      "choice_data_list": [
+        "......Vậy chuyện điện thoại đứt ngang với mất điện là"
+      ],
+      "jpchoice_data_list": [
+        "……電話が途中で切れたり、停電したのは"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Do lũ quạ gây ra...... Hung thủ, là quạ sao?",
+      "jpname": "キセキ",
+      "jptext": "カラスの影響で……\n犯人は、カラス？"
+    },
+    {
+      "name": "",
+      "text": "......Tất cả mọi người bỗng chốc rũ xuống nhẹ nhõm. Hóa ra ngay từ đầu chẳng có hung thủ nào cả......",
+      "jpname": "モノローグ",
+      "jptext": "……全員、一気に脱力した。\n最初から犯人などいなかったようだ……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "À, ahahahaha...... hì.",
+      "jpname": "キセキ",
+      "jptext": "あ、あはははは……えへ。",
+      "choice_data_list": [
+        "(......Nhưng mà, kể ra cũng hơi vui thật đấy)"
+      ],
+      "jpchoice_data_list": [
+        "（……でも、ちょっと楽しかった、かも）"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "À này, Trainer-san. Tuy chẳng có hung thủ nào hết nhưng mà......",
+      "jpname": "キセキ",
+      "jptext": "あの、トレーナーさん。\n犯人はいなかったですけど……。"
+    },
+    {
+      "name": "Kiseki",
+      "text": "......Cơ mà.",
+      "jpname": "キセキ",
+      "jptext": "……そのぉ。",
+      "choice_data_list": [
+        "Vui lắm đấy em!",
+        "......Cũng vất vả ra phết đấy nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "楽しかったよ！",
+        "……大変だったなぁ～？"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "......! Đúng không ạ, đúng không ạ!?",
+      "jpname": "キセキ",
+      "jptext": "……！　ですよね、ですよね！？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Tự dưng thấy tim đập thình thịch, hồi hộp căng thẳng quá trời luôn! Lúc nhìn Trainer-san kiểm tra đâu ra đấy trông vừa ngầu vừa đáng tin cậy lắm ạ!",
+      "jpname": "キセキ",
+      "jptext": "なんか、一気にドキドキして、緊張して！\n手際よく調べていくトレーナーさんも、\nかっこよくて、頼もしくて！",
+      "choice_data_list": [
+        "Em khen quá lời rồi đấy!"
+      ],
+      "jpchoice_data_list": [
+        "褒めすぎ褒めすぎ！"
+      ]
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hì hì, tại vì! Thật sự là...... vui lắm luôn mà!",
+      "jpname": "キセキ",
+      "jptext": "えへへ、だって！\n本当に……楽しかったんですもん！"
+    },
+    {
+      "name": "Kiseki",
+      "text": "Hảảả? Lại còn giả vờ nữa! Lúc đó anh cũng hăng hái theo luôn còn gì ạ?",
+      "jpname": "キセキ",
+      "jptext": "ええーー？　またまた！\nちょっとノリノリでしたよー？"
+    },
+    {
+      "name": "Kiseki",
+      "text": "......À mà đấy là em muốn nghĩ thế thôi. Tại vì, thật sự là...... vui cực kỳ luôn ạ!",
+      "jpname": "キセキ",
+      "jptext": "……って、あたしが思いたいんですけど。\nだって、すっごく……楽しかったから！"
+    }
+  ]
+}

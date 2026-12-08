@@ -1,0 +1,602 @@
+{
+  "title": "Tiếp nối tiếng reo hò vang dội",
+  "jptitle": "大歓声をつなげて",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "(Loạt xoạt!)",
+      "jpname": "モノローグ",
+      "jptext": "（バサバサッ！）",
+      "choice_data_list": [
+        "Ối chà......!"
+      ],
+      "jpchoice_data_list": [
+        "おっと……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chồng sách xếp cao đổ sập xuống sàn. Khi nhặt lên, trang sách mở ra lọt vào tầm mắt khiến tay tôi khựng lại.",
+      "jpname": "モノローグ",
+      "jptext": "重ねた本の山が崩れ、床に落ちる。\n拾い上げた本のページが目に入り、\n手が止まった。",
+      "choice_data_list": [
+        "Hoài niệm thật đấy......"
+      ],
+      "jpchoice_data_list": [
+        "懐かしいな……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trang giấy chi chít giấy nhớ và những dòng ghi chú. Dấu tích của những tháng ngày lao mình chiến đấu hết sức.",
+      "jpname": "モノローグ",
+      "jptext": "付箋と書き込みだらけのページ。\nがむしゃらに走り続けた、激闘の跡。"
+    },
+    {
+      "name": "",
+      "text": "Tôi khép sách lại, cất gọn vào tủ. Tay cầm cuốn sổ mới tinh, tôi bước ra khỏi phòng――",
+      "jpname": "モノローグ",
+      "jptext": "本を閉じ、キャビネットにしまう。\nまっさらなノートを片手に、部屋を出た――"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Á, Trainer-san.",
+      "jpname": "グランアレグリア",
+      "jptext": "あ、トレーナーさん。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ohamile-!",
+      "jpname": "グランアレグリア",
+      "jptext": "おはマイルー！",
+      "choice_data_list": [
+        "Ohamile-! Hôm nay trạng thái em thế nào?"
+      ],
+      "jpchoice_data_list": [
+        "おはマイル！今日の調子はどう？"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Cực kỳ bình thường, chuẩn 50-50 dặm luôn ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "至ってノーマル、\nハーフ＆ハーフマイルです！"
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "Howdy, Gran!",
+      "jpname": "タイキシャトル",
+      "jptext": "ハウディー、グラン！"
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "Tụi tôi sắp chạy bài biến tốc wave run đấy! Gran có muốn chạy chung cùng cho vui không?",
+      "jpname": "タイキシャトル",
+      "jptext": "ワタシたち、これからウェーブ走デス！\nグランも一緒にどうデスカ？"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Bài này chạy cho cự ly ngắn, dặm, hay trung bình vậy ạ?",
+      "jpname": "グランアレグリア",
+      "jptext": "短距離、マイル、中距離、どれ用ですか？"
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "Cự ly trung bình 2000m đấy! Kris S vừa được mời tham dự một trận đua biểu diễn mà!",
+      "jpname": "タイキシャトル",
+      "jptext": "中距離2000mデス！\nクリスエスがエキシビションレースに\n招待されたのデース！"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Tôi―― khó bắt nhịp theo speed.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "私は――speedに、乗りにくい。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Tôi muốn lấy Taiki và Gran làm tham khảo―― để vạch ra đối sách.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "タイキと、グランを参考に――\n対策を練りたい。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Em hiểu rồi ạ! Trainer-san, không có vấn đề gì đúng không ạ?",
+      "jpname": "グランアレグリア",
+      "jptext": "わかりました！\nトレーナーさん、問題ないですよね？",
+      "choice_data_list": [
+        "Tất nhiên rồi, cứ tham gia đi em!"
+      ],
+      "jpchoice_data_list": [
+        "もちろん、いいよ！"
+      ]
+    },
+    {
+      "name": "Bubblegum Fellow",
+      "text": "Mà công nhận, nghe em hỏi chọn cự ly nào trong cả ba hạng...... nghĩ kỹ lại thấy ghê gớm thật đấy.",
+      "jpname": "バブルガムフェロー",
+      "jptext": "にしても、三階級どれがいいって……\n改めて言われると。ヤバいよね。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "E he he, tha hồ chọn lựa luôn đấy ạ! Dù ở cự ly nào em cũng xin cam kết mang tới bước chạy mạnh nhất!",
+      "jpname": "グランアレグリア",
+      "jptext": "えへへ、よりどりみどりですよ！\nどの距離でも、最強の走りをお約束します！"
+    },
+    {
+      "name": "Bubblegum Fellow",
+      "text": "A ha ha, nghe vững tâm thật đấy! Vậy mình bắt đầu thôi nhỉ.",
+      "jpname": "バブルガムフェロー",
+      "jptext": "あはは、心強いね！\nそれじゃ始めようか。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Luật dặm bay! 'Đi ngay đằng sau Rob Roy-senpai!'",
+      "jpname": "グランアレグリア",
+      "jptext": "マイルール！\n『ロブロイ先輩の後ろを歩く！』"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Á, vâng......! X-Xin mời ạ......!",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "あ、はい……！　ど、どうぞ……！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "La la♪",
+      "jpname": "グランアレグリア",
+      "jptext": "～♪"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Ư, ưm...... Dù lần nào cũng thế nhưng cứ phải đi đầu hàng thế này em vẫn thấy ngượng nghịu không yên......",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "う、うぅ……いつものことですが、\n私が先頭は、落ち着かないです……。"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Sao cả mọi người cũng đi theo sau hết thế ạ......",
+      "jpname": "ゼンノロブロイ",
+      "jptext": "なぜ、みなさんまで……。"
+    },
+    {
+      "name": "Bubblegum Fellow",
+      "text": "Cứ hiên ngang lên nào, tự tin lên chứ! Nào, tiến thẳng tới đường tập dăm gỗ thôi let's go!",
+      "jpname": "バブルガムフェロー",
+      "jptext": "堂々としてなよ、堂々と！\nさあ、ウッドチップコースまでレッツゴー！"
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "Oh! Kris S, móng sắt của cậu sắp lỏng ra rồi đấy! Be careful!",
+      "jpname": "タイキシャトル",
+      "jptext": "オゥ！　クリスエス、蹄鉄が外れそうデース！\nBe careful!"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Ah, thanks.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "Ah, thanks."
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Vậy bắt đầu từ lúc xuất phát nhé! Trainer-san, nhờ anh ra hiệu giúp em với ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "それじゃ、スタートから！\nトレーナーさん、合図お願いします！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "......Thế nên cảm giác hơi cấn cấn 0.01 dặm ở――",
+      "jpname": "グランアレグリア",
+      "jptext": "……で、0.01マイル気持ち悪さが――"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Á! Trainer-san, nhìn đằng kia kìa! Là sư phụ đấy ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "あ！　トレーナーさん、あそこ！\nお師匠さんですよ！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ối giời, hôm nay mặc vest bảnh bao quá nha! Lịch lãm phong độ tận 23 dặm luôn ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "わっ、わっ、今日はスーツなんですね！\n渋くて23マイルダンディーです！"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Ha ha, đừng trêu tôi nữa. Hôm nay tôi vừa ghé qua trụ sở URA về đấy.",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "はは、からかわないでくれ。\n今日は、URAに行ってきたんだよ。",
+      "choice_data_list": [
+        "Lên URA sao ạ?"
+      ],
+      "jpchoice_data_list": [
+        "URAに？"
+      ]
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Ừ. Từ sang năm, tôi sẽ sang làm việc tại URA.",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "ああ。来年から、\nURAに勤めることになってな。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hảaa!? Thật vậy sao ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "えーっ！？　そうなんですね！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nếu sư phụ vẫn tiếp tục đồng hành cùng các giải đua thì với tư cách Mã Nương, em mừng lắm luôn ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "お師匠さんが今後もレースに関わって\nくれるなら、ウマ娘としてうれしいです！",
+      "choice_data_list": [
+        "Có vẻ mọi thứ sắp có nhiều chuyển biến tốt đẹp lắm đây!",
+        "Xem ra mọi chuyện sẽ thay đổi theo hướng tích cực lắm nhỉ!"
+      ],
+      "jpchoice_data_list": [
+        "いい方向に、色々変わりそうだよな！",
+        "いい方向に、色々変わりそうだよね！"
+      ]
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Ha ha, cứ làm như chuyện của người ngoài không bằng, tất cả là nhờ hai người cả đấy biết không?",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "ははっ、他人事みたいな顔をしているが、\n君たちのおかげなんだぞ？"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nhờ tụi em ạ?",
+      "jpname": "グランアレグリア",
+      "jptext": "あたしたちの？"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Ừ. ......Cảnh tượng ở giải 'Tenno Sho Mùa Thu' mà hai người đã cho tôi chứng kiến.",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "ああ。……君たちが見せてくれた、\n『天皇賞（秋）』での光景。"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Biết bao người hâm mộ đã gửi gắm tình cảm, cổ vũ cho các Mã Nương như thể chính ước mơ của bản thân họ.",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "たくさんのファンが、我が事のように\nウマ娘に思い入れ、応援していた。"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Họ cùng mơ ước, cùng rơi lệ và cùng mỉm cười hệt như các Mã Nương vậy......",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "ウマ娘と同じように夢をみて、\n泣いて、笑って……。"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Trước đây những người hâm mộ như vậy chỉ là thiểu số. Nhưng tại 'Tenno Sho Mùa Thu' vừa rồi, họ đã làm thay đổi cả bầu không khí trên khán đài!",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "そんなファンは、かつては少数だった。\nだが、『天皇賞（秋）』では、\nスタンドの空気を変えるほどだったんだ！"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "――Đó là vì hai người đã tiếp cận những khán giả mới thông qua video đấy.",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "――君たちが、新しいファンに\n動画でアプローチしたからだよ。"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Hai người đã truyền tải cho họ thấy sự hấp dẫn của đường đua, cũng như sự chân thật của các Mã Nương dốc sức chinh phục nó.",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "彼らに、レースの面白さと、\nそこへ挑むウマ娘たちの真実を伝えた。"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Chính điều đó đã tạo nên sự giao lưu giữa khán giả mới và khán giả lâu năm...... khơi dậy làn sóng bùng nổ cuồng nhiệt ấy.",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "それが新しいファンと、これまでのファンの\n交流を生み……盛り上がりを生んだんだ。"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Niềm vui được sẻ chia chiến thắng cùng thật nhiều người hâm mộ. ――Hạnh phúc của Mã Nương.",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "多くのファンと勝利を分かち合える喜び。\n――ウマ娘の幸せ。"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Dù hiểu rõ điều đó, nhưng trước đây tôi mãi chẳng tìm ra cách nào để cuốn người hâm mộ hòa vào cùng.",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "それがわかっていても、\nファンを巻き込む方法が見つからなかった。"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Chính hai người đã chỉ cho tôi thấy con đường dẫn tới điều ấy.",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "君たちが、\nそこへ至る道を示してくれたんだ。",
+      "choice_data_list": [
+        "Sư phụ......!"
+      ],
+      "jpchoice_data_list": [
+        "師匠……！"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Bọn em chỉ muốn tiếp nối lời dạy của sư phụ nên mới đăng tải mấy video đó thôi mà.",
+      "jpname": "グランアレグリア",
+      "jptext": "あたしたち、お師匠さんの教えを\nつないでいきたくて、動画を上げてたんです。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Việc tạo nên được làn sóng lớn như thế chỉ là tình cờ...... à không, là nhờ tất cả mọi người hâm mộ đấy ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "大きなうねりを生んだのは、偶然……\nううん、ファンのみんなのおかげですね！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ở 'Tenno Sho Mùa Thu', em cũng nhận được những tràng cổ vũ nóng bỏng vô cùng. Em cảm nhận rõ rệt tận 30 dặm luôn ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "『天皇賞（秋）』で、\nあたしも熱い熱い応援をもらって。\n30マイル実感しました！"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Ừ. Thế nên tôi cũng dự định bắt tay vào làm việc này tại URA. Hoạt động gắn kết người hâm mộ và Mã Nương.",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "ああ。だから私もURAで取り組むつもりだ。\nファンとウマ娘を繋ぐ活動にな。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Oaaa! Nghe tuyệt vời vô cực dặm luôn ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "わあっ！\nそれ、無限大マイルステキです！"
+    },
+    {
+      "name": "HLV cựu vương cự ly dặm",
+      "text": "Những thành quả mà hai người đã mang lại...... xin phép cho tôi được trân trọng kế thừa lại nhé.",
+      "jpname": "元マイル王トレーナー",
+      "jptext": "君たちがもたらしてくれたもの……\nしっかりと、引き継がせていただくよ。",
+      "choice_data_list": [
+        "!! ......Tôi thực sự thấy quá vinh dự và không dám nhận đâu ạ!"
+      ],
+      "jpchoice_data_list": [
+        "！！……きょ、恐縮です！"
+      ]
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hì hì hì! Trainer-san...... khăn tay đây, anh lau đi ạ.",
+      "jpname": "グランアレグリア",
+      "jptext": "ふふふっ！\nトレーナーさん……ハンカチ、どうぞ。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Bài tập tiếp theo là đá bóng phải không! Mình di chuyển thôi anh.",
+      "jpname": "グランアレグリア",
+      "jptext": "次のメニューは、サッカーですね！\n移動しましょうか。"
+    },
+    {
+      "name": "???",
+      "text": "Gran-chan!",
+      "jpname": "？？？",
+      "jptext": "グランちゃん！"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Tiếp theo em định góp mặt ở giải đua nào thế?",
+      "jpname": "アーモンドアイ",
+      "jptext": "次はどのレースに出走するのかしら？"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Em vẫn chưa chốt ạ, Ai-senpai.",
+      "jpname": "グランアレグリア",
+      "jptext": "まだ決めてませんよ、アイ先輩。"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "Thế thì chị nghĩ cự ly dặm là hợp nhất đấy! Chị muốn được so tài với bước chạy mạnh nhất của em.",
+      "jpname": "アーモンドアイ",
+      "jptext": "なら、マイルがいいと思うわ！\n貴方の最強の走りと競いたい。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nếu vậy thì em cũng muốn được đấu với Ai-senpai ở cự ly 1.25 dặm nữa ạ!",
+      "jpname": "グランアレグリア",
+      "jptext": "でしたら、あたしも\nアイ先輩と1.25マイルで戦いたいです！"
+    },
+    {
+      "name": "Almond Eye",
+      "text": "......Vậy thì đấu cả hai luôn, cả cự ly dặm lẫn 2000m!",
+      "jpname": "アーモンドアイ",
+      "jptext": "……なら、マイルと2000m、\n両方ともよ！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Nhất trí ạ! Mình hãy phân định rõ ràng xem ai mới là kẻ mạnh nhất nhé!",
+      "jpname": "グランアレグリア",
+      "jptext": "そうですね！\nどちらが最強か、はっきりさせましょう！",
+      "choice_data_list": [
+        "À ừm...... Ý hai người là chọn làm các giải tiếp theo luôn đấy hả?"
+      ],
+      "jpchoice_data_list": [
+        "えーと……次の出走レースにってこと？"
+      ]
+    },
+    {
+      "name": "Gran & Eye",
+      "text": "Vâng ạ!",
+      "jpname": "グラン＆アイ",
+      "jptext": "はい！"
+    },
+    {
+      "name": "",
+      "text": "......Có vẻ kế hoạch thi đấu trước mắt đã được chốt xong xuôi rồi.",
+      "jpname": "モノローグ",
+      "jptext": "……当面の予定が決定したようだ。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "......Á, tới rồi tới rồi. Gran-chan ơi!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "……あ、きたきた。\nグランちゃーん！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Xin lỗi để mọi người chờ lâu! Đông đủ hết cả rồi à?",
+      "jpname": "グランアレグリア",
+      "jptext": "お待たせー！\nみんなもう揃ってる？"
+    },
+    {
+      "name": "Curren Bouquetd'or",
+      "text": "Ừ. Cả các bạn đăng ký tham gia cùng cũng có mặt đủ hết rồi đấy.",
+      "jpname": "カレンブーケドール",
+      "jptext": "はい。\n参加希望のみなさんも、全員。"
+    },
+    {
+      "name": "Mã Nương khóa dưới A",
+      "text": "Hôm nay xin nhờ các chị chỉ giáo ạ! Bọn em rất mong được học hỏi phương pháp tập luyện của Gran-san và mọi người!",
+      "jpname": "後輩ウマ娘A",
+      "jptext": "今日はよろしくお願いします！\nグランさんたちのトレーニング、\n参考にさせてもらいます！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Ừ, cứ thoải mái học hỏi hết sức đi nhé!",
+      "jpname": "グランアレグリア",
+      "jptext": "うん、どんどん学んじゃって！"
+    },
+    {
+      "name": "",
+      "text": "Vì muốn áp dụng phương pháp huấn luyện dựa trên tinh thần 'Mã Nương là trên hết'――",
+      "jpname": "モノローグ",
+      "jptext": "『ウマ娘ファースト』に基づく\nトレーニングを取り入れたい――"
+    },
+    {
+      "name": "",
+      "text": "Số lượng Mã Nương và Trainer có nguyện vọng tham gia ngày càng đông, nên dạo gần đây chúng tôi thường xuyên tổ chức các buổi tập luyện chung.",
+      "jpname": "モノローグ",
+      "jptext": "そう希望するウマ娘やトレーナーが増え、\n最近はよく合同トレーニングを実施している。"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Chia đội sao đây nhỉ. Gran-chan phải chịu chấp chút lợi thế mới được.",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "チーム分けは、どうしよっか。\nグランちゃんにはハンデつけてもらわないと。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Vậy Love-chan, Chrono-chan với Bouquet-san chung một đội. Còn tớ chung đội với tất cả mọi người còn lại nhé?",
+      "jpname": "グランアレグリア",
+      "jptext": "ラヴちゃんとクロノちゃんとブーケさんが\n同じチーム。あたしは他のみんなとで、どう？"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "À, làm thủ môn tớ cũng chỉ dùng chân bắt bóng thôi nha!",
+      "jpname": "グランアレグリア",
+      "jptext": "あと、キーパーも\nあたしは脚だけでやるね！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Ok luôn!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "オッケー！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Bouquet-chan, cứ thế dẫn bóng tiến lên đi!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "ブーケちゃん、そのままドリブルで！"
+    },
+    {
+      "name": "Mã Nương khóa dưới A",
+      "text": "Chết rồi, bị vượt qua rồi! Nguy to, sắp áp sát khung thành rồi......!",
+      "jpname": "後輩ウマ娘A",
+      "jptext": "しまった、抜かれた！\nまずい、ゴール前まで……！"
+    },
+    {
+      "name": "Curren Bouquetd'or",
+      "text": "Chrono-san, nhờ cậu đấy!",
+      "jpname": "カレンブーケドール",
+      "jptext": "クロノさん、お願いします！"
+    },
+    {
+      "name": "Chrono Genesis",
+      "text": "V-Vâng......! Cú sút...... đây!!",
+      "jpname": "クロノジェネシス",
+      "jptext": "は、はい……！　シュ、シュートを……っ！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Á à, đừng hòng xuyên thủng khung thành của tớ nhé!",
+      "jpname": "グランアレグリア",
+      "jptext": "おっと、ゴールは割らせないよ！"
+    },
+    {
+      "name": "Gran & Chrono",
+      "text": "Hyaaa! ......Á á!",
+      "jpname": "グラン＆クロノ",
+      "jptext": "てりゃあっ！\n……ひゃあ！"
+    },
+    {
+      "name": "",
+      "text": "Quả bóng mà Chrono Genesis định tung cú sút đã bị Gran Alegria lao vào đá phá giải nguy gọn lơ!",
+      "jpname": "モノローグ",
+      "jptext": "クロノジェネシスがシュートしようとした\nボールを、駆け込んできた\nグランアレグリアが、蹴ってクリアした！"
+    },
+    {
+      "name": "Mã Nương khóa dưới A",
+      "text": "Gran-san phá bóng đỉnh quá!",
+      "jpname": "後輩ウマ娘A",
+      "jptext": "グランさん、ナイスクリア！"
+    },
+    {
+      "name": "Chrono Genesis",
+      "text": "Á...... t-tại giật mình quá nên tớ lỡ rụt chân né theo phản xạ mất......",
+      "jpname": "クロノジェネシス",
+      "jptext": "あっ……び、ビックリして、\nつい逃げてしまいました……。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Á, tớ làm cậu giật mình à? Xin lỗi nhé.",
+      "jpname": "グランアレグリア",
+      "jptext": "あ、ビックリさせちゃった？\nごめんね。"
+    },
+    {
+      "name": "Chrono Genesis",
+      "text": "K-Không sao đâu, dù sao cũng là thi đấu mà......! Lần tới nhất định tớ sẽ ghi bàn cho mà xem......!",
+      "jpname": "クロノジェネシス",
+      "jptext": "い、いえ、これは勝負ですから……！\n次は、シュートを決めますので……！"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Hì hì, tớ cũng sẽ lại cản phá tiếp cho xem!",
+      "jpname": "グランアレグリア",
+      "jptext": "ふふっ、また止めるもんね！"
+    },
+    {
+      "name": "Loves Only You",
+      "text": "Cả hai cậu đều chiến đấu hết mình lắm!",
+      "jpname": "ラヴズオンリーユー",
+      "jptext": "ふたりとも、ナイスファイトっ！"
+    },
+    {
+      "name": "",
+      "text": "――Trải qua 3 năm tỏa sáng rực rỡ, giờ đây xung quanh Gran Alegria ngập tràn tiếng cười.",
+      "jpname": "モノローグ",
+      "jptext": "――3年間の活躍を経て、今、\nグランアレグリアの周りは笑顔で溢れている。"
+    },
+    {
+      "name": "",
+      "text": "Tương lai mà sư phụ từng hướng tới qua triết lý 'Mã Nương là trên hết'.",
+      "jpname": "モノローグ",
+      "jptext": "師が『ウマ娘ファースト』で目指した未来。"
+    },
+    {
+      "name": "Gran Alegria",
+      "text": "Miler!",
+      "jpname": "グランアレグリア",
+      "jptext": "マイラー！"
+    },
+    {
+      "name": "",
+      "text": "Gran Alegria. Em ấy sẽ còn tiếp tục dệt nên tương lai tươi đẹp ấy về sau nữa――",
+      "jpname": "モノローグ",
+      "jptext": "グランアレグリア。\n彼女が、この先もその未来を紡いでゆく――"
+    }
+  ]
+}

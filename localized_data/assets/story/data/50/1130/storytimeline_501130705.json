@@ -1,0 +1,340 @@
+{
+  "title": "Muôn nẻo đường nhẫn nại",
+  "jptitle": "忍ぶ道はよろずあり",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "'Em muốn ngắm loài hoa quý nở trên đỉnh núi'-- Đó là chuyện xảy ra khi chúng tôi leo lên ngọn núi gần đó trên đường về theo nguyện vọng của Lucky Lilac.",
+      "jpname": "モノローグ",
+      "jptext": "『山頂に咲く珍しい花が見たい』――\nラッキーライラックの希望で、\nお出かけの帰りに近くの山を登った時のこと。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Nhìn kìa anh, bông hoa này đẹp quá ha? Hì hì♪ Em háo hức được tận mắt ngắm nó lắm luôn á.",
+      "jpname": "ラッキーライラック",
+      "jptext": "ほら、この花。綺麗でしょう？　ふふっ♪\nこの目で見られるの、ほんま楽しみやわぁ。",
+      "choice_data_list": [
+        "(Trông Rack hớn hở ghê luôn--)"
+      ],
+      "jpchoice_data_list": [
+        "（ラック、ウキウキしているな～）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Tí tách...... tí tách......)",
+      "jpname": "モノローグ",
+      "jptext": "（ポツ……ポツ……）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Ái!? Lạnh quá......! ......Hả?",
+      "jpname": "ラッキーライラック",
+      "jptext": "ひゃっ！？　冷たっ……！\n……えっ？"
+    },
+    {
+      "name": "",
+      "text": "(Àooooooo......!)",
+      "jpname": "モノローグ",
+      "jptext": "（ザアアアァァ……！）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Thiệt hả trời, mưa luôn rồi!?",
+      "jpname": "ラッキーライラック",
+      "jptext": "うそ、雨！？",
+      "choice_data_list": [
+        "T-tạm thời mau trú dưới bóng cây kia đi!"
+      ],
+      "jpchoice_data_list": [
+        "と、とにかくあの木陰に避難しよう！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "May mắn là cơn mưa rào chỉ thoáng qua rồi tạnh ngay. Thế nhưng, cũng vì trận mưa ấy mà con đường núi đã biến đổi hoàn toàn......",
+      "jpname": "モノローグ",
+      "jptext": "幸い、通り雨だったためすぐに止んだ。\nしかし、そのせいで山道の様子は\nすっかり変わってしまい……。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Ui...... lầy lội dữ thần luôn rồi. Về nhà chắc phải vệ sinh đôi giày kỹ càng mới được......",
+      "jpname": "ラッキーライラック",
+      "jptext": "うっ……なかなかのぬかるみですね。\nシューズ、帰ったらしっかり手入れせな……。",
+      "choice_data_list": [
+        "Đường trơn trượt bùn lầy, chắc khó đi lắm......"
+      ],
+      "jpchoice_data_list": [
+        "足を取られて、歩きにくいかも……"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "(Trời ơi, mưa với chả gió......! Tụt cả tâm trạng, tha cho mình đi mà......)",
+      "jpname": "ラッキーライラック",
+      "jptext": "（ああ、もう！　ほんま雨って……！\n気も滅入るし、勘弁してほしいわぁ……）"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Ôi? Có phải là Lala-san không?",
+      "jpname": "レッドディザイア",
+      "jptext": "あら？　もしかしてララさん？"
+    },
+    {
+      "name": "Red Desire",
+      "text": "--Chà! Gặp nhau ở đây đúng là trùng hợp ghê!",
+      "jpname": "レッドディザイア",
+      "jptext": "――まあ！\nここで会うなんて奇遇ね！"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Thiệt luôn á ha. Desire-san đang làm gì ở đây vậy ạ?",
+      "jpname": "ラッキーライラック",
+      "jptext": "ほんまやねぇ。\nディザイアさんはなにしてはるん？"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Được sự cho phép của chủ đất, chị đang hái thảo dược ở đây. Điều chế thuốc hồi phục chính là thú vui tao nhã của thánh nữ mà♪",
+      "jpname": "レッドディザイア",
+      "jptext": "地主の方の許可を得て、こちらで薬草集めを。\nポーションづくりは、聖女の嗜みだもの♪"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Thuốc hồi phục...... ra là vậy. Chị chăm chỉ quá ạ.",
+      "jpname": "ラッキーライラック",
+      "jptext": "ポーション……なるほど。\nそれは精が出ますねぇ。"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Theo như chị nghe nói thì trên đỉnh núi cũng có những loài hoa cỏ mang dược tính đấy. Chị đang tính leo lên tận trên đó xem sao.",
+      "jpname": "レッドディザイア",
+      "jptext": "聞いたところによると、頂上にも\n薬効のある草花があるらしいの。\n私、そこまで登ってみようかと。"
+    },
+    {
+      "name": "Red Desire",
+      "text": "À phải rồi. Nếu hai người cũng đang định leo lên đó, thì đi cùng với chị luôn nhé?",
+      "jpname": "レッドディザイア",
+      "jptext": "そうだわ。おふたりも登られているのなら、\n私と一緒にいかがです？"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "(Hic......! Đoạn này còn lầy lội hơn cả chỗ lúc nãy nữa chứ......! Ướt nhẹp nhầy nhụa khó chịu chết mất......)",
+      "jpname": "ラッキーライラック",
+      "jptext": "（うぅ……！　ここ、さっきの道より\nめっちゃぬかるんでるやん……！\nぐじゅぐじゅで気持ち悪いし……）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "(Toang rồi, tâm trạng tụt không phanh luôn...... Hay hôm nay bỏ cuộc đi về cũng là một cách nhỉ......)",
+      "jpname": "ラッキーライラック",
+      "jptext": "（あかん、テンションめっちゃ下がる……。\n……今日は諦めて帰るんも、\n手ぇかもしれへんなぁ……）"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Phù...... đường xấu thật đấy nhé. Chính vì vậy...... hì hì. Mới đáng để bước tiếp chứ!",
+      "jpname": "レッドディザイア",
+      "jptext": "ふぅ……かなりの悪路ね。\nだからこそ……ふふっ。歩きがいがあるわ！"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Hả? Đáng để bước tiếp......?",
+      "jpname": "ラッキーライラック",
+      "jptext": "え？　歩きがい……？"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Ừ! Đây chắc chắn là thử thách giáng xuống cho thánh nữ! Chị cứ cảm thấy như có tiếng nói vang lên rằng 'Đã là thánh nữ, chớ có sẩy chân nơi bùn lầy'--ấy!",
+      "jpname": "レッドディザイア",
+      "jptext": "ええ！　これはきっと聖女に課せられた試練！\n『聖女たる者、泥に躓くこと勿れ』――\nそう告げられている気がするの！"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "(Ủa, ai thèm nói câu đó với chị vậy trời! ......Mà kể cả vụ thuốc hồi phục hồi nãy nữa, đúng là người sở hữu thế giới quan độc đáo trước sau như một ha......)",
+      "jpname": "ラッキーライラック",
+      "jptext": "（いや、誰が告げとんねん！\n……さっきのポーションといい、\n相変わらず、独特な世界観の持ち主やな……）"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Vượt qua thử thách này, chị sẽ cho mọi người thấy! Tiến thêm một bước nữa tới Dị Giới--",
+      "jpname": "レッドディザイア",
+      "jptext": "この試練を越えて、近づいてみせるわ！\nまた一歩、異セカイへと――"
+    },
+    {
+      "name": "Red Desire",
+      "text": "......Kyaaa!?",
+      "jpname": "レッドディザイア",
+      "jptext": "……きゃあっ！？"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Desire-san!? Chị không sao chứ?",
+      "jpname": "ラッキーライラック",
+      "jptext": "ディザイアさん！？　大丈夫？"
+    },
+    {
+      "name": "Red Desire",
+      "text": "K-không sao đâu...... Chỉ là hơi trượt chân chút thôi. Nhưng mà...... hì hì!",
+      "jpname": "レッドディザイア",
+      "jptext": "だ、大丈夫よ……。少し滑っただけ。\nけど……うふふっ！"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Càng thế lại càng đáng để chinh phục đấy chứ! Bức tường càng lớn bao nhiêu, với tư cách thánh nữ, chị sẽ càng vươn tới đỉnh cao bấy nhiêu--!",
+      "jpname": "レッドディザイア",
+      "jptext": "ますます挑みがいがあるわね！\n壁は大きければ大きいほど、\n聖女として、高みに到れるはず――！"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Dù có tai ương nào ập xuống, chị nhất định cũng sẽ vượt qua hết! Xin lấy danh nghĩa thánh nữ Red Desire mà thề!",
+      "jpname": "レッドディザイア",
+      "jptext": "どんな災難が降りかかろうと、\n必ず乗り越えてみせるわ！\n聖女レッドディザイアの名に懸けて！"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Desire-san......",
+      "jpname": "ラッキーライラック",
+      "jptext": "ディザイアさん……。",
+      "choice_data_list": [
+        "Ngã lấm lem thế mà trông vẫn vui nhỉ",
+        "Ngã lấm lem thế mà trông vẫn vui nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "転んだのに、楽しそうだな",
+        "転んだのに、楽しそうだね"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "......Thật sự luôn đó ạ. Nếu là em chắc cũng hơi nản rồi, dính bùn đầy người thế kia mà.",
+      "jpname": "ラッキーライラック",
+      "jptext": "……ほんまやね。うちなら少し凹むかも、\nあんな泥だらけやと。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Nhưng mà...... dù cùng một nỗi vất vả, nếu thay đổi cách đối diện với nó thì--",
+      "jpname": "ラッキーライラック",
+      "jptext": "けど……、同じしんどさでも、\n向き合いかたを変えれば――"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "(Chẳng hạn như--...... có đấy chứ. Cảm giác lầy lội nặng chân thế này, ngay cả trong cuộc đua cũng có mà)",
+      "jpname": "ラッキーライラック",
+      "jptext": "（たとえば――……あるやん。\nこういうぬかるんだ感触、レースでも）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "(Bị mặt sân sau cơn mưa níu bước chân. Thế nhưng vẫn kiên cường chịu đựng, bứt phá vươn lên phía trước)",
+      "jpname": "ラッキーライラック",
+      "jptext": "（雨上がりで脚を取られて。\nそれでも耐えて、前に出て）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "(......Phải rồi. Con đường này cũng sẽ trở thành 'thử thách' cho chính mình. Để nhẫn nại chịu đựng, và nở rộ rực rỡ trên đường đua--)",
+      "jpname": "ラッキーライラック",
+      "jptext": "（……せや。この道は、\nうちにとっても“試練”になる。\n耐えて忍んで、レースで花咲くための――）"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Mình đi tiếp thôi anh, Trainer-san. --Đây chính là lúc cần gồng mình nỗ lực đấy ạ.",
+      "jpname": "ラッキーライラック",
+      "jptext": "進みましょか。トレーナーさん。\n――ここが、気張りどころやで。"
+    },
+    {
+      "name": "",
+      "text": "Dù đôi lúc nhăn mặt trước con đường núi lầy lội khủng khiếp, Lucky Lilac vẫn dốc sức bước từng bước về phía trước. Và rồi, cuối cùng--",
+      "jpname": "モノローグ",
+      "jptext": "酷くぬかるんだ山道に顔をしかめながらも、\nラッキーライラックは懸命に脚を前に出す。\nそして、ついに――"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Lala-san, bên này bên này! Kìa, nhìn xem này!",
+      "jpname": "レッドディザイア",
+      "jptext": "ララさん、こっちこっち！\nほら、ご覧になって！"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "--......! Loài hoa em hằng mong được ngắm......",
+      "jpname": "ラッキーライラック",
+      "jptext": "――……！　うちが見たかった花……。"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Những giọt sương tắm mình trong ánh nắng rực rỡ lung linh......! Chắc hẳn đây là lời chúc phúc dành cho chúng ta sau khi vượt qua thử thách đấy!",
+      "jpname": "レッドディザイア",
+      "jptext": "露が陽の光を浴びて、燦然と輝いて……！\n試練を乗り越えた私たちへの祝福ね、きっと！"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "......Vâng, thật sự đấy ạ. Bõ công cố gắng quá trời......",
+      "jpname": "ラッキーライラック",
+      "jptext": "……ええ、ほんま。気張ってよかった……。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "......Cảm ơn chị nhé, Desire-san. Thật ra nãy em tụt hết tinh thần vì trời mưa, nhưng khi nghĩ đây cũng là thử thách dành cho mình thì--",
+      "jpname": "ラッキーライラック",
+      "jptext": "……ありがとね、ディザイアさん。\n正直、雨でテンション落ちとったけど、\nうちにとっても試練や思うたら――"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Thoáng cái là leo lên tới nơi luôn! Cái con đường bùn đất xoàng xĩnh đó chứ gì.",
+      "jpname": "ラッキーライラック",
+      "jptext": "あっという間やったわ！\nあんなへっぽこ泥道。"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Ôi! Nếu chị giúp ích được phần nào thì còn gì vui bằng nữa. Hì hì♪",
+      "jpname": "レッドディザイア",
+      "jptext": "まあ！　なにかお役に立てたのなら、\n嬉しい限りだわ。うふふっ♪",
+      "choice_data_list": [
+        "Cất công lên tới đây rồi, mình chụp ảnh kỷ niệm trước hoa không?",
+        "Vậy thì để cảm ơn, hay tụi anh phụ hái thảo dược luôn nhé"
+      ],
+      "jpchoice_data_list": [
+        "せっかくだから花の前で記念写真撮る？",
+        "なら、お礼に薬草摘みの手伝いとかいいかも"
+      ]
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Hay đấy ạ. Cất công leo tận tới đây rồi mà--Desire-san cũng vào chụp cùng tụi em đi ạ.",
+      "jpname": "ラッキーライラック",
+      "jptext": "ええね。せっかくここまで来たんやし――\nディザイアさんも、一緒に写りましょ。"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Ừ! Vậy thì chị tạo dáng như thế này nhé. Gửi gắm tấm lòng cảm kích trước vẻ đẹp của vùng đất này.",
+      "jpname": "レッドディザイア",
+      "jptext": "ええ！　それならば、ポーズはこちらで。\nこの地の美しさに、感謝の気持ちを込めて。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Vậy em cũng tạo dáng theo luôn. Cùng kiểu với Desire-san nha. Hì hì.",
+      "jpname": "ラッキーライラック",
+      "jptext": "なら、うちも。\nディザイアさんとお揃いのポーズで。ふふっ。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Đúng rồi ha. Desire-san, việc hái thảo dược ấy, tụi em phụ giúp một tay được không ạ?",
+      "jpname": "ラッキーライラック",
+      "jptext": "せやね。ディザイアさん、\n薬草集め、うちらも手伝っても？"
+    },
+    {
+      "name": "Red Desire",
+      "text": "Ôi, thế thì đỡ cho chị quá! Khi nào điều chế xong thuốc hồi phục, chị sẽ tặng Lala-san một ít nhé!",
+      "jpname": "レッドディザイア",
+      "jptext": "まあ、とっても助かるわ！　ポーションが\nできたら、ララさんにもお渡しするわね！"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "Ủa, được luôn ạ? Nghe háo hức quá đi mất.",
+      "jpname": "ラッキーライラック",
+      "jptext": "あら、ええの？\nそれは楽しみやわぁ。"
+    },
+    {
+      "name": "Lucky Lilac",
+      "text": "(Mà khoan, mình đâu có kế hoạch chui vào hầm ngục nào đâu! Nhưng tò mò ghê luôn á, không biết thuốc hồi phục của Desire-san sẽ ra sao đây!)",
+      "jpname": "ラッキーライラック",
+      "jptext": "（いや、ダンジョンとか潜る予定ないけど！\nどういうのんか気になるやん、\nディザイアさんのポーション～！）"
+    }
+  ]
+}
