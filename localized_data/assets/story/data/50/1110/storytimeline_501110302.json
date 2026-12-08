@@ -1,0 +1,786 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Khi tôi đang cùng Cesario ra khu phố mua sắm để mua đồ dùng cho phòng Trainer thì――",
+      "jpname": "モノローグ",
+      "jptext": "シーザリオと一緒に、トレーナー室の備品を\n商店街まで買い出しに来ていると――"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, Đại hội Quay số Trúng thưởng Mùa xuân đang diễn ra đây! Giải đặc biệt chính là Vé du lịch suối nước nóng!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Vé du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải nhất là \"Bít tết băm cà rốt thượng hạng\", giải nhì là \"Núi cà rốt\", giải ba là \"1 củ cà rốt\"!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Nào nào, trò quay số vui ơi là vui đây! Ai cũng có thể tham gia nhé!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Chà, quay số trúng thưởng...!",
+      "jpname": "シーザリオ",
+      "jptext": "わぁ、福引……！",
+      "choice_data_list": [
+        "Em từng chơi trò này chưa?"
+      ],
+      "jpchoice_data_list": [
+        "やったことある？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Vâng, hồi còn rất nhỏ ạ. ...Cái lồng quay lách cách đó gợi lên sự háo hức con trẻ ghê anh nhỉ.",
+      "jpname": "シーザリオ",
+      "jptext": "はい、うんと小さい頃に。……あのガラガラ、\n子ども心をすごくくすぐってくるんですよね。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Cái cảm giác vừa mong đợi vừa hồi hộp chờ viên bi lăn ra ấy. Hì hì!",
+      "jpname": "シーザリオ",
+      "jptext": "玉が出てくるのが、\n楽しみなような怖いようなって。ふふふっ！",
+      "choice_data_list": [
+        "Vậy thì... đây, cầm lấy đi em!"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ……はいこれ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nói rồi, tôi rút ra một tấm phiếu quay số. Thực ra, tôi đã được tặng nó lúc mua đồ ban nãy.",
+      "jpname": "モノローグ",
+      "jptext": "そう言って、1枚の福引券を取り出す。\n実は、さっきした買い物でもらっていたのだ。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hả?! Nhưng mà, đây chẳng phải phiếu anh nhận được sao ạ...",
+      "jpname": "シーザリオ",
+      "jptext": "え！？\nでも、トレーナーがもらった券なんじゃ……。",
+      "choice_data_list": [
+        "Rút bằng tâm thế thuần khiết thì có vẻ dễ trúng hơn mà"
+      ],
+      "jpchoice_data_list": [
+        "純粋な気持ちで引いたほうが当たりそうだし"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Giao phó cho em đấy―― vừa nói, tôi vừa đưa tấm phiếu quay số cho chú ở quầy tiếp nhận.",
+      "jpname": "モノローグ",
+      "jptext": "託したよ――そう言って、\n福引券を受付のおじさんに渡す。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Ồ! Cháu gái chơi luôn à? Nào, tới luôn! Cố lên nhé!",
+      "jpname": "商店街の人",
+      "jptext": "お！　お嬢ちゃんやっていくかい？\nそらきた！　気張ってけー！"
+    },
+    {
+      "name": "Cesario",
+      "text": "――Phù. ...Được rồi. Đã được tin tưởng giao phó thì lên đường thôi!",
+      "jpname": "シーザリオ",
+      "jptext": "――ふー。\n……よし。託されたならば、いざ！"
+    },
+    {
+      "name": "",
+      "text": "Cesario thở ra một hơi thật sâu, rồi xoay mạnh cần quay của lồng xổ số!",
+      "jpname": "モノローグ",
+      "jptext": "シーザリオが深く息を吐き、\n抽選器のレバーを一気に回した！"
+    },
+    {
+      "name": "",
+      "text": "Kết quả nhận được là――",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Không thể tin được! Xin chúc mừnggggg!! Giải đặc biệt \"Vé du lịch suối nước nóng\" đã xuất hiện rồiiii!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Hả? ...Hảảả?!",
+      "jpname": "シーザリオ",
+      "jptext": "え？　……ええっ！？"
+    },
+    {
+      "name": "Cesario",
+      "text": "――À, Trainer ơi. Hoạt động này thấy sao anh?",
+      "jpname": "シーザリオ",
+      "jptext": "――あ、トレーナー。\nこれなんかどうですか？",
+      "choice_data_list": [
+        "\"Trải nghiệm khai thác khoáng thạch\" sao?"
+      ],
+      "jpchoice_data_list": [
+        "『鉱石採集体験』？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Vâng! Nghe nói đây là một trong những đặc sản của vùng này đấy ạ. Tương truyền tìm được bao nhiêu viên thì tuổi thọ tăng lên bấy nhiêu năm luôn.",
+      "jpname": "シーザリオ",
+      "jptext": "はい！　この地域の名産のひとつだそうで。\n見つけた数だけ、寿命が延びるとか。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Còn về đồ ăn thì... quán này chẳng hạn! Món bên này trông cũng hợp khẩu vị anh lắm đây...",
+      "jpname": "シーザリオ",
+      "jptext": "あとご飯は……こことか！\nこっちもトレーナーが好きそうだなぁ……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hì hì, mới chỉ ngắm sách hướng dẫn thôi mà đã thấy vui rồi anh nhỉ♪",
+      "jpname": "シーザリオ",
+      "jptext": "ふふっ、ガイドブックを眺めてるだけで、\nすでに楽しいですね♪",
+      "choice_data_list": [
+        "Ừ! Ồ, mấy hoạt động kiểu này trông cũng vui đấy!",
+        "Ừm! À, mấy hoạt động kiểu này nghe cũng thú vị đấy!"
+      ],
+      "jpchoice_data_list": [
+        "ああ！お、こういうのも楽しそう！",
+        "うん！あ、こういうのも楽しそう！"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "BBQ hải sản bằng chính cá mình câu được! Ôi thích quá, em nhất định muốn thử!",
+      "jpname": "シーザリオ",
+      "jptext": "自分が釣った魚で海鮮BBQ！\nわぁ～絶対やりたいです！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hì hì. Dù ngày khởi hành vẫn còn xa, nhưng những khoảng thời gian thế này mình cũng hãy tận hưởng thật nhiều anh nhé♪",
+      "jpname": "シーザリオ",
+      "jptext": "ふふっ。行ける日はまだ先ですけど、\nこういう時間もたっぷり、楽しみましょうね♪"
+    },
+    {
+      "name": "",
+      "text": "Gật đầu đồng tình, tôi định lật trang sách hướng dẫn tiếp theo ――thì chợt nhận ra một điều.",
+      "jpname": "モノローグ",
+      "jptext": "うんと頷き、ガイドブックをめくりかけて\n――はたと気づいた。",
+      "choice_data_list": [
+        "Hỏi giờ thì hơi muộn, nhưng người đi cùng em là anh cũng được chứ?",
+        "Giờ hỏi thì hơi muộn rồi, nhưng người đi cùng em là anh ổn chứ?"
+      ],
+      "jpchoice_data_list": [
+        "今更だけど、一緒に行く相手は俺でいいの？",
+        "今更だけど、一緒に行く相手は私でいいの？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "? Vâng ạ!",
+      "jpname": "シーザリオ",
+      "jptext": "？　はい！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Mà đúng hơn là, chính Trainer mới phải hỏi xem đi với em có ổn không ấy chứ?",
+      "jpname": "シーザリオ",
+      "jptext": "というかむしろ、\nトレーナーこそ私で大丈夫ですか？",
+      "choice_data_list": [
+        "? Anh thì hoàn toàn không vấn đề gì đâu...",
+        "? Với anh thì chẳng có vấn đề gì hết..."
+      ],
+      "jpchoice_data_list": [
+        "？俺は全く問題ないけど……",
+        "？私は全く問題ないけど……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "...Nói như vậy thì nghĩa là――",
+      "jpname": "モノローグ",
+      "jptext": "……ということは、つまり――"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nghĩa là chẳng có vấn đề gì hết cả!",
+      "jpname": "シーザリオ",
+      "jptext": "なんにも問題ないってことですね！"
+    },
+    {
+      "name": "Cesario",
+      "text": "À, đúng rồi! Trước chuyến đi hay là em sắm đôi giày mới nhỉ? Rồi cả...",
+      "jpname": "シーザリオ",
+      "jptext": "あ、そうだ！\n旅行までに、靴新調しようかな？　あと……。"
+    },
+    {
+      "name": "",
+      "text": "Thế là trên cuốn sách hướng dẫn mua mang về, những tờ giấy nhớ đánh dấu cứ ngày một dày lên dần.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、買って帰ったガイドブックには、\n日々少しずつ、付箋が増えていくのだった。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Xin chúc mừng, Giải nhất đây rồi! Phần thưởng là \"Bít tết băm cà rốt thượng hạng\"!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Ồ! Giải nhất sao...?!",
+      "jpname": "シーザリオ",
+      "jptext": "え！　1等……！？"
+    },
+    {
+      "name": "Cesario",
+      "text": "E-Em giật cả mình... Hóa ra trúng thật sự luôn anh nhỉ...",
+      "jpname": "シーザリオ",
+      "jptext": "ビ、ビックリしました……。\n本当に当たるものなんですね……。",
+      "choice_data_list": [
+        "Công nhận nhỉ! ...Mà khoan đã――",
+        "Đúng thật nhỉ! ...Mà nói chứ――"
+      ],
+      "jpchoice_data_list": [
+        "な！……それにしても――",
+        "ね！……それにしても――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "To quá. Quá sức to luôn. Một miếng bít tết băm phải ôm bằng cả hai tay mới bưng nổi thì rốt cuộc là cái gì vậy chứ...",
+      "jpname": "モノローグ",
+      "jptext": "デカい。あまりにもデカい。\n両腕で抱えなければ\n持てないハンバーグとは、一体……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Ăn hết chỗ này ngay bây giờ thì có hơi khó rồi anh nhỉ. Vậy thì――",
+      "jpname": "シーザリオ",
+      "jptext": "今からこれを食べきるのは、\nちょっと難しそうですね。そうしたら――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "――Cesario! Đúng là Cesario thật rồi!",
+      "jpname": "ラインクラフト",
+      "jptext": "――シーザリオ！　やっぱりシーザリオだ！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Tớ thấy hết rồi nhé Cesario! Trò quay số ấy! Kêu leng keng leng keng luôn! Trúng giải nhất siêu quá đi!",
+      "jpname": "ラインクラフト",
+      "jptext": "見てたよシーザリオ！　福引！\nカランカランカラーンって！　1等すごいね！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Kraft! Với lại――",
+      "jpname": "シーザリオ",
+      "jptext": "クラフト！　それに――"
+    },
+    {
+      "name": "King Halo",
+      "text": "Hứ, khá đấy chứ! Mà nếu là King thì sao chứ? Ngay cả giải đặc biệt bên trên chắc cũng dư sức lấy gọn thôi!",
+      "jpname": "キングヘイロー",
+      "jptext": "ふっ、やるじゃない！　まあキングなら？\nその上の特賞も余裕でしょうけれど！",
+      "color_text_info_list": [
+        "King"
+      ],
+      "jpcolor_text_info_list": [
+        "キング"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Cả King-san nữa ạ! Hai người cùng đi tự tập về ạ?",
+      "jpname": "シーザリオ",
+      "jptext": "キングさんまで！\n2人とも、一緒に自主トレですか？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ừ! Tụi này vừa chạy vòng ngoài cùng nhau về đó, xong rồi...",
+      "jpname": "ラインクラフト",
+      "jptext": "うん！　一緒に外周行ってきてね、\nそれで……。"
+    },
+    {
+      "name": "Kraft & King",
+      "text": "(Ọt ọt... sôi bụng...)",
+      "jpname": "クラフト＆キング",
+      "jptext": "（グ～キュルキュル……）"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Trời ơi bụng đói meo luôn rồi nè!",
+      "jpname": "ラインクラフト",
+      "jptext": "も～お腹がペコペコでぇ～！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hì hì! Vậy à, hai người đã cố gắng nhiều rồi nhỉ.",
+      "jpname": "シーザリオ",
+      "jptext": "ふふふ！\nそっか、いっぱい頑張ったんだね。"
+    },
+    {
+      "name": "Cesario",
+      "text": "...À! Nếu vậy thì... ――Trainer!",
+      "jpname": "シーザリオ",
+      "jptext": "……あ！\nそれなら……――トレーナー！",
+      "choice_data_list": [
+        "Ừ, anh tán thành!",
+        "Ừm, anh đồng ý!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、賛成！",
+        "うん、賛成！"
+      ]
+    },
+    {
+      "name": "Kraft & King",
+      "text": "........................!",
+      "jpname": "クラフト＆キング",
+      "jptext": "……………………！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "N-Ngon quá...! Nước thịt cứ như nước ép tuôn ra ấy...! Phù phù!",
+      "jpname": "ラインクラフト",
+      "jptext": "す、すごい……！\n肉汁がジュースみたいに溢れてきて……！\nハフハフッ！"
+    },
+    {
+      "name": "King Halo",
+      "text": "Cái... cái gì thế này, món bít tết băm này...! Từ cà rốt, thịt cho tới độ chín đều thuộc hàng siêu phẩm đẳng cấp nhất lưu hết! Ngoàm ngoàm!",
+      "jpname": "キングヘイロー",
+      "jptext": "何……なんなの、このハンバーグ……！\nにんじんもお肉も焼き加減も超一流じゃない！\nモグモグッ！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hì hì. May quá, hai người cứ ăn tự nhiên đừng ngại nhé♪",
+      "jpname": "シーザリオ",
+      "jptext": "ふふふ。\nよかった、遠慮しないで食べてくださいね♪"
+    },
+    {
+      "name": "",
+      "text": "Và thế là hai người tôi và Cesario vừa nhâm nhi cà phê vừa ngồi ngắm nhìn họ thì――",
+      "jpname": "モノローグ",
+      "jptext": "と、シーザリオと2人。\n自分たちはコーヒーを飲みながら、\n眺めていると――"
+    },
+    {
+      "name": "Kraft & King",
+      "text": "...Ơ khoan! Đâu thể ăn hết sạch thế được chứ mình ơi! / ...Mà khoan! Đâu thể nào ăn hết sạch sành sanh như vậy được chứ!",
+      "jpname": "クラフト＆キング",
+      "jptext": "……って！　本当に全部はダメじゃんわたし！\n……って！　本当に全部はダメじゃない私！",
+      "choice_data_list": [
+        "Haha! Hai đứa ăn khỏe thật đấy!",
+        "Hihi! Hai đứa ăn ngon miệng thật đấy!"
+      ],
+      "jpchoice_data_list": [
+        "はは！よく食べたな～",
+        "ふふ！よく食べたね～"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Em xin lỗi cả Trainer-san nữa...! ...Bây giờ em sẽ đi quay số trúng lại ngay đây ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "トレーナーさんもごめんなさい……！\n……今からわたし福引で当て直してきます！"
+    },
+    {
+      "name": "King Halo",
+      "text": "T-Tôi cũng đi nữa! Đường đường là King mà, chuyện nhỏ như trở bàn tay――",
+      "jpname": "キングヘイロー",
+      "jptext": "わ、私も行くわ！\nキングだもの、ちょちょいのちょいで――"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hì hì. Bình tĩnh lại đi hai người. Không cần bận tâm đâu mà.",
+      "jpname": "シーザリオ",
+      "jptext": "ふふふ。落ち着いてください、2人とも。\n気にしなくていいですから。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hic, nhưng mà! Làm sao mà thế được chứ...!",
+      "jpname": "ラインクラフト",
+      "jptext": "う～、でもでも！\nそういうわけには……！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Ưm... Vậy thì lần sau, nhớ rủ cả tớ đi tự tập cùng với nhé.",
+      "jpname": "シーザリオ",
+      "jptext": "う～ん。じゃあ、\n今度は私も自主トレに誘ってほしいな。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Và lần tới nhất định tất cả chúng ta sẽ cùng nhau ăn \"Bít tết băm cà rốt thượng hạng\", được không?",
+      "jpname": "シーザリオ",
+      "jptext": "で、その時こそは全員で、\n『特上にんじんハンバーグ』、食べよう？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Cesario... ừ, tớ biết rồi! Hứa nhé!",
+      "jpname": "ラインクラフト",
+      "jptext": "シーザリオ……うん、わかった！\n約束ね！"
+    },
+    {
+      "name": "King Halo",
+      "text": "Vậy thì lúc đó, đích thân King này sẽ trực tiếp vào bếp trổ tài cho mọi người thưởng thức!",
+      "jpname": "キングヘイロー",
+      "jptext": "それじゃあその時は、\nこのキングがじきじきに調理してあげるわっ！"
+    },
+    {
+      "name": "King Halo",
+      "text": "Tôi sẽ cho nếm thử món \"Bít tết băm cà rốt thượng hạng\" đẳng cấp nhất lưu! Ô hô hô!",
+      "jpname": "キングヘイロー",
+      "jptext": "一流の『特上にんじんハンバーグ』を、\n食べさせてあげる！　おーほっほっ！"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải nhì đây!! Phần thưởng là \"Núi cà rốt\"!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Ôi, trúng rồi này anh!",
+      "jpname": "シーザリオ",
+      "jptext": "わ、当たりました！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Bảo là giải nhì... mà hoành tráng quá chừng anh nhỉ.",
+      "jpname": "シーザリオ",
+      "jptext": "2等……にしては、ずいぶん豪華ですね。",
+      "choice_data_list": [
+        "...Đúng nghĩa đen là một \"núi\" cà rốt luôn đấy nhỉ",
+        "...Đúng nghĩa đen là cả một \"ngọn núi\" cà rốt luôn em nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "……文字通り、にんじんの『山』だな",
+        "……文字通り、にんじんの『山』だね"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "L-Làm sao bây giờ ạ? Chừng này mà chỉ hai anh em mình ăn hết thì e là――",
+      "jpname": "シーザリオ",
+      "jptext": "ど、どうしましょうか？\nさすがに私たちだけで食べきるのは――"
+    },
+    {
+      "name": "???",
+      "text": "Chà, một núi cà rốt khổng lồ luôn...!",
+      "jpname": "？？？",
+      "jptext": "わっ、すっごいにんじんの山……！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Cùng với Cesario-chan và Trainer-san nữa! Chẳng lẽ đống này là của hai người sao...?",
+      "jpname": "ブエナビスタ",
+      "jptext": "と、シーザリオちゃんとトレーナーさん！\nもしかしてこれ、おふたりの……？"
+    },
+    {
+      "name": "Cesario",
+      "text": "À, Buena-san! Chào em. Đúng thế đấy, ban nãy chị vừa bốc trúng ở quầy quay số đằng kia.",
+      "jpname": "シーザリオ",
+      "jptext": "あ、ブエナさん！　こんにちは。\nそうなんです、さっきそこの福引で当てて。",
+      "color_text_info_list": [
+        "Buena"
+      ],
+      "jpcolor_text_info_list": [
+        "ブエナ"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Có điều số lượng nhiều vượt sức tưởng tượng luôn. Đang đau đầu không biết xử lý thế nào đây nè.",
+      "jpname": "シーザリオ",
+      "jptext": "ただ、想像以上の量で。\nどうしようかな～って、悩んでたんです。"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "A! Nếu vậy thì em biết một người cực kỳ đáng tin cậy luôn đấy!",
+      "jpname": "ブエナビスタ",
+      "jptext": "あ！　それなら私、\nとっても頼りになる方、知ってるよ！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Chắc là Cesario-chan cũng quen biết người này rõ lắm luôn. Hì hì!",
+      "jpname": "ブエナビスタ",
+      "jptext": "多分、シーザリオちゃんも、\nよく知ってると思うけど。ふふ！",
+      "choice_data_list": [
+        "Cesario cũng quen biết sao...?"
+      ],
+      "jpchoice_data_list": [
+        "シーザリオも知ってる……？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "...Àà! Là người ấy, nhỉ...!",
+      "jpname": "シーザリオ",
+      "jptext": "……ああ！\nあの方、ですね……！"
+    },
+    {
+      "name": "Special Week",
+      "text": "Nhoàm nhoàm nhoàm! Nhoàm nhoàm nhoàm!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "もぐもぐもぐ！\nもぐもぐもぐ！"
+    },
+    {
+      "name": "Cả hai",
+      "text": "――Spe-san, để chị đợi lâu rồi ạ!",
+      "jpname": "2人",
+      "jptext": "――スペさん、おまたせしました！",
+      "color_text_info_list": [
+        "Spe"
+      ],
+      "jpcolor_text_info_list": [
+        "スペ"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Món này là gratin cà rốt nguyên củ ạ!",
+      "jpname": "シーザリオ",
+      "jptext": "こちら、丸ごとにんじんグラタンです！"
+    },
+    {
+      "name": "Buena Vista",
+      "text": "Còn bên này là bánh bao hấp sữa cà rốt ạ!",
+      "jpname": "ブエナビスタ",
+      "jptext": "こっちは、にんじんミルク蒸しパンです！"
+    },
+    {
+      "name": "Cả hai",
+      "text": "Mời chị dùng bữa ạ♪",
+      "jpname": "2人",
+      "jptext": "どうぞ、めしあがれ♪"
+    },
+    {
+      "name": "Special Week",
+      "text": "Oa oa...! Còn nhiều thế này nữa cơ à...! Cảm ơn hai em nhiều lắm! Bây giờ chị thấy hạnh phúc vô cùng luôn...!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "はわぁ～！　まだまだこんなに……！\nありがとうございます！\n私、今、とっても幸せです……！"
+    },
+    {
+      "name": "Special Week",
+      "text": "Nhưng mà, ừm... đã cất công thế này thì mọi người cũng ngồi ăn cùng luôn nhé?",
+      "jpname": "スペシャルウィーク",
+      "jptext": "でも、あの……せっかくなら、\nみなさんも一緒に食べませんか？"
+    },
+    {
+      "name": "Special Week",
+      "text": "Ăn một mình thì hơi buồn mà.",
+      "jpname": "スペシャルウィーク",
+      "jptext": "ひとりはちょっと、寂しいので。"
+    },
+    {
+      "name": "Cả hai",
+      "text": "...! Vâng, rất sẵn lòng ạ♪",
+      "jpname": "2人",
+      "jptext": "……！　はい、ぜひ♪",
+      "choice_data_list": [
+        "Vậy thì anh xin nhận lời mời nhé"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ、お言葉に甘えて"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế là Cesario đã giải quyết gọn ghẽ toàn bộ đống cà rốt khổng lồ theo cách như vậy đấy.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、大量のにんじんを全て消費した、\nシーザリオなのだった。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Giải ba đây! Phần thưởng là \"1 củ cà rốt\"!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "1 củ... ừm. Số lượng thế này lại thành ra hơi khó xử anh nhỉ.",
+      "jpname": "シーザリオ",
+      "jptext": "1本……う～ん。\n逆に困っちゃう本数ですね。"
+    },
+    {
+      "name": "Cesario",
+      "text": "...À! Đúng rồi!",
+      "jpname": "シーザリオ",
+      "jptext": "……あ！　そうだ！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Trainer ơi, bữa tối hôm nay anh đã tính ăn gì chưa?",
+      "jpname": "シーザリオ",
+      "jptext": "トレーナー、\n今日のお夕飯って決まってますか？"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nếu anh chưa quyết định thì――",
+      "jpname": "シーザリオ",
+      "jptext": "もし、決まってないなら――"
+    },
+    {
+      "name": "Cesario",
+      "text": "Xin lỗi anh nhé. Nồi thịt hầm khoai tây rốt cuộc lại hơi bị nhiều cà rốt làm chủ đạo mất rồi.",
+      "jpname": "シーザリオ",
+      "jptext": "すみません。だいぶにんじんメインの\n肉じゃがになっちゃいました。",
+      "choice_data_list": [
+        "Anh không thấy phiền chút nào đâu. Nhưng làm thế có ổn không em?",
+        "Hoàn toàn ổn mà. Nhưng như vậy có thật sự được không em?"
+      ],
+      "jpchoice_data_list": [
+        "全然平気だよ。でもよかったのか？",
+        "全然平気だよ。でもよかったの？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Rõ ràng là củ cà rốt do Cesario bốc trúng, vậy mà cuối cùng tôi lại thành người ăn hết sạch...",
+      "jpname": "モノローグ",
+      "jptext": "シーザリオが当てたにんじんなのに。\n自分が全部食べることになってしまって……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hì hì, tất nhiên là ổn rồi ạ!",
+      "jpname": "シーザリオ",
+      "jptext": "ふふ、もちろんです！"
+    },
+    {
+      "name": "Cesario",
+      "text": "...Bởi vì anh hễ bận rộn là lại hay ăn uống qua loa lắm đấy.",
+      "jpname": "シーザリオ",
+      "jptext": "……貴方は、忙しいと食事を\n疎かにしてしまいがちですから。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hôm nay anh hãy dùng món đó để nạp thật nhiều dinh dưỡng vào nhé.",
+      "jpname": "シーザリオ",
+      "jptext": "今日はそれで、\nいっぱい栄養を取ってください。",
+      "choice_data_list": [
+        "...Lúc nào cũng cảm ơn em nhé",
+        "...Cảm ơn em vì lúc nào cũng chu đáo nhé"
+      ],
+      "jpchoice_data_list": [
+        "……いつもありがとうな",
+        "……いつもありがとうね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Món thịt hầm khoai tây do Cesario nấu cho tôi đã sưởi ấm cả cơ thể lẫn tâm hồn tôi suốt một quãng thời gian sau đó.",
+      "jpname": "モノローグ",
+      "jptext": "シーザリオが作ってくれた肉じゃがは、\nそれからしばらくの間、\n自分の身も心も、温めてくれたのだった。"
+    },
+    {
+      "name": "Người khu phố mua sắm",
+      "text": "Tiếc quá, trượt mất rồi! Giải khuyến khích là \"Khăn giấy\" nhé.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được \"<itemname>\"",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Ôi trời... tiếc thật. Xin lỗi anh nhé, rõ ràng anh đã tin tưởng giao cho em.",
+      "jpname": "シーザリオ",
+      "jptext": "あらら……残念。\nすみません、せっかく任せていただいたのに。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nhưng mà khăn giấy bỏ túi cũng đáng mừng lắm anh ạ. Dùng cứ loáng cái là hết veo ngay thôi mà.",
+      "jpname": "シーザリオ",
+      "jptext": "でも、ポケットティッシュは嬉しいですね。\nあっという間になくなってしまうので。",
+      "choice_data_list": [
+        "Lúc chơi cùng bọn trẻ con thì kiểu gì cũng hết nhanh mà"
+      ],
+      "jpchoice_data_list": [
+        "子どもたちと遊ぶと、どうしてもね"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Vâng. Nhưng trẻ con thì cứ hiếu động khỏe khoắn chừng đó mới tốt anh nhỉ.",
+      "jpname": "シーザリオ",
+      "jptext": "はい。でも小さな子は、\nそれぐらい元気なほうがいいです。"
+    },
+    {
+      "name": "Cesario",
+      "text": "...Đấy là em thử nói theo hướng tích cực thế thôi chứ...",
+      "jpname": "シーザリオ",
+      "jptext": "……って、\n前向きに言ってみましたけど……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nói nhỏ với riêng anh nhé... thật ra em cũng thấy hơi ấm ức một chút đấy.",
+      "jpname": "シーザリオ",
+      "jptext": "ここだけの話……少し、悔しかったです。"
+    }
+  ]
+}

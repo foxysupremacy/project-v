@@ -1,0 +1,878 @@
+{
+  "title": "Bậc thầy kim châm 'an tâm nhaaa' xuất☆hiện",
+  "jptitle": "あんし～ん笹針師、参☆上",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, tôi đưa <chrname> tới phòng y tế để kiểm tra tình trạng cơ thể thì......",
+      "jpname": "モノローグ",
+      "jptext": "ある日、<chrname>の体の調子を\n見てもらうため、保健室へやって来ると――"
+    },
+    {
+      "name": "???",
+      "text": "Á, vâng vâng! Khách...... à nhầm, học sinh đây rồi!",
+      "jpname": "？？？",
+      "jptext": "あっ、はいはーい！　お客さ……じゃない、\n生徒さんね！"
+    },
+    {
+      "name": "???",
+      "text": "Bị thương? Bệnh tật? Hay là chăm sóc tinh thần? Thôi, tất tần tật cứ giao phó hết cho tôi!",
+      "jpname": "？？？",
+      "jptext": "ケガ？　病気？　それともメンタルケア？\nま、ぜーんぶドドンと任せちゃってよ！",
+      "choice_data_list": [
+        "......Cô là ai vậy!?"
+      ],
+      "jpchoice_data_list": [
+        "……誰ですか！？"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "Hả? Thì đương nhiên đang ở trong phòng y tế nên phải là...... một cô giáo y tế hơi bị huyền ảo một tẹo? Kiểu thế?",
+      "jpname": "？？？",
+      "jptext": "え？　そりゃー保健室にいるんだから……\nちょっぴりファンタスティックな保健の先生？\n的な？",
+      "choice_data_list": [
+        "Không phải đâu đúng không ạ......?"
+      ],
+      "jpchoice_data_list": [
+        "違いますよね……？"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "A ha ha, quả nhiên là không lừa nổi nhỉ. Thôi thì cứ giới thiệu tên tuổi một cách bình thường vậy.",
+      "jpname": "？？？",
+      "jptext": "あっはっは、さすがに騙されないか。\nやっぱ普通に名乗る感じでいくわね。"
+    },
+    {
+      "name": "???",
+      "text": "Khụ hèm! Chẳng giấu gì các vị, chính tôi đây là......",
+      "jpname": "？？？",
+      "jptext": "ぉほん！　何を隠そう、このあたしこそ――"
+    },
+    {
+      "name": "???",
+      "text": "Vị cứu tinh (có lẽ) dẫn lối cho biết bao nhiêu Mã Nương! Thầy kim châm huyền thoại (tự phong) sở hữu đôi bàn tay kỳ diệu!",
+      "jpname": "？？？",
+      "jptext": "数多のウマ娘を（たぶん）導く救世主！\n奇跡の腕を持つ（自称）伝説的笹針師！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Quý danh chính là 'Anshinzawa Sasami' đấyyy!! Wao, an tâmmm☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "その名も、『安心沢　刺々美』よっ！！\nワォ、あんし～ん☆",
+      "choice_data_list": [
+        "......"
+      ],
+      "jpchoice_data_list": [
+        "…………"
+      ],
+      "color_text_info_list": [
+        "Anshinzawa Sasami"
+      ],
+      "jpcolor_text_info_list": [
+        "安心沢　刺々美"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Đang quay phim kinh dị hạng B à? Camera giấu ở đâu thế?",
+      "jpname": "デアリングハート",
+      "jptext": "B級ホラーの撮影？\nカメラはどこかしら？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Wao, trông chả an tâm tí nào cả☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "ワォ、あんし～んしてなさそ～う☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Thôi nào thôi nào, trước hết thì cũng đã tự giới thiệu xong rồi, làm một mũi phập vào luôn nhé?",
+      "jpname": "安心沢刺々美",
+      "jptext": "まあまあまあまあ、とりあえずね。\n自己紹介も済んだし、ブスッといっとく？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Wait! Chưa khám bệnh mà đã trị liệu luôn sao!? Đây là phong cách khám chữa bệnh của Nhật Bản đấy à!?",
+      "jpname": "デアリングハート",
+      "jptext": "Wait!　診察もせずにいきなり施術！？\nこれが日本の診療スタイルなの！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "A ha ha! Không cần phải sợ đâu nhé? Chỉ là dùng cây kim châm bí truyền đâm nhẹ vào kiểu như tử huyệt một chút thôi.",
+      "jpname": "安心沢刺々美",
+      "jptext": "あっはっは！　怖がらなくていいのよ？\n秘伝の笹針でちょっと秘孔的なのを突くだけ。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Xong rồi là ôi thôi, cứ thế vùn vụt...... rần rần...... tóm lại là sẽ trở nên cực kỳ đỉnh luôn đấy!",
+      "jpname": "安心沢刺々美",
+      "jptext": "そしたらもー、メキメキと……モリモリと……\nとにかくすんんんごいことになるんだから！",
+      "choice_data_list": [
+        "(Tôi thấy đáng nghi cực kỳ......)"
+      ],
+      "jpchoice_data_list": [
+        "（ものすごく怪しい……）"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "À! Nói trước là tôi không hề khả nghi đâu nhé! Vì tôi chưa từng thất bại lấy một lần nào cả!",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ！　言っとくけど怪しくないわよ！\n失敗したことなんか一度もないんだから！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Sư phụ của tôi ấy.",
+      "jpname": "安心沢刺々美",
+      "jptext": "……師匠は。",
+      "choice_data_list": [
+        "'Sư phụ' cơ á!?"
+      ],
+      "jpchoice_data_list": [
+        "師匠『は』！？"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Thì tôi đây cũng mới là lần đầu hành nghề nên xét theo nghĩa rộng thì tôi cũng chưa từng thất bại mà!",
+      "jpname": "安心沢刺々美",
+      "jptext": "まーまーあたしだってこれが初仕事なんだし\n広義じゃ失敗したことないわよ！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Dưới trướng sư phụ huyền thoại, tôi cũng từng có kinh nghiệm suốt 10 năm rót trà...... à nhầm, tu luyện khổ cực rồi đấy.",
+      "jpname": "安心沢刺々美",
+      "jptext": "伝説の師匠のもとで10年もの間お茶くみ……\nじゃない、修行した経験もあるんだから。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Wao, an tâmmm☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "ワォ、あんし～ん☆",
+      "choice_data_list": [
+        "(Tôi thấy đáng nghi đến tột độ......!)"
+      ],
+      "jpchoice_data_list": [
+        "（迸るほどに怪しい……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dù sao cũng không thể nào hùa theo cái chuyện thế này được. Tôi dắt <chrname> định bước ra ngoài thì......",
+      "jpname": "モノローグ",
+      "jptext": "さすがにこんな話に乗るわけにはいかない。\n<chrname>を連れ、\n出て行こうとしたのだが――"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Đợ, đợi đã đợi đã đợi đã, bảo đợi chút đã mà!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ま、待って待って待って、待ってってば！！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Em là Daring Heart-chan đúng không!? Nữ hoàng lộng lẫy không chỉ có thực lực và độ nổi tiếng, mà còn sở hữu một tinh thần thép nữa chứ!",
+      "jpname": "安心沢刺々美",
+      "jptext": "あなたデアリングハートちゃんでしょ！？\n実力と人気だけじゃなく、\nタフなマインドも備えた華やかなクイーン！",
+      "choice_data_list": [
+        "......Cô biết em ấy sao ạ?"
+      ],
+      "jpchoice_data_list": [
+        "……知ってるんですか"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Đương nhiên là tôi biết rồi! Tôi đã xem rồi mà!! Là fan cứng luôn đấy!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "そりゃ知ってるわよ！　見たもの！！\nファンだものっ！！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Tôi đến đây để cổ vũ cho hai người đấy! Đến để giúp sức cho hai người đấy nhé, trông vậy thôi chứ thật đó!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "あたし、あなたたちを応援しに来たの！\n手助けしに来たのよ、これでもっ！！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Vậy nên làm ơn đi mààà!! Cho tôi một cơ hội đi nhaaa!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "だからお願いぃ～～～！！\nあたしにチャンスをちょうだいよぉ～！！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Okay, okay. Em hiểu là cô ấy nghiêm túc thật rồi nhưng...... tính sao đây anh?",
+      "jpname": "デアリングハート",
+      "jptext": "Okay, okay.\n真剣なのはわかったけど……どうする？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Làm ơn làm ơn làm ơn đi mà! Tôi sẽ cho chọn cả vị trí huyệt đạo luôn đấy!",
+      "jpname": "安心沢刺々美",
+      "jptext": "お願いお願いお願いっ！\n秘孔の場所も選ばせてあげるから！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Tuyệt đối không bao giờ thất bại đâu mààà!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ぜ～ったい失敗しないからぁ～！！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Chắc thế.",
+      "jpname": "安心沢刺々美",
+      "jptext": "……多分。",
+      "choice_data_list": [
+        "Có lẽ á!?"
+      ],
+      "jpchoice_data_list": [
+        "多分！？"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "À không, kiểu như là tuyệt đối tiệm cận với chắc thế? Đại loại vậy? ......Thôi mấy chuyện tiểu tiết bỏ qua đi!",
+      "jpname": "安心沢刺々美",
+      "jptext": "あーいや多分に程近い絶対？　みたいな？\n……まあ細かいことはいいのよ！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Quan trọng hơn là muốn nhắm vào huyệt đạo nào đây!? Tăng năng lực này, tăng độ khỏe mạnh này...... còn có cả huyệt đạo tăng sức hút nữa đấy nhé!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "それよりどんな秘孔を狙っちゃう！？\n能力アップに健康度アップ……\n魅力アップな～んてのもあるわよ！！"
+    },
+    {
+      "name": "",
+      "text": "......Nghe thì có mùi nguy hiểm khủng khiếp thật, nhưng biết đâu lại có khả năng phát huy hiệu quả thần kỳ nào đó...... cũng không chừng.",
+      "jpname": "モノローグ",
+      "jptext": "……恐ろしく危険な香りもするのだが、\nひょっとするとすごい効果が出る可能性も\nなくはない……かもしれない。"
+    },
+    {
+      "name": "",
+      "text": "Làm sao bây giờ nhỉ......?",
+      "jpname": "モノローグ",
+      "jptext": "どうしようか……？",
+      "choice_data_list": [
+        "Nhắm vào huyệt đạo giúp thành Mã Nương mạnh mẽ",
+        "Nhắm vào huyệt đạo giúp thắng cuộc đua",
+        "Nhắm vào huyệt đạo giúp khỏe mạnh tràn đầy sức sống",
+        "Nhắm vào huyệt đạo giúp tăng sức hút",
+        "Thấy bất an nên thôi vậy"
+      ],
+      "jpchoice_data_list": [
+        "強いウマ娘になれる秘孔を狙う",
+        "レースで勝てる秘孔を狙う",
+        "元気で健康になれる秘孔を狙う",
+        "魅力アップの秘孔を狙う",
+        "不安なのでやめておく"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Hừm hừm, 'huyệt đạo giúp thành Mã Nương mạnh mẽ' nhé!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ほむほむ、\n『強いウマ娘になれる秘孔』ね！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Vậy thì tôi đâm phập một phát đây nhé? Được chứ? ......Thậtttttt sự là đồng ý đấy nhé?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃあブスッといくわよ？　いいのね？\n……本ッッッッッッッ当に、いいのね？",
+      "choice_data_list": [
+        "Vâng",
+        "Không"
+      ],
+      "jpchoice_data_list": [
+        "はい",
+        "いいえ"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Oke oke cứ để tôi lo! Kim châm xuất hiện đi! Huyệt đạo lộ diện nào!",
+      "jpname": "安心沢刺々美",
+      "jptext": "おっけーおっけー任しといて！\n出でよ笹針！　見つかれ秘孔！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Nào thả lỏng người ra nhaaa...... Wao, an tâmmm☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "さあ力を抜いて～……ワォ、あんし～ん☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Phập một phát nào!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ブスッとな！！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Wow!",
+      "jpname": "デアリングハート",
+      "jptext": "Wow!"
+    },
+    {
+      "name": "",
+      "text": "Cú đâm đại thành công!",
+      "jpname": "モノローグ",
+      "jptext": "ブスッと大成功！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Power đang tuôn trào khắp người......! Đây chính là bí thuật phương Đông đấy à?",
+      "jpname": "デアリングハート",
+      "jptext": "Powerが溢れてくる……！\nこれが東洋の神秘なの？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Em muốn kể cho đám bạn bên kia nghe quá! Rằng bên kia đại dương vẫn còn cả một thế giới chưa từng biết tới!",
+      "jpname": "デアリングハート",
+      "jptext": "向こうの友だちに聞かせてあげたいわ！\n海の向こうにはまだ見ぬ世界があったって！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Ủa, thành công á? Thật luôn hả!? Hả!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "……えっ、成功？　マジ！？　え！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Không đời nào ô ô!! Sao tôi làm được hay thế nàyyyy?!?! Đúng là thiên tàiii!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "うっそ～～～！！\nあたし、どうやったんだろ～！？！？\n天才～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "<chrname> đang tràn đầy sức mạnh đến mức khác hẳn thường ngày!",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は見違えるほど\n力をみなぎらせていた！"
+    },
+    {
+      "name": "",
+      "text": "Có vẻ như em ấy đã nắm bắt được tiềm năng mới. Tôi cảm nhận được em ấy đã tiến một bước dài hướng tới giấc mơ......!",
+      "jpname": "モノローグ",
+      "jptext": "どうやら可能性を掴み取ったようだ。\n夢に向けて大きく前進したのを感じた……！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Oh my gosh...... Người em không còn chút sức lực nào nữa......",
+      "jpname": "デアリングハート",
+      "jptext": "Oh my gosh…….\n力が入らない……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Xin lỗi mọi người giúp em nhé. Party tối nay hủy rồi......",
+      "jpname": "デアリングハート",
+      "jptext": "みんなに謝っておいて。\n今夜のpartyは中止よ……。"
+    },
+    {
+      "name": "",
+      "text": "<chrname> suy giảm thể trạng thấy rõ......",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、目に見えて\n調子を崩していた……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "À ừm...... thì, cái đó...... nhỉ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ～……まあ、その……ね？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Wao, tạm biệt nhaaa☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、さようなら～☆"
+    },
+    {
+      "name": "",
+      "text": "Tôi đã vô cùng hối hận vì lẽ ra không nên nghe theo lời dụ dỗ đáng ngờ kia......",
+      "jpname": "モノローグ",
+      "jptext": "怪しい誘いになど乗るべきでなかった……と、\n大いに後悔したのだった。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Hừm hừm, 'Nhắm vào huyệt đạo giúp thắng cuộc đua' nhé!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ほむほむ、\n『レースで勝てる秘孔を狙う』ね！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Vậy thì tôi đâm phập một phát đây nhé? Được chứ? ......Thậtttttt sự là đồng ý đấy nhé?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃあブスッといくわよ？　いいのね？\n……本ッッッッッッッ当に、いいのね？",
+      "choice_data_list": [
+        "Vâng",
+        "Không"
+      ],
+      "jpchoice_data_list": [
+        "はい",
+        "いいえ"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Oke oke cứ để tôi lo! Kim châm xuất hiện đi! Huyệt đạo lộ diện nào!",
+      "jpname": "安心沢刺々美",
+      "jptext": "おっけーおっけー任しといて！\n出でよ笹針！　見つかれ秘孔！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Nào thả lỏng người ra nhaaa...... Wao, an tâmmm☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "さあ力を抜いて～……ワォ、あんし～ん☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Phập một phát nào!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ブスッとな！！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Wow!",
+      "jpname": "デアリングハート",
+      "jptext": "Wow!"
+    },
+    {
+      "name": "",
+      "text": "Cú đâm đại thành công!",
+      "jpname": "モノローグ",
+      "jptext": "ブスッと大成功！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Power đang tuôn trào khắp người......! Đây chính là bí thuật phương Đông đấy à?",
+      "jpname": "デアリングハート",
+      "jptext": "Powerが溢れてくる……！\nこれが東洋の神秘なの？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Em muốn kể cho đám bạn bên kia nghe quá! Rằng bên kia đại dương vẫn còn cả một thế giới chưa từng biết tới!",
+      "jpname": "デアリングハート",
+      "jptext": "向こうの友だちに聞かせてあげたいわ！\n海の向こうにはまだ見ぬ世界があったって！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Ủa, thành công á? Thật luôn hả!? Hả!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "……えっ、成功？　マジ！？　え！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Không đời nào ô ô!! Sao tôi làm được hay thế nàyyyy?!?! Đúng là thiên tàiii!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "うっそ～～～！！\nあたし、どうやったんだろ～！？！？\n天才～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Tôi cảm nhận được kỹ năng của <chrname> đã tăng lên vượt bậc!",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>の技量が\n大きくアップしているのを感じた！"
+    },
+    {
+      "name": "",
+      "text": "Có vẻ như em ấy đã nắm bắt được tiềm năng mới. Tôi cảm nhận được em ấy đã tiến một bước dài hướng tới giấc mơ......!",
+      "jpname": "モノローグ",
+      "jptext": "どうやら可能性を掴み取ったようだ。\n夢に向けて大きく前進したのを感じた……！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Oh my gosh...... Người em không còn chút sức lực nào nữa......",
+      "jpname": "デアリングハート",
+      "jptext": "Oh my gosh…….\n力が入らない……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Xin lỗi mọi người giúp em nhé. Party tối nay hủy rồi......",
+      "jpname": "デアリングハート",
+      "jptext": "みんなに謝っておいて。\n今夜のpartyは中止よ……。"
+    },
+    {
+      "name": "",
+      "text": "<chrname> suy giảm thể trạng thấy rõ......",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、目に見えて\n調子を崩していた……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "À ừm...... thì, cái đó...... nhỉ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ～……まあ、その……ね？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Wao, tạm biệt nhaaa☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、さようなら～☆"
+    },
+    {
+      "name": "",
+      "text": "Tôi đã vô cùng hối hận vì lẽ ra không nên nghe theo lời dụ dỗ đáng ngờ kia......",
+      "jpname": "モノローグ",
+      "jptext": "怪しい誘いになど乗るべきでなかった、と\n大いに後悔したのだった……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Hừm hừm, 'Nhắm vào huyệt đạo giúp khỏe mạnh tràn đầy sức sống' nhé!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ほむほむ、\n『元気で健康になれる秘孔を狙う』ね！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Vậy thì tôi đâm phập một phát đây nhé? Được chứ? ......Thậtttttt sự là đồng ý đấy nhé?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃあブスッといくわよ？　いいのね？\n……本ッッッッッッッ当に、いいのね？",
+      "choice_data_list": [
+        "Vâng",
+        "Không"
+      ],
+      "jpchoice_data_list": [
+        "はい",
+        "いいえ"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Oke oke cứ để tôi lo! Kim châm xuất hiện đi! Huyệt đạo lộ diện nào!",
+      "jpname": "安心沢刺々美",
+      "jptext": "おっけーおっけー任しといて！\n出でよ笹針！　見つかれ秘孔！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Nào thả lỏng người ra nhaaa...... Wao, an tâmmm☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "さあ力を抜いて～……ワォ、あんし～ん☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Phập một phát nào!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ブスッとな！！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Wow!",
+      "jpname": "デアリングハート",
+      "jptext": "Wow!"
+    },
+    {
+      "name": "",
+      "text": "Cú đâm đại thành công!",
+      "jpname": "モノローグ",
+      "jptext": "ブスッと大成功！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Power đang tuôn trào khắp người......! Đây chính là bí thuật phương Đông đấy à?",
+      "jpname": "デアリングハート",
+      "jptext": "Powerが溢れてくる……！\nこれが東洋の神秘なの？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Em muốn kể cho đám bạn bên kia nghe quá! Rằng bên kia đại dương vẫn còn cả một thế giới chưa từng biết tới!",
+      "jpname": "デアリングハート",
+      "jptext": "向こうの友だちに聞かせてあげたいわ！\n海の向こうにはまだ見ぬ世界があったって！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Ủa, thành công á? Thật luôn hả!? Hả!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "……えっ、成功？　マジ！？　え！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Không đời nào ô ô!! Sao tôi làm được hay thế nàyyyy?!?! Đúng là thiên tàiii!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "うっそ～～～！！\nあたし、どうやったんだろ～！？！？\n天才～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Toàn thân <chrname> bóng khỏe rạng rỡ như thể sắp phát sáng đến nơi! Nguồn năng lượng khỏe khoắn đang tuôn trào mạnh mẽ......!",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>の全身が、今にも\n光り輝きそうなほどツヤツヤしていた！\n健康的なエネルギーが迸っている……！"
+    },
+    {
+      "name": "",
+      "text": "Có vẻ như em ấy đã nắm bắt được tiềm năng mới. Tôi cảm nhận được em ấy đã tiến một bước dài hướng tới giấc mơ......!",
+      "jpname": "モノローグ",
+      "jptext": "どうやら可能性を掴み取ったようだ。\n夢に向けて大きく前進したのを感じた……！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Oh my gosh...... Người em không còn chút sức lực nào nữa......",
+      "jpname": "デアリングハート",
+      "jptext": "Oh my gosh…….\n力が入らない……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Xin lỗi mọi người giúp em nhé. Party tối nay hủy rồi......",
+      "jpname": "デアリングハート",
+      "jptext": "みんなに謝っておいて。\n今夜のpartyは中止よ……。"
+    },
+    {
+      "name": "",
+      "text": "<chrname> suy giảm thể trạng thấy rõ......",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、目に見えて\n調子を崩していた……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "À ừm...... thì, cái đó...... nhỉ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ～……まあ、その……ね？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Wao, tạm biệt nhaaa☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、さようなら～☆"
+    },
+    {
+      "name": "",
+      "text": "Tôi đã vô cùng hối hận vì lẽ ra không nên nghe theo lời dụ dỗ đáng ngờ kia......",
+      "jpname": "モノローグ",
+      "jptext": "怪しい誘いになど乗るべきでなかった、と\n大いに後悔したのだった……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Hừm hừm, 'Nhắm vào huyệt đạo giúp tăng sức hút' nhé!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ほむほむ、\n『魅力アップの秘孔を狙う』ね！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Vậy thì tôi đâm phập một phát đây nhé? Được chứ? ......Thậtttttt sự là đồng ý đấy nhé?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃあブスッといくわよ？　いいのね？\n……本ッッッッッッッ当に、いいのね？",
+      "choice_data_list": [
+        "Vâng",
+        "Không"
+      ],
+      "jpchoice_data_list": [
+        "はい",
+        "いいえ"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Oke oke cứ để tôi lo! Kim châm xuất hiện đi! Huyệt đạo lộ diện nào!",
+      "jpname": "安心沢刺々美",
+      "jptext": "おっけーおっけー任しといて！\n出でよ笹針！　見つかれ秘孔！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Nào thả lỏng người ra nhaaa...... Wao, an tâmmm☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "さあ力を抜いて～……ワォ、あんし～ん☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Phập một phát nào!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ブスッとな！！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Wow!",
+      "jpname": "デアリングハート",
+      "jptext": "Wow!"
+    },
+    {
+      "name": "",
+      "text": "Cú đâm đại thành công!",
+      "jpname": "モノローグ",
+      "jptext": "ブスッと大成功！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Power đang tuôn trào khắp người......! Đây chính là bí thuật phương Đông đấy à?",
+      "jpname": "デアリングハート",
+      "jptext": "Powerが溢れてくる……！\nこれが東洋の神秘なの？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Em muốn kể cho đám bạn bên kia nghe quá! Rằng bên kia đại dương vẫn còn cả một thế giới chưa từng biết tới!",
+      "jpname": "デアリングハート",
+      "jptext": "向こうの友だちに聞かせてあげたいわ！\n海の向こうにはまだ見ぬ世界があったって！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Ủa, thành công á? Thật luôn hả!? Hả!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "……えっ、成功？　マジ！？　え！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Không đời nào ô ô!! Sao tôi làm được hay thế nàyyyy?!?! Đúng là thiên tàiii!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "うっそ～～～！！\nあたし、どうやったんだろ～！？！？\n天才～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "<chrname> tỏa ra sức hút khiến bất kỳ ai đi ngang qua cũng phải ngoái lại nhìn!",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、道行く誰もが\n振り返りたくなる魅力を溢れさせていた！"
+    },
+    {
+      "name": "",
+      "text": "Có vẻ như em ấy đã nắm bắt được tiềm năng mới. Tôi cảm nhận được em ấy đã tiến một bước dài hướng tới giấc mơ......!",
+      "jpname": "モノローグ",
+      "jptext": "どうやら可能性を掴み取ったようだ。\n夢に向けて大きく前進したのを感じた……！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Oh my gosh...... Người em không còn chút sức lực nào nữa......",
+      "jpname": "デアリングハート",
+      "jptext": "Oh my gosh…….\n力が入らない……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Xin lỗi mọi người giúp em nhé. Party tối nay hủy rồi......",
+      "jpname": "デアリングハート",
+      "jptext": "みんなに謝っておいて。\n今夜のpartyは中止よ……。"
+    },
+    {
+      "name": "",
+      "text": "<chrname> suy giảm thể trạng thấy rõ......",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、目に見えて\n調子を崩していた……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "À ừm...... thì, cái đó...... nhỉ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ～……まあ、その……ね？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Wao, tạm biệt nhaaa☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、さようなら～☆"
+    },
+    {
+      "name": "",
+      "text": "Tôi đã vô cùng hối hận vì lẽ ra không nên nghe theo lời dụ dỗ đáng ngờ kia......",
+      "jpname": "モノローグ",
+      "jptext": "怪しい誘いになど乗るべきでなかった、と\n大いに後悔したのだった……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Ơ hả!? Đừ, đừng nói thế mààà......",
+      "jpname": "安心沢刺々美",
+      "jptext": "ええ！？　そ、そう言わずに～……。",
+      "choice_data_list": [
+        "Thôi không làm nữa",
+        "Suy nghĩ lại"
+      ],
+      "jpchoice_data_list": [
+        "やめておく",
+        "考え直す"
+      ]
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "――Này, cô kia! Cô đã xâm nhập trái phép vào học viện đấy hả!?",
+      "jpname": "駿川たづな",
+      "jptext": "――こらっ、あなた！\n学園に不法侵入しましたねっ！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Úi giời ơi!? Chết rồi, bị phát hiện mất!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ぎゃはー！？　やば、見つかった！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Wao, chuồn thôiii☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、退散～☆"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "Á!? Đư, đứng lại ngayyy!!",
+      "jpname": "駿川たづな",
+      "jptext": "あ！？　ま、待ちなさぁーいっ！！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Anh thật sáng suốt đấy, Trainer. Đúng chuẩn câu 'The wise do not expose themselves to danger' luôn.",
+      "jpname": "デアリングハート",
+      "jptext": "さすがね、トレーナー。まさに\n『The wise do not expose\nthemselves to danger』だわ。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Giờ chỉ cần ghé qua cafeteria đổi gió một chút là OK! Mấy chuyện kiểu này cứ quên đi cho nhẹ đầu!",
+      "jpname": "デアリングハート",
+      "jptext": "あとは気分転換にcafeteriaへ行けばOK!\nこういうのは、忘れた方がいいわ！",
+      "choice_data_list": [
+        "Đúng đấy",
+        "Đúng nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "だな",
+        "だね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Anshinzawa rốt cuộc là nhân vật nào vậy...... Nghĩ mãi cũng chẳng ra được gì, nên tôi quyết định quên luôn chuyện hôm nay.",
+      "jpname": "モノローグ",
+      "jptext": "安心沢とは何者だったのか……\n考えても仕方がなさそうなので、\n今日の一件は忘れることにした。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Ối chà, bấm nhầm à? Thì cũng thường tình, chuyện đó hay xảy ra lắm mà!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ありゃま、間違えちゃった？\nまーあるある、あるわよねーそういうの！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Vậy nói lại lần nữa cho tôi nghe nào. Muốn nhắm vào huyệt đạo nào đây!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃ、もう1回教えてちょーだいな。\nどの秘孔狙っちゃう！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Làm người ta hồi hộp quá đi à nha!? À mà khoan đã, cứ tốn thời gian thế này thì......",
+      "jpname": "安心沢刺々美",
+      "jptext": "焦らすわね～！？\nいやでも待って、こんな時間かけてると――"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "――Này, cô kia! Cô đã xâm nhập trái phép vào học viện đấy hả!?",
+      "jpname": "駿川たづな",
+      "jptext": "――こらっ、あなた！\n学園に不法侵入しましたねっ！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Úi giời ơi!? Chết rồi, bị phát hiện mất!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ぎゃはー！？　やば、見つかった！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Wao, chuồn thôiii☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、退散～☆"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "Á!? Đư, đứng lại ngayyy!!",
+      "jpname": "駿川たづな",
+      "jptext": "あ！？　ま、待ちなさぁーいっ！！"
+    },
+    {
+      "name": "",
+      "text": "......Cứ do dự mãi không quyết, thế là mọi chuyện cuối cùng lại trôi tuột đi mất.",
+      "jpname": "モノローグ",
+      "jptext": "……いつまでも悩んでいたら、\nなんだかうやむやになってしまった。"
+    },
+    {
+      "name": "",
+      "text": "Rốt cuộc chuyện vừa rồi là sao thế nhỉ...... Tôi và <chrname> nhìn nhau rồi cùng nghiêng đầu khó hiểu.",
+      "jpname": "モノローグ",
+      "jptext": "いったいなんだったのか……\n<chrname>と顔を見合わせ、\n首をひねるのだった。"
+    }
+  ]
+}

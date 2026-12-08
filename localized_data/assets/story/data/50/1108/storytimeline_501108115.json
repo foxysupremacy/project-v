@@ -1,0 +1,666 @@
+{
+  "title": "Thức tỉnh dòng máu",
+  "jptitle": "血の目覚め",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Sau khi 'Satsuki Sho' khép lại, trong lúc đang xúc tiến chuẩn bị hướng tới mục tiêu tiếp theo là 'Nippon Derby'—",
+      "jpname": "モノローグ",
+      "jptext": "『皐月賞』が終わり、\n次の目標である『日本ダービー』に向け\n準備を進めている中――"
+    },
+    {
+      "name": "Duramente",
+      "text": "Về thực đơn mới đã bàn sau 'Satsuki Sho'...... tôi muốn đề xuất tăng thêm các trận đua tập.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "『皐月賞』の後に話した、新メニュー……\n私は、模擬レースを増やすことを提案したい。",
+      "choice_data_list": [
+        "Đua tập......"
+      ],
+      "jpchoice_data_list": [
+        "模擬レース……"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Tôi cho rằng việc bị căng thẳng quá mức trong cuộc đua cũng có một phần nguyên nhân là do thiếu kinh nghiệm.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "レースに入れ込んでしまうのは、\n経験が少ないのも要因の1つと考えた。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Vì vậy, bằng cách tiếp xúc nhiều với môi trường gần giống trận đấu thật, tôi sẽ nâng cao độ chính xác của việc kiểm soát tâm lý.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "そこで、本番に近い環境に多く触れて、\nメンタルコントロールの精度を高めていく。",
+      "choice_data_list": [
+        "Nhưng nếu xét đến thể trạng thì......"
+      ],
+      "jpchoice_data_list": [
+        "でも、体のことを考えると……"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Điều đó tôi cũng hiểu. Càng gần với môi trường thi đấu thật thì nguy cơ chấn thương và mức độ hao tổn cơ thể cũng tăng theo.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "それも理解している。\n本番環境に近ければ近いほど、\nケガのリスク、体の消耗度も高まってしまう。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Thế nhưng...... đây là Derby đấy. ......Tôi muốn giành chiến thắng một cách hoàn hảo.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "だが……ダービーだぞ。\n……完璧に、勝ちたい。"
+    },
+    {
+      "name": "",
+      "text": "Quyết tâm của cô ấy rất vững chắc. Tuy nhiên, điều cần thiết lúc này...... không phải là tăng số lần thi đấu, mà là mở rộng tầm nhìn. Việc quá căng thẳng là do tầm nhìn bị thu hẹp lại.",
+      "jpname": "モノローグ",
+      "jptext": "彼女の決意は固い。しかし、今必要なのは……\n回数を重ねるのではなく、視野を広げること。\n入れ込むのは視野が狭くなってしまうためだ。"
+    },
+    {
+      "name": "",
+      "text": "Dù vậy, ngay giữa cuộc đua 'Satsuki Sho', tiếng gọi của tôi đã chạm tới cô ấy. Cần phải mở rộng cảm giác lúc đó—",
+      "jpname": "モノローグ",
+      "jptext": "それでも『皐月賞』のレース中、\n自分の声が届いた。あの時の感覚を広げる――",
+      "choice_data_list": [
+        "(Ví dụ như 'kết nối' với thế giới chẳng hạn......)"
+      ],
+      "jpchoice_data_list": [
+        "（例えば、世界と『つながる』ような……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "'Kết nối'—chợt tôi thấy gợn lên chút ấn tượng với từ khóa ấy.",
+      "jpname": "モノローグ",
+      "jptext": "『つながる』――そのキーワードに、\nふと引っ掛かりを覚えた。"
+    },
+    {
+      "name": "",
+      "text": "Nhớ lại thì, hình như từng có một Mã Nương nói về chuyện đó. Phải rồi, đó là sau một kỳ 'Nippon Derby' nào đó—",
+      "jpname": "モノローグ",
+      "jptext": "そういえば、そんな話をしていたウマ娘が\nいたような気がする。そう、あれはいつかの\n『日本ダービー』のレース後だった……――"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "'—Đã có thể \"kết nối\". Ở trên \"quỹ đạo\" của chiến thắng, có \"tôi\" ở đó......'",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『――『つながる』が、できた。\n勝利の“軌道”に、『わたし』はいた……』",
+      "choice_data_list": [
+        "(Đúng rồi, Neo Universe!)"
+      ],
+      "jpchoice_data_list": [
+        "（そうだ、ネオユニヴァース！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Neo Universe. Là Mã Nương Nhị Miện Classic, một Mã Nương kỳ lạ với chiến thắng áp đảo đầy thảnh thơi tại 'Nippon Derby' đến nay vẫn còn in đậm trong ký ức—",
+      "jpname": "モノローグ",
+      "jptext": "ネオユニヴァース。クラシック二冠ウマ娘で、\n余裕の勝利を見せた『日本ダービー』が\n今も記憶に鮮やかな、不思議なウマ娘――",
+      "color_text_info_list": [
+        "Neo Universe"
+      ],
+      "jpcolor_text_info_list": [
+        "ネオユニヴァース"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nếu là cô ấy, biết đâu sẽ mang lại cho Duramente cơ hội để mở rộng tầm nhìn hơn nữa.",
+      "jpname": "モノローグ",
+      "jptext": "彼女ならば、ドゥラメンテが\n今よりも更に視野を広げる、\nきっかけをくれるかもしれない。",
+      "choice_data_list": [
+        "(......Đi gặp cô ấy thôi!)"
+      ],
+      "jpchoice_data_list": [
+        "（……彼女に会いに行こう！）"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "\"Singularity\". Cậu...... lẽ ra không thể xuất hiện mới đúng.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "“シンギュラリティ”。\nあなたは……現れない、はずだった。",
+      "choice_data_list": [
+        "Hả?"
+      ],
+      "jpchoice_data_list": [
+        "え？"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Chuyện ở 'bên này' thôi. Nhưng...... vậy à. Thay đổi rồi nhỉ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『こちら』の話。\nでも……そっか。変わるんだね。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Affirmative. Neo Universe đã 'lóe sáng' rồi đấy—",
+      "jpname": "ネオユニヴァース",
+      "jptext": "アファーマティブ。\nネオユニヴァースは、『閃いた』よ――"
+    },
+    {
+      "name": "Dura & Uni",
+      "text": "............",
+      "jpname": "ドゥラ＆ユニ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "",
+      "text": "(Boong......!)",
+      "jpname": "モノローグ",
+      "jptext": "（カーンッ……！）"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "'Vất vả rồi', Duramente. Nghỉ ngơi thôi.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『お疲れさま』、ドゥラメンテ。\n休憩だよ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Universe. Được một người tầm cỡ như chị truyền dạy trí tuệ, em vô cùng cảm kích ạ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……ユニヴァース。貴方ほどの方に、\n知恵を授けてもらえるのは大変ありがたい。",
+      "color_text_info_list": [
+        "Universe"
+      ],
+      "jpcolor_text_info_list": [
+        "ユニヴァース"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Tuy nhiên...... tại sao lại phải \"thiền định\" vậy ạ?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "しかし……\nなぜ“瞑想”を？"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Để thực hiện 'kết nối'.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『つながる』をするため。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Duramente và Neo Universe đang \"piggyback\"...... một chút \"SITL\".",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ドゥラメンテとネオユニヴァースは、\n“ピギーバック”……少し“SITL”。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Vì thế, tôi hiểu mà. \"TRGDY\"...... 'cậu' \"cũng\" gặp nguy hiểm.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "だから、わかるよ。“TRGDY”……\n『あなた』“も”危険。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Để né tránh điều đó, phải 'kết nối'. Hướng tới chiều không gian cao hơn...... hòa cùng thế giới nhiều hơn.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "回避するために、『つながる』。\n高次元へ……より世界と。"
+    },
+    {
+      "name": "",
+      "text": "......Sắc mặt không đổi, nhưng tôi như nhìn thấy dấu chấm hỏi lơ lửng trên đầu Duramente. Tóm lại, tôi muốn cô ấy đứng ở một góc nhìn cao hơn—",
+      "jpname": "モノローグ",
+      "jptext": "……顔色は変わらないが、ドゥラメンテの\n頭にクエスチョンマークが見える。要するに、\n彼女にはもっと高い視点に立ってほしい――",
+      "choice_data_list": [
+        "Đây là buổi tập đặc biệt để mở rộng tầm nhìn đấy"
+      ],
+      "jpchoice_data_list": [
+        "視野を広げるための特訓だよ"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "......Ra vậy. Nếu cậu đã nói thế...... thì tôi sẽ thử xem sao.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……そうか。\n君が言うのならば……やってみよう。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Universe. —Xin nhờ chị chỉ bảo ạ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ユニヴァース。\n――よろしくお願いします。"
+    },
+    {
+      "name": "",
+      "text": "Thế là, xen giữa các buổi tập, Duramente bắt đầu tu tập 'kết nối' cùng Neo Universe.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、ドゥラメンテは\nトレーニングの合間に、ネオユニヴァースと\n『つながる』修行をすることになった。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "'Tập luyện dưới thác nước'...... Trong hoàn cảnh khắc nghiệt, hãy tập trung vào việc 'suy nghĩ' nhé.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『滝行』……\n過酷な状況の中で、『考える』に集中するよ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Duramente. Điều quan trọng là phải cảm nhận tất cả.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ドゥラメンテ。\n大事なのは、全てを感じること。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Cả nỗi đau lẫn cái lạnh đều \"phân tích\". Cảm nhận tất cả, và suy nghĩ không ngừng......",
+      "jpname": "ネオユニヴァース",
+      "jptext": "痛みも、寒さも、“解析”。\n全てを感じて、絶え間なく考える……。",
+      "choice_data_list": [
+        "Tôi chuẩn bị sẵn đồ ấm rồi đây!",
+        "Tôi sẽ chuẩn bị sẵn đồ ấm nhé!"
+      ],
+      "jpchoice_data_list": [
+        "温かいもの、用意しておくからな！",
+        "温かいもの、用意しておくからね！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Ừ. ......Tôi đi đây.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ああ。\n……行ってくる。"
+    },
+    {
+      "name": "Duramente",
+      "text": "—......Hự, lạnh quá......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――……っ、つめた……っ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Affirmative. Nào, hãy cảm nhận đi...... ............—",
+      "jpname": "ネオユニヴァース",
+      "jptext": "アファーマティブ。さあ、感じて……。\n…………――"
+    },
+    {
+      "name": "Duramente",
+      "text": "............—",
+      "jpname": "ドゥラメンテ",
+      "jptext": "…………――",
+      "choice_data_list": [
+        "Lửa trại! Chăn ấm! Súp nóng! Suối nước nóng đây!!"
+      ],
+      "jpchoice_data_list": [
+        "焚火！毛布！スープ！温泉ー！！"
+      ]
+    },
+    {
+      "name": "Neo Universe",
+      "text": "......—",
+      "jpname": "ネオユニヴァース",
+      "jptext": "……――"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Kinh ngạc thật. Đã 1 tiếng trôi qua rồi mà......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……すごい。\nもう1時間も……。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "—Là 'kết nối' đấy.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "――『つながる』、だよ。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Thế giới luôn hiện hữu. ......Chỉ cần 'kết nối' thôi, Duramente ạ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "世界は、在る。\n……ただ『つながる』んだよ、ドゥラメンテ。"
+    },
+    {
+      "name": "",
+      "text": "Một ngày nọ, trong lúc tiếp tục chuẩn bị cho 'Nippon Derby' như thế. Cơ thể của Duramente đã đạt đến độ hoàn thiện rất tốt.",
+      "jpname": "モノローグ",
+      "jptext": "そんなふうにして、『日本ダービー』への\n準備を進めていたある日のこと。\nドゥラメンテの体は、十分に仕上がってきた。",
+      "choice_data_list": [
+        "Ừm, thành tích thời gian cũng không chê vào đâu được!",
+        "Ừ, thành tích thời gian tuyệt vời lắm!"
+      ],
+      "jpchoice_data_list": [
+        "うん、タイムも申し分ないな！",
+        "うん、タイムも申し分ないね！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Vậy sao. ......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "そうか。\n……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Phần còn lại chỉ là đợi hiệu quả từ việc thiền định phát huy...... ......Đến Derby chẳng còn mấy ngày nữa.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "あとは、瞑想の効果が出れば……。\n……ダービーまで、もう日もない。",
+      "choice_data_list": [
+        "Hãy thử thả lỏng đôi vai hơn nữa xem nào"
+      ],
+      "jpchoice_data_list": [
+        "もっと肩の力を抜いてみよう"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chuyện gia đình, 'Nippon Derby', chuyện tương lai...... gạt bỏ tất cả, chỉ lặng lẽ cảm nhận thế giới xem sao. Không cần phải nghĩ đến việc hoàn thành mục tiêu đâu.",
+      "jpname": "モノローグ",
+      "jptext": "家のこと、『日本ダービー』、未来のこと……\n全て取り払って、ただ世界を感じてみる。\n目的を達成することは考えなくていい。",
+      "choice_data_list": [
+        "Thế giới mà cô đang đứng trông như thế nào?",
+        "Thế giới nơi cô đang ở mang cảm giác ra sao?"
+      ],
+      "jpchoice_data_list": [
+        "君のいる世界はどんな感じ？",
+        "貴方のいる世界はどんな感じ？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "......Thế giới mà tôi, đang đứng.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……私のいる、世界。"
+    },
+    {
+      "name": "Duramente",
+      "text": "—Hộc...... hộc......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――はっ……はっ……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Phù......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ふぅ……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Ừ, nhìn thấy rõ lắm.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……うん、よく見える。"
+    },
+    {
+      "name": "Duramente",
+      "text": "(Thế giới mà tôi đang đứng...... sao. Có gió. Có...... rất nhiều người. Bầu trời thật cao)",
+      "jpname": "ドゥラメンテ",
+      "jptext": "（私のいる世界……か。\n風がある。人が……たくさんいる。空が高い）"
+    },
+    {
+      "name": "Duramente",
+      "text": "Không phải sao? Khó thật đấy......—",
+      "jpname": "ドゥラメンテ",
+      "jptext": "違うか？\n難しい……――"
+    },
+    {
+      "name": "Duramente",
+      "text": "À. Sao Arcturus......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "あ。\nアークトゥルス……。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "'α Boo'. Ngôi sao Alpha của chòm sao Mục Phu...... nhỉ.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『α Boo』。\nうしかい座のα星……だね。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Chào buổi tối. Chị đang ngắm sao ạ?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……こんばんは。\n天体観測ですか？"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Là được dẫn lối tới...... đấy. Để thực hiện \"giao tiếp\".",
+      "jpname": "ネオユニヴァース",
+      "jptext": "導かれた……だよ。\n“交信”のために。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......? Vậy sao ạ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……？\nそうですか。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Arcturus đang vội vã. Thế nhưng, Arcturus lại chẳng hề vội vã.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "アークトゥルスは、急いでいる。\nけれど、アークトゥルスは急いでいない。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Từ một góc nhìn, trông là như thế. Nhưng ở góc nhìn của Arcturus, lại không phải vậy.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "1つの視点からは、そう見える。\nアークトゥルスの視点では、そうではない。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Xin lỗi, chị đang nói về chuyện gì vậy ạ?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……すみません、\nなんの話でしょうか。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Duramente. Liệu Arcturus có 'cô đơn lẻ loi' không nhỉ?",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ドゥラメンテ。\nアークトゥルスは『ひとりぼっち』かな？"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Neo Universe...... không biết. Bởi vì người cất tiếng gọi không phải là 'họ'.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ネオユニヴァースには……わからない。\n呼びかけるのは、『彼ら』ではないから。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Tôi chỉ có thể \"quan sát\" Neo Universe dưới góc nhìn từ Arcturus mà thôi.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "アークトゥルスから見た\nネオユニヴァースを、\n“観測”することしかできない。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Chuyện như vậy, mà cũng có thể làm được sao ạ?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "そんなことが、\n可能なのですか？"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Duramente. 'Cậu' sẽ \"cất cánh\" đi đến 'đâu'?",
+      "jpname": "ネオユニヴァース",
+      "jptext": "ドゥラメンテ。\n『あなた』は、『どこ』へ“離陸”する？"
+    },
+    {
+      "name": "Duramente",
+      "text": "!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "！"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Duramente nhìn từ góc độ của Arcturus. Arcturus nhìn từ góc độ của Duramente.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "アークトゥルスから見たドゥラメンテ。\nドゥラメンテから見たアークトゥルス。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Là 'kết nối'...... đấy. Nếu 'cậu' chịu \"quan sát\" giúp thì—",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『つながる』……だよ。\n『あなた』が“観測”してくれたら――"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "Arcturus sẽ không còn 'cô đơn lẻ loi'...... nữa chứ?",
+      "jpname": "ネオユニヴァース",
+      "jptext": "アークトゥルスは、\n『ひとりぼっち』……じゃなくなる？"
+    },
+    {
+      "name": "Duramente",
+      "text": "......—",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……――"
+    },
+    {
+      "name": "Duramente",
+      "text": "......— Phù.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……――\nふぅ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "(Đứng từ góc nhìn của Arcturus...... Thả lỏng đôi vai. \"Cất cánh\" lên bầu trời......—)",
+      "jpname": "ドゥラメンテ",
+      "jptext": "（アークトゥルスの視点に立つ……。\n肩の力を抜いて。天へと、“離陸”……――）"
+    },
+    {
+      "name": "Duramente",
+      "text": "(......—Có tiếng chim hót. Ở đằng xa vừa có cánh chim cất bay...... sải rộng đôi cánh, thật ung dung)",
+      "jpname": "ドゥラメンテ",
+      "jptext": "（……――鳥の声がする。\n遠くで飛び立った……翼を広げて、悠々と）"
+    },
+    {
+      "name": "Duramente",
+      "text": "(Từ phía bên kia vọng lại tiếng cười trẻ thơ...... đang thi chạy sao? À...... có ai đó vừa giành chiến thắng. Mọi người đang cùng vui mừng)",
+      "jpname": "ドゥラメンテ",
+      "jptext": "（向こうから、子どもの笑い声……かけっこ？\nあ……誰かが勝利した。皆で喜んでいる）"
+    },
+    {
+      "name": "Duramente",
+      "text": "—......Hừm.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――……ふ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "(Còn gì nữa không? Tôi nên nhìn thế giới mình đang đứng từ đâu đây—)",
+      "jpname": "ドゥラメンテ",
+      "jptext": "（他には？\nどこから、私のいる世界を見よう――）"
+    },
+    {
+      "name": "Duramente",
+      "text": "......!!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……っ！！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Vừa rồi......—",
+      "jpname": "ドゥラメンテ",
+      "jptext": "今……――"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "'Con anima'.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "『コン・アニマ』。"
+    },
+    {
+      "name": "Neo Universe",
+      "text": "—Là 'kết nối' đấy. \"Hello\"...... Duramente.",
+      "jpname": "ネオユニヴァース",
+      "jptext": "――『つながる』、だよ。\n“ハロー”……ドゥラメンテ。"
+    },
+    {
+      "name": "",
+      "text": "Nhận được báo cáo từ Duramente...... để kiểm chứng cảm giác mà cô ấy bảo mình vừa nắm bắt được, chúng tôi đã tổ chức một trận đua tập với Neo Universe.",
+      "jpname": "モノローグ",
+      "jptext": "ドゥラメンテから報告を受け……\n彼女の掴んだという感覚を確かめるべく、\nネオユニヴァースとの模擬レースを行った。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Hự......!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ふっ……！"
+    },
+    {
+      "name": "Duramente",
+      "text": "(—Cảm nhận được rồi. Vị trí của Universe...... hơi thở...... chuyển động ánh mắt...... thậm chí cả những gì chị ấy đang nghĩ)",
+      "jpname": "ドゥラメンテ",
+      "jptext": "（――感じる。ユニヴァースの位置取り……\n呼吸……視線の動き……考えていることさえ）"
+    },
+    {
+      "name": "Duramente",
+      "text": "(Cả gió, cỏ, trạng thái đường đua. Cả bản thân mình nữa, mọi thứ đều rõ mồn một...... từ nhịp tim cho đến chuyển động của từng sợi cơ một—)",
+      "jpname": "ドゥラメンテ",
+      "jptext": "（風の、芝の、コースの状態。\n自分のことも、全てがわかる……\n鼓動も、筋線維1本1本の動きまで――）"
+    },
+    {
+      "name": "Duramente",
+      "text": "—Thấy rõ cách chiến thắng rồi! ......Haaaaaaaa!!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――どう勝つか、見える！\n……っはああああああ！！"
+    },
+    {
+      "name": "",
+      "text": "'Giờ không cần mình nữa rồi'...... mỉm cười nói thế xong, Neo Universe rời đi. —Cuộc tu tập đã kết thúc.",
+      "jpname": "モノローグ",
+      "jptext": "『もう自分は必要ない』……そう微笑んで、\nネオユニヴァースは立ち去っていった。\n――修行は終わったのだ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Lạ thật. Cứ như thể vừa bừng tỉnh vậy......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……不思議だ。\nまるで、目の覚めたような……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Những thứ trước kia chưa từng nhìn thấy...... những âm thanh chưa từng nghe thấy, giờ đều ùa vào.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "今まで、見えていなかったもの……\n聞こえてこなかったものが、入ってきた。"
+    },
+    {
+      "name": "Duramente",
+      "text": "—Cảm giác như đã kết nối với cả thế giới vậy.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――世界と繋がったような、感覚だ。",
+      "choice_data_list": [
+        "Với thế giới......"
+      ],
+      "jpchoice_data_list": [
+        "世界と……"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "......Tôi cũng dần hiểu ra rồi. Chắc chắn là trước đây, tôi đã rất sợ hãi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……なんとなく、わかってきた。\n私はきっと、怖かったんだ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Bởi vì không nhìn thấy gì cả. Nỗi sợ rằng chỉ cần chùng chân một chút thôi là sẽ bị vượt mặt...... đã thu hẹp tầm nhìn của tôi lại.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "何も見えていなかったから。\n少しでも、脚を緩めたら抜かれてしまう……\n恐怖が、視野を狭めていた。",
+      "choice_data_list": [
+        "Vì thế cô mới cố chấp với lối chạy bỏ xa đối thủ"
+      ],
+      "jpchoice_data_list": [
+        "だから、相手を突き放す走りにこだわった"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nếu có thể kết nối với thế giới và bao quát cuộc đua từ trên cao, nỗi sợ sẽ vơi bớt. Có thể chạy theo cách tối ưu nhất phù hợp với tình huống—tức là lối chạy mạnh nhất.",
+      "jpname": "モノローグ",
+      "jptext": "世界と繋がり、レースを俯瞰で\n見ることができれば恐怖は薄れる。\n状況に合わせ最適な――最強の走りができる。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Nhưng...... giờ tôi không còn sợ nữa.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "だが……\nもう、怖くない。"
+    },
+    {
+      "name": "Duramente",
+      "text": "'Nippon Derby'...... Giấc mơ của tôi. Sân khấu lớn mà tôi hằng ngưỡng mộ......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "『日本ダービー』……\n私の夢。憧れの、大舞台……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Con đường dẫn tới chiến thắng—nhất định tôi sẽ nhìn thấy.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "勝つ道は――必ず、見える。"
+    }
+  ]
+}

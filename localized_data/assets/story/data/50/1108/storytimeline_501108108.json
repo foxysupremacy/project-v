@@ -1,0 +1,578 @@
+{
+  "title": "Lễ Tri Ân người hâm mộ",
+  "jptitle": "ファン感謝祭",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm nay là Đại lễ Tri Ân người hâm mộ mùa xuân! Để chiêu đãi các fan luôn hết lòng cổ vũ, các Mã Nương sẽ thử sức ở hàng loạt nội dung thi đấu khác nhau.",
+      "jpname": "モノローグ",
+      "jptext": "今日は春のファン大感謝祭！\n日頃応援してくれるファンを楽しませるため、\nウマ娘たちが様々な競技に挑戦する。"
+    },
+    {
+      "name": "",
+      "text": "Dĩ nhiên Duramente cũng tham gia, nhưng lần này cô ấy mang theo một khí thế hừng hực khác thường --",
+      "jpname": "モノローグ",
+      "jptext": "ドゥラメンテももちろん参加するのだが、\n今回は、並々ならぬ気合いが入っていた――"
+    },
+    {
+      "name": "Người qua đường A",
+      "text": "Ơ, nhìn kìa! Có Duramente kìa...!",
+      "jpname": "通行人A",
+      "jptext": "あ、見て！\nドゥラメンテがいる……！"
+    },
+    {
+      "name": "Người qua đường B",
+      "text": "Là trang phục thi đấu đó... ngầu quá đi! Cơ mà... sao lại đứng hiên ngang giữa đường thế?",
+      "jpname": "通行人B",
+      "jptext": "勝負服だぁ～……かっこいい！\nでも……なんで仁王立ち？"
+    },
+    {
+      "name": "Duramente",
+      "text": "-- Hai vị đằng kia.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――そこの方々。"
+    },
+    {
+      "name": "Người qua đường A",
+      "text": "...Ơ, tụi mình hả?",
+      "jpname": "通行人A",
+      "jptext": "……あっ、私たち？"
+    },
+    {
+      "name": "Duramente",
+      "text": "Nếu không phiền, xin hãy nhận lấy tờ này.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "よかったら、\n受け取っていただきたい。"
+    },
+    {
+      "name": "Người qua đường B",
+      "text": "Đây là lịch trình thi đấu à? Chữ viết trông hơi phóng khoáng dữ dội nhỉ...",
+      "jpname": "通行人B",
+      "jptext": "これ、競技のスケジュール表？\nなんか荒々しい字だけど……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Chính tay tôi viết đấy. Đó là danh sách các môn tôi tham dự trong ngày hôm nay.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "自分で書きました。\n今日、私の出場する競技一覧です。"
+    },
+    {
+      "name": "Người qua đường B",
+      "text": "Chính tay viết luôn!? Mà khoan... viết kín mít thế này, cô định tham gia hết tất cả chỗ này sao!?",
+      "jpname": "通行人B",
+      "jptext": "直筆！？　っていうか……みっちり\n書いてますけど、これ全部に出るんですか！？"
+    },
+    {
+      "name": "Người qua đường A",
+      "text": "Bóng rổ, bóng chuyền, tennis, bóng ném, bóng chày, bóng đá, cầu lông, chạy mượn đồ... c, cả thi chạy cắn bánh mì nữa á!?",
+      "jpname": "通行人A",
+      "jptext": "バスケ、バレー、テニス、ドッジ、野球、\nサッカー、バドミントン、借り物競走……\nぱ、パン食い競走まで！？"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tôi muốn thể hiện màn trình diễn ấn tượng ở càng nhiều nội dung càng tốt.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "なるべく多くの競技で、\n活躍をお見せしたいと思っています。",
+      "choice_data_list": [
+        "Dura, môn đầu tiên sắp bắt đầu rồi đấy!"
+      ],
+      "jpchoice_data_list": [
+        "ドゥラ、そろそろ最初の競技が始まる！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Ừ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ああ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Vậy, tôi xin chờ đón sự cổ vũ của hai vị.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "では、\nお待ちしています。"
+    },
+    {
+      "name": "Người qua đường A",
+      "text": "...Khiếp, đúng là Mã Nương xuất thân từ gia tộc vận động viên có khác. Dai sức thật đấy.",
+      "jpname": "通行人A",
+      "jptext": "……ひえー、さすがアスリート一族のウマ娘。\nタフだねぇ。"
+    },
+    {
+      "name": "Người qua đường B",
+      "text": "Nhưng sao cô ấy lại đăng ký nhiều môn đến vậy nhỉ...?",
+      "jpname": "通行人B",
+      "jptext": "でも、なんでこんなに出るんだろう……？"
+    },
+    {
+      "name": "Duramente",
+      "text": "-- Lễ Tri Ân người hâm mộ là cơ hội để được nhiều người cổ vũ hơn nữa.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――ファン感謝祭は、今以上に\nたくさんの人に応援してもらえるチャンスだ。"
+    },
+    {
+      "name": "",
+      "text": "Vài tuần trước Lễ Tri Ân người hâm mộ. Vừa chìa ra bản kế hoạch ghi kín đặc các môn thi đấu, Duramente vừa nghiêm túc cất lời.",
+      "jpname": "モノローグ",
+      "jptext": "ファン感謝祭の数週間前。ぎっしり\n競技が書かれた予定表を見せながら、\nドゥラメンテは真剣に語りだした。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tôi muốn cho mọi người thấy dáng vẻ thi đấu hết mình của tôi, để thu hút sự kỳ vọng từ tất cả mọi người.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "私が活躍するところを見せて、\n皆の期待を集めたい。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Nếu có thể, là từ toàn bộ những người đến dự Lễ Tri Ân người hâm mộ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "できれば、\nファン感謝祭を訪れた全員から。",
+      "choice_data_list": [
+        "Dù vậy, chừng này có hơi nhiều quá không..."
+      ],
+      "jpchoice_data_list": [
+        "にしても、多すぎじゃ……"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Không thành vấn đề.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "問題ない。",
+      "choice_data_list": [
+        "Nhưng cô định nghỉ ngơi lúc nào?",
+        "Nhưng cô sẽ tranh thủ nghỉ vào lúc nào?"
+      ],
+      "jpchoice_data_list": [
+        "でも、どこで休憩するんだ？",
+        "でも、どこで休憩するの？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Chỉ cần tạo khoảng thời gian rảnh ở những trò có thể thắng cách biệt sớm là được.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "コールド勝ちが可能なゲームで、\n時間的な余裕を作ればいい。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Không sao đâu, Trainer. -- Cậu biết rõ gia tộc tôi thế nào rồi mà.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "大丈夫だ、トレーナー。\n――私の一族を、知っているだろう。"
+    },
+    {
+      "name": "",
+      "text": "Đúng như lời tuyên bố, ngay từ trận bóng đá đầu tiên Duramente đã thể hiện phong độ áp đảo kinh người.",
+      "jpname": "モノローグ",
+      "jptext": "その言葉通り、ドゥラメンテは\n最初のサッカーから凄まじい活躍を見せた。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Chuyền đây!! Sang phía này!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "パス！！\nこっちだ！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Hự...!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "はっ……！"
+    },
+    {
+      "name": "",
+      "text": "(Rầmmm!)",
+      "jpname": "モノローグ",
+      "jptext": "（ガッッコーンッ！）"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Duramente!! Lại ghi bàn nữa rồi! Đây đã là bàn thắng thứ 5 của cô trong trận này...!",
+      "jpname": "イベント実況",
+      "jptext": "ドゥラメンテ！！　またしてもゴール！\n今試合通算5本目のゴールです……！"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Pha rê bóng điêu luyện rồi tung cú sút sạt xà ngang! Đẳng cấp đó thì dù biết trước hướng cũng chịu chết chẳng cản nổi!",
+      "jpname": "観客A",
+      "jptext": "鮮やかなドリブルからの\nバーきわっきわのシュート！\nあんなんわかっててもとれないだろ！"
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Gh... ghê thật sự...! Duramente chẳng nhân nhượng chút nào luôn!",
+      "jpname": "観客B",
+      "jptext": "す……すっげぇ……！\nドゥラメンテ、容赦なし！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Môn tiếp theo!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "次！"
+    },
+    {
+      "name": "Duramente",
+      "text": "-- Hàaaaaaaa!!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――はぁあああああっっ！！"
+    },
+    {
+      "name": "",
+      "text": "(Vù... Đùng!)",
+      "jpname": "モノローグ",
+      "jptext": "（ヒューン……ドゴーン！）"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Lại là Duramenteeee! Kỷ lục mới trong ngày ở nội dung đẩy tạ vừa được thiết lập! Một thể chất áp đảo hoàn toàn!!",
+      "jpname": "イベント実況",
+      "jptext": "またしてもドゥラメンテーー！\n砲丸投げで本日新記録が出ました！\n圧倒的な身体能力です！！"
+    },
+    {
+      "name": "Khán giả C",
+      "text": "Duramente đỉnh đến mức này luôn hả...!? Đỉnh quá, tiếp theo cô ấy thi môn gì vậy!?",
+      "jpname": "観客C",
+      "jptext": "ドゥラメンテって、こんなすごいの……！？\nやば、次は何に出るんだ！？"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tiếp theo...!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "次……！"
+    },
+    {
+      "name": "Duramente",
+      "text": "-- ...Hừ!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――……フッ！"
+    },
+    {
+      "name": "",
+      "text": "(Vút... Tõm!)",
+      "jpname": "モノローグ",
+      "jptext": "（シュッ……すぽんっ）"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Duramente ném rổ chuẩn xác!! Cú ném ba điểm từ xa dồn hết tâm lực đã thành công! Trận đấu kết thúc!!",
+      "jpname": "イベント実況",
+      "jptext": "ドゥラメンテ、見事にシュート！！\n渾身のディープスリーが決まりました！\n試合終了です！！"
+    },
+    {
+      "name": "Khán giả D",
+      "text": "Duramente định tiến xa tới mức nào nữa đây...! ...Tôi sẽ theo dõi tới tận cuối cùng luôn!!",
+      "jpname": "観客D",
+      "jptext": "ど、どこまでいくんだドゥラメンテ……！\n……最後まで見届けるっっ！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Phù... ...Tiếp theo!!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ふー……。\n……次っ！！"
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, đúng như lời hứa, Duramente liên tiếp giành được những kết quả áp đảo ở hàng loạt bộ môn --",
+      "jpname": "モノローグ",
+      "jptext": "こうしてドゥラメンテは、宣言通り\n様々な競技で圧倒的な結果を出し続け――"
+    },
+    {
+      "name": "Duramente",
+      "text": "Phù... phù...",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ふーっ……ふーっ……。",
+      "choice_data_list": [
+        "Ổn không đấy...!?"
+      ],
+      "jpchoice_data_list": [
+        "大丈夫……！？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "...Không sao.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……平気だ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tiếp theo là môn cuối cùng... 'Thi chạy cắn bánh mì' hả.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "次が最後の競技……\n『パン食い競走』か。"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Nhất định phải thắng. Thắng để... nhận được sự cổ vũ của mọi người.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……必ず勝つ。\n勝って……皆に、応援してもらう。"
+    },
+    {
+      "name": "",
+      "text": "Dù chẳng cần tự ép mình đến mức ấy thì vốn dĩ cũng đã có rất nhiều người ủng hộ cô ấy rồi... Nhưng lúc này, tôi chỉ muốn dõi theo quyết tâm của Duramente.",
+      "jpname": "モノローグ",
+      "jptext": "そこまで追い込まずとも、すでに\n応援してくれる人も多いのだが……\n今はただ、ドゥラメンテの覚悟を見届けたい。",
+      "choice_data_list": [
+        "...Cố lên nhé!"
+      ],
+      "jpchoice_data_list": [
+        "……頑張れ！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Ừ...!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ああ……！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Và sắp sửa bắt đầu ngay sau đây, bộ môn siêu được yêu thích 'Thi chạy cắn bánh mì'!",
+      "jpname": "イベント実況",
+      "jptext": "さあ間もなく始まります、\n大人気競技『パン食い競走』！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Mã Nương tâm điểm lần này là người đang giữ chuỗi bất bại từ đầu ngày! Mã Nương mạnh nhất Duramente! Liệu cô ấy có thể hiện sức mạnh ngay cả ở cách ăn bánh mì không đây!?",
+      "jpname": "イベント実況",
+      "jptext": "今回の注目ウマ娘は、ここまで連戦連勝！\n最強ウマ娘ドゥラメンテ！\nパンの食べ方でも強さを見せてくれるのか！？"
+    },
+    {
+      "name": "Duramente",
+      "text": "!? Cách ăn cơ á --",
+      "jpname": "ドゥラメンテ",
+      "jptext": "！？\n食べ方――"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Ư.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……っぅ。"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Xuất phát!",
+      "jpname": "イベント実況",
+      "jptext": "スタートです！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Á...!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "あっ……！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Ôi chao, tâm điểm Duramente xuất phát chậm mất rồi! Khán đài vang lên tiếng ồ ngạc nhiên!",
+      "jpname": "イベント実況",
+      "jptext": "おおっと、注目のドゥラメンテ、出遅れた！\n観客席からどよめきがあがりました！",
+      "choice_data_list": [
+        "Dura...!"
+      ],
+      "jpchoice_data_list": [
+        "ドゥラ……！"
+      ]
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Các Mã Nương đồng loạt lao vào cắn bánh mì! Duramente bị chậm nhịp xuất phát giờ mới nhập cuộc... nhưng xem ra đang gặp khó khăn!",
+      "jpname": "イベント実況",
+      "jptext": "ウマ娘たちが一斉にパンに飛びつきます！\n出遅れたドゥラメンテも今合流しました……\nが、苦戦しているようです！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Khự...! Nó, nó đung đưa... --",
+      "jpname": "ドゥラメンテ",
+      "jptext": "くっ……！\nゆ、揺れる……――"
+    },
+    {
+      "name": "Mã Nương tóc xám tro",
+      "text": "Hừm...!",
+      "jpname": "芦毛のウマ娘",
+      "jptext": "フンッ……！"
+    },
+    {
+      "name": "Mã Nương tóc tết",
+      "text": "Ngoàmmmmm!",
+      "jpname": "編み込みのウマ娘",
+      "jptext": "がぶーっっっ！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Lần lượt từng Mã Nương đã ngậm được bánh mì! Nào, Duramente sẽ làm thế nào đây!?",
+      "jpname": "イベント実況",
+      "jptext": "続々とウマ娘たちがパンをくわえていきます！\nさあ、ドゥラメンテはどうする！？"
+    },
+    {
+      "name": "Duramente",
+      "text": "Gừ...! -- Gàoooo!!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ぐっ……！\n――ガアアアアッ！！"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "'Thi chạy cắn bánh mì', tất cả đã về đích! Tâm điểm chú ý Duramente đáng tiếc lại nhận thất bại!",
+      "jpname": "イベント実況",
+      "jptext": "『パン食い競走』、全員ゴールイン！\n注目のドゥラメンテは、\n残念ながら敗北となりました！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Hà... chết tiệt...",
+      "jpname": "ドゥラメンテ",
+      "jptext": "はぁっ……くそ……。"
+    },
+    {
+      "name": "Các khán giả",
+      "text": "Duramenteeee!! Vất vả rồi!!",
+      "jpname": "観客たち",
+      "jptext": "ドゥラメンテーっっ！！\nお疲れ様ーー！！"
+    },
+    {
+      "name": "Duramente",
+      "text": "...!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "っ……！"
+    },
+    {
+      "name": "Các khán giả",
+      "text": "Suốt cả ngày nay vất vả lắm rồi! Bọn tôi xem hết từ đầu tới cuối đấy! Vất vả rồi nhaaa!!",
+      "jpname": "観客たち",
+      "jptext": "1日中よく頑張った！\nずっと見てたぞー！　お疲れ様～～！！"
+    },
+    {
+      "name": "Duramente",
+      "text": "(Mình đã thua rồi mà... vậy mà mọi người vẫn gọi cổ vũ cho mình sao)",
+      "jpname": "ドゥラメンテ",
+      "jptext": "（負けてしまったのに……\nそれでも、声をかけてくれるのか）"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Ấm áp quá.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……温かい。"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Khự, xin cảm ơn mọi người rất nhiều!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……っ、\nありがとうございました！"
+    },
+    {
+      "name": "",
+      "text": "Dù phải nhận thất bại, nhưng trong tràng pháo tay ấm áp bao bọc lấy mình... xem ra Duramente cũng đã cảm nhận được trọn vẹn niềm mãn nguyện.",
+      "jpname": "モノローグ",
+      "jptext": "負けてしまったドゥラメンテだが、\n温かな拍手に包まれ……\n達成感は得られたようだ。"
+    },
+    {
+      "name": "",
+      "text": "(Oaaaaa...!!)",
+      "jpname": "モノローグ",
+      "jptext": "（わあああああ……！！）"
+    },
+    {
+      "name": "Bình luận viên sự kiện",
+      "text": "Thật bất ngờ! Người chiến thắng là Duramente! Từ thế tuyệt vọng, cô ấy đã bứt phá bằng cú mạt cước hoàn hảo để cán đích đầu tiên!",
+      "jpname": "イベント実況",
+      "jptext": "なんと！　勝者はドゥラメンテ！\n絶望的な状況から、完璧な末脚で差し切った！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Hà... hà...",
+      "jpname": "ドゥラメンテ",
+      "jptext": "はぁっ……はぁっ……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Khự...",
+      "jpname": "ドゥラメンテ",
+      "jptext": "くっ……。",
+      "choice_data_list": [
+        "Dura!!"
+      ],
+      "jpchoice_data_list": [
+        "ドゥラ！！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Không sao đâu, Trainer. Hãy để tôi đứng vững tới tận cuối cùng.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "大丈夫だ、トレーナー。\n最後まで立たせてくれ。"
+    },
+    {
+      "name": "",
+      "text": "Có lẽ cơn mệt mỏi từ chuỗi trận kịch chiến nãy giờ mới dồn lại một lúc, trông Duramente khá chật vật. Dù vậy, cô ấy vẫn lau mồ hôi để khán giả không nhìn thấy --",
+      "jpname": "モノローグ",
+      "jptext": "ここまでの激戦の疲れが一気に出たのか、\nドゥラメンテは辛そうだ。\nそれでも、観客に見えないよう汗を拭い――"
+    },
+    {
+      "name": "Khán giả A",
+      "text": "Duramenteeee!! Cực kỳ ngầu luôn đóoo!!",
+      "jpname": "観客A",
+      "jptext": "ドゥラメンテーー！！\nすっごいカッコよかったぞー！！"
+    },
+    {
+      "name": "Khán giả B",
+      "text": "Khí phách đó... tôi muốn thấy ở cả trận đua sắp tới nữa! Bọn tôi sẽ luôn cổ vũ cho cô đấy!",
+      "jpname": "観客B",
+      "jptext": "あの気迫……次のレースでも見たい！\n応援してるからな！"
+    },
+    {
+      "name": "Khán giả C",
+      "text": "Chiến đấu suốt cả ngày trời... đỉnh quá sức tưởng tượng...! Trước cứ tưởng cô ấy lạnh lùng, ai dè cũng nhiệt huyết ghê...",
+      "jpname": "観客C",
+      "jptext": "1日中やり切って……すごすぎ……！\nクールだと思ってたけど、\n情熱的なところもあるんだな……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Hôm nay tôi nghĩ mình đã thể hiện được sức mạnh của bản thân theo một cách khác ngoài đường đua.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……今日は私の強さを、\nレースとは別の形で示せたと思います。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Nếu được mọi người tiếp thêm sức mạnh phía sau lưng, tôi sẽ còn có thể mạnh mẽ hơn nữa.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "皆に背中を押してもらえれば、\n私は、もっと強くなれる。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Xin hãy -- tiếp tục cho tôi mượn sức mạnh của quý vị trên chặng đường phía trước.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "どうか――この先も、力を貸してほしい。",
+      "choice_data_list": [
+        "Dura..."
+      ],
+      "jpchoice_data_list": [
+        "ドゥラ……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "(Oaaaaa...!)",
+      "jpname": "モノローグ",
+      "jptext": "（わああああ……！）"
+    },
+    {
+      "name": "Các khán giả",
+      "text": "Tất nhiên là bọn tôi sẽ ủng hộ rồi! Cố lên, Duramenteeee!",
+      "jpname": "観客たち",
+      "jptext": "もちろん応援するよ！\n頑張れ、ドゥラメンテーー！"
+    },
+    {
+      "name": "Các khán giả",
+      "text": "Từ hôm nay tôi chính thức thành fan của cô rồi đấy! Khi cô tiến ra thế giới, tôi cũng sẽ cổ vũ hết mình luôn!",
+      "jpname": "観客たち",
+      "jptext": "今日で君のファンになった！\n世界へ挑むときも、応援するよー！"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Ấm áp quá.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……温かい。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Xin cảm ơn. -- Tất cả tấm lòng này, tôi xin đón nhận trọn vẹn.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ありがとう。\n――全て、受け取った。"
+    }
+  ]
+}

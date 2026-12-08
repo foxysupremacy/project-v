@@ -1,0 +1,332 @@
+{
+  "title": "Lên tàu điện, tới một thị trấn xa lạ",
+  "jptitle": "電車に乗って、知らない町まで",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Xong xuôi việc cần làm từ sớm, lúc tôi và em ấy đang bàn xem tiếp theo nên làm gì thì…….",
+      "jpname": "モノローグ",
+      "jptext": "早々に用事を終え、\nこの後何をするかを相談していると……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "——Chúng ta thử đi một \"chuyến đi tùy hứng\" xem sao anh nhé?",
+      "jpname": "エアメサイア",
+      "jptext": "――『ぶらり旅』に行ってみませんか？",
+      "choice_data_list": [
+        "\"Chuyến đi tùy hứng\" à?"
+      ],
+      "jpchoice_data_list": [
+        "『ぶらり旅』？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng ạ. Em hầu như chưa từng thử \"hành động không kế hoạch\" bao giờ cả…….",
+      "jpname": "エアメサイア",
+      "jptext": "はい。『無計画に行動する』ということを、\nあまりやったことがなく……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Để mở mang thế giới của bản thân nữa, lúc nào đó em vẫn luôn muốn thử một lần. ……Nên nếu anh không phiền thì.",
+      "jpname": "エアメサイア",
+      "jptext": "己の世界を広げるためにも、\nいつかはと思っていたんです。\n……ですので、もしよかったら。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "M-Mình tới thật luôn rồi anh nhỉ. Đi tàu điện tùy hứng đến một thị trấn hoàn toàn xa lạ…….",
+      "jpname": "エアメサイア",
+      "jptext": "ほ、本当に来てしまいましたね。\n電車でぶらりと、何も知らない町に……。",
+      "choice_data_list": [
+        "Ừ, ừm…… tiếp theo mình làm gì đây……!?",
+        "Ừm, ừ…… tiếp theo làm gì bây giờ……!?"
+      ],
+      "jpchoice_data_list": [
+        "あ、ああ……この後はどうしようか……！？",
+        "う、うん……この後はどうしよう……！？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Trước mắt cứ thử đi dọc theo con đường này xem sao ạ. Mong là sẽ tìm thấy thứ gì đó thú vị…….",
+      "jpname": "エアメサイア",
+      "jptext": "ひとまず、道なりに歩いてみましょうか。\n何か見つけられるといいのですが……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nơi này là…….",
+      "jpname": "エアメサイア",
+      "jptext": "ここは……。",
+      "choice_data_list": [
+        "Một ngôi đền nhỏ nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "小さな神社だね"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng ạ. ……Đã cất công tới đây rồi, mình vào viếng một chút anh nhé.",
+      "jpname": "エアメサイア",
+      "jptext": "はい。……せっかくですし、\nお参りしていきましょうか。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(Cầu mong sau chuyến đi này, mình có thể trưởng thành thêm một chút)",
+      "jpname": "エアメサイア",
+      "jptext": "（旅を経て、何か1つ成長できますように）"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nhân tiện mua một lá bùa hộ mệnh luôn…… ——Ủa. Cuốn sổ tay này là gì thế ạ?",
+      "jpname": "エアメサイア",
+      "jptext": "せっかくなのでお守りを……。\n――と。こちらの手帳は？"
+    },
+    {
+      "name": "Vu nữ",
+      "text": "Đây là \"Sổ Goshuin\" phiên bản giới hạn riêng của ngôi đền này ạ.",
+      "jpname": "巫女",
+      "jptext": "こちらは、\nこの神社限定の『御朱印帳』でございます。"
+    },
+    {
+      "name": "Vu nữ",
+      "text": "Tại đền chúng tôi có ban dấu Goshuin. Cũng có rất nhiều người xin về làm kỷ niệm chuyến du lịch đấy ạ.",
+      "jpname": "巫女",
+      "jptext": "当神社では、御朱印をお授けしております。\n旅行の記念にする方も多いですよ。",
+      "choice_data_list": [
+        "Kỷ niệm chuyến đi à, nghe hay đấy nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "旅の記念か、いいですね"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "……Vậy cho em xin thêm cuốn này nữa được không ạ? Xin cô ban cho em cả dấu Goshuin luôn ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "……では、こちらも戴けますか？\n御朱印も合わせてお願いいたします。"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, khi tôi và em ấy rời khỏi ngôi đền, đang tìm quán ăn ở khu phố thương mại trước nhà ga thì…….",
+      "jpname": "モノローグ",
+      "jptext": "それから神社をあとにし、\n駅前の商店街で食事処を探していると……。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Ơ kìa? Có phải Messiah-chan đấy không?",
+      "jpname": "ファインモーション",
+      "jptext": "あら？\nもしかしてメサイアちゃん？"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Làm gì ở chỗ khỉ ho cò gáy này thế.",
+      "jpname": "エアシャカール",
+      "jptext": "なにしてンだ、ンなところで。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "E-Em giật cả mình. Không ngờ lại gặp hai người ở nơi thế này……. Thật ra là hiện tại——",
+      "jpname": "エアメサイア",
+      "jptext": "お、驚きました。\nこんなところでお会いするとは……。\n実は今――"
+    },
+    {
+      "name": "",
+      "text": "(Ọc ọc……)",
+      "jpname": "モノローグ",
+      "jptext": "（グ～……）",
+      "choice_data_list": [
+        "Á! X-Xin thất lễ rồi!"
+      ],
+      "jpchoice_data_list": [
+        "ハッ！し、失礼しました！"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Hihi! Hai người cũng chuẩn bị dùng bữa à? Vậy thì——",
+      "jpname": "ファインモーション",
+      "jptext": "ふふ！　そちらも今からお食事だったのかな？\nそれなら――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "……Ngon quá đi mất.",
+      "jpname": "エアメサイア",
+      "jptext": "……美味しい。",
+      "choice_data_list": [
+        "Ừ, ngon thấm thật đấy……",
+        "Ừm, ấm lòng thật nhỉ……"
+      ],
+      "jpchoice_data_list": [
+        "ああ、染みるな……",
+        "うん、染みるね……"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Hihi. Tại vừa phải lấy hết dũng khí ra mà. Chắc chắn phải ngon đặc biệt rồi nhỉ♪",
+      "jpname": "ファインモーション",
+      "jptext": "ふふ。勇気を振り絞ったあとだもの。\nきっと格別だよね♪"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Mà công nhận \"chuyến đi tùy hứng\" nghe hay quá ha. ……Một thử thách tuyệt vời đấy chứ!",
+      "jpname": "ファインモーション",
+      "jptext": "それにしても『ぶらり旅』かぁ～。\n……とっても素敵なチャレンジね！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng ạ. ……Quả nhiên là rất đáng để thử một lần.",
+      "jpname": "エアメサイア",
+      "jptext": "はい。\n……やはり、やってみてよかったです。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Được tận mắt nhìn thấy những con hẻm nhỏ cứ như bước ra từ truyện tranh…….",
+      "jpname": "エアメサイア",
+      "jptext": "漫画に出てくるような路地裏を、\n直接見ることができたり……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chỗ đó đáng sợ quá nên em chẳng dám vào, nhưng bù lại em đã tìm thấy một tiệm tạp hóa rất độc đáo.",
+      "jpname": "エアメサイア",
+      "jptext": "そこには怖くて入れなかったのですが、\n代わりに、変わった雑貨屋さんを見つけたり。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Lại còn được thưởng thức tô ramen ngon tuyệt thế này ở một quán nhỏ ẩn mình nữa chứ.",
+      "jpname": "エアメサイア",
+      "jptext": "隠れ家のようなお店で、\nこんなに美味しいラーメンをいただけたり。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nếu không lấy hết can đảm bước đi, chắc cả đời em chẳng bao giờ biết đến những điều này.",
+      "jpname": "エアメサイア",
+      "jptext": "勇気を出してみなかったら、\nきっと一生知らないままでした。",
+      "choice_data_list": [
+        "\"Chuyến đi tùy hứng\", thử đi một chuyến đúng là tuyệt thật đấy",
+        "\"Chuyến đi tùy hứng\", may mà mình đã thử đi nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "『ぶらり旅』、やってみてよかったな",
+        "『ぶらり旅』、やってみてよかったね"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng ạ……!",
+      "jpname": "エアメサイア",
+      "jptext": "はい……！"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "……Khoan đã. \"Chuyến đi tùy hứng\" mà hai người nói ấy…….",
+      "jpname": "エアシャカール",
+      "jptext": "……いや。\n『ぶらり旅』って、お前……。"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Chỗ này mới cách có 2 ga. Đi bộ từ học viện còn tới được chứ gì.",
+      "jpname": "エアシャカール",
+      "jptext": "ココ、2駅隣。\n学園から徒歩圏内だろ。",
+      "choice_data_list": [
+        "Vậy là quá đủ để phiêu lưu rồi!",
+        "L-Lần sau mình đi chỗ nào xa hơn chút nhé……"
+      ],
+      "jpchoice_data_list": [
+        "十分、冒険できたよ！",
+        "つ、次はもう少し遠いところへ行こうか……"
+      ]
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Hứ. Đúng là dễ dãi thật.",
+      "jpname": "エアシャカール",
+      "jptext": "ハッ。\nお手軽なヤツら。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hihi…… nhưng lần sau em sẽ thử đi xa hơn nữa ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "ふふ……ですが、\n今度はもっと遠くへ行ってみます。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Dù sao cũng đã thỉnh được \"Sổ Goshuin\" về rồi mà.",
+      "jpname": "エアメサイア",
+      "jptext": "せっかく『御朱印帳』も戴いてきましたし。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Lần sau…….",
+      "jpname": "エアメサイア",
+      "jptext": "次……。",
+      "choice_data_list": [
+        "À, xin lỗi vì anh tự ý quyết định nhé!"
+      ],
+      "jpchoice_data_list": [
+        "あ、ごめん勝手に！"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hihi…… không sao đâu ạ, em vui lắm. Vì lần này rất thú vị mà.",
+      "jpname": "エアメサイア",
+      "jptext": "ふふっ……いえ、嬉しいです。\n今回とても楽しかったので。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Lần tới mình lại đi nữa anh nhé. Dù sao cũng đã thỉnh được \"Sổ Goshuin\" về rồi mà.",
+      "jpname": "エアメサイア",
+      "jptext": "また、いきましょう。\nせっかく、『御朱印帳』も戴いたことですし。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Ôi, \"Sổ Goshuin\" sao? Tuyệt vời quá!",
+      "jpname": "ファインモーション",
+      "jptext": "まぁ、『御朱印帳』？\nとっても素敵！"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Tôi cũng đang sưu tầm đấy nhé! \"Chữ ký của các tiệm ramen\"♪",
+      "jpname": "ファインモーション",
+      "jptext": "私もね、集めているよ！\n『ラーメン屋さんのサイン』♪",
+      "choice_data_list": [
+        "Chữ ký của tiệm ramen sao?"
+      ],
+      "jpchoice_data_list": [
+        "ラーメン屋さんのサイン？"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Ừ. Xin từ chính chủ quán đấy! Để bất cứ lúc nào cũng có thể ôn lại kỷ niệm lúc thưởng thức bát mì♪",
+      "jpname": "ファインモーション",
+      "jptext": "うん。店主の方にいただくの！\n食べた時の思い出を、\nいつでも振り返れるように♪"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ra là vậy…….",
+      "jpname": "エアメサイア",
+      "jptext": "なるほど……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vậy em cũng sẽ thử sưu tầm dấu Goshuin xem sao ạ. Như một minh chứng cho những ngôi đền đã ghé thăm trong hành trình.",
+      "jpname": "エアメサイア",
+      "jptext": "では、私も御朱印を集めてみます。\n旅の中で参拝をした証として。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Hihi! Chúng ta cũng không thể thua được đâu nhé, Shakur.",
+      "jpname": "ファインモーション",
+      "jptext": "ふふっ！\n私たちも負けていられないね、シャカール。"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Tự mà chơi một mình đi. Đừng có lôi tôi vào.",
+      "jpname": "エアシャカール",
+      "jptext": "勝手にやってろ。\n巻き込むンじゃねェ。"
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "title": "Gửi gắm tâm nguyện của mẹ và tôi",
+  "jptitle": "母と私の想いを乗せて",
+  "text_block_list": [
+    {
+      "name": "Air Messiah",
+      "text": "Em đã chuẩn bị xong hết rồi ạ. Buổi diễn tập phỏng vấn có thể bắt đầu bất cứ lúc nào.",
+      "jpname": "エアメサイア",
+      "jptext": "準備は整いました。\nインタビューのリハーサル、\nいつでも始められます。",
+      "choice_data_list": [
+        "Anh cũng chuẩn bị xong rồi. Bắt đầu nhé",
+        "Anh cũng sẵn sàng rồi. Ta bắt đầu nhé"
+      ],
+      "jpchoice_data_list": [
+        "俺も準備できた。始めようか",
+        "私も準備できた。始めようか"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi cầm xấp giấy đặt trên bàn lên, ngồi đối diện với Air Messiah.",
+      "jpname": "モノローグ",
+      "jptext": "机の上に置いていた紙束を持ち、\nエアメサイアと向かい合う。"
+    },
+    {
+      "name": "",
+      "text": "Vài ngày trước, với tư cách là Mã Nương đang thu hút nhiều sự chú ý gần đây, Air Messiah đã nhận được lời mời phỏng vấn từ một tạp chí.",
+      "jpname": "モノローグ",
+      "jptext": "数日前、最近注目のウマ娘として、\nエアメサイアに雑誌のインタビューの\n声がかかった。"
+    },
+    {
+      "name": "",
+      "text": "Theo nguyện vọng của Air Messiah, tôi đã tham khảo các bài báo trước đây để liệt kê bộ câu hỏi và cùng em ấy tập dượt trước.",
+      "jpname": "モノローグ",
+      "jptext": "そこでエアメサイアの要望もあり、\n過去の記事を参考に質問事項を列挙し、\nリハーサルすることになったのだ。",
+      "choice_data_list": [
+        "Trước hết, xin hãy giới thiệu ngắn gọn về bản thân"
+      ],
+      "jpchoice_data_list": [
+        "最初に簡単な自己紹介をお願いします"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng. Tôi tên là Air Messiah. Vì chịu ảnh hưởng từ mẹ tôi, người từng là Mã Nương thi đấu, nên tôi đã hướng tới đường đua và hiện đang theo học tại Học viện Tracen.",
+      "jpname": "エアメサイア",
+      "jptext": "はい。私はエアメサイアと申します。\n競走ウマ娘だった母の影響でレースを目指し、\n現在はトレセン学園に在学しております。",
+      "choice_data_list": [
+        "Cảm ơn bạn. Vậy điểm mạnh của bạn là gì?"
+      ],
+      "jpchoice_data_list": [
+        "ありがとうございます。では貴方の強みは？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Là sự kiên định, có thể bền bỉ tiếp tục dù công việc có tẻ nhạt đến đâu. Việc không bao giờ làm qua loa bất cứ chuyện gì chính là thế mạnh của tôi ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "どれほど地味な作業でも、\n地道に続けることができる堅実さです。\n何事も手を抜かないのが私の強みかと。",
+      "choice_data_list": [
+        "Mọi người xung quanh thường nhận xét bạn là một Mã Nương như thế nào?"
+      ],
+      "jpchoice_data_list": [
+        "周囲からはどんなウマ娘だと言われますか？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Mọi người thường bảo tôi là một Mã Nương nghiêm túc――",
+      "jpname": "エアメサイア",
+      "jptext": "真面目なウマ娘だと言われます――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "――Trên đây là quyết tâm của tôi cho trận đua sắp tới.",
+      "jpname": "エアメサイア",
+      "jptext": "――以上が、\n次のレースへの意気込みとなります。",
+      "choice_data_list": [
+        "............"
+      ],
+      "jpchoice_data_list": [
+        "…………"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "............Dạ, có chuyện gì sao ạ?",
+      "jpname": "エアメサイア",
+      "jptext": "…………あの？",
+      "choice_data_list": [
+        "Cái này giống phỏng vấn xin việc hơn là phỏng vấn tạp chí rồi......"
+      ],
+      "jpchoice_data_list": [
+        "これ、インタビューというより面接かも……"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chuyện đó thì...... Đúng là...... nghe anh nói xong em mới để ý......",
+      "jpname": "エアメサイア",
+      "jptext": "それは……。\n確かに……言われてみれば……。"
+    },
+    {
+      "name": "",
+      "text": "Hai chúng tôi vội vàng mở một buổi họp rút kinh nghiệm và trao đổi ý kiến. Kết quả là đi đến kết luận rằng vì quá quyết tâm làm cho tốt nên cả hai đã trở nên cứng nhắc và máy móc quá mức.",
+      "jpname": "モノローグ",
+      "jptext": "急遽2人で反省会を開き、意見交換する。\nその結果、しっかりやろうと意気込むあまり\n事務的にやりすぎていたという結論に至った。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Cách trả lời của em cũng chưa ổn. Lần này em sẽ thử mở rộng câu chuyện hơn một chút, diễn đạt giàu cảm xúc hơn xem sao.",
+      "jpname": "エアメサイア",
+      "jptext": "私の受け答えもよくなかったのでしょう。\n次からはもう少し話を広げて、\n情緒豊かに答えるようにしてみます。",
+      "choice_data_list": [
+        "Anh cũng sẽ thử hỏi chuyện thoải mái hơn một chút",
+        "Anh cũng sẽ thử cởi mở hơn một chút nhé"
+      ],
+      "jpchoice_data_list": [
+        "俺ももう少しフランクにしてみるよ",
+        "私ももう少しフランクにしてみるよ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cả hai cùng hít thở sâu, xoa bóp cơ mặt và luyện phát âm để thay đổi bầu không khí.",
+      "jpname": "モノローグ",
+      "jptext": "2人で深呼吸し、表情筋のマッサージと\n発声練習をして、気持ちを切り替える。"
+    },
+    {
+      "name": "",
+      "text": "Khi cả hai đã lấy lại được nụ cười tự nhiên, buổi diễn tập lại tiếp tục.",
+      "jpname": "モノローグ",
+      "jptext": "互いに自然な笑顔になったところで、\nリハーサルを再開した。",
+      "choice_data_list": [
+        "Trang phục thi đấu của bạn phối màu xanh dương và vàng ấn tượng thật đấy!"
+      ],
+      "jpchoice_data_list": [
+        "勝負服、青と黄色がとても印象的ですね！"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Tôi rất vui vì điều đó được chú ý tới. Đây chính là màu sắc trên trang phục thi đấu của mẹ tôi đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "ご注目いただけて嬉しいです。\nこれは、母の勝負服の色なんです。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Tôi đã quyết định từ khi còn nhỏ rồi. Rằng nếu một ngày nào đó mình được khoác lên mình trang phục thi đấu, nhất định sẽ đưa sắc xanh dương và vàng vào.",
+      "jpname": "エアメサイア",
+      "jptext": "幼い頃から決めていました。\nいつか自分が勝負服をまとうなら、\n青と黄色を取り入れると。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Tâm nguyện kính trọng mẹ của chính tôi, và tâm nguyện luôn ủng hộ tôi của mẹ. Tôi muốn gánh vác cả hai điều ấy trên vai để chạy.",
+      "jpname": "エアメサイア",
+      "jptext": "母を尊敬する私自身の想いと、\n私を応援してくれる母の想い。\nその両方を背負って走りたいから。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Dưới con mắt người đời, mẹ tôi có lẽ là một \"Mã Nương đầy tiếc nuối\" khi liên tục để lỡ chiến thắng trong gang tấc.",
+      "jpname": "エアメサイア",
+      "jptext": "母は、世間の目から見れば、\n惜敗を重ねた『惜しいウマ娘』なのでしょう。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Thế nhưng mẹ tôi chắc chắn rất mạnh mẽ và hoàn toàn xứng đáng được kính trọng. Tôi tự hào về mẹ mình. Từ tận đáy lòng.",
+      "jpname": "エアメサイア",
+      "jptext": "ですが母は間違いなく強く、尊敬に値します。\n私は母を誇りに思っています。心から。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chính vì thế tôi mới muốn chiến thắng―― muốn thắng để chứng minh rằng cả tôi và mẹ đều mạnh mẽ.",
+      "jpname": "エアメサイア",
+      "jptext": "だからこそ勝ちたい――\n勝って、私と母は強いのだと証明したい。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Tôi muốn dùng chính bản thân mình để chứng tỏ rằng dáng chạy của mẹ không hề đáng tiếc, mà là bước chạy vượt qua thế hệ để chạm tới vinh quang.",
+      "jpname": "エアメサイア",
+      "jptext": "母の走りは惜しいのではなく、\n世代を超えて勝利を掴むためのものだったと、\nこの身をもって示したい。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vào những sắc màu mà mẹ đã trao lại ấy, tôi gửi gắm trọn vẹn tâm tư như thế đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "母からいただいたこれらの色には、\nそのような想いを込めているのです。"
+    },
+    {
+      "name": "",
+      "text": "Vẫn giữ được nét chân thành mà lại truyền tải thẳng thắn tình cảm dành cho mẹ, ấn tượng rất tốt. Cứ theo đà này tập tiếp thôi.",
+      "jpname": "モノローグ",
+      "jptext": "誠実さを残しつつ、母への想いを\n素直に伝えられており、とても好印象だ。\nこの調子でリハーサルを続けよう。",
+      "choice_data_list": [
+        "Ngoài ra trên trang phục thi đấu còn chi tiết nào bạn đặc biệt tâm huyết nữa không?"
+      ],
+      "jpchoice_data_list": [
+        "他に勝負服でこだわった部分はありますか？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Để xem...... Có lẽ là bông hoa ở phần cổ áo chăng.",
+      "jpname": "エアメサイア",
+      "jptext": "そうですね……。\n首元にある花、でしょうか。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Đây là loài hoa do chính tôi tự thiết kế, kết hợp giữa hoa cát cánh và hoa cải xoong.",
+      "jpname": "エアメサイア",
+      "jptext": "これはキキョウとクレソンを掛け合わせ、\n自分でデザインした花なのです。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ý nghĩa của hoa cát cánh là \"tình yêu vĩnh cửu\" và \"lòng chân thành\". Còn ý nghĩa của hoa cải xoong là \"sức mạnh bất khuất\", \"ổn định\", \"vững chắc\" và \"lòng nhẫn nại\".",
+      "jpname": "エアメサイア",
+      "jptext": "キキョウの花言葉は『変わらぬ愛』『誠実』。\nそしてクレソンの花言葉は、\n『不屈の力』『安定』『着実』『忍耐力』。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Cả hai đều là những loài hoa tôi từng trồng cùng mẹ hồi nhỏ, và tôi thấy những thông điệp gửi gắm trong hoa rất hợp để thể hiện thế mạnh của mình......",
+      "jpname": "エアメサイア",
+      "jptext": "いずれも幼い頃、母と育てた花なのですが、\n花に込められた言葉が\n私の強みを表するのにぴったりだと思い……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Để đưa được cả hai vào, tôi đã tự tay thiết kế nên một loài hoa độc đáo.",
+      "jpname": "エアメサイア",
+      "jptext": "両方を取り入れるため、\nオリジナルの花としてデザインしました。",
+      "choice_data_list": [
+        "Ra vậy. Là hoa tự thiết kế thì đúng là bất ngờ thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "なるほど。オリジナルとは意外でした"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Bất ngờ sao......! Hihi, nếu thấy được như vậy thì đúng là mãn nguyện của tôi rồi.",
+      "jpname": "エアメサイア",
+      "jptext": "意外……！\nふふっ、そう思っていただけたなら本望です。",
+      "choice_data_list": [
+        "(Ủa? Sao tôi thấy em ấy vui lạ thường thế nhỉ......)"
+      ],
+      "jpchoice_data_list": [
+        "（あれ？妙に嬉しそう……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Lúc thiết kế trang phục, Air Messiah cũng rất hào hứng đòi bằng được phải đưa bông hoa này vào. Khi tôi hỏi ngoài ý nghĩa hoa ra thì có dụng ý nào khác không――",
+      "jpname": "モノローグ",
+      "jptext": "デザインする時も、エアメサイアは\n絶対にこの花を入れたいと意気込んでいた。\n花言葉以外にも意図があるのかと尋ねると――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Việc đưa một loài hoa tự sáng tạo vào chẳng phải rất táo bạo và đột phá sao...... Anh không thấy như vậy ư?",
+      "jpname": "エアメサイア",
+      "jptext": "オリジナルの花を取り入れるというのは、\nとても突き抜けていると……\nそうは思いませんか？",
+      "choice_data_list": [
+        "Ch, chuyện đó...... biết nói sao nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "そ、それは……どうなんだろう？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thấy em ấy tự tin đến thế vào bông hoa trắng muốt thanh nhã kia, tôi cũng hơi bí lời không biết đáp sao...... Nhưng nghĩ lại thì điều đó cũng rất ra dáng Air Messiah đấy chứ.",
+      "jpname": "モノローグ",
+      "jptext": "白く可憐な花にそこまでの自信を持たれると、\n答えに窮してしまうが……。\nこれはこれでエアメサイアらしい気もする。"
+    },
+    {
+      "name": "",
+      "text": "Hỏi đáp xong toàn bộ câu hỏi, buổi diễn tập cũng kết thúc. Tôi nhận xét rằng em ấy đã trả lời rất tốt, truyền tải được trọn vẹn sự chân thành và nghiêm túc của Air Messiah.",
+      "jpname": "モノローグ",
+      "jptext": "全ての質問を終え、リハーサルが終了する。\nエアメサイアの誠実さと真面目さの伝わる\nいい受け答えだったとコメントした。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nghe anh nói vậy em cũng yên tâm rồi ạ. Nhưng chắc hẳn vẫn chưa hoàn hảo đâu. Nếu có điểm nào khiến anh bận tâm, xin anh hãy chỉ ra giúp em nhé.",
+      "jpname": "エアメサイア",
+      "jptext": "それを聞いて安心いたしました。\nですが、完璧ではなかったはずです。\n気になることがあれば、お教えください。",
+      "choice_data_list": [
+        "Để xem nào...... Đừng quên giữ nụ cười như hôm nay nhé",
+        "Phải rồi nhỉ...... Đừng quên giữ nụ cười như hôm nay nhé",
+        "Thử hít thở sâu trước khi bắt đầu xem sao"
+      ],
+      "jpchoice_data_list": [
+        "そうだな……今日みたいに笑顔を忘れず",
+        "そうだね……今日みたいに笑顔を忘れず",
+        "始める前に深呼吸するといいかも"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nghe anh nói vậy em cũng yên tâm rồi ạ. Nhưng chắc hẳn vẫn chưa hoàn hảo đâu. Nếu có điểm nào khiến anh bận tâm, xin anh hãy chỉ ra giúp em nhé.",
+      "jpname": "エアメサイア",
+      "jptext": "それを聞いて安心いたしました。\nですが、完璧ではなかったはずです。\n気になることがあれば、お教えください。",
+      "choice_data_list": [
+        "Để xem nào...... Đừng quên giữ nụ cười như hôm nay nhé",
+        "Phải rồi nhỉ...... Đừng quên giữ nụ cười như hôm nay nhé",
+        "Thử hít thở sâu trước khi bắt đầu xem sao"
+      ],
+      "jpchoice_data_list": [
+        "そうだな……今日みたいに笑顔を忘れず",
+        "そうだね……今日みたいに笑顔を忘れず",
+        "始める前に深呼吸するといいかも"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nếu quá tập trung vào buổi phỏng vấn thì mặt em ấy dễ bị nghiêm nghị quá. Tôi dặn em ấy chú ý giữ nét cười để truyền tải đúng bầu không khí thường ngày của Air Messiah.",
+      "jpname": "モノローグ",
+      "jptext": "インタビューに集中しすぎると\n真顔になってしまう。普段のエアメサイアの\n雰囲気を伝えるために心がけようと伝えた。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Là nụ cười ạ. Vậy lúc luyện tập trả lời câu hỏi, em sẽ soi gương để kiểm tra kỹ biểu cảm của mình.",
+      "jpname": "エアメサイア",
+      "jptext": "笑顔ですね。\nでは、受け答えの練習をする際、\n鏡を見て表情の確認を入念にします。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chỉ một ấn tượng về em thôi cũng liên quan đến thanh danh của mẹ. Em phải tập luyện thật nghiêm túc mới được.",
+      "jpname": "エアメサイア",
+      "jptext": "私の印象ひとつが、母の評判にも関わります。\nしっかり取り組まねば。"
+    },
+    {
+      "name": "",
+      "text": "Air Messiah liền lấy gương cầm tay ra bắt đầu kiểm tra biểu cảm để thực hành ngay lập tức. Với đà này thì buổi phỏng vấn thật chắc chắn sẽ thành công tốt đẹp.",
+      "jpname": "モノローグ",
+      "jptext": "エアメサイアは早速実践しようと、\n手鏡を使って表情の確認を始める。\nこの調子なら本番もきっと成功するはずだ。"
+    },
+    {
+      "name": "",
+      "text": "Tôi từng nghe Air Messiah kể rằng hồi nhỏ em ấy rất hay ngại người lạ.",
+      "jpname": "モノローグ",
+      "jptext": "幼少の頃は人見知りだったと、\nエアメサイアから聞いている。"
+    },
+    {
+      "name": "",
+      "text": "Dù có nỗ lực khắc phục được thì cũng không hẳn là sẽ giỏi đứng trước đám đông ngay. Tôi khuyên em ấy nhớ giữ tinh thần thư giãn thoải mái.",
+      "jpname": "モノローグ",
+      "jptext": "努力によって克服しても、\n人前が得意になるわけではないはずだ。\nリラックスを忘れないようにと伝えた。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng, đúng vậy ạ. Vì nghe nói hít thở sâu sẽ giúp hệ thần kinh đối giao cảm chiếm ưu thế, khiến tinh thần được thư thái hơn.",
+      "jpname": "エアメサイア",
+      "jptext": "そうですね。\n深呼吸することで副交感神経が優位になり、\n精神が安らぐそうですから。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em sẽ thường xuyên kiểm tra xem nhịp thở có bị nông không và chú ý hít vào thật sâu. Em xin cảm ơn lời khuyên của anh ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "呼吸が浅くなっていないか都度確認し、\n深く息を入れるようにします。\nご助言に感謝します。"
+    },
+    {
+      "name": "",
+      "text": "Air Messiah lập tức lấy sổ tay ra và ghi dòng chữ \"Chú ý hít thở sâu\" vào đó.",
+      "jpname": "モノローグ",
+      "jptext": "エアメサイアは早速メモ帳を取り出し、\n『深呼吸を意識する』と書き入れた。"
+    }
+  ]
+}

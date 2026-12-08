@@ -1,0 +1,734 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày mùa đông. Trên đường cùng Duramente đi mua sắm ở khu phố thương mại về......",
+      "jpname": "モノローグ",
+      "jptext": "ある冬の日。ドゥラメンテと商店街で\n買い物をした帰り……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Trainer. Nhìn đằng kia kìa.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "トレーナー。\nあれだ。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Nào nào, Lễ hội rút thăm đại thắng đầu xuân đang diễn ra sôi nổi đây! Giải Đặc Biệt chính là Vé du lịch suối nước nóng!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Vé du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Giải Nhất là Bít tết cà rốt thượng hạng, Giải Nhì là Cà rốt chất thành núi, Giải Ba là Một củ cà rốt!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Nào nào, rút thăm trúng thưởng vui vẻ đây! Ai cũng có thể tham gia nhé!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tấm phiếu rút thăm mới nhận lúc nãy, hình như là để dùng ở chỗ này thì phải.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "先ほどもらった福引券、\nここで使うようだな。"
+    },
+    {
+      "name": "",
+      "text": "Lúc mua đồ vừa rồi, người bán hàng ở tiệm đã đưa cho chúng tôi một phiếu rút thăm và chỉ cho địa điểm tổ chức.",
+      "jpname": "モノローグ",
+      "jptext": "先ほど買い物した際に、\nお店の方から1枚の福引券と、\nやっている場所を教えてもらったのだった。",
+      "choice_data_list": [
+        "Cô cũng có hứng thú với rút thăm trúng thưởng à",
+        "Cô cũng hứng thú với rút thăm trúng thưởng nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "福引に興味あったんだな",
+        "福引に興味あったんだね"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Hứng thú ư, đúng hơn là......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "興味、というよりも……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Đã được người ta cất công tặng cho mà bỏ đi thì thật thất lễ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "せっかく頂いた物を、\n捨て置くのも失礼だろう。"
+    },
+    {
+      "name": "",
+      "text": "Xem ra không phải vì cô ấy hứng thú với trò rút thăm, mà là vì giữ lễ nghĩa với người ở cửa tiệm—",
+      "jpname": "モノローグ",
+      "jptext": "どうやら、福引への興味というよりも、\nお店の人に対する義理立て――"
+    },
+    {
+      "name": "Duramente",
+      "text": "Thế rồi...... hình như là quay cái tay cầm kia phải không?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "それで……確か、\nあのレバーを回すんだったな？"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Tôi quay luôn được chưa?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……もう、やっていいのか？"
+    },
+    {
+      "name": "",
+      "text": "—Ấy vậy mà hình như cũng không hẳn chỉ vì lễ nghĩa.",
+      "jpname": "モノローグ",
+      "jptext": "――と、いうわけでもないようだ。"
+    },
+    {
+      "name": "",
+      "text": "Duramente vừa có vẻ hơi bồn chồn hồi hộp, vừa xoay tay cầm của lồng quay xổ số!",
+      "jpname": "モノローグ",
+      "jptext": "ドゥラメンテがどこかそわそわしながら、\n抽選器のレバーを回した！"
+    },
+    {
+      "name": "",
+      "text": "Và kết quả là—",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Trời đất ơi! Xin chúc mừng!! Giải Đặc Biệt Vé du lịch suối nước nóng đã ra lò rồi đây!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được <itemname>",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Chuyện này đáng kinh ngạc lắm sao?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……これは、すごいのか？",
+      "choice_data_list": [
+        "Cực kỳ luôn ấy!! Chúc mừng cô!!"
+      ],
+      "jpchoice_data_list": [
+        "すっごく！！おめでとう！！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Đến mức nhận được lời chúc mừng như vậy cơ à.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "祝福を受けるほどなのか。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Vậy thì tôi xin phép trân trọng đón nhận.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "では、ありがたく頂戴します。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Ấy, không cần phải trịnh trọng thế đâu cô gái...... Nhưng đảm bảo đấy là một khu suối nước nóng tuyệt vời luôn!",
+      "jpname": "商店街の人",
+      "jptext": "そ、そんなあらたまらなくても……\nでも、いい温泉なのは間違いないからさ！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Vâng, cháu hiểu rồi ạ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "はい、承知しています。",
+      "choice_data_list": [
+        "Đó là nơi cô biết rõ sao?",
+        "Là nơi cô biết rõ à?"
+      ],
+      "jpchoice_data_list": [
+        "知ってるところなのか？",
+        "知ってるところなの？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Ừ. Người trong gia tộc tôi cũng thường xuyên lui tới đó.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ああ。\nうちの一族の者もよく通っている場所だ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Sau những giải đấu toàn quốc hay giải đấu thế giới...... sau bước ngoặt lớn nhất, nhiều người thường ghé qua nơi đó vừa để tĩnh dưỡng vừa như một phần thưởng.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "全国大会や世界大会……最大の転機の後、\n静養と褒美を兼ねて訪れる人が多い。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tôi cũng từng nghĩ nếu một ngày nào đó làm nên thành tích, nhất định sẽ thử đặt chân đến đó một lần.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "私も何かを成した時には、\nいつか足を運んでみたいと思っていた。",
+      "choice_data_list": [
+        "......Vậy để tôi giữ hộ cô nhé",
+        "......Vậy để tôi giữ giúp cô nhé"
+      ],
+      "jpchoice_data_list": [
+        "……じゃあ、俺が預かっておこうか",
+        "……じゃあ、私が預かっておこうか"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "！"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Ồi chà, Trainer-san nghiêm khắc quá nhỉ. Chú thấy cô ấy vẫn còn chưa tới lúc được dùng cơ à?",
+      "jpname": "商店街の人",
+      "jptext": "おや、厳しいねぇトレーナーさん。\n彼女にはまだ早いってのかい？",
+      "choice_data_list": [
+        "Bởi vì tôi nghĩ chính cô ấy cũng cảm thấy như vậy"
+      ],
+      "jpchoice_data_list": [
+        "彼女自身がそう感じていると思うので"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thật lòng thì tôi thấy cô ấy đã nỗ lực rất nhiều, và cũng đã đạt được những thành quả nhất định. Nhưng nếu bản thân cô ấy chưa hài lòng thì mọi chuyện cũng vô nghĩa.",
+      "jpname": "モノローグ",
+      "jptext": "本心では、彼女はよく頑張っていると思うし、\nすでに成していることもあると感じる。\nだが、彼女自身が納得しなければ意味がない。"
+    },
+    {
+      "name": "",
+      "text": "Chắc chắn lúc này cô ấy vẫn chưa thể thả lỏng bờ vai để thư giãn hoàn toàn được. Nếu vậy thì—",
+      "jpname": "モノローグ",
+      "jptext": "きっと肩の力を抜いてリラックスすることは、\n今の彼女にはできない。\nだったら――",
+      "choice_data_list": [
+        "Cho đến khi ngày đó tới, tôi sẽ đồng hành cùng cô đến cùng"
+      ],
+      "jpchoice_data_list": [
+        "その日が来るまで、とことん付き合うよ"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "......Vậy sao.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……そうか。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Cảm ơn cậu, Trainer. Phiền cậu giữ giúp tôi nhé.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ありがとう、トレーナー。\n預かっていてほしい。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Cho đến khi tôi tự mình chứng minh được 'bản thân tôi'...... tôi không thể dừng bước được.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "私が“私”を、証明するまで……\n足を止めるわけにはいかないから。"
+    },
+    {
+      "name": "",
+      "text": "Thế là, tấm Vé du lịch suối nước nóng vừa trúng được, tạm thời do tôi giữ giúp.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、当たった『温泉旅行券』は、\nしばらく自分が預かることになった。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Xin chúc mừng, Giải Nhất đây! Phần thưởng là Bít tết cà rốt thượng hạng nhé!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được <itemname>",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "......!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Món bít tết này, trông giống hệt......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "このハンバーグ、\n似ている……。",
+      "choice_data_list": [
+        "Trông giống cái gì sao?"
+      ],
+      "jpchoice_data_list": [
+        "似てる？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "......Hồi còn nhỏ, có một khoảng thời gian tôi buộc phải ăn kiêng vô cùng nghiêm ngặt.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……子どもの頃、一時的に\nかなり厳しい食事制限を\nしなければならない時期があった。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Đương nhiên việc đó có lý do chính đáng, nhưng với tôi hồi nhỏ thì thật quá khổ sở......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "当然、理由のあることだったが、\n幼い私には辛くて……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Có lần, tôi đã lỡ buột miệng than thở với cha rằng 'con muốn ăn thật nhiều món mình thích'.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "父さんに思わず、\n『好きなものをたくさん食べたい』と、\n零してしまった時があった。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Nhìn thấy vẻ mặt đau lòng của cha lúc đó...... tôi biết mình vừa nói ra một điều thật tồi tệ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "その時、父さんの辛そうな顔を見て……\nとんでもないことを言ってしまったと思った。",
+      "choice_data_list": [
+        "Chắc là bác ấy thực sự rất muốn chiều theo ý cô đấy",
+        "Chắc là bác ấy thực sự rất muốn cho cô ăn thỏa thích đấy"
+      ],
+      "jpchoice_data_list": [
+        "本当はそうさせてあげたかったんだろうな",
+        "本当はそうさせてあげたかったんだろうね"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Phải, giờ thì tôi hiểu. Nhưng lúc đó......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ああ、今ならわかる。\nだが、その時は……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tôi nghĩ mình đã khiến cha thất vọng, nên từ đó không bao giờ đòi hỏi bướng bỉnh nữa.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "がっかりさせてしまったと思って、\nもうわがままは言わなかった。",
+      "choice_data_list": [
+        "Rồi sao nữa?"
+      ],
+      "jpchoice_data_list": [
+        "それで？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Sau khi giai đoạn ăn kiêng kết thúc...... tôi thấy cha đang cặm cụi nấu nướng hết sức nghiêm túc.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "食事制限が終わったあと……\n父さんが一生懸命、料理をしているのを見た。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Thành quả hoàn thiện là một đĩa bít tết khổng lồ hai tầng...... to đến kinh ngạc.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "完成したのは、とにかく大きい……\n巨大な2段のハンバーグだった。",
+      "choice_data_list": [
+        "Đó là món giống với phần bít tết này sao?"
+      ],
+      "jpchoice_data_list": [
+        "それが、このハンバーグに似てる？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Ừ. Cha cười rồi bảo tại cắt cà rốt khó quá nên đành cắm thẳng vào luôn......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ああ。にんじんの切り方が難しくて、\n突き刺した……父さんは笑って、そう話した。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Nó giống hệt...... chiếc bít tết to bằng cả khuôn mặt tôi hồi đó.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "あの時の、私の顔くらい\n大きなハンバーグに……似ている。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Hì.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……ふふ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Trước nụ cười gượng gạo của cha khi tự chê món ăn vụng về, tôi đã lắc đầu nguầy nguậy đến mức chóng hết cả mặt.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "不格好だと苦笑いする父さんに、\n頭がくらくらするほど、首を横に振ったな。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "......",
+      "jpname": "商店街の人",
+      "jptext": "……。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "......Ôi trời ơi, câu chuyện cảm động quá đi mất!! Hu hu hu!!",
+      "jpname": "商店街の人",
+      "jptext": "……なんっっって、いい話なんだぁぁ！\nうおおーん！！"
+    },
+    {
+      "name": "Duramente",
+      "text": "!?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "！？",
+      "choice_data_list": [
+        "Cô ăn thật no đi nhé......!"
+      ],
+      "jpchoice_data_list": [
+        "いっぱい食べな……！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Đến cả cậu cũng thế sao......!?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "君まで……！？"
+    },
+    {
+      "name": "",
+      "text": "—Nghe nói sau khi ăn xong đĩa bít tết, Duramente đã tự nhiên liên lạc về cho cha mẹ. Mấy hôm sau, cô ấy kể lại cho tôi với vẻ hơi ngượng ngùng.",
+      "jpname": "モノローグ",
+      "jptext": "――ドゥラメンテはハンバーグを食べた後、\nなんとなくご両親に連絡してみたらしい。\n後日、照れくさそうに話してくれた。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Giải Nhì đây!! Phần thưởng là Cà rốt chất thành núi nhé!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được <itemname>",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "......Nhiều thật đấy.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……多いな。",
+      "choice_data_list": [
+        "Nhiều thật đấy nhỉ......"
+      ],
+      "jpchoice_data_list": [
+        "多いね……"
+      ]
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Ha ha, đó mới là tấm lòng của tụi chú chứ! Mở tiệc với bạn bè cũng được, mà đem biếu cho những người đã giúp đỡ mình cũng hay lắm đấy!",
+      "jpname": "商店街の人",
+      "jptext": "ははっ、それが俺たちの心意気よ！\nお友だちとパーティーもいいし、\nお世話になった人に贈るのもありだな！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Những người đã giúp đỡ mình......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "お世話になった人……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Phải rồi, làm thế đi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……そうだな、そうするか。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Này, Groove-san! Trước cửa phòng có hai củ cà rốt rơi kìa?",
+      "jpname": "ファインモーション",
+      "jptext": "ねぇ、グルーヴさん！\n部屋の前に、にんじんが2本落ちているよ？",
+      "color_text_info_list": [
+        "Groove"
+      ],
+      "jpcolor_text_info_list": [
+        "グルーヴ"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Cà rốt sao......? Ai đánh rơi à? Không hiểu là tình huống gì nữa.",
+      "jpname": "エアグルーヴ",
+      "jptext": "にんじん……？　誰かの落とし物か？\nどういう状況かわからんが。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Mà này, trên đó có ghi mỗi dòng chữ 'Kính gửi Air Groove-sama thân mến' thôi đấy.",
+      "jpname": "ファインモーション",
+      "jptext": "それがね、『親愛なるエアグルーヴ様へ』\n……とだけ、書いてあるの。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "......Đưa chị xem thử. Chị đoán ra là ai rồi.",
+      "jpname": "エアグルーヴ",
+      "jptext": "……見せてみろ。\n心当たりがある。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Ôi chà? Cuối cùng Groove-san cũng có người...... rồi à?",
+      "jpname": "ファインモーション",
+      "jptext": "あらっ？\nグルーヴさんにもとうとう～……？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Nói nhảm gì thế. —Trò này đúng là trẻ con.",
+      "jpname": "エアグルーヴ",
+      "jptext": "バカを言え。\n――こんなものは児戯だ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Xong.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……よし。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "'Xong' cái gì mà 'xong'.",
+      "jpname": "エアグルーヴ",
+      "jptext": "何が『よし』、だ。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Em là con cáo trong truyện cổ tích hay sao thế.",
+      "jpname": "エアグルーヴ",
+      "jptext": "お前は昔話の狐か。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Chị đã đoán tối nay em lại mò sang rồi. ......Sao không đưa thẳng tận tay.",
+      "jpname": "エアグルーヴ",
+      "jptext": "今夜も来ると思っていた。\n……なぜ直接渡さん。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tại chị Groove bận rộn lắm mà. Hơn nữa cà rốt vẫn còn nhiều lắm ạ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "グル姉はお忙しいでしょう。\nそれににんじんはまだまだ、\n大量にあるんです。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Em nghĩ mang cả đống tới một lúc sẽ làm phiền chị.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "一気に持っていくのは、\n迷惑だと考えました。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Nên em mới lặn lội từ ký túc xá khác sang, ngày nào cũng lén lút khuân từng chút một tới đây hả.",
+      "jpname": "エアグルーヴ",
+      "jptext": "それで、他寮からわざわざ、\nちまちま運びに来た、というのか。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Giờ nghĩ lại, có khi như vậy lại thất lễ. Em xin lỗi ạ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……今思えば、失礼だったかもしれません。\nすみません。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Thật tình, em đấy...... sao lúc nào cũng không nghĩ ngay tới cách đơn giản nhất vậy hả.",
+      "jpname": "エアグルーヴ",
+      "jptext": "全く、お前は……なぜいつも、\n1番に思いつくべきことをせんのだ。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Hai chị em cùng ngồi ăn chung là được chứ gì. Lúc đó kể luôn cho chị nghe lý do vì sao có cả núi cà rốt đấy nhé.",
+      "jpname": "エアグルーヴ",
+      "jptext": "2人で共に食せばいいだろう。\n大量のにんじんの理由も、その時聞かせろ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "! Cùng chị Groove sao......",
+      "jpname": "ドゥラメンテ",
+      "jptext": "！\nグル姉と……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Vâng ạ! Em cảm ơn chị.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……はい！\nありがとうございます。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Giải Ba đây! Phần thưởng là Một củ cà rốt nhé!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được <itemname>",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "......À, đồ ăn vặt đây mà.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……ああ、おやつだな。",
+      "choice_data_list": [
+        "Đồ ăn vặt à?"
+      ],
+      "jpchoice_data_list": [
+        "おやつ？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Cà rốt chứa rất nhiều dưỡng chất. Lượng calo lại thấp, ăn sống trực tiếp cũng tạo cảm giác no bụng khá tốt.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "にんじんには多くの栄養素が含まれている。\nカロリーも低く、生でかじれば満足感も高い。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Rất hợp làm món ăn vặt phải không? Tôi cũng thường xuyên nhâm nhi đấy.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "おやつにピッタリだろう？\n私もよくつまんでいる。",
+      "choice_data_list": [
+        "Ra là vậy......"
+      ],
+      "jpchoice_data_list": [
+        "なるほど……"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Trường hợp muốn hấp thụ đặc biệt nhiều beta-carotene, kết hợp cùng chất béo sẽ mang lại hiệu quả cao hơn.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "βカロテンを特に摂取したい場合は、\n脂質と組み合わせるとより効果的だ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Món tôi khuyên dùng là—",
+      "jpname": "ドゥラメンテ",
+      "jptext": "おすすめは――"
+    },
+    {
+      "name": "Duramente",
+      "text": "—Cà rốt nướng áp chảo bằng dầu ô liu.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――オリーブオイルで焼いた、\nローストにんじんだ。",
+      "choice_data_list": [
+        "Bùi bùi ngon quá......!"
+      ],
+      "jpchoice_data_list": [
+        "ほくほくで美味しい……！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Phải không? Còn khơi dậy được vị ngọt tự nhiên vốn có của cà rốt nữa.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "だろう？\nにんじんの持つ、本来の甘みも引き出せる。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Đây là món ăn vặt tự thưởng của tôi. Có vẻ hợp khẩu vị của cậu...... tốt quá rồi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "これが私の、ご褒美おやつだ。\n君の口にも合ったようで……よかった。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Tiếc quá, trượt rồi! Giải khuyến khích là Khăn giấy nhé!",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được <itemname>",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "................................ ................................",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……………………。\n……………………。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Ối...... chú làm cháu giận rồi à? Ch-cho chú xin lỗi nhé......",
+      "jpname": "商店街の人",
+      "jptext": "ヒッ……怒らせちゃったかい？\nな、なんかごめんな……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "! Không, cháu chỉ hơi bất ngờ...... nghĩ rằng hóa ra là khăn giấy thôi ạ—",
+      "jpname": "ドゥラメンテ",
+      "jptext": "！　いや、私はただ……\nティッシュか、と思っただけで――"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "À, ra thế hả......? Xin lỗi cháu nha, tại chú tự suy diễn lung tung.",
+      "jpname": "商店街の人",
+      "jptext": "あ、そうなのかい……？\nごめんなあ、おじちゃん勝手に勘違いして。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Dạ không, chính cháu mới phải xin lỗi vì đã nhìn chằm chằm thiếu lịch sự ạ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……いえ、こちらこそ、\n不躾な視線を送り申し訳ございません。"
+    },
+    {
+      "name": "Duramente",
+      "text": "......Mặt mình trông đáng sợ đến thế sao.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……そこまで、怖いのか。"
+    },
+    {
+      "name": "",
+      "text": "Duramente lại ủ rũ vì một lý do hoàn toàn khác chứ không phải do bốc trúng giải trượt......",
+      "jpname": "モノローグ",
+      "jptext": "はずれを引いたこととは別の理由で、\n落ち込んでしまうドゥラメンテだった……。"
+    }
+  ]
+}

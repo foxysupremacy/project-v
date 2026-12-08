@@ -1,0 +1,426 @@
+{
+  "title": "Chuyến du lịch suối nước nóng",
+  "jptitle": "温泉旅行",
+  "text_block_list": [
+    {
+      "name": "Daring Heart",
+      "text": "Mmm... this is so good! Bùi bùi béo béo ngon tuyệt luôn!",
+      "jpname": "デアリングハート",
+      "jptext": "Mmm...this is so good!\nほくほくでおいしい！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Nào, anh cũng ăn đi chứ? Tranh thủ lúc còn đang nóng hổi này!",
+      "jpname": "デアリングハート",
+      "jptext": "ほら、あなたも食べたら？\nアツアツのうちに！",
+      "choice_data_list": [
+        "À, ừ......",
+        "Ừ-ừm......"
+      ],
+      "jpchoice_data_list": [
+        "あ、ああ……",
+        "う、うん……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Một ngày nọ khi lịch trình thi đấu đã tạm lắng xuống―― chúng tôi dùng tấm vé du lịch suối nước nóng mà Daring Heart từng bốc thăm trúng trước đây để tới khu nghỉ dưỡng suối nước nóng.",
+      "jpname": "モノローグ",
+      "jptext": "レースの日々が落ち着いたある日のこと――\n以前、デアリングハートが福引で当てた\n温泉旅行券を使って、温泉地に来ていた。",
+      "choice_data_list": [
+        "Vậy thì anh xin phép dùng――"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ、いただきま――"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "À, wait! Để em quay video lại đã.",
+      "jpname": "デアリングハート",
+      "jptext": "あ、wait!\n動画にするわ。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Nào, xin mời anh review món ăn đi♪",
+      "jpname": "デアリングハート",
+      "jptext": "はい、食レポどうぞ♪",
+      "choice_data_list": [
+        "Hả......!? Ép người quá đáng thế......"
+      ],
+      "jpchoice_data_list": [
+        "ええ……！？無茶振りだ……"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Em không nghe lời phàn nàn đâu nhé! Come on! Trước tiên cắn một miếng đi nào...... xin mời!",
+      "jpname": "デアリングハート",
+      "jptext": "不満は聞かないわよ！　Come on!\nまずはひと口食べて……どうぞ！",
+      "choice_data_list": [
+        "............Bùi bùi béo béo, ngon quá!"
+      ],
+      "jpchoice_data_list": [
+        "…………ほくほくで、美味しい！"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Khoan đã, anh nói y xì đúc câu của em luôn rồi kìa!",
+      "jpname": "デアリングハート",
+      "jptext": "ちょっと、私と全く同じこと言ってるわよ！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Thiệt tình...... Hì hì.",
+      "jpname": "デアリングハート",
+      "jptext": "も～……フフ。",
+      "choice_data_list": [
+        "(Cuối cùng cũng xong rồi......)"
+      ],
+      "jpchoice_data_list": [
+        "（やっと終わった……）"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "À, anh đang lơ là cảnh giác đúng không? Không được đâu, em vẫn tiếp tục quay đấy nhé. Tại tụi mình phải làm \"Onsen Vlog\" cơ mà!",
+      "jpname": "デアリングハート",
+      "jptext": "あ、油断してるでしょ？\nダメよ、撮影は続けるからね。\n『Onsen Vlog』を作るんだから！",
+      "choice_data_list": [
+        "Hảaa......!"
+      ],
+      "jpchoice_data_list": [
+        "ええ～……！"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Này, tiếp theo em muốn chụp photo ở chỗ nào trông thật đậm chất Nhật Bản cơ! Đi khảo sát địa điểm thôi nào!",
+      "jpname": "デアリングハート",
+      "jptext": "ねえ、次は日本っぽい場所で\nphotoを撮りたいわ！\nロケハンしましょっ！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......À, ngay lúc này đang vắng người nè! Chance đấy!",
+      "jpname": "デアリングハート",
+      "jptext": "……あ、今、人が少ないわ！\nChanceよ！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Anh thấy sao?",
+      "jpname": "デアリングハート",
+      "jptext": "どうかしら？",
+      "choice_data_list": [
+        "Ừ, đẹp lắm đấy",
+        "Ừm, hợp khung cảnh lắm em"
+      ],
+      "jpchoice_data_list": [
+        "ああ、いい感じだ",
+        "うん、いい感じ"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Thế còn kiểu này thì sao?",
+      "jpname": "デアリングハート",
+      "jptext": "……じゃあ、これは？",
+      "choice_data_list": [
+        "Tuyệt vời luôn!"
+      ],
+      "jpchoice_data_list": [
+        "すごくいい！"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Khoan đã, anh có phải đang khen lấy lệ cho xong không đấy?",
+      "jpname": "デアリングハート",
+      "jptext": "……ちょっと、\n適当に言ってない？",
+      "choice_data_list": [
+        "Tại sự thật đúng là thế nên anh đâu biết nói gì khác......"
+      ],
+      "jpchoice_data_list": [
+        "事実だから、他に言いようがない……"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Really?",
+      "jpname": "デアリングハート",
+      "jptext": "……Really?"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Thế thì được! Nào, tiếp theo mình chụp chung hai người nhé!",
+      "jpname": "デアリングハート",
+      "jptext": "ならいいのよ！\nねえ、次はツーショットにしましょ！",
+      "choice_data_list": [
+        "Rồi rồi, tuân lệnh"
+      ],
+      "jpchoice_data_list": [
+        "はいはい"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, tôi đã cùng Daring Heart tận hưởng khu phố suối nước nóng――",
+      "jpname": "モノローグ",
+      "jptext": "こうして、デアリングハートと一緒に\n温泉街を楽しんだ――"
+    },
+    {
+      "name": "",
+      "text": "Trong lúc ngâm mình tắm suối nước nóng......",
+      "jpname": "モノローグ",
+      "jptext": "入浴中……。"
+    },
+    {
+      "name": "",
+      "text": "――Làn nước ấm áp thấm sâu vào cơ thể mệt mỏi sau cả ngày đi dạo, thật sự quá đỗi dễ chịu......",
+      "jpname": "モノローグ",
+      "jptext": "――歩き回って疲れた体に染み渡る、\nとてもいいお湯だった……。",
+      "choice_data_list": [
+        "(Heart chắc...... đang ở trong phòng nhỉ?)"
+      ],
+      "jpchoice_data_list": [
+        "（ハートは……部屋かな？）"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Hì hì.",
+      "jpname": "デアリングハート",
+      "jptext": "……フフ。",
+      "choice_data_list": [
+        "Em đang xem gì đấy?",
+        "Em xem gì mà cười thế?"
+      ],
+      "jpchoice_data_list": [
+        "何見てるんだ？",
+        "何見てるの？"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Em đang xem lại mấy video với ảnh chụp hôm nay ấy mà. Xong tự dưng mấy kỷ niệm cũ cũng hiện lên luôn...... nhìn nè anh.",
+      "jpname": "デアリングハート",
+      "jptext": "今日撮った動画とか写真を振り返ってたの。\nそしたら、昔のものも出てきて……ほら。"
+    },
+    {
+      "name": "Âm thanh trong video",
+      "text": "\"......U-uô ô! Ô-ôi trời ơi, Oh my god!!\"",
+      "jpname": "動画の音声",
+      "jptext": "『……う、ウワァオ！\nお、オーマイガー！！』",
+      "choice_data_list": [
+        "Cái này là hồi Giáng sinh mà......!?"
+      ],
+      "jpchoice_data_list": [
+        "これ、クリスマスの時の……！？"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Hì hì, đúng rồi! Video quay cảnh bóc quà đấy.",
+      "jpname": "デアリングハート",
+      "jptext": "フフ、そう！\nギフト開封動画よ。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Lúc đó anh diễn tả phản ứng cố gắng lắm luôn nhỉ.",
+      "jpname": "デアリングハート",
+      "jptext": "あなた、すーっごくリアクション、\n頑張ってくれたわよね。",
+      "choice_data_list": [
+        "Làm ơn xóa giúp anh đi mà......"
+      ],
+      "jpchoice_data_list": [
+        "消してください……"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "No! Đây là memory quý giá lắm đấy nhé.",
+      "jpname": "デアリングハート",
+      "jptext": "No!\n大切なmemoryだもの。"
+    },
+    {
+      "name": "",
+      "text": "Nghĩ lại thì...... hình như từ khoảng dịp Giáng sinh, Daring Heart bỗng dưng đâm ra mê quay chụp lúc nào không hay.",
+      "jpname": "モノローグ",
+      "jptext": "そういえば……クリスマスあたりから、\nデアリングハートは急に\n撮影に目覚めたような気がする。",
+      "choice_data_list": [
+        "Sao dạo này em thích quay chụp thế?",
+        "Sao em lại muốn lưu lại nhiều ảnh với video vậy?"
+      ],
+      "jpchoice_data_list": [
+        "なんでそんなに撮りたがるんだ？",
+        "なんでそんなに撮りたがるの？"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Tại Kraft ấy mà, cậu ấy thích chụp ảnh lắm.",
+      "jpname": "デアリングハート",
+      "jptext": "……クラフトがね、\n写真を撮るのが好きなのよ。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Cậu ấy bảo muốn lưu giữ mãi những rung động hay khoảnh khắc xao xuyến khi gặp gỡ mọi người......",
+      "jpname": "デアリングハート",
+      "jptext": "出会った感動とか、ときめきとか……\nいつまでも残したいんですって。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Em nghĩ những kỷ lục ký ức như thế, chắc chắn sẽ trở thành nguồn sức mạnh to lớn mỗi khi mình ngoái nhìn lại.",
+      "jpname": "デアリングハート",
+      "jptext": "そういう記録って、きっと\n振り返った時にすごく力になると思うのよね。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Nghĩ tới chặng đường phía trước, em cũng muốn có cho mình một thứ có thể tiếp thêm sức mạnh như thế.",
+      "jpname": "デアリングハート",
+      "jptext": "……これからを考えたら、\n私も力になるものが欲しいと思ったの。",
+      "choice_data_list": [
+        "......Video có mặt anh cũng tiếp sức được cho em sao?",
+        "......Cả video quay anh cũng thành động lực cho em à?"
+      ],
+      "jpchoice_data_list": [
+        "……俺の動画も、力になるのか？",
+        "……私の動画も、力になるの？"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Tất nhiên rồi.",
+      "jpname": "デアリングハート",
+      "jptext": "もちろん。",
+      "choice_data_list": [
+        "......Nếu vậy thì――"
+      ],
+      "jpchoice_data_list": [
+        "……なら――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi dựng chiếc điện thoại lên bàn, chỉnh lại góc quay sao cho cả hai cùng lọt vào khung hình. Rồi sau đó, tôi đối diện thẳng với em ấy――",
+      "jpname": "モノローグ",
+      "jptext": "スマホを机に立たせて、自分たちが\n画角に映るように調整した。\nそのうえで、彼女と向き合う――",
+      "choice_data_list": [
+        "......Daring Heart"
+      ],
+      "jpchoice_data_list": [
+        "……デアリングハート"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Vâng.",
+      "jpname": "デアリングハート",
+      "jptext": "……はい。",
+      "choice_data_list": [
+        "――You are the best."
+      ],
+      "jpchoice_data_list": [
+        "――You are the best."
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......!",
+      "jpname": "デアリングハート",
+      "jptext": "……！",
+      "choice_data_list": [
+        "I am so proud of you."
+      ],
+      "jpchoice_data_list": [
+        "I am so proud of you."
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "............ Cảm ơn anh.",
+      "jpname": "デアリングハート",
+      "jptext": "…………。\nありがとう。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Em hứa đấy. Em...... sẽ mãi mãi là niềm tự hào của anh.",
+      "jpname": "デアリングハート",
+      "jptext": "約束する。\n私……いつでも、あなたの誇りでいるわ。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Cơ mà mấy lời như lúc nãy...... không quay video anh cũng vẫn sẽ nói tiếp với em mãi chứ?",
+      "jpname": "デアリングハート",
+      "jptext": "……でも、今みたいなことは……\n動画にしなくても言い続けてくれるでしょう？",
+      "choice_data_list": [
+        "Tất nhiên rồi"
+      ],
+      "jpchoice_data_list": [
+        "もちろん"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Vậy thì...... cho em xin thêm một memory ở góc độ khác được không anh?",
+      "jpname": "デアリングハート",
+      "jptext": "だったら……別の切り口の、\nmemoryももらっていいかしら？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "――Anh nói câu \"Heart, em dễ thương nhất trên đời!\" cho em nghe nhé?",
+      "jpname": "デアリングハート",
+      "jptext": "――『ハート、君は最高にカワイイ！』\nって、言ってくれる？",
+      "choice_data_list": [
+        "............Sao tự dưng lại bắt anh nói câu đó!?"
+      ],
+      "jpchoice_data_list": [
+        "…………なんで！？"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "――Anh nói câu \"Heart, em thật sự rất dễ thương!\" cho em nghe nhé?",
+      "jpname": "デアリングハート",
+      "jptext": "――『ハート、あなたは最高にカワイイ！』\nって、言ってくれる？",
+      "choice_data_list": [
+        "............Sao tự dưng lại bắt anh nói câu đó!?"
+      ],
+      "jpchoice_data_list": [
+        "…………なんで！？"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Tại câu đó sẽ tiếp cho em cực kỳ nhiều sức mạnh luôn ấy! ......Please!",
+      "jpname": "デアリングハート",
+      "jptext": "す～っごく私の力になるからよ！\n……Please!",
+      "choice_data_list": [
+        "............Em, dễ thương nhất trên đời!",
+        "............Em, thật sự rất dễ thương!"
+      ],
+      "jpchoice_data_list": [
+        "…………キミハ、サイコウニカワイイ！",
+        "…………アナタハ、サイコウニカワイイ！"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Ối giời ơi, đọc cứng đơ như trả bài thế! Quá đáng lắm luôn ấy!",
+      "jpname": "デアリングハート",
+      "jptext": "あ～、棒読み！\nひどーい！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Nhưng mà thôi được rồi! Chẳng qua là do anh đang ngượng ngùng thôi đúng không nào? Hì hì♪",
+      "jpname": "デアリングハート",
+      "jptext": "でも、いいわ！\n照れてるだけ、だものね？　フフ♪"
+    },
+    {
+      "name": "",
+      "text": "Đó là một khoảnh khắc bình yên giúp tôi cảm nhận sâu sắc sợi dây gắn kết vô giá giữa tôi và Daring Heart......",
+      "jpname": "モノローグ",
+      "jptext": "デアリングハートとの間に、\nかけがえのない絆を感じた\nひとときだった……。"
+    }
+  ]
+}

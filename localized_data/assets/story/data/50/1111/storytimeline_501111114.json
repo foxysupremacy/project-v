@@ -1,0 +1,606 @@
+{
+  "title": "Air",
+  "jptitle": "Air",
+  "text_block_list": [
+    {
+      "name": "Air Messiah",
+      "text": "\"Trainer <username>, cảm ơn anh đã vất vả. Em xin gửi báo cáo ngày hôm nay.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『<username>トレーナー\n\nお疲れ様です。本日の日報をお送りします。』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Tình trạng cơ thể: 37,4°C (hơi thấp), không đau nhức. Thực đơn: Đính kèm tài liệu 3 bữa ăn.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『体調：37.4℃（やや低）、体の痛みなし\n食事内容：3食の資料を添付』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Báo cáo tự tập: Không có.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『自主トレ報告：なし』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Ghi chú: Không có gì.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『備考：ございません』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Báo cáo xin hết. Mong anh xác nhận giúp em. Air Messiah\"",
+      "jpname": "エアメサイア",
+      "jptext": "『以上です。ご確認お願いいたします。\n\nエアメサイア』",
+      "choice_data_list": [
+        "Messiah......"
+      ],
+      "jpchoice_data_list": [
+        "メサイア……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi xem lại email báo cáo ngày đã hoàn toàn biến đổi. Mục báo cáo tự tập cứ nối dài chữ \"Không có\", mục ghi chú thì chẳng còn mảy may thông tin gì......",
+      "jpname": "モノローグ",
+      "jptext": "様変わりしてしまった日報メールを見返す。\n『なし』で続いている自主トレ報告、\n何も情報量のない備考欄……。",
+      "choice_data_list": [
+        "(Em ấy đang...... giấu giếm điều gì đó)"
+      ],
+      "jpchoice_data_list": [
+        "（何かを……隠されてしまっている）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dáng vẻ của Air Messiah gần như chắc chắn đang có điều bất ổn. Biết là vậy nên hễ có dịp tôi lại tìm cách hỏi han hết lần này tới lần khác, thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "エアメサイアの様子はほぼ確実におかしい。\nそれはわかっていて、折を見ては\n何度も話を聞こうとしたのだが――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Không đâu ạ!!",
+      "jpname": "エアメサイア",
+      "jptext": "いえ！！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Không, ý em là. Chuyện cần bàn bạc...... đặc biệt không có gì đâu ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "……いえ、その。\n相談事項は……特に、ございません。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Đúng như những gì em đã ghi trong báo cáo ngày...... ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "日報に、記載しております通り……です。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Xin lỗi anh, em xin phép về trước.",
+      "jpname": "エアメサイア",
+      "jptext": "……すみません、私はこれで失礼します。",
+      "choice_data_list": [
+        "À, khoan đã――!"
+      ],
+      "jpchoice_data_list": [
+        "あ、待っ――！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Làm sao cũng không tài nào khiến em ấy mở lòng nổi. Những ngày tháng bế tắc như thế cứ thế kéo dài......",
+      "jpname": "モノローグ",
+      "jptext": "どうにも、全く取り合ってもらえない。\nそんなもどかしい日々が続いていた……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(......Hôm nay mình lại có thái độ thất lễ với Trainer-san nữa rồi. Mình cũng cảm nhận rất rõ sự lo lắng mà anh ấy dành cho mình.)",
+      "jpname": "エアメサイア",
+      "jptext": "（……また今日も、トレーナーさんに\n失礼な態度をとってしまった。\nご心配いただいているのも、強く感じる）"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(Thế nhưng...... mình chẳng biết phải làm sao mới phải! Sự thật thì làm sao mà nói ra nổi chứ――!)",
+      "jpname": "エアメサイア",
+      "jptext": "（だけど……どうしたらいいかわからない！\n本当のことは、とても言えない――！）"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Bản thân mình...... quá đỗi thảm hại mà――!",
+      "jpname": "エアメサイア",
+      "jptext": "自分が……あまりに、情けなくて――！"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Này.",
+      "jpname": "エアシャカール",
+      "jptext": "オイ。"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Đúng lúc lắm. Cô cầm đi.",
+      "jpname": "エアシャカール",
+      "jptext": "ちょーどいい。お前が持ってけ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Shakur-san......? Bảo em cầm đi, là sao ạ――",
+      "jpname": "エアメサイア",
+      "jptext": "シャカールさん……？\n持ってけ、と言いますと――"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Hừm.",
+      "jpname": "エアシャカール",
+      "jptext": "ン。"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Là đồ của tên ngốc nào đó đánh rơi đấy, nhưng tôi chẳng có nghĩa vụ phải trông chừng hộ.",
+      "jpname": "エアシャカール",
+      "jptext": "どっかのバカの落としモンだが、\n面倒見てやる義理もねェ。"
+    },
+    {
+      "name": "Air Shakur",
+      "text": "Cô lo mà xử lý đi. ......Thế thôi.",
+      "jpname": "エアシャカール",
+      "jptext": "お前がやっとけ。\n……以上。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ơ, khoan đã......!!",
+      "jpname": "エアメサイア",
+      "jptext": "えっ、あの……！！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......? Trước mắt vì là đồ đánh rơi nên...... phải đem tới hòm đồ thất lạc theo quy định――",
+      "jpname": "エアメサイア",
+      "jptext": "……？　ひとまず、落とし物だから……\n所定の落とし物ボックスへ――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(Xong rồi. Đã bỏ vào hòm đồ rồi, vậy là――)",
+      "jpname": "エアメサイア",
+      "jptext": "（よし。\nボックスには届けたから、これで――）"
+    },
+    {
+      "name": "???",
+      "text": "Hửm? Chẳng phải Air Messiah đấy sao.",
+      "jpname": "？？？",
+      "jptext": "む？　エアメサイアではないか。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "! Air Groove-senpai......",
+      "jpname": "エアメサイア",
+      "jptext": "！　エアグルーヴ先輩……。",
+      "color_text_info_list": [
+        "Air Groove"
+      ],
+      "jpcolor_text_info_list": [
+        "エアグルーヴ"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Đừng nói là em đánh rơi đồ đấy chứ? Hiếm thấy thật. Hội học sinh vừa lúc sắp thu gom lại rồi, nhưng nếu em muốn kiểm tra trước thì――",
+      "jpname": "エアグルーヴ",
+      "jptext": "まさか落とし物か？　珍しい。\nちょうど生徒会が回収するところだが、\n先に確認しておきたければ――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "À, không ạ, em không phải tới tìm đồ...... Em chỉ đem tới nộp thôi ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "あ、いえ、探しに来たのではなく……\n私は、届けに来ただけでして。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Ra vậy, quả nhiên là thế à. Em vốn là người rất chu đáo mà.",
+      "jpname": "エアグルーヴ",
+      "jptext": "なんだ、やはりそうだったか。\nお前はしっかり者だからな。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Kh, không ạ, cũng không phải do tự em nhặt được. Chuyện là...... Shakur-san đã......",
+      "jpname": "エアメサイア",
+      "jptext": "い、いえ、自分で拾ったというわけでもなく。\nその……シャカールさんが……。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Hửm? ............",
+      "jpname": "エアグルーヴ",
+      "jptext": "ふむ？　…………。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Sắc mặt em tệ quá đấy.",
+      "jpname": "エアグルーヴ",
+      "jptext": "顔色が悪いな。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "!",
+      "jpname": "エアメサイア",
+      "jptext": "！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "......Đi theo tôi một lát.",
+      "jpname": "エアグルーヴ",
+      "jptext": "……ちょっと来い。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "À, ờm...... senpai......?",
+      "jpname": "エアメサイア",
+      "jptext": "あ、あの……先輩……？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Đừng nói nhiều, trước hết cứ ăn đi đã.",
+      "jpname": "エアグルーヴ",
+      "jptext": "いいから、まずは食え。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Nếu không thấy ngon miệng thì cứ chan trà vào cơm mà nuốt trôi đi. Bổ sung dinh dưỡng cho cơ thể vào.",
+      "jpname": "エアグルーヴ",
+      "jptext": "食欲がないなら、茶漬けで流しこめ。\n体に栄養を送れ。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Dù có chuyện gì đi nữa. Trước hết cứ phải làm vậy đã.",
+      "jpname": "エアグルーヴ",
+      "jptext": "何はともあれ。\nまずは、それからだ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "............",
+      "jpname": "エアメサイア",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Em xin cảm ơn vì bữa ăn ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "……ご馳走さまでした。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(......Trong bụng ấm áp hẳn lên rồi. Cơ thể cũng...... hơi hâm hấp ấm lại――)",
+      "jpname": "エアメサイア",
+      "jptext": "（……お腹の中が、あったかい。\n体も……少し、ほかほかと――）"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Là chuyện của \"Shuka Sho\" phải không.",
+      "jpname": "エアグルーヴ",
+      "jptext": "『秋華賞』のことか。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......!",
+      "jpname": "エアメサイア",
+      "jptext": "……！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Em đang lo lắng đến đứng ngồi không yên về kết quả sao? Hay bị sự hiện diện của các đối thủ làm cho chói mắt?",
+      "jpname": "エアグルーヴ",
+      "jptext": "結果が不安でたまらないのか？\nライバルたちの存在が眩いか？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Hoặc là cả hai...... Dù thế nào đi nữa, em đang tự dồn ép bản thân đến cùng cực phải không.",
+      "jpname": "エアグルーヴ",
+      "jptext": "あるいはその両方……\nいずれにせよ、追い込まれているのか。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Sa, ......sao chị――",
+      "jpname": "エアメサイア",
+      "jptext": "な、……なぜ――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "\"Sao tôi lại biết\", phải không?",
+      "jpname": "エアグルーヴ",
+      "jptext": "『なぜわかったのか』、か？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "......Phì, haha.",
+      "jpname": "エアグルーヴ",
+      "jptext": "……ふ、はは。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Bởi vì tôi cũng từng y như em vậy đấy.",
+      "jpname": "エアグルーヴ",
+      "jptext": "私も同じだったからだよ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Y như em......? Senpai mà cũng......?",
+      "jpname": "エアメサイア",
+      "jptext": "同じ……？　先輩が……？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Trường hợp của tôi là \"Oaks\". Trước thềm giải đua ấy, nơi người mẹ tôi hằng kính yêu đã xuất sắc bước lên ngôi Nữ hoàng――",
+      "jpname": "エアグルーヴ",
+      "jptext": "私の場合は『オークス』だった。\n敬愛する母が見事女王の座に輝いた、\nかのレースを目前にして――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "\"Liệu mình có hoàn thành được kỳ tích hai thế hệ mẹ con cùng đăng quang không?\" \"Liệu mình có thể chạy xứng đáng với danh xưng \"Nữ Đế\" không?\" \"Bản thân mình có thực sự đủ tầm vóc để làm nên điều đó không?\"",
+      "jpname": "エアグルーヴ",
+      "jptext": "『母娘2代制覇は果たせるか？』\n『“女帝”の名に相応しい走りができるか？』\n『私は本当に、それが成せるほどの器か？』",
+      "color_text_info_list": [
+        "Nữ Đế"
+      ],
+      "jpcolor_text_info_list": [
+        "女帝"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Bị đủ mọi mối ngờ vực trói chặt lấy thân, tôi chẳng còn cách nào khác ngoài việc lao vào chạy thục mạng như thể muốn giũ bỏ chúng đi.",
+      "jpname": "エアグルーヴ",
+      "jptext": "あらゆる疑念で雁字搦めになっては、\n振り解くように走りこむ他なかった。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Có...... thật vậy không ạ? Em từng xem lại tư liệu hồi đó rồi, nhưng hoàn toàn chẳng thấy giống như vậy chút nào――",
+      "jpname": "エアメサイア",
+      "jptext": "ほ……本当ですか？\n当時の記録を拝見したことがあるのですが、\nとても、そんなふうには――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Tư liệu? Hừm...... Chẳng hạn như đoạn băng họp báo hướng tới \"Oaks\" đúng không?",
+      "jpname": "エアグルーヴ",
+      "jptext": "記録？　ふ……例えば、\n『オークス』に向けての記者会見映像などか？"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "V, vâng, em có xem ạ. Ngay cả lúc đó, senpai vẫn giữ thần thái vô cùng uy nghiêm, lẫm liệt――",
+      "jpname": "エアメサイア",
+      "jptext": "え、ええ、見ました。あの時も先輩は、\nとても凜々しい顔つきをなさっていて――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Phải rồi nhỉ.",
+      "jpname": "エアグルーヴ",
+      "jptext": "そうだな。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Bởi vì trước buổi phỏng vấn, tôi đã cố tình đập mạnh trán vào tường để giữa đôi mày hằn lên lực căng đầy uy nghiêm đấy.",
+      "jpname": "エアグルーヴ",
+      "jptext": "眉根に力が入るよう、取材の前に、\n壁へ強か額をぶつけておいたからな。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hả!? Đập, đập đầu vào tường......!?",
+      "jpname": "エアメサイア",
+      "jptext": "え！？　ぶ、ぶつけて……！？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Ừ. May sao vết sưng không quá lộ, chỗ đỏ cũng chỉ ở mức phấn nền che được nên đúng là một kỳ tích.",
+      "jpname": "エアグルーヴ",
+      "jptext": "ああ。腫れすぎず、赤みもファンデで\n隠せる程度で収まったのは、実に幸いだった。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Tôi cũng thấy xấu hổ lắm chứ. Lúc đó còn non nớt mà. Nhưng――",
+      "jpname": "エアグルーヴ",
+      "jptext": "恥じてはいるさ。未熟だった。\nだが――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Tôi có thể khẳng định rằng, chính vì tôi đã mang trong mình nỗi niềm lớn lao đến nhường ấy.",
+      "jpname": "エアグルーヴ",
+      "jptext": "それほどの想いがあったのだ、とも\n断言できる。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nỗi niềm............",
+      "jpname": "エアメサイア",
+      "jptext": "想い…………。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Mối ngờ vực, nỗi sợ hãi, chẳng lẽ tất cả đều là bằng chứng của sự yếu đuối sao? ......Tôi không nghĩ như vậy.",
+      "jpname": "エアグルーヴ",
+      "jptext": "疑念は、恐怖は、全て脆弱さの証左か？\n……私はそうは思わん。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "\"Ta sẽ làm được.\" \"Dù có chuyện gì xảy ra đi nữa.\" \"Dù có phải đánh cược toàn bộ bản thân.\" \"Nhất định\", \"Nhất định\", \"Nhất định phải thắng!\"――",
+      "jpname": "エアグルーヴ",
+      "jptext": "『それを成す』『何があろうとも』\n『己の全てを賭してでも』\n『必ず』『必ず』『必ずや！』――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Chính vì muốn tin tưởng nên mới hoài nghi. Chính vì muốn thành công nên mới sợ hãi.",
+      "jpname": "エアグルーヴ",
+      "jptext": "信じたいから疑うのだ。\n成したいから恐れるのだ。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Chính bởi vì nỗi niềm ấy quý giá và tha thiết muốn hoàn thành đến nhường nào. Nên đôi khi, chúng ta mới khựng bước lại giữa đường đấy.",
+      "jpname": "エアグルーヴ",
+      "jptext": "大切に、遂げたい想い故にこそ。\n時に私たちは、立ち止まってしまうのだ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "............",
+      "jpname": "エアメサイア",
+      "jptext": "…………っ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(......Mình đã trót hoài nghi mất rồi. Đã khựng bước lại mất rồi.)",
+      "jpname": "エアメサイア",
+      "jptext": "（……疑ってしまった。\n立ち止まってしまった）"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(Thế nhưng, điều đó lại chính là...... vì nỗi niềm của mình――)",
+      "jpname": "エアメサイア",
+      "jptext": "（けれど、それは……私の想いが――）"
+    },
+    {
+      "name": "Air Groove",
+      "text": "......Hừm, nói chuyện một hồi mà bụng tôi cũng hơi đói rồi đấy.",
+      "jpname": "エアグルーヴ",
+      "jptext": "……ふむ、話していたら私も小腹が空いたな。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Gọt ít đào ăn chứ nhỉ. ......Còn em thì sao?",
+      "jpname": "エアグルーヴ",
+      "jptext": "桃でも剥くか。\n……お前はどうする。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "............Em xin cảm ơn ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "…………ありがとうございます。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em cũng...... muốn ăn đào ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "私も……食べたいです、桃。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "..................",
+      "jpname": "エアメサイア",
+      "jptext": "………………。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Trainer <username>\"",
+      "jpname": "エアメサイア",
+      "jptext": "『<username>トレーナー』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Cảm ơn anh đã vất vả. Em xin gửi báo cáo ngày hôm nay.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『お疲れ様です。\n本日の日報をお送りします。』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Tình trạng cơ thể: 38,1°C (thân nhiệt bình thường), không đau nhức. Thực đơn: Đính kèm tài liệu 3 bữa ăn + 1 bữa phụ. Báo cáo tự tập: Không có.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『体調：38.1℃（平熱）、体の痛みなし\n食事内容：3食+間食1回の資料を添付\n自主トレ報告：なし』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Ghi chú:\"",
+      "jpname": "エアメサイア",
+      "jptext": "『備考：』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "..................",
+      "jpname": "エアメサイア",
+      "jptext": "………………。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "..................",
+      "jpname": "エアメサイア",
+      "jptext": "………………っ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Em sợ lắm ạ\"",
+      "jpname": "エアメサイア",
+      "jptext": "『こわいです』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Shuka Sho, em thực sự rất muốn giành chiến thắng. Dù là trước Kraft-san hay Heart-san, em tuyệt đối không muốn thua.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『秋華賞、どうしても勝ちたいです。\nクラフトさんにもハートさんにも、\nどうしても、負けたくありません』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Thế nhưng, em sợ lắm. Em chẳng thấy mình có thể thắng nổi.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『けれど、こわいです。\n私では、勝てる気がしなくて』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Em không sở hữu tài năng xuất chúng nào cả. Em chỉ biết cần mẫn, tầm thường tích lũy từng chút một mà thôi.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『突出した才覚は、持ち合わせていない。\n愚直に、凡庸に積み重ねることしか知らない』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Một người như em, liệu có thực sự chiến thắng nổi không.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『こんな私で、本当に勝てるのか』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Em đã trót hoài nghi bản thân mất rồi.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『疑ってしまっています』",
+      "choice_data_list": [
+        "......Messiah"
+      ],
+      "jpchoice_data_list": [
+        "……メサイア"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Sau khi đọc kỹ báo cáo ngày từ đầu đến cuối, tôi siết chặt chiếc điện thoại thông minh trong tay. ......Đây là tiếng thét. Là tiếng kêu cứu tự đáy lòng của em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "日報に最後までしっかり目を通してから、\nスマートフォンをぎゅっと握りしめる。\n……これは叫びだ。彼女の叫びだ。"
+    },
+    {
+      "name": "",
+      "text": "Tôi lập tức viết thư hồi âm. Quên luôn cả khuôn mẫu thường ngày, tôi gõ thật nhanh một câu duy nhất rồi nhấn gửi.",
+      "jpname": "モノローグ",
+      "jptext": "すぐさま返信を書く。\n普段通りの形式も忘れて、\nとにかく最速で一文、送信する。",
+      "choice_data_list": [
+        "\"Ngày mai, nhất định anh và em sẽ nói chuyện\""
+      ],
+      "jpchoice_data_list": [
+        "『明日、必ず話しましょう』"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Ngay khoảnh khắc gửi đi xong, tôi lập tức mở laptop ra. ――Phải khẩn trương lên thôi.",
+      "jpname": "モノローグ",
+      "jptext": "送信し終えると同時に、\nすぐさまノートパソコンを開く。\n――急がなければならない。",
+      "choice_data_list": [
+        "(Trước ngày mai...... tôi phải chuẩn bị thật chu toàn!)"
+      ],
+      "jpchoice_data_list": [
+        "（明日までに……準備を整える！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi tiếc cả thời gian quay về phòng. Dưới ánh sao đêm, tôi vừa lau mồ hôi vừa gõ bàn phím với tốc độ nhanh nhất có thể.",
+      "jpname": "モノローグ",
+      "jptext": "部屋に戻る時間さえも惜しい。星明かりの下、\n汗を拭いながら精一杯の速さでキーを叩く。"
+    },
+    {
+      "name": "",
+      "text": "......Mùa hè của chúng tôi, vẫn chưa hề kết thúc.",
+      "jpname": "モノローグ",
+      "jptext": "……自分たちの夏はまだ、終わらない。"
+    }
+  ]
+}

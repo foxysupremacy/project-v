@@ -1,0 +1,542 @@
+{
+  "title": "Chuyến du lịch suối nước nóng",
+  "jptitle": "温泉旅行",
+  "text_block_list": [
+    {
+      "name": "Cesario",
+      "text": "――Để em nhấc luôn hành lý của Trainer lên giá trên nhé.",
+      "jpname": "シーザリオ",
+      "jptext": "――トレーナーの荷物も上、\n上げちゃいますね。",
+      "choice_data_list": [
+        "Cảm ơn em. Anh để trà ở bệ cửa sổ nhé",
+        "Cảm ơn em. Anh đặt trà bên cửa sổ nhé"
+      ],
+      "jpchoice_data_list": [
+        "ありがとう。窓にお茶置いておくな",
+        "ありがとう。窓にお茶置いておくね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trên đầu gối là hộp cơm tàu. Trong tay là tấm vé du lịch suối nước nóng mà Cesario đã trúng thưởng trong buổi bốc thăm.",
+      "jpname": "モノローグ",
+      "jptext": "膝には駅弁。\n手にはシーザリオが福引で当てた温泉旅行券。"
+    },
+    {
+      "name": "",
+      "text": "Vì mọi việc xung quanh cuối cùng cũng đã dần ổn định, nên nhân cơ hội này hai anh em tôi cùng nhau đi du lịch một chuyến.",
+      "jpname": "モノローグ",
+      "jptext": "ようやく身辺が落ち着いてきたので、\nこの機会にと、2人で旅行に出かけていた。",
+      "choice_data_list": [
+        "Lần này cảm ơn em rất nhiều vì đã mời anh đi cùng"
+      ],
+      "jpchoice_data_list": [
+        "この度はお誘い頂きありがとうございます"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Chính em mới là người phải cảm ơn anh vì đã nhận lời đi cùng em đấy ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "こちらこそ、\nお付き合いいただきありがとうございます。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hì hì. Khó khăn lắm mới có dịp thế này, tụi mình hãy tận hưởng hết mình anh nhé, Trainer♪",
+      "jpname": "シーザリオ",
+      "jptext": "ふふ。せっかくの機会ですから、\nめいっぱい楽しみましょうね、トレーナー♪"
+    },
+    {
+      "name": "Cesario",
+      "text": "――A, thấy rồi! Chính là viên này!",
+      "jpname": "シーザリオ",
+      "jptext": "――あ、あった！　これだ！"
+    },
+    {
+      "name": "Hướng dẫn viên du lịch",
+      "text": "À, đúng rồi đúng rồi! Chuẩn không cần chỉnh luôn đấy ạ!",
+      "jpname": "観光ガイド",
+      "jptext": "ああ、それですそれです！\nばっちりですね～！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hà, hì hì! May quá, tự mình tìm thấy được rồi!",
+      "jpname": "シーザリオ",
+      "jptext": "はぁ～ふふ！\nよかった、自力で見つけられて！",
+      "choice_data_list": [
+        "Bên này cũng có nữa nè em!"
+      ],
+      "jpchoice_data_list": [
+        "こっちもあったよ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nói rồi, tôi giơ viên đá nhỏ màu ngọc bích cho Cesario xem.",
+      "jpname": "モノローグ",
+      "jptext": "そう言って、翡翠色の小さな石を、\nシーザリオに見せる。"
+    },
+    {
+      "name": "",
+      "text": "Viên đá cuội vốn là một trong những đặc sản của vùng đất này đang lấp lánh rực rỡ dưới ánh nắng mặt trời.",
+      "jpname": "モノローグ",
+      "jptext": "この土地の名産のひとつであるその小石は、\n陽の光を受けてキラキラと輝いている。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Đá hộ mệnh sức khỏe trường thọ...... chỉ cần ngắm nhìn thôi cũng thấy lòng bình yên lạ thường anh nhỉ.",
+      "jpname": "シーザリオ",
+      "jptext": "健康長寿の守り石……見ているだけで、\n心が穏やかになりますね。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em cảm giác như đã hiểu vì sao người ta lại truyền tai nhau rằng \"tìm được bao nhiêu viên thì tuổi thọ sẽ kéo dài bấy nhiêu\" rồi ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "『見つけた数だけ寿命が延びる』\nそんなふうに言い伝えられている理由が、\nわかる気がします。"
+    },
+    {
+      "name": "Cesario",
+      "text": "......Nào! Thừa thắng xông lên, mình tìm thêm thật nhiều nữa thôi anh!",
+      "jpname": "シーザリオ",
+      "jptext": "……さ！\nこの調子でどんどん見つけていきましょう！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Bởi vì ước mơ của chúng ta cần rất nhiều thời gian, nên suốt quãng thời gian cho tới lúc thành hiện thực...... không!",
+      "jpname": "シーザリオ",
+      "jptext": "私たちの夢は時間が必要ですから、\n叶うまでの間……いえ！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Kể cả sau khi đã thành hiện thực rồi, để cả hai chúng ta vẫn luôn khỏe mạnh bên nhau!",
+      "jpname": "シーザリオ",
+      "jptext": "叶ってからも、\n2人そろって、元気でいられるように！",
+      "choice_data_list": [
+        "――Ừ, đúng vậy!",
+        "――Ừm, đúng thế nhé!"
+      ],
+      "jpchoice_data_list": [
+        "――ああ、そうだな！",
+        "――うん、そうだね！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi ngồi xổm xuống cạnh Cesario, khua tay tìm dưới đáy suối. Đang làm thế, bất giác khóe môi tôi giãn ra thành nụ cười.",
+      "jpname": "モノローグ",
+      "jptext": "シーザリオの隣にしゃがみこみ、川底を浚う。\nそうしながら、気づけば頬が緩んでいた。",
+      "choice_data_list": [
+        "(\"Ước mơ của chúng ta\"...... sao)"
+      ],
+      "jpchoice_data_list": [
+        "（『私たちの夢は』……か）"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "\"Em đang lôi kéo cả một con người vào giấc mơ viển vông của riêng mình――\"",
+      "jpname": "シーザリオ",
+      "jptext": "『自分の途方もない夢に\n1人の人間を巻き込んでしまっている――』"
+    },
+    {
+      "name": "Cesario",
+      "text": "\"Em nghĩ mình phải chịu trách nhiệm cho điều đó.\"",
+      "jpname": "シーザリオ",
+      "jptext": "『責任を取らなければ、と。』",
+      "choice_data_list": [
+        "(Ban đầu em ấy chỉ nói là \"của riêng mình\" nhỉ)",
+        "(Lúc đầu em ấy chỉ bảo là \"của riêng mình\" thôi mà)"
+      ],
+      "jpchoice_data_list": [
+        "（初めは『自分の』、だったんだよな）",
+        "（初めは『自分の』、だったんだよね）"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "――A, Trainer! Chỗ kia lấp lánh quá trời luôn kìa anh! Có khi nào ở đó có nhiều lắm không......!",
+      "jpname": "シーザリオ",
+      "jptext": "――あ、トレーナー！\nあのあたり、すごくキラキラしてますよ！\nもしかしたら、たくさんあるのかも……！",
+      "choice_data_list": [
+        "Được rồi, qua đó xem thử nào!"
+      ],
+      "jpchoice_data_list": [
+        "よし、いってみよう！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Và thế là, sau khi thỏa sức tận hưởng chuyến tham quan......",
+      "jpname": "モノローグ",
+      "jptext": "そうして、\n思う存分観光を楽しんだあとは……。"
+    },
+    {
+      "name": "",
+      "text": "Đang tắm suối nước nóng......",
+      "jpname": "モノローグ",
+      "jptext": "入浴中……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Phù. Nước ấm thích quá đi mất. Người em ấm sực lên luôn rồi nè♪",
+      "jpname": "シーザリオ",
+      "jptext": "ふ～。いいお湯でしたね～。\n体がポカポカです♪",
+      "choice_data_list": [
+        "Ừ, anh thích đến mức muốn ngâm thêm lần nữa trước khi đi ngủ luôn đấy",
+        "Ừm, thích đến mức muốn ngâm thêm lần nữa trước khi ngủ luôn ấy chứ"
+      ],
+      "jpchoice_data_list": [
+        "ああ、寝る前にもう1回入りたいぐらい",
+        "うん、寝る前にもう1回入りたいぐらい"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Hì hì, đúng thật anh nhỉ. Cảm giác tối nay sẽ mơ một giấc mơ thật đẹp đây......",
+      "jpname": "シーザリオ",
+      "jptext": "ふふっ、そうですね。\nすごくいい夢が見られそう……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "A! Vậy thì...... sau khi ăn bữa tối xong, tụi mình ra ngoài hóng chút gió đêm không anh?",
+      "jpname": "シーザリオ",
+      "jptext": "あ！　それじゃあ……お夕飯を食べたあと、\n少し夜風にあたりに行きませんか？"
+    },
+    {
+      "name": "Cesario",
+      "text": "Tản bộ giữa màn đêm...... rồi sau đó lại vào ngâm suối nước nóng tiếp anh nhé♪",
+      "jpname": "シーザリオ",
+      "jptext": "夜の中をお散歩して……\nそれからまた、温泉に入りましょう♪"
+    },
+    {
+      "name": "Cesario",
+      "text": "Có núi, có suối nước nóng, lại có cả biển nữa. Đúng là một nơi tuyệt vời thật anh nhỉ......",
+      "jpname": "シーザリオ",
+      "jptext": "山があって、温泉があって、海もある。\n本当に素敵な場所ですね……。",
+      "choice_data_list": [
+        "Thật vậy......",
+        "Đúng thật nhỉ......"
+      ],
+      "jpchoice_data_list": [
+        "本当だな……",
+        "本当だね……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Hai người sóng vai nhau, đón lấy làn gió biển ban đêm. Chẳng nói lời nào, chỉ có tiếng sóng biển rì rào vang vọng―― bỗng nhiên.",
+      "jpname": "モノローグ",
+      "jptext": "2人肩を並べ、夜の海風を浴びる。\n会話はなく、ただ波の音が響いていた――と。"
+    },
+    {
+      "name": "",
+      "text": "(Vút vút vút vút...... Đùng!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ヒュルヒュルヒュルヒュル……ドンッ！！）",
+      "choice_data_list": [
+        "Hả!?"
+      ],
+      "jpchoice_data_list": [
+        "え！？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Ủa!? Oa......! Pháo hoa! Là pháo hoa kìa anh, Trainer!",
+      "jpname": "シーザリオ",
+      "jptext": "え！？　わぁ……！\n花火！　花火ですよ、トレーナー！",
+      "choice_data_list": [
+        "À, ừ...... ơ, tình cờ sao!?",
+        "Ừ, ừm...... ủa, trùng hợp à!?"
+      ],
+      "jpchoice_data_list": [
+        "あ、ああ……え、偶然！？",
+        "う、うん……え、偶然！？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Vâng! Hoàn toàn bất ngờ luôn......! Không biết gần đây có lễ hội gì sao anh nhỉ......?",
+      "jpname": "シーザリオ",
+      "jptext": "はい！　全くの……！\n近くでお祭りがあったんでしょうか……？"
+    },
+    {
+      "name": "",
+      "text": "(Vút...... Đùng!! Đùng đùng đùng!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ヒュ～……ドンッ！！　ドンドドンッ！！）"
+    },
+    {
+      "name": "Cesario",
+      "text": "......Đẹp quá đi mất, đẹp thật sự luôn ấy.",
+      "jpname": "シーザリオ",
+      "jptext": "……美しいですね、とても。"
+    },
+    {
+      "name": "Cesario",
+      "text": "――Cả chúng ta lẫn pháo hoa, khoảnh khắc nở rộ rực rỡ nhất thật ra chỉ kéo dài trong tích tắc thôi. Thế nhưng......",
+      "jpname": "シーザリオ",
+      "jptext": "――私たちも花火も、\n咲き誇れるのは本当に一瞬だ。けれど……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nếu tiếp tục truyền trao mãi, đóa hoa ấy sẽ không bao giờ tàn úa.",
+      "jpname": "シーザリオ",
+      "jptext": "伝え続ければ、花は枯れない。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em nhất định phải tiếp tục truyền lại. Bằng tất cả sức lực của em, của chúng ta, cho đến mãi mãi về sau.",
+      "jpname": "シーザリオ",
+      "jptext": "伝え続けなければ。\n私の、私たちの力の及ぶ限り、永遠に。",
+      "choice_data_list": [
+        "(......Những điểm như thế này của em ấy vẫn chẳng hề thay đổi nhỉ)"
+      ],
+      "jpchoice_data_list": [
+        "（……こういうところは変わってないな）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tầm nhìn chẳng bao giờ lay chuyển dù trong bất kỳ hoàn cảnh nào. Giấc mơ đã thắp cháy trái tim em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "いかなる時でもブレない、彼女の視座。\n自分の心臓を燃やした、彼女の夢。"
+    },
+    {
+      "name": "",
+      "text": "......Những điều đã đổi thay. Những điều vẫn vẹn nguyên. Chắc hẳn còn rất nhiều, rất nhiều nữa.",
+      "jpname": "モノローグ",
+      "jptext": "……変わったもの。変わらないもの。\nきっともっと、たくさんあるだろうけれど。"
+    },
+    {
+      "name": "",
+      "text": "Nhưng điểm chung có thể nói về tất cả những điều ấy chính là――",
+      "jpname": "モノローグ",
+      "jptext": "その全部に共通していえることは――"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hửm? Có chuyện gì sao anh, Trainer? Trên mặt em dính gì à――",
+      "jpname": "シーザリオ",
+      "jptext": "うん？　どうかしましたか、トレーナー。\n私の顔に何か――",
+      "choice_data_list": [
+        "Anh đang nghĩ phải trân trọng nó thật kỹ"
+      ],
+      "jpchoice_data_list": [
+        "大切にしよう、と思って"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "? Trân trọng...... sao ạ?",
+      "jpname": "シーザリオ",
+      "jptext": "？　大切に……？",
+      "choice_data_list": [
+        "Ừ. Cả em và ước mơ của em nữa, từ nay về sau vẫn thế",
+        "Ừm. Cả em lẫn ước mơ của em nữa, từ nay về sau cũng vậy"
+      ],
+      "jpchoice_data_list": [
+        "ああ。君と君の夢を、これからも",
+        "うん。貴方と貴方の夢を、これからも"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "!",
+      "jpname": "シーザリオ",
+      "jptext": "！"
+    },
+    {
+      "name": "",
+      "text": "Với tư cách là một Trainer. Và ngay cả khi không còn là Trainer nữa, với tư cách là người đồng hành cùng ước mơ của em ấy. Mãi mãi.",
+      "jpname": "モノローグ",
+      "jptext": "トレーナーとして。そうじゃなくなっても、\n彼女の夢のパートナーとして。ずっと。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Trainer...... Hì hì, em cảm ơn anh rất nhiều ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "トレーナー……。\nふふ、ありがとうございます。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em thấy vô cùng, thật sự vô cùng vững tâm luôn.",
+      "jpname": "シーザリオ",
+      "jptext": "とても、本当にとても心強いです。"
+    },
+    {
+      "name": "Cesario",
+      "text": "......Nhưng mà, em cũng hơi bất ngờ đấy ạ. Em không ngờ anh lại nói ra những lời như thế theo cách này đâu.",
+      "jpname": "シーザリオ",
+      "jptext": "……でも、ちょっとビックリしました。\nまさかこんなふうに伝えてくれるなんて、\n思ってもいなくて。",
+      "choice_data_list": [
+        "À thì, khó khăn lắm mới đi du lịch mà...... với lại"
+      ],
+      "jpchoice_data_list": [
+        "まあ、せっかくの旅行だし……なにより"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi xoay hẳn người hướng về phía Cesario, rồi chìa tay ra trước mặt em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "シーザリオに向かってしっかり体を向け、\n手を差し述べる。",
+      "choice_data_list": [
+        "Anh muốn đáp lại quyết tâm của em",
+        "Vì anh muốn đáp lại quyết tâm của em mà"
+      ],
+      "jpchoice_data_list": [
+        "君の覚悟に、応えたくなったんだ",
+        "貴方の覚悟に、応えたくなったんだ"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Của em......――――",
+      "jpname": "シーザリオ",
+      "jptext": "私の……――――"
+    },
+    {
+      "name": "Cesario",
+      "text": "(......À, phải rồi. Điều này, người này chính là――)",
+      "jpname": "シーザリオ",
+      "jptext": "（……ああ、そうだ。これは、この人は――）"
+    },
+    {
+      "name": "Cesario",
+      "text": "(Vào cái đêm em quyết tâm ký hợp đồng, anh cũng đã chìa tay ra với em như thế này)",
+      "jpname": "シーザリオ",
+      "jptext": "（契約を決意した夜もこうして、\n手を差し伸べてくれたんだった）"
+    },
+    {
+      "name": "Cesario",
+      "text": "(Trước một đứa ôm giấc mộng viển vông như em, anh đã kể về một kế hoạch cũng viển vông không kém......)",
+      "jpname": "シーザリオ",
+      "jptext": "（途方もない夢を抱く私に、\n途方もないような計画を語ってくれて……）"
+    },
+    {
+      "name": "Cesario",
+      "text": "(Và rồi, em đã nắm lấy bàn tay ấy......)",
+      "jpname": "シーザリオ",
+      "jptext": "（それで、私は、その手を……）"
+    },
+    {
+      "name": "Cesario",
+      "text": "――......Em cũng vậy.",
+      "jpname": "シーザリオ",
+      "jptext": "――……私も。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em cũng thế đấy ạ, Trainer.",
+      "jpname": "シーザリオ",
+      "jptext": "私もです。トレーナー。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em cũng sẽ trân trọng. Trân trọng anh, ước mơ của anh, và cả tất cả quyết tâm mà anh đã đánh cược vì em.",
+      "jpname": "シーザリオ",
+      "jptext": "私も、大切にします。\n貴方と、貴方の夢と、\n懸けてくれた覚悟も全て。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Thế nên, từ nay về sau cũng xin hãy luôn sát cánh bên nhau anh nhé.",
+      "jpname": "シーザリオ",
+      "jptext": "だから、これからもどうか共に。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hãy cùng nhau bước tiếp trên con đường mộng ước dài lâu này.",
+      "jpname": "シーザリオ",
+      "jptext": "この長い夢路を、共に、歩んでいきましょう。"
+    },
+    {
+      "name": "",
+      "text": "Bàn tay Cesario đặt lên trên bàn tay tôi. Trái tim khẽ đập từng nhịp bình yên như đang dệt nên một bài thơ êm ả.",
+      "jpname": "モノローグ",
+      "jptext": "シーザリオの手が、自分の手に重なる。\n心臓はトクトクと、穏やかな詩を紡いでいた。"
+    },
+    {
+      "name": "",
+      "text": "Bàn tay chạm nhau, ánh mắt giao nhau, nhịp tim hòa làm một. ――Và rồi.",
+      "jpname": "モノローグ",
+      "jptext": "手が重なり、視線が重なり、心音が重なり。\n――そして。",
+      "choice_data_list": [
+        "........................Phụt"
+      ],
+      "jpchoice_data_list": [
+        "……………………プッ"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "..................Phì.",
+      "jpname": "シーザリオ",
+      "jptext": "………………ふっ。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hì hì, hì hì hì!",
+      "jpname": "シーザリオ",
+      "jptext": "ふふっ、ふふふっ！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Thật tình, sao anh lại cười chứ......! Đâu phải lúc để cười đâu mà...... hì hì!",
+      "jpname": "シーザリオ",
+      "jptext": "もう、何で笑うんですか……！\n笑う場面じゃないのに……ふふっ！",
+      "choice_data_list": [
+        "Em cũng vậy còn gì! Haha!",
+        "Em cũng thế còn gì! Hì hì!"
+      ],
+      "jpchoice_data_list": [
+        "そっちこそ！ははっ！",
+        "そっちこそ！ふふっ！"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Tại vì bình tĩnh nghĩ lại, tự dưng thấy buồn cười làm sao ấy...... ahaha!",
+      "jpname": "シーザリオ",
+      "jptext": "だって、冷静に考えたら、\nなんだかおかしくって……あはは！"
+    },
+    {
+      "name": "",
+      "text": "Chẳng biết tự lúc nào pháo hoa đã tắt. Giữa tiếng sóng biển mát rượi, chỉ còn tiếng cười của hai người ngân vang.",
+      "jpname": "モノローグ",
+      "jptext": "気づけば花火は終わっていた。\n涼やかな波間に、笑い声だけが揺蕩った。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hà. Cười nhiều quá tự dưng thấy bụng hơi đói đói rồi anh nhỉ.",
+      "jpname": "シーザリオ",
+      "jptext": "は～。たくさん笑ったら、\nなんだか小腹がすいちゃいました。",
+      "choice_data_list": [
+        "Nhỉ. Giờ này ăn gì thì hợp đây",
+        "Nhỉ. Giờ này ăn gì thì ngon đây em"
+      ],
+      "jpchoice_data_list": [
+        "な。この時間だと何がいいかな",
+        "ね。この時間だと何がいいかな"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "......Nếu tính lượng calo thì là cà rốt luộc suối nước nóng chăng? Nhưng mà, khó khăn lắm mới đi du lịch một chuyến――",
+      "jpname": "シーザリオ",
+      "jptext": "……カロリーを考えるなら温泉にんじん？\nでも、せっかくの旅行ですし――"
+    },
+    {
+      "name": "",
+      "text": "Hai người sóng bước bên nhau. Cùng một sải chân, cùng một nhịp bước, trên cùng một con đường.",
+      "jpname": "モノローグ",
+      "jptext": "肩を並べ、歩いていく。\n同じ歩幅で、同じペースで、同じ道を。"
+    },
+    {
+      "name": "",
+      "text": "Đó là khoảnh khắc tôi cảm nhận được sợi dây gắn kết vô giá không gì thay thế được giữa mình và Cesario......",
+      "jpname": "モノローグ",
+      "jptext": "シーザリオとの間に、\nかけがえのない絆を感じた\nひとときだった……。"
+    }
+  ]
+}

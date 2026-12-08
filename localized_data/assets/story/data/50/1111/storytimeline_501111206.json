@@ -1,0 +1,602 @@
+{
+  "title": "Hướng tới Victoria Mile",
+  "jptitle": "ヴィクトリアマイルにむけて",
+  "text_block_list": [
+    {
+      "name": "Air Messiah",
+      "text": "――Mình phải biết rõ hơn nữa. Phải thu thập thêm dữ liệu.",
+      "jpname": "エアメサイア",
+      "jptext": "――知らなければならない。\nデータを、集めなければ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Rốt cuộc về sau, mình có thể để lại được gì cho mai sau?\" Để làm sáng tỏ điều đó, mình càng phải tìm hiểu......",
+      "jpname": "エアメサイア",
+      "jptext": "『私は後に、何を残してゆけるのか？』\nそれを、明らかにしてゆくためにも……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "――Dẫu nói vậy, dĩ nhiên chúng ta không thể thu thập thông tin một cách mù quáng không định hướng được anh nhỉ.",
+      "jpname": "エアメサイア",
+      "jptext": "――とはいえ、もちろん\n闇雲に情報を集めるのではいけませんよね。",
+      "choice_data_list": [
+        "Đúng rồi"
+      ],
+      "jpchoice_data_list": [
+        "そうだね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thực ra, \"điều muốn tìm hiểu\" đã rất rõ ràng rồi. Nói ngắn gọn là về \"sự kế thừa giữa các Mã Nương\", thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "実際、『知りたいこと』は明確なのだ。\n要するに『ウマ娘たちの間の継承』\nについて、ということだが――",
+      "choice_data_list": [
+        "Hay là thử chú trọng vào yếu tố \"huyết thống\" xem sao"
+      ],
+      "jpchoice_data_list": [
+        "『血』に注目してみるのはどうだろう"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Huyết thống...... quả là chí lý ạ. Quả nhiên khi suy ngẫm về \"sự kế thừa\", đây là góc nhìn đơn giản mà chính thống nhất.",
+      "jpname": "エアメサイア",
+      "jptext": "血……なるほど。\n確かに『継承』を考えるにおいて、\n最もシンプルで王道な観点ですね。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Bởi vì chính bản thân em và mẹ kính yêu cũng y như vậy mà. Dòng máu được truyền nối giữa hai thế hệ mẹ con Mã Nương――",
+      "jpname": "エアメサイア",
+      "jptext": "私とお母さまが、まさしくそうですから。\nウマ娘の母娘同士で繋がれゆく血――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ẩn chứa trong đó là linh hồn nào, là tâm nguyện gì, và đã được kế thừa lại ra sao.",
+      "jpname": "エアメサイア",
+      "jptext": "そこにはいかなる魂が、想いが宿り、\nそして継承されていったのか。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em rất muốn thử thu thập dữ liệu theo góc nhìn đó xem sao ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "ぜひ、その観点から……\nデータを集めていきたいところですね。",
+      "choice_data_list": [
+        "(\"Huyết thống\"...... nhắc tới điều đó thì người đầu tiên nghĩ tới chính là――)"
+      ],
+      "jpchoice_data_list": [
+        "（『血』……となると思い当たるのは――）"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Hừm. Thế nên hai người mới tìm tới chỗ tôi đầu tiên...... phải không.",
+      "jpname": "エアグルーヴ",
+      "jptext": "ふむ。\nそれで、まずは私のもとへ……か。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng ạ. Người đã kế thừa trọn vẹn tâm nguyện và sức mạnh của mẫu thân, để rồi hoàn thành kỳ tích hai thế hệ mẹ con cùng vô địch \"Oaks\"――",
+      "jpname": "エアメサイア",
+      "jptext": "はい。お母上の想いを、強さを確かに継がれ、\n『オークス』母娘2代制覇を果たされた――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Giữa Air Groove-senpai và mẫu thân của chị, quá trình kế thừa đã diễn ra như thế nào. Rất mong chị có thể chia sẻ cho chúng em được biết ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "エアグルーヴ先輩とお母上の間では、\nいかなる継承が行われたのか。\nぜひ、お聞かせ願えますでしょうか。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "......Cũng giống như em thôi, với tôi, mẹ cũng chính là Mã Nương mà tôi hằng kính yêu nhất. Bởi vậy, những gì tôi nhận được từ bà nhiều vô kể, nhưng mà――",
+      "jpname": "エアグルーヴ",
+      "jptext": "……お前がそうであるように、\n私もまた母こそが最も敬愛するウマ娘だ。\n故に、頂いたものは無数にあるが――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Nếu phải chọn lấy duy nhất một điều để gọi tên \"chính là nó\" thì. ――Có lẽ là khí phách, chăng.",
+      "jpname": "エアグルーヴ",
+      "jptext": "それでも1つ、『これぞ』を掲げるならば。\n――気概、ということになるか。",
+      "choice_data_list": [
+        "\"Khí phách\"......"
+      ],
+      "jpchoice_data_list": [
+        "『気概』……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi lẩm bẩm nhắc lại, lòng thầm gật gù tâm đắc. Trong cuộc đua gần như cùng lúc lao qua vạch đích, ấy vậy mà bà vẫn xuất sắc giật lấy ngôi vị Nữ hoàng Cây Sồi――",
+      "jpname": "モノローグ",
+      "jptext": "繰り返しつつ、しみじみ納得する。\nほぼ横一線のゴールで、それでもなお\n樫の女王の座を掴み取ったあのレース――"
+    },
+    {
+      "name": "",
+      "text": "Khí phách, cốt cách mà mẹ chị ấy đã thể hiện tại trận đấu ấy. Dáng vẻ mạnh mẽ giành lấy vinh quang bất chấp mọi cuộc chiến cam go như thế nào――",
+      "jpname": "モノローグ",
+      "jptext": "そこで彼女の母が見せた気概。気骨。\nいかなる厳しい戦いの中であろうとも\n栄光を掴み取る、その力強い姿は――"
+    },
+    {
+      "name": "",
+      "text": "Tại \"Tenno Sho Mùa Thu\", \"Japan Cup\" cùng nhiều giải đấu khác, đã thực sự kết nối tới bước tiến vượt bậc của \"Nữ Đế\", vượt ra ngoài cả khuôn khổ lộ trình Tiara.",
+      "jpname": "モノローグ",
+      "jptext": "『天皇賞（秋）』『ジャパンカップ』など、\nティアラ路線の枠にさえ収まらない\n“女帝”の躍進へと、確かに繋がっている。",
+      "color_text_info_list": [
+        "Japan Cup"
+      ],
+      "jpcolor_text_info_list": [
+        "ジャパンカップ"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Thứ được truyền nối từ mẫu thân sang Air Groove-senpai, và tiếp tục được gìn giữ...... đó chính là \"khí phách\"――",
+      "jpname": "エアメサイア",
+      "jptext": "お母上からエアグルーヴ先輩に継がれ、\n繋がれたもの……それこそは『気概』――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "......Hừm, cơ mà nói tới \"huyết thống\" à. Nếu vậy thì――",
+      "jpname": "エアグルーヴ",
+      "jptext": "……ふむ、しかし『血』か。\nとなると――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Vẫn còn những người khác mà hai người nên đi nghe kể chuyện đấy. ......Trước mắt, tôi sẽ giới thiệu một người cho.",
+      "jpname": "エアグルーヴ",
+      "jptext": "お前たちが話を聞くべき者は、他にもいるな。\n……まずは1人、私から紹介しよう。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ôi, thật vậy sao ạ......! Em xin cảm ơn chị nhiều lắm!",
+      "jpname": "エアメサイア",
+      "jptext": "まあ、よろしいのですか……！\nありがとうございます！",
+      "choice_data_list": [
+        "Chúng tôi xin chân thành cảm ơn......!"
+      ],
+      "jpchoice_data_list": [
+        "感謝申し上げます……！"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Không có gì. Nhưng mà cả hai người nhớ chuẩn bị tâm lý cho kỹ vào đấy nhé?",
+      "jpname": "エアグルーヴ",
+      "jptext": "構わん。\nだが2人とも、よく覚悟しておけよ？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Trông thế thôi chứ người đó cũng thuộc hàng khó đối phó lắm đấy.",
+      "jpname": "エアグルーヴ",
+      "jptext": "あれでなかなか、厄介な相手だからな。"
+    },
+    {
+      "name": "",
+      "text": "Thế là, làm theo chỉ dẫn của Air Groove, nơi mà chúng tôi phải tìm đến lại chính là――",
+      "jpname": "モノローグ",
+      "jptext": "ということで、エアグルーヴの指示に従い\n向かうこととなったのは――"
+    },
+    {
+      "name": "",
+      "text": "(Ù ù ù ù......!)",
+      "jpname": "モノローグ",
+      "jptext": "（ブォオオン……！）"
+    },
+    {
+      "name": "Những người mặc đồ đen",
+      "text": "Xin lỗi đã để quý vị phải chờ lâu. Air Messiah-sama, <username>-sama, xin mời hai vị bước lên khoang ạ.",
+      "jpname": "黒服の人々",
+      "jptext": "お待たせいたしました。\nエアメサイア様、<username>様、\nどうぞご搭乗くださいませ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "V, vâng ạ......! À, x, xin nhờ các vị giúp đỡ ạ!",
+      "jpname": "エアメサイア",
+      "jptext": "は、はい……！\nあの、よ、よろしくお願いいたします！",
+      "choice_data_list": [
+        "(Ch...... chuyên cơ phản lực riêng......!)"
+      ],
+      "jpchoice_data_list": [
+        "（プ……プライベートジェット……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dù đầu óc quay cuồng trước sự việc quá đỗi bất ngờ, tôi vẫn cùng Air Messiah bước lên chiếc chuyên cơ phản lực cỡ nhỏ.",
+      "jpname": "モノローグ",
+      "jptext": "あまりのことに目を回しながらも、\nエアメサイアと小型ジェット機に乗り込む。"
+    },
+    {
+      "name": "",
+      "text": "Trong lúc vừa ái ngại trước sự phục vụ chu đáo tận tình trên khoang, vừa bay vút qua bầu trời với tốc độ kinh người, tại nơi đáp xuống...... cô ấy với nụ cười thanh tú dịu dàng đang chờ sẵn ở tòa lâu đài.",
+      "jpname": "モノローグ",
+      "jptext": "機内での丁重なサービスに恐縮しつつ、\nすごい速さで空を超え、向かった先では……\n清楚に微笑む彼女が、お城で待っていた。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Chào mừng hai người đã đến chơi! Tôi xin nhiệt liệt hoan nghênh hai vị.",
+      "jpname": "ファインモーション",
+      "jptext": "ようこそお越しくださいました！\n心より歓迎いたしますわ。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Mà nói đúng hơn là...... tự dưng lại bắt hai người phải lặn lội đường xa tới tận đây, thật xin lỗi quá!",
+      "jpname": "ファインモーション",
+      "jptext": "というより……急に遠路はるばる\n来てもらうことになってしまって、\nごめんなさい！"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Đúng vào lúc tôi có công vụ bắt buộc phải xử lý ở bên này nên đành phải làm vậy...... Chuyến bay vừa rồi có điều gì bất tiện không nhỉ?",
+      "jpname": "ファインモーション",
+      "jptext": "どうしてもこちらでやらなければならない\n公務が詰まっているタイミングで……\n空の旅、不便はなかったかな？",
+      "choice_data_list": [
+        "Kh, không không, hoàn toàn không có gì đâu ạ......!"
+      ],
+      "jpchoice_data_list": [
+        "い、いえいえ全然……！"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "D, dạ vâng, mọi thứ vô cùng thoải mái dễ chịu ạ. ......Ờm.",
+      "jpname": "エアメサイア",
+      "jptext": "え、ええ、その、大変快適でございました。\n……えぇと。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Fine Motion-sama. Em xin chân thành cảm ơn người đã mời tới đây. Em rất mong được lắng nghe câu chuyện của người――",
+      "jpname": "エアメサイア",
+      "jptext": "ファインモーションさま。\nお招きいただき……感謝申し上げます。\nぜひお話を、お伺いしたく――",
+      "color_text_info_list": [
+        "Fine Motion"
+      ],
+      "jpcolor_text_info_list": [
+        "ファインモーション"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Fufu, đừng có câu nệ trang trọng thế chứ! Hãy cứ trò chuyện thoải mái với tư cách là tiền bối và hậu bối trong học viện đi nào.",
+      "jpname": "ファインモーション",
+      "jptext": "ふふっ、そんなにかしこまらないで！\nぜひ学園の先輩後輩として、\nお話しさせてくださいな。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Cả Groove-san cũng nhắn nhủ...... với lại Shakur cũng kể nữa♪ Tôi nghe nhiều chuyện về em lắm đấy, Messiah-chan.",
+      "jpname": "ファインモーション",
+      "jptext": "グルーヴさんからもだし……あとは、\nシャカールからも♪　貴方のことは\nよく聞いているよ、メサイアちゃん。",
+      "color_text_info_list": [
+        "Groove"
+      ],
+      "jpcolor_text_info_list": [
+        "グルーヴ"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Là về chủ đề \"huyết thống\" đúng không nào. Nếu có điều gì tôi có thể truyền đạt lại được, rất sẵn lòng luôn!",
+      "jpname": "ファインモーション",
+      "jptext": "『血』について、だったよね。\n私に伝えられることがあるのなら、ぜひ！"
+    },
+    {
+      "name": "",
+      "text": "Và rồi, Fine Motion――Mã Nương Tiara năm xưa từng bất bại chinh phục cả \"Shuka Sho\" lẫn \"Queen Elizabeth II Cup\", khẽ mỉm cười đầy cao quý.",
+      "jpname": "モノローグ",
+      "jptext": "そうして、ファインモーション――かつて\n『秋華賞』『エリザベス女王杯』を無敗で\n制したティアラウマ娘は、高貴に微笑んだ。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Phải rồi nhỉ, \"huyết thống\"...... hay nói cách khác là \"gia tộc\" thì sao nhỉ.",
+      "jpname": "ファインモーション",
+      "jptext": "そうだね、『血』……\nあるいは『家』と言い換えるならば。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Điều mà tổ tiên đã gửi gắm vào trong tôi, quả nhiên vẫn là sự cao khiết――chăng.",
+      "jpname": "ファインモーション",
+      "jptext": "祖先から私に宿していただいたのは、\nやはり、高潔さ――になるかしら。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Sống thật cao quý. Giữ mình thật thanh liêm. Đó chính là định mệnh đã khắc sâu vào linh hồn tôi――và cũng là sứ mệnh của tôi.",
+      "jpname": "ファインモーション",
+      "jptext": "貴く在ること。清廉で在ること。\nそれは私の魂に刻まれた運命であり――\n使命だから。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......",
+      "jpname": "エアメサイア",
+      "jptext": "……っ。"
+    },
+    {
+      "name": "",
+      "text": "Tôi cùng Air Messiah đồng loạt nín thở. Xét về đặc thù, Học viện Tracen vốn quy tụ rất nhiều học viên xuất thân từ các gia đình thượng lưu, thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "エアメサイア共々、息を呑まされる。\n性質上、上流家庭の出が多い\nトレセン学園ではあるが――"
+    },
+    {
+      "name": "",
+      "text": "Ngay cả trong số đó, cô ấy vẫn là một trường hợp ngoại lệ đúng nghĩa. Bởi lẽ Fine Motion mang trong mình dòng máu nối dõi hoàng tộc của một quốc gia nọ cơ mà......",
+      "jpname": "モノローグ",
+      "jptext": "その中でも、彼女はまさしく規格外だ。\nファインモーションは、さる国の\n王族に連なる血の持ち主なのだから……。"
+    },
+    {
+      "name": "",
+      "text": "Để rồi gánh vác trên vai sự kỳ vọng nặng nề và to lớn hơn bất kỳ ai một cách nhẹ nhàng thanh thoát nhất――",
+      "jpname": "モノローグ",
+      "jptext": "そうして、誰より大きく、重い期待を\nあくまで軽やかに背負い抜いた――"
+    },
+    {
+      "name": "",
+      "text": "Tinh thần cao khiết vô ngần của Fine Motion đã đưa cô ấy tiến thẳng lên ngôi vị Nữ hoàng bất bại.",
+      "jpname": "モノローグ",
+      "jptext": "ファインモーションの\nどこまでも高潔な精神は、\n彼女を無敗の女王の座まで駆け上がらせた。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Thế nào nhỉ...... fufu, thật ra tôi còn muốn trò chuyện thêm thật nhiều nữa cơ. Nhưng đang vào giai đoạn quan trọng trước cuộc đua, không thể làm lãng phí thời gian của hai người được nhỉ.",
+      "jpname": "ファインモーション",
+      "jptext": "さて……ふふ、本当はもっとたくさん\nおしゃべりしていたいけれど。レース前の\n大切な時期、時間を無駄にはさせられないね。"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Thế nhưng trước khi chia tay, từ phía tôi cũng xin phép được. Tôi giới thiệu cho hai người một vị nữa được không?",
+      "jpname": "ファインモーション",
+      "jptext": "けれども最後に、私からも。\nお一方、紹介させてくださる？"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Nếu đã nhắc tới \"huyết thống\", thì quả nhiên rồi. Mã Nương mà hai người nhất định phải tìm gặp chính là――",
+      "jpname": "ファインモーション",
+      "jptext": "『血』というのならば、やっぱりね。\nキミたちが訪ねるべきウマ娘は――"
+    },
+    {
+      "name": "Quản gia của Ruby",
+      "text": "Air Messiah-sama, <username>-sama. Xin nhiệt liệt chào đón hai vị đã ghé thăm.",
+      "jpname": "ルビーの執事",
+      "jptext": "エアメサイア様、<username>様。\nようこそお越しくださいました。"
+    },
+    {
+      "name": "Quản gia của Ruby",
+      "text": "Xin mời đi lối này ạ. ――Tiểu thư Daiichi Ruby đang đợi hai vị ở bên trong.",
+      "jpname": "ルビーの執事",
+      "jptext": "こちらへどうぞ。\n――ダイイチルビーお嬢様が、お待ちです。",
+      "choice_data_list": [
+        "V, vâng ạ......!"
+      ],
+      "jpchoice_data_list": [
+        "は、はい……！"
+      ],
+      "color_text_info_list": [
+        "Daiichi Ruby"
+      ],
+      "jpcolor_text_info_list": [
+        "ダイイチルビー"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tòa lâu đài ban nãy đã khiến tôi choáng ngợp rồi, nhưng dinh thự nơi đây lại mang tới một áp lực uy nghiêm khác hẳn...... Giữa bầu không khí trang nghiêm tuyệt đối, tôi đi theo hướng dẫn tiến sâu vào bên trong.",
+      "jpname": "モノローグ",
+      "jptext": "城にも確かに圧倒されたが、\nこちらはこちらで相当な重圧を感じる……\n厳粛な気配の中、案内に従い屋敷内を進む。"
+    },
+    {
+      "name": "",
+      "text": "Phải rồi...... nhắc tới \"huyết thống\". Người mà Fine Motion đã giới thiệu cho chúng tôi chính là――",
+      "jpname": "モノローグ",
+      "jptext": "そう……『血』といえば。\nファインモーションが紹介してくれたのは――"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Cảm ơn hai vị đã không quản đường xa tới đây. Ngoài ra, việc chia sẻ trước các câu hỏi cũng đã giúp ích rất nhiều.",
+      "jpname": "ダイイチルビー",
+      "jptext": "ご足労いただき感謝申し上げます。\nまた、質問事項の事前共有も\n大変助かりました。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Kh, không có gì đâu ạ. Vì chúng em là bên đi xin quý thời gian của chị mà......!",
+      "jpname": "エアメサイア",
+      "jptext": "い、いえ。\n貴重なお時間をいただく立場ですので……！"
+    },
+    {
+      "name": "",
+      "text": "Trước Daiichi Ruby đang trang nghiêm đáp lễ, tôi lại càng thêm phần câu nệ. Dù sao thì cô ấy cũng là người kế thừa của \"Gia tộc Hoa lệ\" nổi tiếng bậc nhất――",
+      "jpname": "モノローグ",
+      "jptext": "粛々と礼を述べるダイイチルビーを前に、\nよけい恐縮してしまう。なにしろ彼女は、\nかの有名な“華麗なる一族”の後継者――"
+    },
+    {
+      "name": "",
+      "text": "Nắm giữ tầm ảnh hưởng áp đảo tới tận giới chính trị kinh tế, đồng thời còn lập nên chiến tích lẫy lừng trên đường đua, \"huyết thống\" chảy trong người cô ấy...... quá đỗi đặc biệt.",
+      "jpname": "モノローグ",
+      "jptext": "政財界にまで圧倒的な影響力を持ち、また\nレース界においても偉大な功績を残す\n彼女に宿る『血』は……あまりに特別だ。",
+      "choice_data_list": [
+        "Chính vì thế...... chúng tôi rất mong được lắng nghe câu chuyện của tiểu thư"
+      ],
+      "jpchoice_data_list": [
+        "だからこそ……ぜひ、お話を伺いたく"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "――Là về \"huyết thống\" và \"sự kế thừa\", phải không ạ.",
+      "jpname": "ダイイチルビー",
+      "jptext": "――『血』と『継承』について、でしたね。"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Nếu nói thẳng thắn, thì đó chính là truyền thống.",
+      "jpname": "ダイイチルビー",
+      "jptext": "率直に申し上げれば、伝統でしょう。"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "\"Gia tộc Hoa lệ\" đã làm rạng danh dòng máu được truyền nối từ các bậc tiền nhân vĩ đại――làm tỏa sáng ý chí ấy, và tự tay gây dựng nên cả một pho lịch sử.",
+      "jpname": "ダイイチルビー",
+      "jptext": "“華麗なる一族”は、偉大なる祖らより\n繋がった血を――その意志を輝かせ、\nひとつの歴史を築き上げて参りました。"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Chính bởi lẽ đó. Trong dòng máu chảy trong cơ thể tôi cũng mang theo sức nặng của lịch sử ấy. Niềm kiêu hãnh dệt nên truyền thống, chắc chắn đã khắc sâu vào tận xương tủy.",
+      "jpname": "ダイイチルビー",
+      "jptext": "なればこそ。\nこの身にも流れる血には、その歴史の重みが。\n伝統を紡いだ誇りが、確かに刻まれています。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Truyền thống...... Đó chính là sức mạnh đã được truyền nối tới Ruby-senpai――",
+      "jpname": "エアメサイア",
+      "jptext": "伝統……それこそが、\nルビー先輩に継がれた強さ――",
+      "color_text_info_list": [
+        "Ruby"
+      ],
+      "jpcolor_text_info_list": [
+        "ルビー"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Vâng.",
+      "jpname": "ダイイチルビー",
+      "jptext": "ええ。"
+    },
+    {
+      "name": "",
+      "text": "Và Daiichi Ruby đã khiến thứ truyền thống ấy tỏa sáng dưới hình hài của \"tốc độ\".",
+      "jpname": "モノローグ",
+      "jptext": "そしてダイイチルビーは、\nそれを『速さ』という形で輝かせた。"
+    },
+    {
+      "name": "",
+      "text": "Lịch sử của chính bản thân cô ấy khi chinh phục \"Yasuda Kinen\", \"Sprinters Stakes\" và để lại bảng thành tích áp đảo ở cự ly ngắn đã minh chứng cho tất cả......",
+      "jpname": "モノローグ",
+      "jptext": "『安田記念』、『スプリンターズS』を制し\n短距離路線にて圧倒的な戦績を残した\n彼女自身の歴史が、それを物語っている……。",
+      "color_text_info_list": [
+        "Yasuda Kinen",
+        "Sprinters Stakes"
+      ],
+      "jpcolor_text_info_list": [
+        "安田記念",
+        "スプリンターズS"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Từ mọi người...... chúng ta đã được nghe những câu chuyện vô cùng quý giá anh nhỉ.",
+      "jpname": "エアメサイア",
+      "jptext": "皆さまから……\n大変、貴重なお話が伺えましたね。",
+      "choice_data_list": [
+        "Chúng ta đã thu thập được rất nhiều \"dữ liệu\" rồi em nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "『データ』は、たくさん集められたね"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Đúng vậy ạ――",
+      "jpname": "エアメサイア",
+      "jptext": "そうですね――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(Air Groove-senpai là \"khí phách\", Fine Motion-senpai là \"sự cao khiết\", Daiichi Ruby-senpai là \"truyền thống\".)",
+      "jpname": "エアメサイア",
+      "jptext": "（エアグルーヴ先輩は『気概』、\nファインモーション先輩は『高潔さ』、\nダイイチルビー先輩は『伝統』）"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(Sự kế thừa đã được thực hiện dưới những hình hài riêng biệt...... và chắc hẳn các chị ấy cũng sẽ tiếp tục truyền nối theo cách của mình.)",
+      "jpname": "エアメサイア",
+      "jptext": "（それぞれの形で、継承は成され……\n彼女たちもまた同様に、繋いでゆくのだろう）"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(......――Thế còn mình thì sao?)",
+      "jpname": "エアメサイア",
+      "jptext": "（……――では、私は？）"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(Hình hài kế thừa mà mình có thể lựa chọn, rốt cuộc là gì――?)",
+      "jpname": "エアメサイア",
+      "jptext": "（私の取りうる、継承の形とは――？）"
+    },
+    {
+      "name": "",
+      "text": "Air Messiah chìm vào im lặng. Dữ liệu tuy đã thu thập được tương đối nhiều, nhưng――phải chăng vẫn còn thiếu một mảnh ghép cuối cùng nữa?",
+      "jpname": "モノローグ",
+      "jptext": "エアメサイアは沈黙している。\nデータはある程度集められた、が――\n最後のひと欠片が、まだ必要なのではないか？"
+    },
+    {
+      "name": "",
+      "text": "Nghĩ vậy, tôi chợt nảy ra một ý tưởng và lên tiếng đề xuất.",
+      "jpname": "モノローグ",
+      "jptext": "そう考え、ふと思い立ち、提案する。",
+      "choice_data_list": [
+        "Chẳng phải \"cuộc đua\" cũng là một cách rất tốt hay sao"
+      ],
+      "jpchoice_data_list": [
+        "『レース』だって、使えるんじゃないかな"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "! Ý anh...... là sao ạ?",
+      "jpname": "エアメサイア",
+      "jptext": "！　と……仰いますと？"
+    },
+    {
+      "name": "",
+      "text": "Ở trận đấu tiếp theo là \"Victoria Mile\", cả Rhein Kraft lẫn Daring Heart đều đã tuyên bố tham dự.",
+      "jpname": "モノローグ",
+      "jptext": "次走の『ヴィクトリアマイル』には、\nラインクラフトやデアリングハートが\n出走を表明している。"
+    },
+    {
+      "name": "",
+      "text": "Và việc dốc hết toàn lực để cạnh tranh với nhau, đối với các Mã Nương mà nói, chính là phương thức giao tiếp tuyệt vời nhất.",
+      "jpname": "モノローグ",
+      "jptext": "そして全力で競い合うことは、ウマ娘たちに\nとって、ある種最高のコミュニケーションだ。",
+      "choice_data_list": [
+        "Em cứ thử tự mình cảm nhận hình hài ẩn chứa trong họ ngay trên đường đua xem sao"
+      ],
+      "jpchoice_data_list": [
+        "彼女たちに宿る形も、肌で感じてくるといい"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......! Ra là vậy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "……！\nなるほど。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(Yêu mến Tiara, hướng tới Tiara...... Kraft-san, người sở hữu ý chí thuần khiết và tận tụy hơn ai hết, sải bước đầy tài hoa rạng rỡ.)",
+      "jpname": "エアメサイア",
+      "jptext": "（ティアラを愛し、ティアラを志す……\n誰より純粋でひたむきな意志を持ち、\n才気煥発に駆け抜けるクラフトさん）"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(Để xứng đáng với danh xưng \"Queen\", Heart-san luôn hướng về phía trước, dũng cảm đối đầu với mọi gian nan thử thách.)",
+      "jpname": "エアメサイア",
+      "jptext": "（“クイーン”の名に相応しくあるよう、\n常に上昇志向で、あらゆる困難にも\n勇敢に立ち向かうハートさん）"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(Ở Cấp Classic, họ là những chiến hữu...... đã cùng mình tranh tài vì Triple Tiara――vinh quang độc nhất vô nhị chỉ có một lần trong đời.)",
+      "jpname": "エアメサイア",
+      "jptext": "（クラシック級では、トリプルティアラを――\n一生に一度、唯一無二の栄光を掴まんと\n共に競い合った……戦友たち）"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "(Phải rồi. Nếu được chạy cùng các cậu――những người mình có thể va chạm hết mình nhất, và cảm nhận rõ ràng sức mạnh của họ hơn ai hết, thì chắc chắn......)",
+      "jpname": "エアメサイア",
+      "jptext": "（そうね。誰より本気でぶつかり合える、\n誰よりその強さを確かに感じられる\n貴方たちと走れば、きっと……）"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chắc chắn bản thân mình cũng sẽ tìm ra được hình hài kế thừa của riêng mình――!",
+      "jpname": "エアメサイア",
+      "jptext": "私も、きっと。\n私だけの継承の形を、見つけられる――！"
+    }
+  ]
+}

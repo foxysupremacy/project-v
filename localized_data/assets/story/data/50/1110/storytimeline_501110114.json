@@ -1,0 +1,638 @@
+{
+  "title": "Gắn kết tâm hồn đôi ta làm một",
+  "jptitle": "われらが魂と魂を結び合わせる",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Những ngày tháng vừa thu thập mọi dữ liệu về Cesario, vừa cùng em ấy trải qua từng khoảnh khắc thời gian――",
+      "jpname": "モノローグ",
+      "jptext": "シーザリオのあらゆるデータを集め、\n同時にあらゆる時間を共に過ごす日々が――"
+    },
+    {
+      "name": "",
+      "text": "Những ngày tháng hối hả để thấu hiểu và được thấu hiểu nhau ấy. Vào một ngày nọ, sau khi đã trôi qua tròn nửa năm――",
+      "jpname": "モノローグ",
+      "jptext": "理解し、理解される、そんな怒濤の日々が。\n始まってから半年が過ぎた、ある日。"
+    },
+    {
+      "name": "Cesario",
+      "text": "À, có chuyện này em muốn bàn với anh một chút ạ. Cuối tuần này anh có thể dành chút thời gian cho em không?",
+      "jpname": "シーザリオ",
+      "jptext": "あの、ご相談したいことがあるんです。\n今週末、お時間を頂けませんか？"
+    },
+    {
+      "name": "",
+      "text": "Và thế là, nơi em ấy dẫn tôi đến là――",
+      "jpname": "モノローグ",
+      "jptext": "そうして、連れて行かれた先は――"
+    },
+    {
+      "name": "Cesario",
+      "text": "Trước đây em từng nhắc qua với anh rồi đấy, đây là câu lạc bộ thiếu niên nơi em đang tham gia với vai trò trợ lý huấn luyện.",
+      "jpname": "シーザリオ",
+      "jptext": "以前少しお話ししましたが、\n私が指導者の補佐として関わっている\nジュニアクラブです。",
+      "choice_data_list": [
+        "Đây chính là nơi đó à!"
+      ],
+      "jpchoice_data_list": [
+        "ここがあの！"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Vâng ạ. ...Còn chuyện em muốn bàn chính là về cô bé kia――",
+      "jpname": "シーザリオ",
+      "jptext": "ええ。\n……それで相談ごとというのが、\n彼女のことなんですが――"
+    },
+    {
+      "name": "",
+      "text": "Theo hướng ngón tay Cesario chỉ, có một Mã Nương nhỏ tuổi đang mặc kệ tiếng gọi của huấn luyện viên, chạy nhảy tự do ngoài khu vực đường cỏ.",
+      "jpname": "モノローグ",
+      "jptext": "シーザリオの指さす先には、\nコーチの声もどこ吹く風といった様子で\nターフ外を好き勝手に走る幼きウマ娘がいた。"
+    },
+    {
+      "name": "Huấn luyện viên CLB",
+      "text": "Này này, đứng lại đi cháu! Ngoài khu vực tập luyện thì không được chạy hết tốc lực đâu đấy!",
+      "jpname": "クラブのコーチ",
+      "jptext": "こらこら、待ちなさい！\nトレーニング場の外では全力で走らないっ！"
+    },
+    {
+      "name": "Mã Nương rắc rối",
+      "text": "Ồn ào quá đi mất. Cháu đến đây là để được chạy mà lị!",
+      "jpname": "問題のウマ娘",
+      "jptext": "うるっさいなー。\nここには走るためにきたんだもーんっ！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Đó là cô bé mới gia nhập gần đây, thuộc tuýp cứ thích là cắm đầu chạy theo ý mình ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "最近入った子で、\n思いのままに走ってしまうタイプでして。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Bản thân em cũng là Mã Nương nên đại khái có thể hiểu được bản năng khao khát được chạy là như thế nào.",
+      "jpname": "シーザリオ",
+      "jptext": "私もウマ娘ですから、走りたいという本能が\nどういうものなのか、概ね理解できます。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Thế nhưng ở cô bé đó thì bản năng ấy lại đặc biệt mạnh mẽ. Hôm trước em ấy còn lẻn ra khỏi sân bãi rồi chạy đi tít tận đằng xa.",
+      "jpname": "シーザリオ",
+      "jptext": "けれどあの子は特にそれが強いようで。\n先日はグラウンドから抜け出して\nかなり遠くまで行ってしまって。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em cũng đã bàn với huấn luyện viên rằng trước hết phải dạy cho em ấy cách chạy an toàn đã, nhưng mà――",
+      "jpname": "シーザリオ",
+      "jptext": "まずは安全な走り方を教えなければと\nコーチとも話しているのですが――"
+    },
+    {
+      "name": "Cesario",
+      "text": "Quay lại sân tập chạy cùng cô đi em nhé? Chạy trên đường cỏ vui lắm đấy!",
+      "jpname": "シーザリオ",
+      "jptext": "帰って、グラウンドで先生と走らない？\nターフを走るのって楽しいんだよ！"
+    },
+    {
+      "name": "Mã Nương rắc rối",
+      "text": "Hứ, không thèm đâu.",
+      "jpname": "問題のウマ娘",
+      "jptext": "え、やだ。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em ấy chẳng chịu nghe lời gì cả...",
+      "jpname": "シーザリオ",
+      "jptext": "聞いてくれなくて……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em nghĩ nếu là anh, một Trainer của các Mã Nương, biết đâu sẽ có cách nào đó để tháo gỡ nút thắt này.",
+      "jpname": "シーザリオ",
+      "jptext": "ウマ娘のトレーナーである貴方なら、\n突破口をご存じなのではと思ったんです。",
+      "choice_data_list": [
+        "Ra vậy..."
+      ],
+      "jpchoice_data_list": [
+        "なるほど……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nghĩ rằng biết đâu mình có thể giúp được gì đó, tôi quyết định quan sát cô bé ấy một lúc.",
+      "jpname": "モノローグ",
+      "jptext": "力になれることがあればと、\nしばらくその子の様子を見ることにした。"
+    },
+    {
+      "name": "",
+      "text": "Phản kháng lại lời ngăn cản, rồi canh sơ hở là tìm cách lẻn đi... Quả thực, tôi hiểu tâm trạng nóng ruột của Cesario.",
+      "jpname": "モノローグ",
+      "jptext": "静止の言葉に反抗したり、\nすきを見て抜け出そうとしたり……\n確かに、焦る気持ちはわかる。"
+    },
+    {
+      "name": "",
+      "text": "Tuy nhiên, nhìn bộ dạng kia thì rõ ràng là cô bé ấy cố tình không chịu nghe――",
+      "jpname": "モノローグ",
+      "jptext": "とはいえ、あの様子だと明らかに\n意図的に聞いていない――"
+    },
+    {
+      "name": "",
+      "text": "Nghĩa là, có lẽ cô bé đang đánh giá đối phương là người không đáng để mình phải lắng nghe lời nói.",
+      "jpname": "モノローグ",
+      "jptext": "つまり、話を聞くに値しない相手だと\n判断されているのかもしれない。"
+    },
+    {
+      "name": "",
+      "text": "Nói cách khác thì――",
+      "jpname": "モノローグ",
+      "jptext": "ということは――",
+      "choice_data_list": [
+        "Chắc là nên đi từng bước một thì hơn đấy"
+      ],
+      "jpchoice_data_list": [
+        "ステップを踏んだほうがいいんじゃないかな"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trước tiên là bồi đắp mối quan hệ tin tưởng. Giúp cô bé hiểu rằng mình là đồng minh của em ấy, là người luôn mong muốn em ấy trưởng thành khỏe mạnh.",
+      "jpname": "モノローグ",
+      "jptext": "まず、信頼関係を育む。\n彼女の味方であり、健やかな成長を\n願っている立場であることを理解してもらう。"
+    },
+    {
+      "name": "",
+      "text": "Làm được thế thì chuyện quy tắc có lẽ cũng sẽ dễ dàng được cô bé tiếp thu hơn.",
+      "jpname": "モノローグ",
+      "jptext": "そうすれば、ルールの話もすんなりと\n聞いてもらえるようになるかもしれない。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Ra vậy... Đúng là góc nhìn mang đậm chất 'Trainer' thật đấy ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "なるほど……。\n『トレーナー』らしい着眼点ですね。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Thế nhưng... việc bồi đắp niềm tin không phải là chuyện một sớm một chiều có thể làm được.",
+      "jpname": "シーザリオ",
+      "jptext": "けれど……信頼関係を育むというのは、\n一朝一夕では叶わぬものです。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Trái lại, ý chí muốn được chạy của cô bé đó lại rất mãnh liệt. Cứ để mặc thế thì không chừng em ấy sẽ làm những thử thách nguy hiểm hơn nữa mất...",
+      "jpname": "シーザリオ",
+      "jptext": "対して、あの子の走りたいという意思は強い。\n放っておけばもっと危険なチャレンジも\nしてしまいかねません……。",
+      "choice_data_list": [
+        "Ừm..."
+      ],
+      "jpchoice_data_list": [
+        "うーん……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tóm lại ý em ấy là muốn đảm bảo an toàn cho cô bé trước rồi mới từ từ bồi đắp lòng tin sau, phải không nhỉ.",
+      "jpname": "モノローグ",
+      "jptext": "ともかく身の安全を確保してから\n徐々に信頼関係を育んでいきたい、\nということなのだろう。"
+    },
+    {
+      "name": "",
+      "text": "Tôi hiểu điều em ấy muốn nói. Nhưng dù vậy, nếu đã là mối quan hệ tiếp tục chỉ dạy đua cho cô bé về sau thì――",
+      "jpname": "モノローグ",
+      "jptext": "言いたいことはわかる。とはいえやはり、\n今後レースを教えていく関係であるなら――",
+      "choice_data_list": [
+        "Không, anh vẫn nghĩ nên xây dựng mối quan hệ trước thì hơn"
+      ],
+      "jpchoice_data_list": [
+        "いや、関係構築を先にしたほうがいいと思う"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Việc ép tạm vào khuôn khổ thực chất chính là đang kìm nén.",
+      "jpname": "モノローグ",
+      "jptext": "とりあえず形にハマらせるというのは\nつまり抑圧するということ。"
+    },
+    {
+      "name": "",
+      "text": "Cảm giác bất tín kiểu 'có nói cũng vô ích' ấy, về sau rất có thể sẽ để lại ảnh hưởng sâu sắc và kéo dài.",
+      "jpname": "モノローグ",
+      "jptext": "『伝えても意味がない』という不信感は\n今後、長く深く響きかねない。",
+      "choice_data_list": [
+        "Nếu đã xác định tương lai vẫn sẽ dạy bảo cô bé"
+      ],
+      "jpchoice_data_list": [
+        "今後も彼女に教えていく立場であるなら"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "............ Ra vậy, em cảm ơn anh ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "…………。\nなるほど、ありがとうございます。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Dẫu thế, xin lỗi anh. Quả nhiên về tốc độ xử lý thì em không thể nhượng bộ được...!",
+      "jpname": "シーザリオ",
+      "jptext": "とはいえ、すみません。\nやはりスピード感は譲れないのです……！"
+    },
+    {
+      "name": "",
+      "text": "...Không phải là em ấy đang cứng đầu. Giữa vẻ mặt căng cứng vẫn thoáng thấy sự do dự. Em ấy đã bị thuyết phục bởi ý kiến của tôi rồi.",
+      "jpname": "モノローグ",
+      "jptext": "……彼女は、頑なになっているわけではない。\n固い表情の中に迷いが見える。\nこちらの意見に納得できてはいるのだ。"
+    },
+    {
+      "name": "",
+      "text": "Nhưng ngay cả thế, sự an toàn của học trò là điều em ấy tuyệt đối không thể nhượng bộ. Vậy thì――",
+      "jpname": "モノローグ",
+      "jptext": "けれどそれでも、教え子の安全は絶対に\n譲れないのだろう。ならば――",
+      "choice_data_list": [
+        "Vậy thì dùng phương án dung hòa nhé",
+        "Vậy thì chọn phương án dung hòa đi em"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ、折衷案だ",
+        "じゃあ、折衷案だよ"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "...!",
+      "jpname": "シーザリオ",
+      "jptext": "……！"
+    },
+    {
+      "name": "",
+      "text": "Tôi vừa nảy ra một cách duy nhất để nhanh chóng kết nối được niềm tin.",
+      "jpname": "モノローグ",
+      "jptext": "迅速に信頼関係を結ぶ、\nそんな方法を1つだけ思いついた。",
+      "choice_data_list": [
+        "Cô bé đó muốn chạy nhanh hơn đúng không em?",
+        "Cô bé đó khao khát được chạy thật nhanh đúng không?"
+      ],
+      "jpchoice_data_list": [
+        "あの子は速く走れるようになりたいんだよな",
+        "あの子は速く走れるようになりたいんだよね"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "V-vâng ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "え、ええ。",
+      "choice_data_list": [
+        "Em hãy cõng cô bé trên lưng rồi chạy thử xem!",
+        "Hãy để cô bé lên lưng em rồi chạy một vòng đi!"
+      ],
+      "jpchoice_data_list": [
+        "君の背中に乗せて走ろう！",
+        "貴方の背中に乗せて走ろう！"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "............Trên lưng sao ạ?",
+      "jpname": "シーザリオ",
+      "jptext": "…………せなか？"
+    },
+    {
+      "name": "Mã Nương rắc rối",
+      "text": "Đỉnh quá, đỉnh quá, siêu đỉnh luôôôn! Chị ơi chị chạy nhanh kinh khủủủng!!",
+      "jpname": "問題のウマ娘",
+      "jptext": "すごいすごい、すごいすごいすごーい！\nおねえちゃんめっちゃはやーーーーい！！"
+    },
+    {
+      "name": "",
+      "text": "Bám chặt lấy lưng Cesario và đón từng cơn gió lướt qua, biểu cảm của cô bé nhỏ tuổi ấy... đúng là phấn khích tột độ!",
+      "jpname": "モノローグ",
+      "jptext": "シーザリオの背中にしがみつき、風を浴びる\n幼い彼女の表情は……大興奮そのもの！"
+    },
+    {
+      "name": "",
+      "text": "Phải, phương pháp nhanh gọn nhất chính là 'cho cô bé thấy rõ tài năng chạy đua để cô bé nảy sinh lòng kính trọng'.",
+      "jpname": "モノローグ",
+      "jptext": "そう、手っ取り早い方法とは、\n『レースの腕前をわかりやすく見せて\n尊敬してもらう』という方法だった。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nào, vậy thì giờ sẽ chạy nhanh hơn nữa nhé...!",
+      "jpname": "シーザリオ",
+      "jptext": "よーし、\nそれじゃあ、もっと速く……！"
+    },
+    {
+      "name": "",
+      "text": "Cesario bung hết tốc lực lao vút đi. Nụ cười rạng rỡ bừng nở, còn Mã Nương nhỏ thì reo hò đầy phấn khích.",
+      "jpname": "モノローグ",
+      "jptext": "フルスロットルで駆け抜けていくシーザリオ。\n笑顔が弾け、興奮で叫ぶ幼きウマ娘。"
+    },
+    {
+      "name": "",
+      "text": "Đến khi chạy thêm một vòng đường cỏ rồi quay trở lại, cô bé đã quấn quýt lấy Cesario hoàn toàn.",
+      "jpname": "モノローグ",
+      "jptext": "ターフをもう1周して帰ってくる頃には、\nもうすっかりシーザリオに懐いていた。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nào, vậy chúng ta ngoắc tay hứa nhé. Phải biết nghe lời huấn luyện viên và cô đấy.",
+      "jpname": "シーザリオ",
+      "jptext": "それじゃあ、お約束しましょう。\nコーチや私の言うことは聞くこと。"
+    },
+    {
+      "name": "Mã Nương rắc rối",
+      "text": "Vâng ạ.",
+      "jpname": "問題のウマ娘",
+      "jptext": "うんっ。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Chạy bao nhiêu cũng được, nhưng phải chạy trên đường cỏ cơ. Nhé?",
+      "jpname": "シーザリオ",
+      "jptext": "たくさん走ってもいいけど、\nターフで走ること。ね？"
+    },
+    {
+      "name": "Mã Nương rắc rối",
+      "text": "Vâng, em biết rồi mà! Này chị ơi, mau dạy em cách chạy nhanh đi!",
+      "jpname": "問題のウマ娘",
+      "jptext": "うんっ、わかった！\nねえ、それよりはやく走り方教えて～！"
+    },
+    {
+      "name": "",
+      "text": "Và rồi trên đường về nhà, khi đã nhìn thấy hy vọng cho tương lai và thở phào nhẹ nhõm――",
+      "jpname": "モノローグ",
+      "jptext": "そして、今後への希望が見え、\n胸をなでおろしていた帰り道――"
+    },
+    {
+      "name": "Cesario",
+      "text": "...À này anh. Nếu được thì tối nay chúng ta đi ăn cùng nhau nhé ạ?",
+      "jpname": "シーザリオ",
+      "jptext": "……あの。\nよかったら今夜、お食事しませんか？"
+    },
+    {
+      "name": "Cesario",
+      "text": "Thực ra, có một chuyện em muốn xin lỗi anh.",
+      "jpname": "シーザリオ",
+      "jptext": "実は、謝りたいことがあるんです。"
+    },
+    {
+      "name": "Cesario",
+      "text": "...Anh còn nhớ chuyện trước Trận ra mắt, em đã đánh trống lảng tránh né câu chuyện với Trainer không ạ?",
+      "jpname": "シーザリオ",
+      "jptext": "……デビュー戦前、トレーナーに\n話をごまかしたこと、覚えていますか？",
+      "choice_data_list": [
+        "...!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Làm sao mà quên được chứ. Chuyện xảy ra ngay trên đường đến trường đua lúc đó.",
+      "jpname": "モノローグ",
+      "jptext": "忘れもしない。\nレース場へ向かっている最中のことだった。"
+    },
+    {
+      "name": "Cesario",
+      "text": "À không, xin lỗi anh.",
+      "jpname": "シーザリオ",
+      "jptext": "あっ、いえ。すみません。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Chẳng phải chuyện gì to tát đâu ạ. Anh đừng để tâm làm gì.",
+      "jpname": "シーザリオ",
+      "jptext": "大したことではありませんから。\nお気になさらないでください。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Lúc ấy, những thứ mà Trainer đã chuẩn bị cho em kỳ công hơn tưởng tượng gấp bội phần.",
+      "jpname": "シーザリオ",
+      "jptext": "あの時、トレーナーがご用意してくださった\nものが、想像の何倍も手の込んだもので。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Trước công sức đó, bất chợt em cảm thấy rùng mình sợ hãi.",
+      "jpname": "シーザリオ",
+      "jptext": "その労力に、ふと恐ろしくなったんです。"
+    },
+    {
+      "name": "Cesario",
+      "text": "'Mình đang kéo cả một con người vào giấc mơ viển vông của bản thân――'",
+      "jpname": "シーザリオ",
+      "jptext": "『自分の途方もない夢に\n1人の人間を巻き込んでしまっている――』"
+    },
+    {
+      "name": "Cesario",
+      "text": "'Mình phải chịu trách nhiệm mới được.'",
+      "jpname": "シーザリオ",
+      "jptext": "『責任を取らなければ、と。』"
+    },
+    {
+      "name": "Cesario",
+      "text": "Thật đáng xấu hổ, mãi đến lúc đó em mới lần đầu tiên nhận ra sức nặng của việc kéo anh đồng hành cùng em suốt cả cuộc đời này.",
+      "jpname": "シーザリオ",
+      "jptext": "恥ずかしながらあの時ようやく初めて、\n生涯かけて貴方を巻き込むという\nことの重大さに気づいたのです。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em thấy mình nhất định phải nỗ lực, và đồng thời cũng nghĩ rằng không được để anh nhận ra nỗi lòng này của em.",
+      "jpname": "シーザリオ",
+      "jptext": "私が努力をしなければと感じ、同時にこの\n心を悟らせてはならないとも思いました。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Vì thế, lúc đó em đã... buột miệng đánh trống lảng mất.",
+      "jpname": "シーザリオ",
+      "jptext": "だから、あの時は……\n咄嗟にごまかしてしまいました。"
+    },
+    {
+      "name": "",
+      "text": "...Cuối cùng tôi cũng đã thông suốt. Hiểu vì sao Cesario lại nhạy cảm với việc được người khác quan tâm đến thế.",
+      "jpname": "モノローグ",
+      "jptext": "……ようやく合点がいった。シーザリオが\nなぜ気遣われることに敏感だったのか。"
+    },
+    {
+      "name": "",
+      "text": "Tại sao em ấy không thích phơi bày nội tâm――",
+      "jpname": "モノローグ",
+      "jptext": "心の内をさらけ出すことを好まず――"
+    },
+    {
+      "name": "",
+      "text": "Và hầu như chưa bao giờ để lộ nét mặt u ám trước mặt tôi.",
+      "jpname": "モノローグ",
+      "jptext": "暗い表情を、\nこちらにほとんど見せなかったのか。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Đã khiến anh phải cảm thấy khó chịu, em thành thật xin lỗi ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "不快な思いをさせてしまい、\n申し訳ございませんでした。",
+      "choice_data_list": [
+        "Không..."
+      ],
+      "jpchoice_data_list": [
+        "いや……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dù nói là em ấy thấy có trách nhiệm, nhưng nếu tôi là một Trainer đủ đáng tin cậy thì có lẽ đã chẳng nảy sinh lựa chọn phải giấu giếm rồi.",
+      "jpname": "モノローグ",
+      "jptext": "責任を感じたとはいえ、自分が頼れる\nトレーナーであれば、隠すべきだという\n選択肢は生まれなかったかもしれない。",
+      "choice_data_list": [
+        "Chính anh mới là người không đủ đáng tin cậy, thật sự xin lỗi em"
+      ],
+      "jpchoice_data_list": [
+        "こちらこそ頼りになれなくて、本当にごめん"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Ngay từ khoảnh khắc trở thành Trainer của em ấy, nói quá lên một chút thì tôi đã gửi gắm cả vận mệnh mình cho Cesario rồi. Tôi đã chuẩn bị sẵn tinh thần.",
+      "jpname": "モノローグ",
+      "jptext": "トレーナーになった時点で、大げさに言えば\n運命はシーザリオに託したのだ。\n覚悟はできている。",
+      "choice_data_list": [
+        "Từ nay về sau, mong em hãy cứ nói hết mọi chuyện với anh nhé"
+      ],
+      "jpchoice_data_list": [
+        "これからは、どうか何でも話して欲しい"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vừa kìm nén nỗi hối tiếc vì ít nhất cho đến tận giờ phút này mình vẫn chưa làm được như vậy, tôi nói ra câu đó thì――",
+      "jpname": "モノローグ",
+      "jptext": "少なくとも今の今までそうあれていなかった\n悔しさをかみ殺しながらそう言うと――"
+    },
+    {
+      "name": "Cesario",
+      "text": "...Em có thể nói hết mọi chuyện chứ ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "……なんでも話せますとも。",
+      "choice_data_list": [
+        "...Hả?"
+      ],
+      "jpchoice_data_list": [
+        "……え？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Tình huống ngay lúc này chính là bằng chứng rõ ràng nhất đấy ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "今のこの状況が、何よりの証拠ですよ。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Anh hiểu em hơn bất kỳ ai hết. Hôm nay em lại càng cảm nhận sâu sắc điều đó hơn nữa.",
+      "jpname": "シーザリオ",
+      "jptext": "貴方は誰より私を知っている。\n今日は特に強くそう感じたんです。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Lúc bàn về cô bé kia, anh đã chẳng hề do dự mà chọn phương án dung hòa đúng không ạ?",
+      "jpname": "シーザリオ",
+      "jptext": "あの子について話し合った時、\n貴方は迷わず折衷案を取りましたよね？"
+    },
+    {
+      "name": "Cesario",
+      "text": "Anh đã nhìn thấu ngay lập tức sự mâu thuẫn trong lòng em――vừa tuyệt đối không muốn nhượng bộ, lại vừa muốn tôn trọng chủ trương của anh.",
+      "jpname": "シーザリオ",
+      "jptext": "私がどうしても譲れない一方で、\n貴方の主張を尊重したいという\n矛盾を抱えていたことを瞬時に見抜いて。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em ít khi có được trải nghiệm như vậy lắm, nên thấy vui lạ thường, lòng cứ rộn ràng xốn xang mãi――",
+      "jpname": "シーザリオ",
+      "jptext": "そんな経験があまりないので、\nなんだかすごく嬉しくて、くすぐったくて――"
+    },
+    {
+      "name": "Cesario",
+      "text": "Gần đây, em hay nghĩ thế này lắm ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "最近、こんなことを思うんです。"
+    },
+    {
+      "name": "Cesario",
+      "text": "'Người này rồi sẽ có ngày thấu hiểu tất tần tật mọi thứ về mình mất thôi'",
+      "jpname": "シーザリオ",
+      "jptext": "『このヒトはいずれ、\n私のことを全て理解してしまう』"
+    },
+    {
+      "name": "Cesario",
+      "text": "'Cho nên, có cố che đậy thế nào cũng vô nghĩa cả'",
+      "jpname": "シーザリオ",
+      "jptext": "『だから、取り繕っても意味がないのだと』"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hihi. Kỳ lạ thật anh nhỉ. Không ngờ có lúc sự cam chịu lại khiến lòng nhẹ nhõm đến thế.",
+      "jpname": "シーザリオ",
+      "jptext": "ふふっ。変ですよね。\n諦めが心を軽くすることがあるなんて。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Không ngờ việc được người khác thấu hiểu... lại trở thành niềm an tâm đến vậy.",
+      "jpname": "シーザリオ",
+      "jptext": "知られることが……安心になるなんて。",
+      "choice_data_list": [
+        "............"
+      ],
+      "jpchoice_data_list": [
+        "…………"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Vậy nên bây giờ, em đã có thể tâm sự mọi chuyện cùng anh rồi ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "だから私はもう、\n何でも話せてしまうんです。"
+    },
+    {
+      "name": "",
+      "text": "Trước đôi mắt nhìn thẳng vào tôi ấy――tất cả những gì chất chứa tận đáy lòng tôi chợt trào dâng.",
+      "jpname": "モノローグ",
+      "jptext": "真っすぐにこちらを見てくれる瞳に――\n心の底にあったものがあふれ出てきた。"
+    },
+    {
+      "name": "",
+      "text": "Cơn giận bản thân, sự sốt ruột, nỗi bất an vì ngày xưa chỉ biết tán dương chứ chẳng thể làm cây gậy chống cho em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "賞賛するばかりで彼女の杖となれなかった\n己への怒り、焦り、不安。"
+    },
+    {
+      "name": "",
+      "text": "Để sánh bước ngang hàng, để góp phần giúp sức cho em ấy. Chuỗi ngày thu thập, phân tích, nạp kiến thức rồi chạy đôn chạy đáo, không ngừng đối diện cùng em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "横に並ぶために、彼女の一助となるために。\n集め、分析し、知識を仕入れて駆けまわり、\n彼女と向き合い続けたこれまでの日々が。"
+    },
+    {
+      "name": "",
+      "text": "Giờ đây, cuối cùng trong một khoảnh khắc chẳng ngờ tới――",
+      "jpname": "モノローグ",
+      "jptext": "今ようやく、思わぬうちに――",
+      "choice_data_list": [
+        "Anh... đã có thể đứng ngang hàng bên cạnh em chưa nhỉ",
+        "Anh... đã có thể sánh bước bên em rồi phải không"
+      ],
+      "jpchoice_data_list": [
+        "俺は……君の隣に並べたのかな",
+        "私は……貴方の隣に並べたのかな"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Thật là... Anh đang làm vẻ mặt gì thế kia ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "もう……なんて顔をしているんですか。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Tất nhiên rồi ạ. Từ nay về sau và mãi mãi, vị trí bên cạnh em chính là nơi thuộc về anh.",
+      "jpname": "シーザリオ",
+      "jptext": "もちろん。これから先もずっと、\n私の隣は貴方の居場所です。"
+    }
+  ]
+}

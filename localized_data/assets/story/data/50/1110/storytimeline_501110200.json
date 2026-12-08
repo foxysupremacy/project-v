@@ -1,0 +1,408 @@
+{
+  "title": "Hướng tới Trận ra mắt",
+  "jptitle": "デビュー戦にむけて",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Hôm nay chính là Trận ra mắt, ngày mở màn không thể nào quên!",
+      "jpname": "モノローグ",
+      "jptext": "今日はまさに、\nこけら落としとも言えるデビュー戦！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Danh sách các phương pháp phân tích dữ liệu để thấu hiểu dáng chạy của em... sao ạ?",
+      "jpname": "シーザリオ",
+      "jptext": "私の走りを知るための\nデータ分析手法リスト……ですか？",
+      "choice_data_list": [
+        "Ừ!",
+        "Ừm!"
+      ],
+      "jpchoice_data_list": [
+        "ああ！",
+        "うん！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thực ra, có một chuyện tôi đã cân nhắc từ khoảng thời gian trước đây rồi.",
+      "jpname": "モノローグ",
+      "jptext": "実は、\nしばらく前から考えていたことがあった。",
+      "choice_data_list": [
+        "Anh muốn hiểu sâu hơn về dáng chạy của Cesario",
+        "Anh muốn tìm hiểu thật sâu về dáng chạy của em"
+      ],
+      "jpchoice_data_list": [
+        "シーザリオの走りへの理解を深めたいんだ",
+        "シーザリオの走りへの理解を深めたいの"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Về dáng chạy của em... ạ?",
+      "jpname": "シーザリオ",
+      "jptext": "私の走りを……？"
+    },
+    {
+      "name": "",
+      "text": "Khoảng vài tuần trước, tôi đã tìm gặp một vài Trainer――trong đó có cả Trainer mới đầy tài năng Aoi Kiryuin――để xin tham khảo ý kiến về một chuyện.",
+      "jpname": "モノローグ",
+      "jptext": "数週間ほど前、優秀な新人トレーナーである\n桐生院葵トレーナーを始めとした\n数名のトレーナーに、ある相談をしていた。",
+      "color_text_info_list": [
+        "Aoi Kiryuin"
+      ],
+      "jpcolor_text_info_list": [
+        "桐生院葵"
+      ]
+    },
+    {
+      "name": "Trainer Kiryuin",
+      "text": "...Tôi hiểu rồi. Vậy tóm lại là――",
+      "jpname": "桐生院トレーナー",
+      "jptext": "……なるほど。\nつまりまとめると――"
+    },
+    {
+      "name": "Trainer Kiryuin",
+      "text": "Khái niệm 'người thầy' mà Cesario-san nhắc tới chính là người dạy nền tảng cơ bản của bước chạy.",
+      "jpname": "桐生院トレーナー",
+      "jptext": "シーザリオさんの言う『先生』とは\n走りの基礎を教える存在。"
+    },
+    {
+      "name": "Trainer Kiryuin",
+      "text": "Vì vậy, các học trò tương lai của bạn ấy nhiều khả năng sẽ sở hữu lối chạy dựa trên nền tảng từ bạn ấy.",
+      "jpname": "桐生院トレーナー",
+      "jptext": "だから彼女の未来の教え子は、\n彼女を基にした走り方となる可能性が高い。"
+    },
+    {
+      "name": "Trainer Kiryuin",
+      "text": "Để giúp những đứa trẻ tương lai ấy giành chiến thắng, chúng ta phải thấu hiểu dáng chạy gốc――tức là của 'Cesario'――hơn bất kỳ ai khác.",
+      "jpname": "桐生院トレーナー",
+      "jptext": "そんな未来の子たちを勝たせていく\nためには、基となる“シーザリオ”の\n走りを誰よりわかっていなければいけない。"
+    },
+    {
+      "name": "Trainer Kiryuin",
+      "text": "Bởi thế nên bạn mới muốn đào sâu sự thấu hiểu về dáng chạy của bạn ấy... đúng không ạ?",
+      "jpname": "桐生院トレーナー",
+      "jptext": "だから、彼女の走りに関する理解を深めたい\n……と、いうことですね？",
+      "choice_data_list": [
+        "Đúng như vậy đấy!"
+      ],
+      "jpchoice_data_list": [
+        "そういうことです！"
+      ]
+    },
+    {
+      "name": "Trainer kỳ cựu A",
+      "text": "Ra là thế. Đúng là hay giống thật đấy. Chuyện nhìn thấy một dáng chạy quen quen cứ như từng thấy ở đâu rồi xảy ra như cơm bữa ấy mà...",
+      "jpname": "中堅トレーナーA",
+      "jptext": "なるほどなぁ。たしかに似ますよね。\nどこかで見た走りだってなることなんか\nしょっちゅうあるし……。"
+    },
+    {
+      "name": "Trainer kỳ cựu B",
+      "text": "Từ tư thế đến thói quen nhỏ, thái độ với việc chạy, thậm chí nhiều khi đến cả lối chạy cũng giống một cách kỳ lạ nữa chứ.",
+      "jpname": "中堅トレーナーB",
+      "jptext": "フォームに癖、走りに対する姿勢、\nときに不思議と脚質なんかも、ね。"
+    },
+    {
+      "name": "Trainer kỳ cựu A",
+      "text": "Vậy nên nếu hiểu rõ về 'người thầy' hơn, thì các học trò sau này cũng sẽ tiến bộ hơn hẳn, đúng là thế thật.",
+      "jpname": "中堅トレーナーA",
+      "jptext": "だから『先生』をより理解できていれば\nその分教え子だって伸びる、ってことですね。"
+    },
+    {
+      "name": "Trainer Kiryuin",
+      "text": "Vậy mức độ thấu hiểu mà bạn dự định hướng tới là sâu đến đâu ạ?",
+      "jpname": "桐生院トレーナー",
+      "jptext": "その理解というのは\nどの程度の深度を想定されているんですか？",
+      "choice_data_list": [
+        "Triệt để hết mức có thể...!"
+      ],
+      "jpchoice_data_list": [
+        "可能な限り、徹底的に……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Để có thể kết nối với phương pháp hướng dẫn tốt hơn trong tương lai, tôi sẵn sàng làm bất cứ điều gì.",
+      "jpname": "モノローグ",
+      "jptext": "未来で行うよりよい指導に繋げるためには、\nいかなることでもやってしまいたかった。"
+    },
+    {
+      "name": "Trainer Kiryuin",
+      "text": "Hiểu rồi ạ. Triệt để hết mức...",
+      "jpname": "桐生院トレーナー",
+      "jptext": "なるほど。徹底的に……。",
+      "choice_data_list": [
+        "Vì thế, tôi rất muốn được mượn sức của mọi người"
+      ],
+      "jpchoice_data_list": [
+        "そこで、みなさんの力を借りたくて"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Về phương pháp phân tích, tạm thời tôi đã liệt kê ra những thứ nằm trong phạm vi mình có thể nghĩ tới. Nhưng như vậy vẫn còn chưa đủ.",
+      "jpname": "モノローグ",
+      "jptext": "分析の手法として、ひとまず考えられる\n範囲のものはリストアップしていた。\nしかし、まだまだ足りてはいない。",
+      "choice_data_list": [
+        "Xin lỗi vì đã làm phiền, mong mọi người giúp đỡ tôi nhé!"
+      ],
+      "jpchoice_data_list": [
+        "すみませんが、よろしくお願いします！"
+      ]
+    },
+    {
+      "name": "Trainer kỳ cựu A",
+      "text": "Tất nhiên rồi, lúc khó khăn thì giúp đỡ lẫn nhau là chuyện đương nhiên mà!",
+      "jpname": "中堅トレーナーA",
+      "jptext": "もちろん、困ったときはお互い様ですから！"
+    },
+    {
+      "name": "Trainer Kiryuin",
+      "text": "À nhắc mới nhớ, trong buổi hội thảo hôm trước tôi có cơ hội được nghe giới thiệu về các công nghệ mới nhất đấy――",
+      "jpname": "桐生院トレーナー",
+      "jptext": "そういえば私、先日の研究会で最新技術に\nついてのお話を聞く機会があって――"
+    },
+    {
+      "name": "",
+      "text": "Thế là, nhờ có sự hợp tác của các đồng nghiệp, tôi đã tập hợp được các phương pháp thu thập và phân tích dữ liệu từ rất nhiều góc độ khác nhau!",
+      "jpname": "モノローグ",
+      "jptext": "こうして、同僚らの協力もあり\n様々な角度から、データ収集方法と\nデータ分析手法を集めることができた！"
+    },
+    {
+      "name": "",
+      "text": "Từ thiết bị đeo thông minh tối tân nhất, phân tích dữ liệu bằng AI, phân tích chuyển động 2D và 3D, cho đến cả phân tích dinh dưỡng trong khẩu phần ăn――",
+      "jpname": "モノローグ",
+      "jptext": "最新鋭のウェアラブルデバイスやAIを\n用いたデータ分析、2次元・3次元動作\n分析に、食内容の栄養分析など――"
+    },
+    {
+      "name": "",
+      "text": "Tôi sàng lọc những phương pháp khả thi từ khối thông tin khổng lồ đó, rồi xúc tiến chuẩn bị cho quá trình tập luyện.",
+      "jpname": "モノローグ",
+      "jptext": "膨大な情報から実行可能なものを精査し、\nトレーニングに向け準備を進めたのだ。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Vậy nên... mới nhiều đến mức này đây ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "それで……この量が。",
+      "choice_data_list": [
+        "Anh muốn áp dụng chúng vào quá trình tập luyện sắp tới"
+      ],
+      "jpchoice_data_list": [
+        "今後のトレーニングで活用していきたいんだ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tất nhiên, đó là trong trường hợp Cesario không thấy phiền lòng thôi...",
+      "jpname": "モノローグ",
+      "jptext": "もちろん、シーザリオが\n嫌でなければの話なのだが……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Chuyện đó thì dĩ nhiên là em rất biết ơn rồi ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "それはもちろん、ありがたいお話です。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nhưng mà nhiêu đây thì... Chắc hẳn anh đã phải vất vả lắm mới chuẩn bị được nhỉ...",
+      "jpname": "シーザリオ",
+      "jptext": "それにしてもこれは……。\nすごく、大変だったんじゃ……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "............",
+      "jpname": "シーザリオ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Cesario",
+      "text": "......",
+      "jpname": "シーザリオ",
+      "jptext": "……。",
+      "choice_data_list": [
+        "...? Cesario?"
+      ],
+      "jpchoice_data_list": [
+        "……？シーザリオ？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chẳng lẽ có chỗ nào chưa ổn hay thiếu sót sao?",
+      "jpname": "モノローグ",
+      "jptext": "何か不備があったのだろうか？"
+    },
+    {
+      "name": "Cesario",
+      "text": "À, không có gì đâu ạ. Em xin lỗi.",
+      "jpname": "シーザリオ",
+      "jptext": "あっ、いえ。すみません。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Chẳng phải chuyện gì to tát đâu ạ. Anh đừng để tâm làm gì.",
+      "jpname": "シーザリオ",
+      "jptext": "大したことではありませんから。\nお気になさらないでください。",
+      "choice_data_list": [
+        "...Vậy à",
+        "...Thế à"
+      ],
+      "jpchoice_data_list": [
+        "……そうか",
+        "……そう"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Là vì em ấy ngại làm phiền, hay là tôi vẫn chưa trở thành một người đủ đáng để em ấy tin tưởng nhỉ.",
+      "jpname": "モノローグ",
+      "jptext": "気遣いか、もしくはまだ、\n信頼に値する相手となれていないのか。"
+    },
+    {
+      "name": "",
+      "text": "Dẫu trong lòng thoáng gợn một chút hụt hẫng, tôi cũng chẳng thể mở lời gặng hỏi thêm điều gì nữa.",
+      "jpname": "モノローグ",
+      "jptext": "一抹の寂しさは感じつつ、かといって\nそれ以上、言葉を繋ぐことはできなかった。"
+    },
+    {
+      "name": "Cesario",
+      "text": "――Vâng, mời anh dùng ạ. Đồ ăn nhẹ đấy ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "――はい、どうぞ。軽食です。",
+      "choice_data_list": [
+        "Cho anh à?",
+        "Dành cho anh sao?"
+      ],
+      "jpchoice_data_list": [
+        "俺に？",
+        "私に？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Vì ngoài kia có bán nên em mua luôn ạ. Em nghĩ chắc tầm này anh cũng sắp đói bụng rồi. Bên trong có cả trà và khăn ướt nữa đấy ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "お外で売っていたので。\nそろそろお腹がすくかなと思って。\nお茶と、お手拭きも入っています。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Vì em chưa biết khẩu vị của anh ra sao. Mong là không có món nào anh ghét ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "お好みのものがわからなくって。\nお嫌いでなければよいのですが。"
+    },
+    {
+      "name": "",
+      "text": "Nhìn vào chiếc túi em ấy đưa, bên trong là những món ăn nhẹ trông rất ngon miệng với khẩu phần vừa vặn.",
+      "jpname": "モノローグ",
+      "jptext": "手渡された袋を覗くと、美味しそうな軽食が\nちょうどよい量入っていた。",
+      "choice_data_list": [
+        "Ấy chết...! Xin lỗi vì đã để em phải bận tâm nhé"
+      ],
+      "jpchoice_data_list": [
+        "いや……！気を使わせてごめん"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Không có gì đâu ạ, tại em cũng muốn ra ngoài đi dạo một chút nên tiện thể mua luôn thôi.",
+      "jpname": "シーザリオ",
+      "jptext": "いえ、私が少し出歩きたかったので、\nそのついでです。"
+    },
+    {
+      "name": "Cesario",
+      "text": "...Chẳng hiểu sao lòng em cứ bồn chồn không yên. Dù sao cũng là Trận ra mắt hằng ao ước bấy lâu mà.",
+      "jpname": "シーザリオ",
+      "jptext": "……なんだかそわそわしちゃって。\nなにしろ、念願のデビュー戦ですから。",
+      "choice_data_list": [
+        "Vậy à...",
+        "Thế à..."
+      ],
+      "jpchoice_data_list": [
+        "そうか……",
+        "そっか……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vì vẻ ngoài em ấy vẫn điềm đạm y hệt ngày thường nên tôi đã chẳng hề nhận ra chút nào...",
+      "jpname": "モノローグ",
+      "jptext": "あまりに普段通り穏やかな姿だったので、\nまったく気づいてあげられなかった……。",
+      "choice_data_list": [
+        "Nếu là Cesario thì nhất định ổn thôi!",
+        "Cesario nhất định sẽ làm tốt thôi mà!"
+      ],
+      "jpchoice_data_list": [
+        "シーザリオなら大丈夫だ！",
+        "シーザリオなら大丈夫！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Vì có anh ở bên cạnh đây rồi, hãy cùng nhau cố gắng nhé. Khi tôi nói vậy thì――",
+      "jpname": "モノローグ",
+      "jptext": "隣にいるから一緒に頑張ろう。\nそう伝えると――"
+    },
+    {
+      "name": "Cesario",
+      "text": "A...",
+      "jpname": "シーザリオ",
+      "jptext": "あ……。"
+    },
+    {
+      "name": "",
+      "text": "Nét mặt dịu dàng bỗng chốc trở nên nghiêm nghị hẳn lại.",
+      "jpname": "モノローグ",
+      "jptext": "柔らかな表情がすっと引き締まる。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em thành thật xin lỗi ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "申し訳ございません。",
+      "choice_data_list": [
+        "(...'Xin lỗi' sao?)"
+      ],
+      "jpchoice_data_list": [
+        "（……“申し訳ございません”？）"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Đúng là như anh nói. Em mà lại để bản thân bồn chồn thế này thì...",
+      "jpname": "シーザリオ",
+      "jptext": "そうですね。\n私がそわついていては……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em cảm ơn anh nhiều ạ. Tinh thần em đã vững vàng trở lại rồi.",
+      "jpname": "シーザリオ",
+      "jptext": "感謝します。\n気が引き締まりました。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Đích nhắm của em là Triple Tiara. Không thể nào sảy chân ngay tại đây được.",
+      "jpname": "シーザリオ",
+      "jptext": "望むべくはトリプルティアラ。\nここで躓くわけにはいきません。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Trước mắt là một chiến thắng. Rồi tiến tới trận khởi động dẫn đường vào 'Oka Sho'.",
+      "jpname": "シーザリオ",
+      "jptext": "まず一勝。\nそして『桜花賞』へと続く前哨戦へ。",
+      "color_text_info_list": [
+        "Oka Sho"
+      ],
+      "jpcolor_text_info_list": [
+        "桜花賞"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Từng bước, từng bước một thật vững chắc. Em phải tiến bước về phía tương lai.",
+      "jpname": "シーザリオ",
+      "jptext": "一歩一歩、着実に。\n未来へ進まなければ。"
+    }
+  ]
+}

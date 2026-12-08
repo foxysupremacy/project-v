@@ -1,0 +1,170 @@
+{
+  "title": "Thực đơn vươn tới đỉnh cao mạnh nhất",
+  "jptitle": "最強へ至るメニュー",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Khi có việc cần nên tôi nhắn tin cho Duramente, cô ấy hồi âm: 'Tôi đang ở khu bếp. Xin lỗi nhưng hiện tại không rảnh tay.' Tôi liền tìm đến khu bếp thì thấy—",
+      "jpname": "モノローグ",
+      "jptext": "ドゥラメンテに用事があって連絡を入れると、\n『厨房にいる。悪いが手が離せない』と\n返信があった。厨房へ向かうと――"
+    },
+    {
+      "name": "Duramente",
+      "text": "Trainer, cậu đến rồi à. Xin lỗi vì đã làm phiền cậu cất công tới đây.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "トレーナー、来てくれたのか。\nわざわざすまない。",
+      "choice_data_list": [
+        "Không có gì... Mà đống đồ ăn này là sao đây?",
+        "Không có gì... Mà sao cô lại bày nhiều món thế này?"
+      ],
+      "jpchoice_data_list": [
+        "いや……この料理、どうしたんだ？",
+        "いや……この料理、どうしたの？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trước mặt Duramente là hàng loạt món ăn được bày la liệt. Số lượng nhiều đến mức phi thường.",
+      "jpname": "モノローグ",
+      "jptext": "ドゥラメンテの前には、\n大量の料理が並んでいた。尋常ではない量だ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tôi đang làm thử thực đơn bữa ăn phù hợp với từng giai đoạn tập luyện.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "トレーニングに合わせた\n食事メニューを試作していたんだ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Đây là thực đơn cho giai đoạn xây dựng thể chất. Tập trung bổ sung đạm từ thịt, cá, trứng và đậu nành.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "こちらは体づくり期用のメニュー。\n肉・魚・卵・大豆を中心にタンパク質を摂る。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Phía trong kia là thực đơn cho giai đoạn giảm cân. Tôi tăng cường thêm rau củ và rong biển.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "奥は、減量期用のメニューだ。\n野菜・海藻類を増やしている。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Kế bên nữa là phần dành cho tăng sức bền, trước trận đua và sau trận đua.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "その隣が持久力向上用、レース前用、\nレース後用だ。",
+      "choice_data_list": [
+        "Tuyệt thật... cân bằng dinh dưỡng hoàn hảo luôn đấy",
+        "Giỏi quá... cân bằng dinh dưỡng hoàn hảo thật đấy"
+      ],
+      "jpchoice_data_list": [
+        "すごい……栄養バランス完璧だな",
+        "すごい……栄養バランス完璧だね"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Ừ. Ngoài ra, phòng trường hợp không kiếm đủ nguyên liệu, mỗi thực đơn tôi chuẩn bị sẵn 3 phương án. Mức chênh lệch dinh dưỡng cũng nằm trong sai số cho phép.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ああ。加えて、食材が揃わない場合のために、\nメニューはそれぞれ3パターンずつ用意した。\n栄養素の差異も、誤差範囲内に留めている。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Giờ thì nếm thử thôi. Nếu hương vị không đủ ngon để ăn lâu dài thì cũng vô nghĩa.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "では、味見をしよう。\n食べ続けられる味でなければ、\n意味がないからな。",
+      "choice_data_list": [
+        "Lượng đồ ăn khổng lồ này... cô định ăn hết sạch sao?",
+        "Nhiều kinh khủng thế này... cô ăn hết nổi không đấy?"
+      ],
+      "jpchoice_data_list": [
+        "このとんでもない量……全部食べるのか？",
+        "このとんでもない量……全部食べるの？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Đương nhiên rồi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "当然だ。",
+      "choice_data_list": [
+        "Ăn nhiều quá không tốt đâu, cô ăn lượng vừa phải thôi",
+        "Xem có ăn hết sạch được không cũng quan trọng nhỉ!",
+        "Xem bản thân có ăn hết sạch nổi không cũng quan trọng đấy!"
+      ],
+      "jpchoice_data_list": [
+        "食べすぎになるから、適量にしよう",
+        "完食できるかも大事だよな！",
+        "完食できるかも大事だよね！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Đương nhiên rồi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "当然だ。",
+      "choice_data_list": [
+        "Ăn nhiều quá không tốt đâu, cô ăn lượng vừa phải thôi",
+        "Xem có ăn hết sạch được không cũng quan trọng nhỉ!",
+        "Xem bản thân có ăn hết sạch nổi không cũng quan trọng đấy!"
+      ],
+      "jpchoice_data_list": [
+        "食べすぎになるから、適量にしよう",
+        "完食できるかも大事だよな！",
+        "完食できるかも大事だよね！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Hừm... Đúng vậy nhỉ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "む……そうか。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Nhưng không thể lãng phí nguyên liệu được. Cậu ăn cùng tôi luôn có được không?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "だが、食材を無駄にはできない。\n君も一緒に食べてくれないか？",
+      "choice_data_list": [
+        "Tôi hiểu rồi"
+      ],
+      "jpchoice_data_list": [
+        "わかった"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Nếu được thì hãy cho tôi nghe cả cảm nhận về hương vị nữa.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "よければ味の感想も聞かせてほしい。"
+    },
+    {
+      "name": "",
+      "text": "Thế là để nếm thử, Duramente đã ăn mỗi món thử nghiệm một ít.",
+      "jpname": "モノローグ",
+      "jptext": "ドゥラメンテは味見として、試作の料理を\nそれぞれ少しずつ食べたのだった。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Chính xác là vậy. Nếu đậm quá hay nhạt quá mà không ăn hết được thì lợi bất cập hại.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "そのとおりだ。\n味が濃かったり薄かったりで、\n完食できなかったら本末転倒だ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Phải kiểm chứng xem hương vị có đủ ngon để ăn sạch tới miếng cuối cùng hay không.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "最後まで美味しく食べきれる味か、\nそれを確かめる。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Vậy thì... tôi xin phép dùng bữa đây.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "では……いただくとしよう。"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, một mình Duramente đã ăn sạch sành sanh toàn bộ số đồ ăn khổng lồ ấy.",
+      "jpname": "モノローグ",
+      "jptext": "その後ドゥラメンテは大量の料理を\nすべて1人で食べきったのだった。"
+    }
+  ]
+}

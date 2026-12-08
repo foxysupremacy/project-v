@@ -1,0 +1,616 @@
+{
+  "title": "Tại trại hè (năm 2)",
+  "jptitle": "夏合宿（2年目）にて",
+  "text_block_list": [
+    {
+      "name": "Air Messiah",
+      "text": "Phù......! Nguy thật, trời tối sầm lúc nào không hay rồi......",
+      "jpname": "エアメサイア",
+      "jptext": "ふぅ……！\nいけない、すっかり夜になっちゃった……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nhưng mà...... ừm. Vậy là toàn bộ khu vực dọn dẹp đã hoàn tất rồi.",
+      "jpname": "エアメサイア",
+      "jptext": "でも……うん。\nこれで清掃範囲は、すべて完了ね。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Giờ thì quay về báo cáo lại với trưởng ban vệ sinh thôi.",
+      "jpname": "エアメサイア",
+      "jptext": "……さあ、戻って美化委員長に報告しないと。"
+    },
+    {
+      "name": "",
+      "text": "Chuyến trại hè cùng Air Messiah cuối cùng cũng sắp đi đến hồi kết. Dù đã trải qua bao chuyện thăng trầm, nhưng giờ đây em ấy đã có thể rũ bỏ mọi vướng bận để tập luyện với tâm thế tích cực, sảng khoái rồi.",
+      "jpname": "モノローグ",
+      "jptext": "エアメサイアとの夏合宿もいよいよ大詰め。\n紆余曲折あったが、今となってはすっきりと\n前向きな気持ちでトレーニングできていた。"
+    },
+    {
+      "name": "",
+      "text": "Hướng tới trận đấu lớn vào mùa thu, mọi thứ đều đang tiến triển thuận lợi. ......Tuy nhiên, cũng không nên căng thẳng quá mức làm gì! Thế nên là――!",
+      "jpname": "モノローグ",
+      "jptext": "秋の本番に向け、順調に成長できている。\n……が、あまり根を詰め過ぎてもいけない！\nということで――！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Yeeeeah☆ Đi bắt ngao sò thôi nàoooo!!",
+      "jpname": "ヴィブロス",
+      "jptext": "いぇ～～～いっ☆\n潮干狩りだ～～～～！！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Nào nào, cả Trainer-san nữa! Yeeeeah☆",
+      "jpname": "ヴィブロス",
+      "jptext": "ほらほら、トレーナーさんも！\nいぇ～～～いっ☆",
+      "choice_data_list": [
+        "Hả!? À, ừ, y-yeah!"
+      ],
+      "jpchoice_data_list": [
+        "え！？あ、い、いぇーい！"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Trainer-san, anh đừng gắng sức quá nhé...... Mọi người, hôm nay nhờ mọi người giúp đỡ ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "トレーナーさん、ご無理はなさらず……\n皆さん、今日はよろしくお願いいたします。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Vâng ạ, rất mong được đồng hành cùng mọi người! Nhân tiện, nghe bảo số ngao sò bắt được sẽ được quán ven biển chế biến giúp luôn đấy ạ!",
+      "jpname": "ナリタトップロード",
+      "jptext": "はいっ、よろしくお願いします！\nちなみに、収穫した貝は海の家で\n調理してくださるそうですよっ！"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Thật hả!? Được rồi, tối nay làm một bữa linh đình hết sẩy luôn đê!",
+      "jpname": "ジャングルポケット",
+      "jptext": "マジか！？　おーし、夕メシ\nめちゃめちゃ豪勢にしてやろうぜ！"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Đợi đấy mấy con ngao kia, mấy con sò kia...... với lại...... còn đủ thứ nữa!!",
+      "jpname": "ジャングルポケット",
+      "jptext": "待ってろアサリ野郎、ハマグリ野郎……\nあと～……あと、いろいろ！！"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Nào xem thử xem...... cảm giác chỗ này có vẻ nhiều lắm nè! Mấy đứa, đi theo tôi!!",
+      "jpname": "ジャングルポケット",
+      "jptext": "さぁーて……なんかこっちにいそうな気が\nすんぜ！　お前ら、ついてこい！！"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Á, Pokke-chan!? Ưm...... tụi mình cũng đi theo thôi nào!",
+      "jpname": "ナリタトップロード",
+      "jptext": "あっ、ポッケちゃん！？\nえっと……私たちも行きましょうっ！",
+      "color_text_info_list": [
+        "Pokke"
+      ],
+      "jpcolor_text_info_list": [
+        "ポッケ"
+      ]
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ahaha, Pokke-san khí thế hừng hực quá trời luôn! Chắc trực giác hoang dã đang bắt sóng ầm ầm rồi đây?",
+      "jpname": "ヴィブロス",
+      "jptext": "あはは、ポッケさんすっごい勢い～！\nやせーのカンがビンビンなのかな？"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Dù chẳng rõ căn cứ vào đâu...... nhưng trước hết chúng ta cứ bám theo kẻo lạc nhau nhé.",
+      "jpname": "エアメサイア",
+      "jptext": "理屈はわかりかねますが……ひとまず、\nはぐれないようついていきましょうか。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Cả Trainer-san nữa. Hôm nay chúng ta hãy cùng tận hưởng thật vui vẻ ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "トレーナーさんも。\n今日は、楽しみましょう。",
+      "choice_data_list": [
+        "Ừ. Thư giãn nghỉ ngơi cũng quan trọng lắm nhỉ.",
+        "Ừ. Giải tỏa căng thẳng cũng quan trọng lắm nhé."
+      ],
+      "jpchoice_data_list": [
+        "ああ。息抜きも大事、だよな",
+        "うん。息抜きも大事、だよね"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng. Chúng ta hãy trân trọng điều đó ạ. ......Như từ trước đến nay vẫn vậy.",
+      "jpname": "エアメサイア",
+      "jptext": "ええ。大切にしていきましょう。\n……これまで通り。"
+    },
+    {
+      "name": "",
+      "text": "Một trong những hoạt động ngoại khóa được chuẩn bị sẵn trong kỳ trại hè―― bắt ngao sò trên bãi biển.",
+      "jpname": "モノローグ",
+      "jptext": "夏合宿中のレクリエーションとして\n用意されているもののひとつ、潮干狩り。"
+    },
+    {
+      "name": "",
+      "text": "Hôm nay tôi quyết định cùng Air Messiah và các Mã Nương khác đã đăng ký tham gia hoạt động này vui chơi thật thỏa thích một bữa!",
+      "jpname": "モノローグ",
+      "jptext": "今日はエアメサイアや、同じく潮干狩りに\n申し込んでいたウマ娘たちと、\nめいっぱい楽しむことにした！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "À thì nhé, tớ từng nghe Cheva-chi kể rồi đấy! Trước hết trên bãi cát phải tìm mấy cái lỗ nhỏ xíu trước đúng không nào☆",
+      "jpname": "ヴィブロス",
+      "jptext": "えっとね～、シュヴァちに聞いたことあるよ！\nまずは砂浜に開いてる\nちっちゃい穴を探すといいんだよねっ☆",
+      "color_text_info_list": [
+        "Cheva-chi"
+      ],
+      "jpcolor_text_info_list": [
+        "シュヴァち"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ừm, vì rất có khả năng bên dưới đó là ngao đang vươn ống hút lên để hô hấp đấy.",
+      "jpname": "エアメサイア",
+      "jptext": "ええ、その下からアサリが吸水管を\n伸ばし、呼吸している可能性が高いですから。"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Này, tôi muốn bắt cái con kia cơ! Gọi là gì nhỉ? Cái con thuôn thuôn dài ngoằng ấy.",
+      "jpname": "ジャングルポケット",
+      "jptext": "なぁ俺、あれ獲ってみてェ！\nなんつーんだっけ？　すげぇ長っ細ぇヤツ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Thuôn dài, ý Pocket-senpai là...... à, chẳng lẽ là ốc móng tay sao ạ?",
+      "jpname": "エアメサイア",
+      "jptext": "長細い、といいますと……\nあ、もしやマテ貝でしょうか？",
+      "choice_data_list": [
+        "Nếu thế thì...... chắc cần phải có muối nhỉ."
+      ],
+      "jpchoice_data_list": [
+        "なら……塩が必要かな"
+      ]
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Muối hả!? Ủa, dùng để làm gì thế?",
+      "jpname": "ジャングルポケット",
+      "jptext": "塩！？　え、なんに使うんだよ？"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vì đó là loài rất nhạy cảm với nồng độ muối xung quanh. Thông thường người ta sẽ rắc muối vào miệng hang rồi đợi nó trồi lên để tóm lấy đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "周囲の塩分濃度に敏感な貝なので。\n巣穴に塩をかけて、飛び出してきたところを\n捕まえるのが一般的だそうです。"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Ồ, nghe thú vị phết nhỉ!! Được rồi, tôi chạy về khu lưu trú mượn muối đây!!",
+      "jpname": "ジャングルポケット",
+      "jptext": "へぇ～、おもしろそーじゃん！！\nよーし俺、宿泊所で塩借りてくる！！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "À, Pocket-senpai ơi, đồ chuẩn bị sẵn cả rồi ạ! Senpai thử tìm trong chiếc túi dưới bóng cây đằng kia nhé.",
+      "jpname": "エアメサイア",
+      "jptext": "あ、ポケット先輩、用意は済んでいますよ！\nあちらの木陰のバッグをお探しください。",
+      "color_text_info_list": [
+        "Pocket"
+      ],
+      "jpcolor_text_info_list": [
+        "ポケット"
+      ]
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Có sẵn luôn à!? Cảm ơn nha!!",
+      "jpname": "ジャングルポケット",
+      "jptext": "あんのかよ！？　サンキュな～～～～！！"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "T-Tuyệt quá......! Cả Messiah-chan lẫn Trainer-san đều am hiểu tường tận quá đi mất!!",
+      "jpname": "ナリタトップロード",
+      "jptext": "す、すごい……！\nメサイアちゃんもトレーナーさんも、\nすっごく詳しいんですね！！"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Á! Chẳng lẽ cả hai người đều có nhiều kinh nghiệm đi bắt ngao sò lắm sao ạ?",
+      "jpname": "ナリタトップロード",
+      "jptext": "あ！　もしかして、お2人とも\n潮干狩り経験が豊富なんでしょうか？",
+      "choice_data_list": [
+        "Không, thực ra bọn anh cũng chẳng có kinh nghiệm gì đâu......"
+      ],
+      "jpchoice_data_list": [
+        "いや、特にそういうわけじゃ……"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng. Chỉ là nội dung hoạt động ngoại khóa lần này là bắt ngao sò vốn đã được thông báo từ trước nên――",
+      "jpname": "エアメサイア",
+      "jptext": "ええ。ただ、レクリエーション内容が\n潮干狩りであることは、\n事前に判明しておりましたので――"
+    },
+    {
+      "name": "",
+      "text": "Bất giác chạm mắt nhau, cả hai tự nhiên cùng khẽ gật đầu. Một khi đã biết trước lịch trình từ sớm, thì việc cần làm chỉ có một.",
+      "jpname": "モノローグ",
+      "jptext": "ふと目が合い、自然と頷き合う。\n事前にそれがわかっていたなら、\nやるべきことはひとつだった。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "――Hừm, trang web này cũng rất đáng để tham khảo đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "――ふむ、このページも\nたいへん参考になりますね。",
+      "choice_data_list": [
+        "Gửi đường link qua cho anh xem với được không?"
+      ],
+      "jpchoice_data_list": [
+        "URL、送ってもらってもいい？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng, gửi ngay đây ạ. Phần tổng quan coi như đã nắm khá rõ rồi――",
+      "jpname": "エアメサイア",
+      "jptext": "はい、ただいま。\n概要はかなり掴めてきましたし――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em sẽ thử tìm hiểu sâu thêm một chút về phần dụng cụ ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "私は用具について、\nもう少し掘り下げてみようと思います。",
+      "choice_data_list": [
+        "Vậy để anh tra mẹo bắt theo từng loại ngao sò xem......",
+        "Vậy thì anh tìm hiểu kỹ hơn mẹo bắt riêng cho từng loại ngao sò nhé......"
+      ],
+      "jpchoice_data_list": [
+        "なら俺は、貝類別のコツを……",
+        "なら私は、貝類別のコツを……"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "R-Ra thế sao ạ......!? Nghĩa là hai người đã cùng nhau 'ôn bài trước' cực kỳ kỹ lưỡng luôn đó hả......!",
+      "jpname": "ナリタトップロード",
+      "jptext": "な、なるほど……！？　つまり、お2人で\nものすごく『予習』をしてくださったと……！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chắc có thể xem là như vậy ạ. Tuy chỉ là kiến thức chắp vá chưa có kinh nghiệm thực tế đi kèm, nhưng――",
+      "jpname": "エアメサイア",
+      "jptext": "そういうことになりますでしょうか。\n経験の伴わない、\n付け焼き刃ではありますが――",
+      "choice_data_list": [
+        "Giúp ích được cho mọi người là anh thấy vui rồi."
+      ],
+      "jpchoice_data_list": [
+        "みんなの役に立てているなら、嬉しいな"
+      ]
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "V-Vâng, tất nhiên rồi ạ! Giúp ích cực kỳ nhiều luôn ấy chứ......!",
+      "jpname": "ナリタトップロード",
+      "jptext": "は、はい、それはもう！\nものすごく助かっていますが……！"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "......Hì hì, ngưỡng mộ thật đấy. Mình cũng muốn học hỏi theo hai người quá đi!",
+      "jpname": "ナリタトップロード",
+      "jptext": "……ふふっ、すごいなぁ。\n私も見習いたいです、お2人のこと！"
+    },
+    {
+      "name": "",
+      "text": "Nhờ vậy mà mọi người đã có một buổi bắt ngao sò vô cùng hào hứng. Kết quả cuối cùng thu hoạch được một mẻ bội thu lớn――",
+      "jpname": "モノローグ",
+      "jptext": "そんなこんなで、みんなで楽しんだ潮干狩り。\n最終的にはかなりの収穫が得られて――"
+    },
+    {
+      "name": "Nhân viên quán ven biển",
+      "text": "Đây, để mấy đứa chờ lâu rồi! Món ốc móng tay xào bơ thơm phức đây!!",
+      "jpname": "海の家の店員",
+      "jptext": "はいっ、お待ちどう！\nマテ貝のバター炒めだよ～！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Cảm ơn cô nhiều lắm ạ!! Oaaa! Mùi thơm nức mũi luôn nè♡",
+      "jpname": "ヴィブロス",
+      "jptext": "ありがとうございまーすっ！！\nきゃ～！　ちょ～いい匂い～♡"
+    },
+    {
+      "name": "Nhân viên quán ven biển",
+      "text": "Ngao cũng sắp nhả sạch cát rồi, lát cô làm luôn món ngao hấp rượu cho mà ăn. Chờ thêm chút xíu nữa nhé!",
+      "jpname": "海の家の店員",
+      "jptext": "アサリの砂抜きもじき終わるから、\n酒蒸しにしてあげようね。\nもう少し待っててちょうだいな！"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Oa, mong chờ quá đi mất......!! Cảm ơn cô đã chế biến giúp tụi cháu nhiều món đến thế này ạ!",
+      "jpname": "ナリタトップロード",
+      "jptext": "わぁ、楽しみですっ……！！\n本当にたくさん調理してくださって、\nありがとうございます！"
+    },
+    {
+      "name": "Nhân viên quán ven biển",
+      "text": "Có gì đâu nào! Là do các cháu đã cố gắng bắt được cả đống tươi ngon thế này về cơ mà.",
+      "jpname": "海の家の店員",
+      "jptext": "なんのなんの！　あんたたちが頑張って\nた～くさん獲ってきてくれたんだもの。"
+    },
+    {
+      "name": "Nhân viên quán ven biển",
+      "text": "Mà công nhận hôm nay thu hoạch khủng thật đấy! Cô cũng bất ngờ luôn.",
+      "jpname": "海の家の店員",
+      "jptext": "というか、本当に大収穫だったねぇ！\nびっくりしちゃったよ。"
+    },
+    {
+      "name": "Nhân viên quán ven biển",
+      "text": "Buổi ngoại khóa bắt ngao của Học Viện Tracen năm nào cô cũng làm, nhưng...... nhiều đến mức này chắc là lần đầu tiên đấy nhỉ.",
+      "jpname": "海の家の店員",
+      "jptext": "トレセン学園さんとこのレクの潮干狩りは\n毎年やってるけど……こんなに獲れたのは\n初めてなんじゃないかねぇ。"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Hả! ......Thật vậy luôn sao cô?",
+      "jpname": "ヴィブロス",
+      "jptext": "え！　……そーなの？"
+    },
+    {
+      "name": "Nhân viên quán ven biển",
+      "text": "Ừ, chứ đi bắt ngao thì chuyện hì hục đào lên xong toàn thấy rác rưởi cũng thường xuyên lắm mà.",
+      "jpname": "海の家の店員",
+      "jptext": "まあ、頑張って掘ってみたらゴミだった～、\nなんてことも多いのが潮干狩りだからね。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Rác rưởi...... á! Nhắc mới nhớ, ngay hôm qua các bạn bên ban vệ sinh vừa đi nhặt rác dọc bãi biển mà――!",
+      "jpname": "ナリタトップロード",
+      "jptext": "ゴミ……あっ！　そういえば、ちょうど昨日\n美化委員さんたちが浜辺のゴミ拾いを――！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ối! Thế thì, thế thì đúng là nhờ công của Mecchan-senpai bên ban vệ sinh cùng mọi người rồi!",
+      "jpname": "ヴィブロス",
+      "jptext": "え～！　じゃあじゃあ、美化委員の\nメッちゃんセンパイたちのおかげだ～！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Tớ chẳng thấy mẩu rác nào trên bãi cát luôn! Quả nhiên là Messiah-san♡",
+      "jpname": "ヴィブロス",
+      "jptext": "私、ゴミなんかいっこも見なかったもん！\nさっすがメサイアさん♡"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Không có gì đâu, mình chỉ dọn dẹp đúng phạm vi được phân công thôi mà.",
+      "jpname": "エアメサイア",
+      "jptext": "いえ、担当範囲の清掃を行っただけなので。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Nhưng mình sẽ chuyển lời lại với các thành viên khác trong ban rằng mọi người rất vui nhé. Cảm ơn cậu.",
+      "jpname": "エアメサイア",
+      "jptext": "……ですが、同じ委員会の皆さんには、\n喜ばれていたとお伝えしておきますね。\nありがとうございます。"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "......Đấy, miệng thì cười nhẹ tênh như không ấy nhỉ.",
+      "jpname": "ジャングルポケット",
+      "jptext": "……って、あっさり笑ってっけどよ。"
+    },
+    {
+      "name": "",
+      "text": "Lúc đó. Jungle Pocket, người đã đứng bên cạnh tôi từ lúc nào chẳng hay, bỗng cất giọng trầm hẳn đi khác hẳn vẻ ồn ào ban trưa mà lẩm bẩm.",
+      "jpname": "モノローグ",
+      "jptext": "その時。いつの間にか隣にいた\nジャングルポケットが、昼間とは\n打って変わった静かな声で、ぼそっと言った。",
+      "color_text_info_list": [
+        "Jungle Pocket"
+      ],
+      "jpcolor_text_info_list": [
+        "ジャングルポケット"
+      ]
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Bảo là 'phạm vi phân công' nghe thì dễ, chứ làm khó bỏ xừ ra ấy chứ? Cả một bãi biển rộng thênh thang thế kia mà.",
+      "jpname": "ジャングルポケット",
+      "jptext": "『担当範囲』とか言われても、難しくね？\nだって広すぎんだろ、浜辺だぞ浜辺。"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Thấy làm hoài không xuể thì kiểu gì giữa chừng cũng tự vạch giới hạn cho xong. Nào là nhặt hết rác lộ thiên rồi, hay dọn sạch mấy thứ to đùng rồi, đại loại thế.",
+      "jpname": "ジャングルポケット",
+      "jptext": "キリがねーって、途中でライン引くだろ。\n目につくゴミは拾ったから～とか、\nデケェのはなくなったから～とか。"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Hồi trước tôi cũng từng làm mấy việc tương tự với đám bạn trong đội cũ, bình thường ai cũng thế cả thôi.",
+      "jpname": "ジャングルポケット",
+      "jptext": "俺も前いたチームの連中と似たようなこと\nした経験あるけどよ、フツーそうだったぞ。",
+      "choice_data_list": [
+        "......Nhưng Messiah lại là đứa không bao giờ làm qua loa như vậy."
+      ],
+      "jpchoice_data_list": [
+        "……でも、メサイアはそれをしない子だから"
+      ]
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Haha!! Cậu cũng giống hệt thế nên mới hiểu rõ đến vậy chứ gì.",
+      "jpname": "ジャングルポケット",
+      "jptext": "ハハ！！　お前もそうだから、わかるってか。"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Đúng là vậy thật. Chỉ vì là việc phải làm nên cứ thế mà làm. Kể cả chuyện nhặt rác trên bãi biển mênh mông không thấy điểm dừng, cũng dọn sạch đến tận từng ngóc ngách.",
+      "jpname": "ジャングルポケット",
+      "jptext": "そーなんだろーな。\nやるべきことだから、やったっつーんだろ。\nキリねぇ浜辺のゴミ拾いも、隅々までさ。"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "......Làm thủ lĩnh của nhóm đua đường phố, tôi cũng từng đụng độ với đủ hạng người rồi, nhưng mà.",
+      "jpname": "ジャングルポケット",
+      "jptext": "……走り屋チームのヘッドとして、\nいろんな連中とやり合ってきたけどよ。"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Rốt cuộc thì kiểu người như hai người lại là đáng gờm nhất đấy.",
+      "jpname": "ジャングルポケット",
+      "jptext": "結局、お前らみてぇなのが\n1番怖かったりすんだよな。"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Mấy kẻ kiểu 'cứ thế mà làm' ấy. ......Mạnh khiếp chứ chẳng đùa đâu.",
+      "jpname": "ジャングルポケット",
+      "jptext": "『ただ、やる』ってヤツらがさ。\n……強ぇーんだよ、これが。",
+      "choice_data_list": [
+        "Ừ. ......Anh cũng nghĩ vậy đấy.",
+        "Phải. ......Anh cũng thấy thế đấy."
+      ],
+      "jpchoice_data_list": [
+        "ああ。……俺も、そう思うよ",
+        "うん。……私も、そう思うよ"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Trainer-san. Món mì Ý sốt ngao cũng vừa làm xong rồi đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "トレーナーさん。\nアサリのパスタも仕上がったそうですよ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hì hì, thực đơn phong phú hẳn lên rồi anh nhỉ. Mọi người ai nấy đều đang vui vẻ rộn ràng cả.",
+      "jpname": "エアメサイア",
+      "jptext": "ふふ、豊かなメニューが揃いましたね。\n皆さんはしゃいでおられます。",
+      "choice_data_list": [
+        "Được rồi, ăn thật nhiều để nạp thêm sức mạnh nào!",
+        "Nhân dịp này, càng phải quẩy hết mình hơn nữa chứ!"
+      ],
+      "jpchoice_data_list": [
+        "よし、たくさん食べて力をつけよう！",
+        "この際、もっと気合い入れてはしゃごう！"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng, trong phạm vi không làm ảnh hưởng đến cân nặng nhé ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "そうですね、体重に影響の出ない範囲で。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Dẫu sao thì, thu hoạch được nhiều thế này đúng là quá tuyệt vời rồi.",
+      "jpname": "エアメサイア",
+      "jptext": "……にしても、大収穫でなによりでした。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Tất nhiên một phần vì là thành viên ban vệ sinh, em tự nhủ cần phải hoàn thành chỉn chu phần dọn dẹp trong phạm vi được giao, nhưng mà.",
+      "jpname": "エアメサイア",
+      "jptext": "美化委員として、担当範囲の清掃を\nきっちり済ませるべき……そう考えて\n行動したのも、もちろんですが。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em cũng đã tìm hiểu trước và biết rằng việc dọn sạch môi trường sẽ dẫn tới kết quả thu hoạch khả quan hơn hẳn nữa ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "環境整備がよい成果に繋がるであろうことは、\n下調べの時点でわかっておりましたから。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Ừm. Nói tóm lại là――",
+      "jpname": "エアメサイア",
+      "jptext": "……ええと。要するに――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em đã rất mong chờ ngày hôm nay đấy ạ. ......Theo cách của riêng em, rất nhiều là đằng khác.",
+      "jpname": "エアメサイア",
+      "jptext": "楽しみだったんです、今日が。\n……私なりに、とても。"
+    },
+    {
+      "name": "",
+      "text": "Vừa dịu dàng dõi theo Jungle Pocket và mọi người đang cười đùa náo nhiệt, Air Messiah vừa mỉm cười đầy mãn nguyện.",
+      "jpname": "モノローグ",
+      "jptext": "わいわいはしゃぐジャングルポケットたちを\n優しく見つめながら、エアメサイアは\n満足そうに微笑んでいたのだった。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hết mình...... sao ạ? Ý anh là――",
+      "jpname": "エアメサイア",
+      "jptext": "気合い……ですか？\nと、いいますと――",
+      "choice_data_list": [
+        "Anh...... đã chuẩn bị sẵn cả rồi đấy!",
+        "Anh...... đã chuẩn bị trước hết rồi này!"
+      ],
+      "jpchoice_data_list": [
+        "俺……用意しておいたんだ！",
+        "私……用意しておいたの！"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Trainer-san? ......Ồ, thứ trên tay anh là――",
+      "jpname": "エアメサイア",
+      "jptext": "トレーナーさん？\n……まあ、そちらは――"
+    },
+    {
+      "name": "Jungle Pocket",
+      "text": "Được rồi, lượt tiếp theo tôi cầm liền hai que nha, hai que luôn! Vivlos, đưa tôi que đó đi! Cái màu hồng ấy!",
+      "jpname": "ジャングルポケット",
+      "jptext": "おーっし、俺次は2本持ちな、2本持ち！\nヴィブロス、それくれよ！　ピンク！"
+    },
+    {
+      "name": "Vivlos",
+      "text": "Ơ, không chịu đâu! Giờ tớ đang chuẩn bị quay cảnh vẽ hình trái tim siêu to khổng lồ bằng que này cơ mà♡",
+      "jpname": "ヴィブロス",
+      "jptext": "え～、ダメダメ！　今からこれで\nおっきなハート描くとこ撮るんだも～んっ♡"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Pocket-senpai, để đảm bảo an toàn thì pháo hoa cầm tay chỉ nên cầm mỗi lần một que thôi ạ. Vivlos-san nữa, vung vẩy lung tung là không được đâu nhé.",
+      "jpname": "エアメサイア",
+      "jptext": "ポケット先輩、安全のために\n手持ち花火は1本ずつ持ってください。\nヴィブロスさんも、振り回すのはいけません。"
+    },
+    {
+      "name": "Pokke & Vivlos",
+      "text": "Vâaaang......",
+      "jpname": "ポッケ＆ヴィブロス",
+      "jptext": "はぁ～～い……。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Ahaha! Có Messiah-chan ở đây thì khâu quản lý an toàn đúng là hoàn hảo luôn......!",
+      "jpname": "ナリタトップロード",
+      "jptext": "あははっ！　メサイアちゃんがいれば、\n安全管理は完璧ですね……！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "À, cả Top Road-senpai nữa ạ. Em có để ý thấy từ nãy――",
+      "jpname": "エアメサイア",
+      "jptext": "あの、トップロード先輩も。\n拝見しておりましたが――",
+      "color_text_info_list": [
+        "Top Road"
+      ],
+      "jpcolor_text_info_list": [
+        "トップロード"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Pháo hoa cầm tay thì nên giữ cách xa cơ thể thêm vài centimet nữa sẽ an toàn hơn đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "花火は、体からもう数センチ\n離して持たれたほうがよいかと思います。"
+    },
+    {
+      "name": "Narita Top Road",
+      "text": "Hả! Á!! V-Vâng ạ, em xin lỗi!!",
+      "jpname": "ナリタトップロード",
+      "jptext": "え！　あ！！　は、はいっ、すみません！！"
+    },
+    {
+      "name": "",
+      "text": "......Dẫu sao đi nữa, cả nhóm đã có một khoảng thời gian vui chơi cực kỳ an toàn và đáng nhớ.",
+      "jpname": "モノローグ",
+      "jptext": "……ともあれ、大変安全に、\n楽しい時間を過ごしたのだった。"
+    }
+  ]
+}

@@ -1,0 +1,654 @@
+{
+  "title": "Giáng sinh",
+  "jptitle": "クリスマス",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Đêm nay là Giáng sinh. Các trận đua mục tiêu trong năm đều đã khép lại, đang vào khoảng thời gian khá thong thả... Tôi đã dặn Duramente nhớ nghỉ ngơi cho thật tốt.",
+      "jpname": "モノローグ",
+      "jptext": "今夜はクリスマス。年内の目標レースは\n全て終わり、ややゆとりのあるタイミング……\nドゥラメンテには、よく休むよう伝えていた。",
+      "choice_data_list": [
+        "(Nhưng mà, với tính của Dura thì chắc...)"
+      ],
+      "jpchoice_data_list": [
+        "（でも、ドゥラなら多分……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "-- Chắc chắn cô ấy lại chăm chỉ tự tập thêm cho mà xem. Nghĩ vậy, tôi liền rảo bước ra đường chạy ban đêm thì...",
+      "jpname": "モノローグ",
+      "jptext": "――自主トレーニングに励むに違いない。\nそう考えて、夜のコースに足を運ぶと……。",
+      "choice_data_list": [
+        "Quả nhiên đang ở đây"
+      ],
+      "jpchoice_data_list": [
+        "やっぱりいた"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "! Trainer.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "！\nトレーナー。"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Tôi cũng sắp kết thúc rồi. Nội dung tập cũng để nhẹ nhàng thôi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……もう切り上げるところだ。\n内容も、軽めにしてある。",
+      "choice_data_list": [
+        "Không sao đâu, vì tôi tin tưởng cô mà.",
+        "Đừng lo, tôi luôn tin cô mà."
+      ],
+      "jpchoice_data_list": [
+        "大丈夫、君を信じてるから",
+        "大丈夫、貴方を信じてるから"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "...Vậy sao, cảm ơn cậu.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……そうか、\nありがとう。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Thế cậu tới xem tình hình tôi sao?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "なら、\n様子を見に来てくれたのか？",
+      "choice_data_list": [
+        "Không phải, tôi đến để rủ cô đây.",
+        "Không đâu, tôi tới để mời cô đấy."
+      ],
+      "jpchoice_data_list": [
+        "ううん、君を誘いにきたんだ",
+        "ううん、貴方を誘いにきたの"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Rủ ư...?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "誘い……？"
+    },
+    {
+      "name": "Duramente",
+      "text": "Trainer, chuyện này là...",
+      "jpname": "ドゥラメンテ",
+      "jptext": "トレーナー、これは……。",
+      "choice_data_list": [
+        "Giáng sinh vui vẻ, Dura!"
+      ],
+      "jpchoice_data_list": [
+        "メリークリスマス、ドゥラ！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Kiểu gì Giáng sinh Duramente cũng sẽ miệt mài tập luyện cho mà xem. Nghĩ thế nên...",
+      "jpname": "モノローグ",
+      "jptext": "ドゥラメンテはきっとクリスマスも\nトレーニングを頑張っているはず。\nそう思い……。"
+    },
+    {
+      "name": "",
+      "text": "Với mong muốn cô ấy có thể thư giãn tận hưởng không khí ngày lễ, tôi đã chuẩn bị sẵn một bữa tiệc Giáng sinh nho nhỏ.",
+      "jpname": "モノローグ",
+      "jptext": "息抜きにホリデー気分を\n味わってもらえたらと、簡単な\nクリスマスパーティーを用意したのだった。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Từ đồ trang trí, món ăn, cho tới thức uống... tất cả đều do cậu chuẩn bị sao?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "飾り付けも、料理も、飲み物も……\n全て、君が？",
+      "choice_data_list": [
+        "Toàn mấy món đơn giản thôi mà"
+      ],
+      "jpchoice_data_list": [
+        "簡単なものばかりだけどね"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "............",
+      "jpname": "ドゥラメンテ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Vì tôi mà...",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……私のために……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "っ！"
+    },
+    {
+      "name": "Duramente",
+      "text": "Trainer, tôi về thay đồ một lát được không?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "トレーナー、\n着替えてきてもいいか？",
+      "choice_data_list": [
+        "Cứ để nguyên thế cũng được mà.",
+        "Cứ mặc vậy cũng ổn rồi."
+      ],
+      "jpchoice_data_list": [
+        "そのままで大丈夫だぞ",
+        "そのままで大丈夫だよ"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Không. Đến dự bữa tiệc của cậu mà mặc bộ đồ thể thao lấm lem thế này thì tôi không muốn chút nào.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "いや。君のパーティーに、\n汚れたジャージでは参加したくない。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Cậu đã mất công chuẩn bị chu đáo thế này rồi. Chờ tôi một lát thôi nhé.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "せっかくセッティングしてくれたんだ。\n少しだけ、待っていてくれ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Xin lỗi, để cậu phải đợi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "すまない、\n待たせた。",
+      "choice_data_list": [
+        "Tôi có phải chờ chút nào đâu.",
+        "Tôi chẳng đợi lâu chút nào đâu."
+      ],
+      "jpchoice_data_list": [
+        "全く待ってないぞ",
+        "全く待ってないよ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thực tế thì theo cảm giác của tôi, chỉ tầm 5 giây sau Duramente đã quay lại rồi. ...Có lẽ ở một đoạn nào đó, cô ấy đã chạy thật sự bằng tốc độ cao.",
+      "jpname": "モノローグ",
+      "jptext": "実際、体感5秒くらいでドゥラメンテは\n戻ってきた。……どこかしらで、\n軽く本気を出して走ったのかもしれない。"
+    },
+    {
+      "name": "Duramente",
+      "text": "May quá. Vậy là tổ chức tiệc được rồi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "よかった。\nこれでパーティーができる。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Mà công nhận, đồ trang trí hôm nay... trông rộn ràng đẹp mắt thật đấy.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ところで、今日の飾り付け……\n賑やかで、いいな。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tất cả đều do cậu chọn sao?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "全部、君が選んだのか？",
+      "choice_data_list": [
+        "Phải.",
+        "Ừ."
+      ],
+      "jpchoice_data_list": [
+        "ああ",
+        "うん"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Ồ...",
+      "jpname": "ドゥラメンテ",
+      "jptext": "へえ……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Cậu treo cả đồ trang trí từ bóng đèn xuống nữa à. Ra vậy. Trông như bầu trời đầy sao, đẹp thật đấy.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ライトからも、飾りを吊るしてるのか。\nなるほど。空みたいで綺麗だ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Còn bên này thì sao...?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "こっちは……？"
+    },
+    {
+      "name": "Duramente",
+      "text": "Cây thông cũng lộng lẫy ghê. ...À, có cả người tuyết trốn ở đây này.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ツリーも豪華だな。\n……あ、雪だるまが隠れてる。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Lúc nãy nhìn ra ngoài cửa sổ tôi cũng bất ngờ lắm. Thị trấn phủ đầy tuyết trắng... vui thật đấy.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "さっき窓も見て、驚いたんだ。\n雪景色の町……楽しいな。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Ừm... Dễ thương quá.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "うん……\n可愛い。",
+      "choice_data_list": [
+        "...Công nhận là dễ thương thật.",
+        "...Đúng là dễ thương thật đấy."
+      ],
+      "jpchoice_data_list": [
+        "……確かに可愛いな",
+        "……確かに可愛いね"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Phải.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ああ。",
+      "choice_data_list": [
+        "Là Dura đấy"
+      ],
+      "jpchoice_data_list": [
+        "ドゥラが"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Phải --",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ああ――"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Tôi cơ á!?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……私かっ？"
+    },
+    {
+      "name": "",
+      "text": "Cô ấy đi quanh phòng Trainer với đôi mắt sáng rực trước những món đồ trang trí... rồi nói ra cảm nhận về từng thứ một.",
+      "jpname": "モノローグ",
+      "jptext": "飾り付けに目を輝かせて、\nトレーナー室を歩き回り……\n全部の感想を口にしてくれている。",
+      "choice_data_list": [
+        "Tôi thấy cô giống trẻ con nên dễ thương lắm"
+      ],
+      "jpchoice_data_list": [
+        "子どもみたいで可愛らしいなと"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "...",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Khoan đã, câu đó... chẳng phải lời khen đâu nhỉ?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……待て、それは……\n誉め言葉ではないだろう？",
+      "choice_data_list": [
+        "Tôi đang khen thật đấy!"
+      ],
+      "jpchoice_data_list": [
+        "褒めてる！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "...Thật không?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……本当か？",
+      "choice_data_list": [
+        "Thật!"
+      ],
+      "jpchoice_data_list": [
+        "本当！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "...Vậy sao. Tôi tin cậu.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……そうか。\n信じる。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Cảm ơn cậu. Ngoài ra cậu còn chuẩn bị những món gì nữa thế?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ありがとう。\n他には何を、用意してくれたんだ？"
+    },
+    {
+      "name": "Duramente",
+      "text": "-- À, món salad này... ngon thật. Thành phần dinh dưỡng cũng hoàn hảo nữa. Tiếp theo là... --",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――あ、このサラダ……美味しい。\nそれに栄養素も完璧だ。次は……――"
+    },
+    {
+      "name": "",
+      "text": "Và thế là tôi cùng Duramente đã trải qua một đêm Giáng sinh thật vui vẻ.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、ドゥラメンテと一緒に\n楽しいクリスマスを過ごした。"
+    },
+    {
+      "name": "Duramente",
+      "text": "-- Để cậu đợi lâu rồi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――待たせた。",
+      "choice_data_list": [
+        "Dura, bộ trang phục đó..."
+      ],
+      "jpchoice_data_list": [
+        "ドゥラ、その格好……"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Đã là dự tiệc thì phải ăn mặc trang trọng một chút chứ.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "パーティーには、\nドレスアップしてくるものだろう。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tôi đã bàn với Crown... và chọn bộ trang phục mang sắc màu Giáng sinh này đấy.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "クラウンと相談して……\nクリスマスらしい色の衣装を選んできた。"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Tôi biết mặc thế này có hơi lạc quẻ một chút.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……少し、\n場違いかもしれないのはわかってる。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Dù vậy, bữa tiệc hôm nay chứa đựng \"tấm lòng\" của cậu. Tôi... muốn đón nhận nó bằng tất cả sức mình.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "それでも、今日のパーティーは\n君の“想い”だ。\n私は……全力で受け止めたい。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Cảm ơn cậu. Vì đã muốn làm điều gì đó cho tôi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ありがとう。\n私のために、何かをしたいと思ってくれて。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tôi vui lắm. Tình cảm của cậu lúc nào cũng... khiến tôi thấy thật dễ chịu.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "とても嬉しい。\n君の気持ちは、いつも……心地いいよ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Hãy để tôi cũng nói câu này nhé. Giáng sinh vui vẻ!",
+      "jpname": "ドゥラメンテ",
+      "jptext": "私からも言わせてくれ。\nメリークリスマス！",
+      "choice_data_list": [
+        "...Phải đấy!",
+        "...Ừ!"
+      ],
+      "jpchoice_data_list": [
+        "……ああ！",
+        "……うん！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Vậy nên... tôi có nghĩ ra chuyện này.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "それで……考えたんだが。"
+    },
+    {
+      "name": "Duramente",
+      "text": "-- Lát nữa, cậu nhảy cùng tôi một bản được không?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――この後、\n一緒に踊ってくれないか。",
+      "choice_data_list": [
+        "...Hử? Nhảy ư?"
+      ],
+      "jpchoice_data_list": [
+        "……ん？踊る？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Cậu đã tặng tôi bữa tiệc này rồi. Tôi muốn đáp lễ lại.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "君はパーティーをプレゼントしてくれた。\nお返しをしたいんだ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Cảm xúc đặc biệt mà tôi đang mang trong lòng lúc này... tôi muốn trao lại cho cậu điều tương tự.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "今、私が抱えてる……\n特別な想いと、同じものをあげたい。",
+      "choice_data_list": [
+        "Đó là... khiêu vũ sao?"
+      ],
+      "jpchoice_data_list": [
+        "それが……ダンス？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Phải.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ああ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Khiêu vũ là thứ rất đặc biệt. Nó chính là cơ duyên để tôi và cậu ký kết hợp đồng với nhau.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ダンスは特別なものだ。\n君と私が、契約するきっかけになった。"
+    },
+    {
+      "name": "",
+      "text": "Lúc ấy, cô ấy đang tìm bạn nhảy đồng hành cho buổi dạ tiệc ra mắt bước vào giai đoạn chín muồi... và tình cờ bắt chuyện với tôi.",
+      "jpname": "モノローグ",
+      "jptext": "あの時、彼女は本格化お披露目の、\nダンスパーティーのエスコート役を\n探していて……たまたま声をかけられた。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Cậu vẫn còn nhớ cách dẫn nhảy hồi đó chứ?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "まだあの時の、\nエスコートを覚えているか？"
+    },
+    {
+      "name": "Duramente",
+      "text": "Cùng nhảy nào, Trainer. Tôi sẽ tặng cậu một cảm giác tuyệt vời nhất.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "踊ろう、トレーナー。\n君に、素晴らしい気分をプレゼントする。"
+    },
+    {
+      "name": "Duramente",
+      "text": "-- Phải, cứ giữ như thế... đúng rồi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "――ああ、そのまま……\nそうだ。"
+    },
+    {
+      "name": "",
+      "text": "Trong ngôi trường đêm tĩnh lặng chẳng còn bóng người... tôi vừa được Duramente chỉnh sửa động tác vừa khiêu vũ.",
+      "jpname": "モノローグ",
+      "jptext": "今は誰もいない、静かな夜の校内……\nそこでドゥラメンテに確認してもらいながら、\nダンスをしていた。"
+    },
+    {
+      "name": "",
+      "text": "Bật bản nhạc Giáng sinh phối piano, đối diện khiêu vũ cùng cô ấy... quả thực là một trải nghiệm vô cùng khác lạ với thường ngày --",
+      "jpname": "モノローグ",
+      "jptext": "ピアノでアレンジされたクリスマスソングを\nかけながら、彼女と向き合って踊る……\nそれは実に、非日常的な経験で――",
+      "choice_data_list": [
+        "(Sao tự nhiên... thấy bồn chồn ghê)"
+      ],
+      "jpchoice_data_list": [
+        "（なんだか……そわそわする）"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "...?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……？"
+    },
+    {
+      "name": "Duramente",
+      "text": "Trainer... chẳng lẽ cậu đang căng thẳng sao?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "トレーナー……\nもしかして、緊張してるのか？",
+      "choice_data_list": [
+        "...Bị phát hiện rồi à?"
+      ],
+      "jpchoice_data_list": [
+        "……バレた？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Ừ. Cảm giác mơ hồ thôi, nhưng... qua bàn tay cậu, tôi cảm nhận được.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ああ。\nなんとなくだが……手から、伝わってきた。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Đối tác là tôi mà. Cũng chẳng có khán giả nào đâu.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "相手は私だ。\n観客もいない。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Cậu cứ thả lỏng đi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "リラックスしていい。",
+      "choice_data_list": [
+        "Nhưng mà..."
+      ],
+      "jpchoice_data_list": [
+        "でも……"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Hửm?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "ん？",
+      "choice_data_list": [
+        "Hôm nay trông cô cũng hơi khác mọi ngày",
+        "Hôm nay cô cũng mang vẻ gì đó khác thường ngày"
+      ],
+      "jpchoice_data_list": [
+        "君もなんだか、いつもと違う",
+        "貴方もなんだか、いつもと違う"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Khác ư...?",
+      "jpname": "ドゥラメンテ",
+      "jptext": "違う……？",
+      "choice_data_list": [
+        "Có nét trưởng thành quyến rũ hơn"
+      ],
+      "jpchoice_data_list": [
+        "大人っぽい感じ"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "...",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Hahaha.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……はははっ。",
+      "choice_data_list": [
+        "Ơ, sao cô lại cười?",
+        "Ơ, sao cô lại cười thế?"
+      ],
+      "jpchoice_data_list": [
+        "な、なんで笑うんだ？",
+        "な、なんで笑うの？"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "Xin lỗi, chỉ là thấy hơi thú vị một chút.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "すまない、\n少し、面白かった。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Bởi vì bình thường, người chững chạc luôn là cậu mà.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "だっていつもは、\n君が大人だ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Kỳ lạ thật đấy. Chỉ cần đổi vị trí một chút... mà đến cả con người cũng trông khác hẳn đi.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "不思議だな。立場が変わると……\n人まで違って見える。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Bản thân tôi cũng vậy.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "私も、そうだ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Tôi tuyệt đối không có ý coi nhẹ cậu đâu. Nếu làm cậu phật lòng thì cho tôi xin lỗi. Nhưng mà --",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……けして、下に見たわけではない。\n気分が悪かったら、すまない。でも――"
+    },
+    {
+      "name": "Duramente",
+      "text": "Cậu lúc này, trông dễ thương lắm.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "今の君は、\n可愛い。",
+      "choice_data_list": [
+        "...!!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Duramente",
+      "text": "...Được rồi. Lần này đến lượt tôi dẫn bước cho cậu.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……よし。\n今度は私が、エスコートしよう。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Có thể sẽ hơi mạnh bạo một chút, nhưng hãy theo kịp tôi nhé.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "多少荒々しくなるかもしれないが、\nついてきてくれ。"
+    },
+    {
+      "name": "Duramente",
+      "text": "...Ừm, phải rồi. Tôi xin hứa đấy.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "……うん、そうだな。\n約束しよう。"
+    },
+    {
+      "name": "",
+      "text": "Cô ấy nhìn thẳng vào tôi bằng ánh mắt thuần khiết và hết mực chân thành. Đó chính là ánh mắt rạng ngời của cô ấy mỗi khi hướng về đường đua -- đẹp đến mức hoàn hảo.",
+      "jpname": "モノローグ",
+      "jptext": "ただ真っすぐ、ひたむきに見つめられる。\nそれはレースに向かう時の、\n眩い彼女の瞳で――完璧に、美しかった。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Hãy tin tưởng tôi và đi theo bước chân tôi nhé. Làm vậy thì...",
+      "jpname": "ドゥラメンテ",
+      "jptext": "私を信じて、ついてきてくれ。\nそうすれば……。"
+    },
+    {
+      "name": "Duramente",
+      "text": "Tôi sẽ đưa cậu tới tận khung cảnh đỉnh cao nhất. -- Nào, đưa tay đây.",
+      "jpname": "ドゥラメンテ",
+      "jptext": "最高峰の景色まで、連れていく。\n――さあ、手を。"
+    }
+  ]
+}

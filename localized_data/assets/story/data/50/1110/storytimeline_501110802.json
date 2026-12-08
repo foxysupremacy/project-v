@@ -1,0 +1,404 @@
+{
+  "title": "Bó hoa dành tặng người",
+  "jptitle": "花束をあなたに",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, tôi được mời tới bữa tiệc chúc mừng thành tích thi đấu của các Mã Nương nhỏ mà Cesario vẫn thường dõi theo hướng dẫn chạy.",
+      "jpname": "モノローグ",
+      "jptext": "ある日、シーザリオがよく走りを見ている\nちびっ子ウマ娘たちの、レースでの活躍を\n祝うパーティーに招待された。"
+    },
+    {
+      "name": "Mã Nương nhỏ A",
+      "text": "Chị Cesario ơi, nhìn nè nhìn nè! Hì hì, váy của em đẹp lắm đúng không ạ!",
+      "jpname": "ウマ娘の子どもA",
+      "jptext": "シーザリオおねーちゃん、見て見て～！\nえへへ、きれいなドレスでしょ！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Ừ, trông em cứ như công chúa vậy đó! Giải chạy nhí vừa rồi các em đã cố gắng lắm mà. ...Hôm nay tất cả các em đều là nhân vật chính đấy.",
+      "jpname": "シーザリオ",
+      "jptext": "うん、まるでお姫様みたい！\nちびっ子レース、頑張ったもんね。\n……今日は、みんなが主役だよ。",
+      "choice_data_list": [
+        "Trông em có vẻ xúc động lắm nhỉ",
+        "Nhìn em có vẻ bồi hồi xúc động quá nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "なんだか、感慨深そうだな",
+        "なんだか、感慨深そうだね"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Vâng, tất nhiên rồi ạ. Vì em đã luôn dõi theo nỗ lực của các bé từ rất gần mà.",
+      "jpname": "シーザリオ",
+      "jptext": "ええ、それはもう。\nみんなの努力なら、近くで見ていましたから。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Thế nên hôm nay em muốn dốc hết sức để tổ chức chúc mừng cho tụi nhỏ thật chu đáo♪",
+      "jpname": "シーザリオ",
+      "jptext": "だから、今日は全力で\nお祝いしてあげようと思って♪"
+    },
+    {
+      "name": "Cesario",
+      "text": "Đây, của em đây. Cẩn thận kẻo làm rơi đồ ăn nhé.",
+      "jpname": "シーザリオ",
+      "jptext": "はい、どうぞ。\nお料理、落とさないよう気をつけてね。"
+    },
+    {
+      "name": "Mã Nương nhỏ B",
+      "text": "Oa, bánh ngọt trái cây sấy kìa! Hì hì, chúng mình cùng nhau ăn nào!",
+      "jpname": "ウマ娘の子どもB",
+      "jptext": "わぁ、ドライフルーツのケーキだ～！\nえへへ、みんなで一緒に食べよ～っと！"
+    },
+    {
+      "name": "Cesario",
+      "text": "...Hì, không ngờ các bé lại vui đến thế. Thật bõ công mình cất công học công thức làm bánh.",
+      "jpname": "シーザリオ",
+      "jptext": "……ふふ、あんなに喜んでくれるなんて。\nレシピ、勉強した甲斐があったな。",
+      "choice_data_list": [
+        "Khoan đã, món vừa nãy là do em tự làm à?",
+        "Có khi nào món vừa rồi là chính tay em làm không đấy?"
+      ],
+      "jpchoice_data_list": [
+        "もしかして今の料理、君が作ったのか？",
+        "もしかして今の料理、貴方が作ったの？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Vâng, thật ra là thế đấy ạ. Lúc ăn trưa cùng nhau, em vẫn nhớ các bé có kể là rất thích món này.",
+      "jpname": "シーザリオ",
+      "jptext": "ええ、実は。一緒にランチを食べた時に、\n好きだって教えてくれたのを覚えてたので。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Điều gì trong khả năng của mình thì em đều muốn làm cho các bé. ...Bởi vì tụi nhỏ đã thực sự nỗ lực hết mình trong cuộc đua mà.",
+      "jpname": "シーザリオ",
+      "jptext": "私にできることなら、してあげたくて。\n……レース、本当に頑張ってましたから。"
+    },
+    {
+      "name": "Mã Nương nhỏ C",
+      "text": "C-Cesario-san! Ưm, dạ... em giành được huy chương rồi ạ...!",
+      "jpname": "ウマ娘の子どもC",
+      "jptext": "し、シーザリオさん！\nあ、あの……私、メダル獲れました……！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Ôi! Em là...",
+      "jpname": "シーザリオ",
+      "jptext": "！　貴方は……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "...Em đã thi đấu thật sự rất xuất sắc. Những ngày tháng rèn luyện chăm chỉ cuối cùng cũng đơm hoa kết trái rồi nhé.",
+      "jpname": "シーザリオ",
+      "jptext": "……本当に見事な活躍です。\n日々の鍛錬、結実しましたね。"
+    },
+    {
+      "name": "Mã Nương nhỏ C",
+      "text": "V-Vâng ạ! ...Tất cả là nhờ được Cesario-san nghiêm khắc chỉ bảo tận tình cho em đấy ạ...",
+      "jpname": "ウマ娘の子どもC",
+      "jptext": "は、はいっ。……シーザリオさんが、\nびしばし指導してくれたから……。"
+    },
+    {
+      "name": "Mã Nương nhỏ C",
+      "text": "Ngay cả khi đứng trong cổng xuất phát, em cũng không còn bị căng thẳng nữa... và đã có thể chạy hết sức mình...!",
+      "jpname": "ウマ娘の子どもC",
+      "jptext": "ゲートの中でも、緊張せずに……\n力いっぱい、走れました……！",
+      "choice_data_list": [
+        "(Nhắc đến cổng xuất phát, hình như...)"
+      ],
+      "jpchoice_data_list": [
+        "（ゲートって、そういえば――）"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Tạo ra một thói quen cố định trước khi bước vào cổng xuất phát để xoa dịu căng thẳng... hừm.",
+      "jpname": "シーザリオ",
+      "jptext": "ゲートに入る際のルーティンを作ることで、\n緊張をほぐす……ふむ。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Cách này biết đâu sẽ hiệu quả với em nhỏ đó đấy. Trước tiên phải đề xuất với giáo viên phụ trách đã...",
+      "jpname": "シーザリオ",
+      "jptext": "これは、あの子に効果があるやもしれん。\nまずは、先生に提言をして――",
+      "choice_data_list": [
+        "(Hóa ra hồi đó là để chỉ dẫn cho mấy đứa nhỏ à)",
+        "(Thì ra chuyện lần đó là vì em ấy muốn dạy cho lũ trẻ)"
+      ],
+      "jpchoice_data_list": [
+        "（あれは、子どもの指導のためだったのか）",
+        "（あれは、子どもの指導のためだったんだ）"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Thật lòng chúc mừng em nhé. ...Bởi thường ngày em cũng luôn tập luyện vô cùng chăm chỉ mà.",
+      "jpname": "シーザリオ",
+      "jptext": "本当に、おめでとうございます。\n……貴方は普段から、\nとてもトレーニングに熱心でしたので。"
+    },
+    {
+      "name": "Cesario",
+      "text": "À, sắp đến giờ rồi thì phải. ...Trainer, cho em xin phép một lát nhé.",
+      "jpname": "シーザリオ",
+      "jptext": "あっ、そろそろ時間かな。\n……トレーナー、ちょっと失礼します。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Lát nữa em sẽ thay mặt gửi lời chúc mừng tới bọn trẻ. Vì vậy em đi thay đồ một chút rồi quay lại ngay ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "この後、子どもたちにお祝いの言葉を\n贈らせてもらえるんです。\nなので、少し着替えてきますね。",
+      "choice_data_list": [
+        "Thay đồ là định mặc váy dạ hội hay gì à?"
+      ],
+      "jpchoice_data_list": [
+        "着替えるって、ドレスとかに？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "...Haha, chuyện là thế này...",
+      "jpname": "シーザリオ",
+      "jptext": "……あはは、それが――"
+    },
+    {
+      "name": "Cesario",
+      "text": "...Là bộ này đấy ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "……これ、なんです。",
+      "choice_data_list": [
+        "Không ngờ lại là bộ trang phục thi đấu Muse cơ đấy...!"
+      ],
+      "jpchoice_data_list": [
+        "まさか、ミューズの勝負服とは……！"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Quả nhiên là trông hơi nổi bật quá... phải không anh? Dù nhân vật chính hôm nay là các em nhỏ cơ mà.",
+      "jpname": "シーザリオ",
+      "jptext": "やっぱり、ちょっと目立ちすぎ……ですよね。\n今日の主役は、子どもたちなのに。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nhưng mà đây là thỉnh cầu của tất cả các bé đấy ạ. Tụi nhỏ bảo rằng \"Đã mất công khen tụi em thì chị mặc bộ đồ giống công chúa kia đi ạ\".",
+      "jpname": "シーザリオ",
+      "jptext": "でも、みんなからのお願いなんです。\n『せっかく褒めてくれるなら、\nあのお姫様みたいな服を着てほしい』って。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nếu vậy thì dù là trang phục nào em cũng sẵn lòng mặc cả♪ ...Miễn là khiến các bé nở nụ cười.",
+      "jpname": "シーザリオ",
+      "jptext": "なら、どんな衣装だって喜んで着ますよ♪\n……あの子たちが、笑顔になってくれるなら。",
+      "choice_data_list": [
+        "(...Em ấy thực sự trân trọng các học trò của mình quá)",
+        "(...Quả thật em ấy coi trọng các học trò nhỏ lắm nhỉ)"
+      ],
+      "jpchoice_data_list": [
+        "（……本当に、生徒たちが大切なんだな）",
+        "（……本当に、生徒たちが大切なんだね）"
+      ]
+    },
+    {
+      "name": "Mã Nương nhỏ A",
+      "text": "Woa! Đỉnh quá đỉnh quá, đẹp lung linh luôn ạ!",
+      "jpname": "ウマ娘の子どもA",
+      "jptext": "わあ～！\nすごいすごい、とってもきれい！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hì, chị cảm ơn nhé. Vậy bây giờ, chị xin gửi tới tất cả các em lời chúc mừng...",
+      "jpname": "シーザリオ",
+      "jptext": "ふふ、ありがとう。\nでは、私からみんなにお祝いの言葉を――"
+    },
+    {
+      "name": "Mã Nương nhỏ A",
+      "text": "À, khoan đã chị ơi! ...Mọi người ơi, một hai ba nào...!",
+      "jpname": "ウマ娘の子どもA",
+      "jptext": "あっ、ちょっと待って！\n……みんな、せーのっ……！"
+    },
+    {
+      "name": "Các Mã Nương nhỏ",
+      "text": "\"Chị Cesario ơi, tụi em cảm ơn chị rất nhiều ạ!\"",
+      "jpname": "ウマ娘の子どもたち",
+      "jptext": "『シーザリオおねーちゃん、\nいつもありがとうございますっ！』"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hả...!? M-Mọi người...?",
+      "jpname": "シーザリオ",
+      "jptext": "えっ……！？　み、みんな……？",
+      "choice_data_list": [
+        "Ch-Chuyện gì thế này...?",
+        "C-Có chuyện gì vậy...?"
+      ],
+      "jpchoice_data_list": [
+        "ど、どういうことだ……？",
+        "ど、どういうこと……？"
+      ]
+    },
+    {
+      "name": "Mã Nương nhỏ B",
+      "text": "Hì hì, làm được rồi! Màn bất ngờ đại thành công!",
+      "jpname": "ウマ娘の子どもB",
+      "jptext": "えへへ、やったあ！\nサプライズ大成功～！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Còn có cả bó hoa thế này nữa... Nhưng mà, màn bất ngờ này là sao...?",
+      "jpname": "シーザリオ",
+      "jptext": "こんな、花束まで……。\nでも、サプライズ、って……？"
+    },
+    {
+      "name": "Mã Nương nhỏ C",
+      "text": "M-Mọi người... đều muốn nói lời cảm ơn ạ. Chúng em thi đấu được như vậy... tất cả đều là nhờ có Cesario-san đấy ạ.",
+      "jpname": "ウマ娘の子どもC",
+      "jptext": "み、みんな……ありがとうって、言いたくて。\n私たちが、活躍できたの……\nシーザリオさんのおかげ、ですから。"
+    },
+    {
+      "name": "Cesario",
+      "text": "...Ôi trời, các em nói quá lời rồi. Chị chỉ phụ giúp hướng dẫn một chút thôi mà.",
+      "jpname": "シーザリオ",
+      "jptext": "……そんな、大げさだよ。\n私はただ、指導の手伝いをしただけ、だもの。"
+    },
+    {
+      "name": "Mã Nương nhỏ A",
+      "text": "Không hề đâu ạ! Chị... chính là cô giáo của tụi em mà!",
+      "jpname": "ウマ娘の子どもA",
+      "jptext": "そんなことないもん！\nおねーちゃんは……わたしたちの先生だもん！"
+    },
+    {
+      "name": "Mã Nương nhỏ A",
+      "text": "Chị lúc nào cũng dịu dàng, luôn quan tâm dõi theo tụi em...",
+      "jpname": "ウマ娘の子どもA",
+      "jptext": "おねーちゃんは、いつも優しくて。\nわたしたちのこと見てくれてて――"
+    },
+    {
+      "name": "Mã Nương nhỏ A",
+      "text": "Với lại lúc nào chị cũng ngầu nữa! Chị đã dạy cho tụi em bao nhiêu là điều quan trọng luôn!",
+      "jpname": "ウマ娘の子どもA",
+      "jptext": "それに、いつもカッコよくて！\n大事なこと、いっぱい教えてくれたもん！"
+    },
+    {
+      "name": "Mã Nương nhỏ A",
+      "text": "Việc tụi em có thể chạy thật nhiều và thật giỏi như bây giờ đều là nhờ có chị hết đấy ạ!",
+      "jpname": "ウマ娘の子どもA",
+      "jptext": "わたしたちがいっぱい走れるように\nなったの、おねーちゃんのおかげなんだよ！"
+    },
+    {
+      "name": "Mã Nương nhỏ A",
+      "text": "Thế nên là... tụi em mới muốn chị mặc bộ trang phục lấp lánh đó đấy.",
+      "jpname": "ウマ娘の子どもA",
+      "jptext": "だからね……そのきらきらな衣装、\n着てほしかったんだ。"
+    },
+    {
+      "name": "Mã Nương nhỏ A",
+      "text": "Bởi vì chị cũng là nhân vật chính của bữa tiệc này mà!",
+      "jpname": "ウマ娘の子どもA",
+      "jptext": "おねーちゃんも、\nこのパーティーの主役だもん！"
+    },
+    {
+      "name": "Cesario",
+      "text": "...! Các em...",
+      "jpname": "シーザリオ",
+      "jptext": "――っ！　みんな……。",
+      "choice_data_list": [
+        "...Thật sự chúc mừng em nhé",
+        "...Thật tuyệt vời quá rồi nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "……本当に、よかったな",
+        "……本当に、よかったね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Ngày nào đó, em ấy đã lập lời thề trước bộ trang phục thi đấu của mình. Rằng em ấy muốn trở thành nền móng để tiếp nối những thành tựu mà các bậc tiền nhân đã dệt nên cho thế hệ mai sau...",
+      "jpname": "モノローグ",
+      "jptext": "いつか、彼女は勝負服に誓いを立てた。\n先達たちが紡いだ功績を、未来の子たちに\n紡いでいく礎になりたい、と――"
+    },
+    {
+      "name": "",
+      "text": "Và giờ đây, em ấy đang được bao bọc giữa biết bao đứa trẻ cùng những lời chúc phúc chân thành.",
+      "jpname": "モノローグ",
+      "jptext": "そして、今。たくさんの子どもたちに囲まれ、\n祝福をされている。"
+    },
+    {
+      "name": "",
+      "text": "Là một Trainer... chẳng còn khung cảnh nào khiến tôi xúc động dâng trào hơn thế nữa.",
+      "jpname": "モノローグ",
+      "jptext": "トレーナーとして……\nこれほど、感極まる光景もない。",
+      "choice_data_list": [
+        "Chúc mừng em, Cesario!"
+      ],
+      "jpchoice_data_list": [
+        "おめでとう、シーザリオ！"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Trainer... Vâng, đúng là vậy đấy ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "トレーナー……ええ、そうですね。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Bây giờ em... cảm thấy thật sự rất hạnh phúc!",
+      "jpname": "シーザリオ",
+      "jptext": "私、いま……とっても幸せです！",
+      "choice_data_list": [
+        "Hãy cùng bộ trang phục thi đấu ấy thực hiện trọn vẹn lời thề của em nhé!",
+        "Mọi người đều đang trông đợi vào sự chỉ dẫn của em đấy",
+        "Ai cũng đều đặt kỳ vọng vào sự dẫn dắt của em đấy"
+      ],
+      "jpchoice_data_list": [
+        "その勝負服と共に、誓いを叶えていこう！",
+        "みんな、君の指導を期待してるよ",
+        "みんな、貴方の指導を期待してるよ"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Bây giờ em... cảm thấy thật sự rất hạnh phúc!",
+      "jpname": "シーザリオ",
+      "jptext": "私、いま……とっても幸せです！",
+      "choice_data_list": [
+        "Hãy cùng bộ trang phục thi đấu ấy thực hiện trọn vẹn lời thề của em nhé!",
+        "Mọi người đều đang trông đợi vào sự chỉ dẫn của em đấy",
+        "Ai cũng đều đặt kỳ vọng vào sự dẫn dắt của em đấy"
+      ],
+      "jpchoice_data_list": [
+        "その勝負服と共に、誓いを叶えていこう！",
+        "みんな、君の指導を期待してるよ",
+        "みんな、貴方の指導を期待してるよ"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "...Vâng. Chặng đường phía trước vẫn còn dài. Em không thể dừng bước tại đây được.",
+      "jpname": "シーザリオ",
+      "jptext": "……ええ。まだ、道は半ば。\n立ち止まるわけにはいきません。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em sẽ tiếp tục vững bước tiến lên... để trở thành người thầy được những đứa trẻ thân thương này yêu mến.",
+      "jpname": "シーザリオ",
+      "jptext": "これからも歩み続けます……\n愛し子らに愛される、指導者になるために。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Hì, nếu em có thể giúp được thì em rất sẵn lòng. Bất cứ lúc nào em cũng xin nhận lời hướng dẫn.",
+      "jpname": "シーザリオ",
+      "jptext": "ふふ、私でよければ喜んで。\nいつでも、指導いたしますとも。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Vì tương lai rạng ngời của tất cả các em.",
+      "jpname": "シーザリオ",
+      "jptext": "貴方たちの、輝かしい未来のために。"
+    }
+  ]
+}

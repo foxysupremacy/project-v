@@ -1,0 +1,764 @@
+{
+  "title": "Andante",
+  "jptitle": "Andante",
+  "text_block_list": [
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Á...... Messiah-san! Xin lỗi vì đã để cậu phải chờ nhé!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "あ……メサイアさんっ！\nすみません、お待たせしました！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Không đâu, vừa đúng giờ hẹn đấy. ......Vậy trước hết chúng ta sang phòng sinh hoạt câu lạc bộ nhé? Thay đồ thể dục ở đó luôn.",
+      "jpname": "エアメサイア",
+      "jptext": "いえ、定刻通りですよ。\n……ではまず、部室へ向かいましょうか。\nそこでジャージに着替えましょう。"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Phòng câu lạc bộ......! Là phòng của đội do <username> Trainer-san dẫn dắt đúng không ạ......!?",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "部室……！\n<username>トレーナーさんの\nチームの、ってことですよね……！？"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ừm. Hiện tại người Trainer-san phụ trách chỉ có mình tôi thôi nên vẫn đang ở trạng thái đội tạm thời, phòng sinh hoạt nói thật cũng nhỏ nhắn lắm, nhưng mà――",
+      "jpname": "エアメサイア",
+      "jptext": "はい。現状トレーナーさんの担当は\n私1人なので、まだ仮チームという状態で\n部室といっても小さなものですが――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Dẫu sao tủ đồ vẫn còn dư nhiều chỗ trống mà. ......Sau này rồi cũng sẽ là nơi bạn sử dụng nữa đấy.",
+      "jpname": "エアメサイア",
+      "jptext": "とはいえ、ロッカーなら余っておりますし。\n……いずれは、貴方も使用するようになる\n場所ですから。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Coi như đi tham quan trước nhé. Bạn thấy thế nào?",
+      "jpname": "エアメサイア",
+      "jptext": "下見、ということで。\nいかがでしょうか？"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Rất sẵn lòng ạ!! Nhất định tôi rất muốn được tới xem ạ......!!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "ぜひっ！！\nぜひ、お伺いしたいです……！！"
+    },
+    {
+      "name": "",
+      "text": "Thời gian cứ thế vững vàng luân chuyển. Mùa xuân thứ tư tôi đồng hành cùng Air Messiah đã ghé sang――",
+      "jpname": "モノローグ",
+      "jptext": "季節は、着々と巡りゆく。\nエアメサイアと過ごす4度目の春が訪れ――"
+    },
+    {
+      "name": "",
+      "text": "Dù mới chỉ dưới hình thức \"gia nhập tạm thời\", nhưng cuối cùng đội của chúng tôi cũng đã đón thêm một Mã Nương mới.",
+      "jpname": "モノローグ",
+      "jptext": "まだ『仮所属』という形ではあるものの、\n自分たちのチームに、\n新たなウマ娘がやってきた。"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Trainer-san! Em chào anh ạ.",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "トレーナーさん！\nお疲れ様ですっ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hôm nay cũng kính mong tiếp tục nhận được sự hướng dẫn của anh ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "本日も、どうぞよろしくお願いいたします。",
+      "choice_data_list": [
+        "Xin nhờ hai em tiếp tục cố gắng nhé."
+      ],
+      "jpchoice_data_list": [
+        "よろしくお願いいたします"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trước đây chỉ có hai người. Thế nhưng giờ đây đã thành ba người cùng cúi chào thật ngay ngắn.",
+      "jpname": "モノローグ",
+      "jptext": "この前までは2人で。けれども今は3人で、\nきっちりと礼を交わす。"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, việc đầu tiên là xác nhận thực đơn tập luyện. Thực đơn dành cho Air Messiah vẫn giữ nguyên như những ngày trước, còn――",
+      "jpname": "モノローグ",
+      "jptext": "それから、まずはメニューの確認だ。\nエアメサイアへの指示は、\n先日から変わらずとして――",
+      "choice_data_list": [
+        "Em là sắp tới có cuộc đua tập rồi nhỉ.",
+        "Em thì sắp bước vào cuộc đua tập rồi nhỉ."
+      ],
+      "jpchoice_data_list": [
+        "君は、もうすぐ模擬レースだったね",
+        "貴方は、もうすぐ模擬レースだったね"
+      ]
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Vâng ạ......! Vậy nên xin anh giao cho em bài tập thiên về thực chiến nhé!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "はい……！\nなので、実戦意識のメニューでお願いします！"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Rồi...... nếu ở đó em đạt được kết quả xứng đáng. Thì khi ấy xin phép cho em được gia nhập chính thức ạ......!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "それで……そこで、ちゃんと結果を出せたら。\n本所属ということで、お願いできればと……！",
+      "choice_data_list": [
+        "Anh hiểu rồi. ......Trước hết bắt đầu từ phần khởi động――"
+      ],
+      "jpchoice_data_list": [
+        "わかった。……ひとまずアップから――"
+      ]
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Haa, haa, haa, haa―― Woooooooooo!!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "はっ、はっ、はっ、はっ――\nウォオオオオオオオオオッ！！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hì hì. ......Xem ra tinh thần đang dâng cao hừng hực lắm anh nhỉ.",
+      "jpname": "エアメサイア",
+      "jptext": "ふふ。\n……気合い充分、といったご様子ですね。",
+      "choice_data_list": [
+        "Chắc em ấy đang quyết tâm hướng tới suất gia nhập chính thức đấy. Chỉ là――"
+      ],
+      "jpchoice_data_list": [
+        "本所属に向けて燃えてるのかな。ただ――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "\"Vốn dĩ ngay từ đầu mình đâu có đặt ra điều kiện gì đâu\", tôi khẽ thì thầm. ......Phải rồi, chính bản thân cô bé tự đề nghị xin được gia nhập tạm thời trước.",
+      "jpname": "モノローグ",
+      "jptext": "『そもそも条件は付けていないのだけれど』\nと、小声で零す。……そう、まず仮所属から\nお願いしたい、と本人が言ってきたのだ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Đúng là vậy ạ...... nói là thận trọng thì không hẳn, đúng hơn là một lời đề nghị khiêm nhường quá mức, nhưng mà――",
+      "jpname": "エアメサイア",
+      "jptext": "そうですね……慎重というよりは、\nひどく謙虚な申し出ですが――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hẳn cô bé muốn có được sự xác tín rằng bản thân mình đã đủ xứng đáng để được công nhận đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "認められるに足る己である、\nという確信が欲しいのでしょう。",
+      "choice_data_list": [
+        "Sự xác tín...... 'kết quả' chính là để chứng minh điều đó sao."
+      ],
+      "jpchoice_data_list": [
+        "確信……そのための『結果』か"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Mà hơn nữa, đối với cô bé thì đây cũng là đội cho phép em ấy được theo học trực tiếp dưới sự dìu dắt của Mã Nương mà em hằng ngưỡng mộ nhất trên đời. Dễ hiểu vì sao lại hăng hái đến thế, nhưng mà――",
+      "jpname": "モノローグ",
+      "jptext": "まあ、そのうえ彼女にとっては唯一無二の\n憧れのウマ娘に師事できるチームでもある。\n気合いが入るのもわかりはするが――",
+      "choice_data_list": [
+        "Giống hệt em ở chỗ nghiêm túc quá đi mất.",
+        "Nghiêm túc y hệt như em vậy đấy nhỉ."
+      ],
+      "jpchoice_data_list": [
+        "君に似て、真面目だなぁ",
+        "貴方に似て、真面目だねぇ"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Hừm......?",
+      "jpname": "エアメサイア",
+      "jptext": "……ふむ……？"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Lẽ nào em cũng cố chấp đến mức ấy sao anh?",
+      "jpname": "エアメサイア",
+      "jptext": "私、あそこまで頑なでしょうか？",
+      "choice_data_list": [
+        "Chuyện đó...... biết đâu đúng thế thật đấy?"
+      ],
+      "jpchoice_data_list": [
+        "それは……そうかも？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hừm............",
+      "jpname": "エアメサイア",
+      "jptext": "ふむ…………。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Cả em lẫn cô bé. Riêng với anh thôi thì em thiết nghĩ anh không nên nói câu đó đâu ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "……私もあの子も。貴方にだけは、\n言われたくないように思いますが。",
+      "choice_data_list": [
+        "Hả."
+      ],
+      "jpchoice_data_list": [
+        "えっ"
+      ]
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Haa, phù...... Trainer-san ơi! Em chạy xong 3 lượt trên đường đất rồi ạ!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "はぁっ、ふぅ……トレーナーさん！\nダート3本、終わりました！",
+      "choice_data_list": [
+        "À, ừ! Vậy tiếp theo là――",
+        "À, tốt lắm! Vậy tiếp theo chúng ta――"
+      ],
+      "jpchoice_data_list": [
+        "あ、ああ！じゃあ次は――",
+        "あ、うん！じゃあ次は――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "......Thế rồi, ngày diễn ra cuộc đua tập cuối cùng cũng tới.",
+      "jpname": "モノローグ",
+      "jptext": "……こうして、迎えた模擬レース当日。"
+    },
+    {
+      "name": "",
+      "text": "Em ấy tuân thủ nghiêm chỉnh từng chỉ thị của người phụ trách tạm thời là tôi, đồng thời miệt mài nỗ lực bên cạnh Air Messiah để bước vào cuộc đua thực tế, thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "仮担当である自分の指示にも真面目に従い、\nエアメサイアと共に懸命に努力を重ねて\nレース本番に臨んだのだが――"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Haa, haa, haa...... khự――!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "はっ、はぁっ、はぁっ……くっ――！"
+    },
+    {
+      "name": "Satono Diamond",
+      "text": "Taaaaaaaaaah!!",
+      "jpname": "サトノダイヤモンド",
+      "jptext": "たぁあああああああーっ！！"
+    },
+    {
+      "name": "Trainer kỳ cựu A",
+      "text": "Úi chà, vượt lên cái vèo luôn rồi kìa! Cú mạt cước kinh hồn thật...... đúng là tiểu thư nhà Satono có khác!",
+      "jpname": "中堅トレーナーA",
+      "jptext": "うおっ、一気に抜き去ったぞ！\nすげぇ末脚……さすがサトノ家のご令嬢！",
+      "color_text_info_list": [
+        "Satono"
+      ],
+      "jpcolor_text_info_list": [
+        "サトノ"
+      ]
+    },
+    {
+      "name": "Trainer kỳ cựu B",
+      "text": "Vâng, đúng thật! Cứ thế băng băng cán đích hạng nhất...... tố chất thiên bẩm của con bé quả nhiên khác biệt một trời một vực nhỉ!",
+      "jpname": "中堅トレーナーB",
+      "jptext": "ええ、本当に！　そのまま1着でゴール……\n素質の高さはやっぱりあの子が段違いね！"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "......Em xin lỗi. Lại để ra kết quả đáng xấu hổ thế này mất rồi.",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "……すみません。\n情けない結果に終わってしまって。"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Được cả hai người chỉ dẫn tận tình nên em đã dốc toàn lực nỗ lực, vào trận cũng đã bung hết sức bình sinh của mình rồi, nhưng――",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "お2人に導いてもらいながら全力で努力して、\n本番では僕なりに力も出し切ったのですが――"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "......Dẫu vậy, Dia-san vẫn mạnh mẽ hơn hẳn một bậc. Chỉ đơn giản là như vậy thôi ạ.",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "……それでも、\nダイヤさんのほうが圧倒的に強かった。\nたったそれだけのこと、なんだと思います。",
+      "choice_data_list": [
+        "......Em cũng đừng suy nghĩ nặng nề quá nhé?"
+      ],
+      "jpchoice_data_list": [
+        "……あまり思いつめすぎずにね？"
+      ],
+      "color_text_info_list": [
+        "Dia"
+      ],
+      "jpcolor_text_info_list": [
+        "ダイヤ"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Đúng như lời Trainer-san nói đấy. Bạn vẫn đang trên đà phát triển mà thôi.",
+      "jpname": "エアメサイア",
+      "jptext": "トレーナーさんの仰る通りですよ。\n貴方は、まだまだ発展途上なのですから。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Bước chân\" của bạn chỉ mới vừa bắt đầu từ đây thôi. ――Đúng không nào?",
+      "jpname": "エアメサイア",
+      "jptext": "貴方の『歩み』は、まだこれからです。\n――そうでしょう？"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "......! Vâng ạ. Đúng là như vậy nhỉ......!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "……！\nはいっ。そうですね……！"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Tôi nhất định sẽ tiếp tục bước đi. Ôm trọn trong tim những điều mà Messiah-san đã khắc ghi cho tôi.",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "僕、ずっと歩んでいきます。\nメサイアさんが刻んでくれたものを胸に。"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Bản thân tôi...... cũng hay bị người ta nhận xét là \"đáng tiếc\" hay \"thiếu đúng một bước nữa\" lắm.",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "僕も……『惜しい』『今一歩』みたいなこと、\nよく言われます。"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Có lẽ ngay cả trong các cuộc đua chính thức, mọi chuyện rồi cũng sẽ lại như thế mất. Lần này cũng y hệt vậy mà.",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "もしかしたらレースでも、\nそういうふうになっちゃうのかも。\n今回だって、そうでしたし。"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Thế nhưng...... tôi sẽ không bao giờ dừng bước đâu!!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "でもっ……僕は、歩みを止めません！！"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Cho tới khi chạm được tới \"một bước cuối cùng\" ấy, dù bao nhiêu lần đi nữa! Tôi vẫn sẽ tiếp tục thách thức. Tiếp tục bước tới.",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "『あと一歩』が届くまで、何度でも何度でも！\n僕、挑み続けます。歩み続けます。"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Tích lũy từng bước một! Hướng về vinh quang, hướng về chiến thắng, tôi sẽ dùng hết chấp niệm để với tới bằng được!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "一歩一歩と積み重ねて！\n栄光に、勝利に向けて、執念で届いてみせる！"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Đến nước này thì tôi chẳng màng sĩ diện nữa đâu. Dù là đường cỏ hay đường đất, bất kể cự ly nào, bất kể nơi đâu!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "この際、なりふりなんか構わないです。\n芝でもダートでも、\nどんな距離でも、どんな場所でも！"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Tôi sẽ chạy. Tôi sẽ bước tiếp. Bởi đó chính là bài học quý giá nhất mà Messiah-san đã trao cho tôi.",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "僕は走る。僕は歩む。\nそれがあなたのくれた、\n一番大切な教えだから。"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Là dáng vẻ mạnh mẽ nhất mà người tôi hằng ngưỡng mộ đã chỉ cho tôi thấy......!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "憧れのあなたが示してくれた、\n一番強い姿だから……！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "............Hì hì.",
+      "jpname": "エアメサイア",
+      "jptext": "…………ふふ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Đó mới là khí phách chứ.",
+      "jpname": "エアメサイア",
+      "jptext": "その意気です。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Xin hãy cứ bước tiếp đi nhé. Bằng chính đôi chân của bạn. Hướng tới tương lai của chính bạn.",
+      "jpname": "エアメサイア",
+      "jptext": "どうぞ、歩みなさいませ。\n貴方の脚で。貴方の未来へと。"
+    },
+    {
+      "name": "Mã Nương cài kẹp tóc xanh",
+      "text": "Vâng ạ......!!",
+      "jpname": "青いヘアピンのウマ娘",
+      "jptext": "はいっ……！！"
+    },
+    {
+      "name": "",
+      "text": "Vào một ngày nọ sau đó. Tôi bất ngờ nhận được một tin nhắn từ Air Messiah, hiếm hoi thay đây lại không phải là báo cáo công việc hằng ngày.",
+      "jpname": "モノローグ",
+      "jptext": "そんなある日のこと。エアメサイアから\n珍しく、日報ではない連絡がやってきた。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Anh vất vả rồi ạ. Cuối tuần này anh đã có dự định gì chưa ạ?\"",
+      "jpname": "エアメサイア",
+      "jptext": "『お疲れさまです。\n週末のご予定はお決まりでしょうか？』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Nếu như anh vẫn còn trống lịch thì――\"",
+      "jpname": "エアメサイア",
+      "jptext": "『もしまだ空いておられるようでしたら――』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Chúng ta cùng đi dạo một chút không anh?\"",
+      "jpname": "エアメサイア",
+      "jptext": "『散歩に、出かけませんか』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Á...... chào anh, Trainer-san. Cảm ơn anh đã cất công tới đây ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "あ……こんにちは、トレーナーさん。\nお越しいただきありがとうございます。",
+      "choice_data_list": [
+        "Không đâu, chính anh mới phải cảm ơn vì được em rủ đi chứ......"
+      ],
+      "jpchoice_data_list": [
+        "いえいえ、こちらこそお誘いいただき……"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hì hì. ......Vậy thì chúng ta xuất phát thôi anh nhỉ.",
+      "jpname": "エアメサイア",
+      "jptext": "ふふっ。\n……では、出発しましょうか。"
+    },
+    {
+      "name": "",
+      "text": "Nói rồi Air Messiah bắt đầu cất bước, và sau đó...... chúng tôi thực sự tận hưởng một buổi \"đi dạo\" đúng nghĩa.",
+      "jpname": "モノローグ",
+      "jptext": "そう言って歩き出したエアメサイアと……\nその後は、まさしく『散歩』を楽しんだ。"
+    },
+    {
+      "name": "",
+      "text": "Thong thả, chậm rãi. Sánh bước cùng một nhịp chân.",
+      "jpname": "モノローグ",
+      "jptext": "のんびり、ゆっくり。\n歩調を合わせて。"
+    },
+    {
+      "name": "Chó",
+      "text": "Gâu! Gâu gâu!",
+      "jpname": "犬",
+      "jptext": "わん！　わんわんっ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ôi, dễ thương quá...... giống chó beagle sao ạ? Xin chào nhé. Trông bé khỏe khoắn quá ha.",
+      "jpname": "エアメサイア",
+      "jptext": "あら、かわいい……ビーグルですか？\nこんにちは。お元気そうですね。"
+    },
+    {
+      "name": "Chủ nuôi",
+      "text": "Ôi xin lỗi nhé, bé này hiếu động lắm! Nào, mình đi tiếp thôi con.",
+      "jpname": "飼い主",
+      "jptext": "ああすみません、やんちゃな子で！\nほら、行きましょうね。"
+    },
+    {
+      "name": "Chó",
+      "text": "Gâu gâu!",
+      "jpname": "犬",
+      "jptext": "わんわんっ！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hì hì, chạy đi mất rồi. Bên đó đi dạo có vẻ cũng vui lắm anh nhỉ.",
+      "jpname": "エアメサイア",
+      "jptext": "ふふ、行ってしまわれました。\nあちらもお散歩、楽しそうですね。",
+      "choice_data_list": [
+        "Bé chó beagle trông tràn đầy sức sống dễ thương thật đấy.",
+        "Bé chó beagle này năng động dễ thương quá nhỉ."
+      ],
+      "jpchoice_data_list": [
+        "ビーグル、元気いっぱいでかわいいな",
+        "ビーグル、元気いっぱいでかわいいね"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ôi, Trainer-san cũng thích chó sao ạ?",
+      "jpname": "エアメサイア",
+      "jptext": "あら、トレーナーさんも犬がお好きですか？"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nếu thế...... chúng ta rẽ sang phía công viên luôn nhé anh? Chắc ở đó có nhiều người dắt chó đi dạo lắm đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "でしたら……公園のほうにも行きましょうか。\n散歩をしている子がきっとたくさんいますよ。",
+      "choice_data_list": [
+        "Đổi điểm đến có sao không em?",
+        "Đổi hướng đi thế này có ổn không đấy?"
+      ],
+      "jpchoice_data_list": [
+        "行き先、変えていいのか？",
+        "行き先、変えていいの？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng, cứ tự nhiên ạ. Điểm đến ban đầu cũng chỉ là nơi em đặt tạm cho tiện thôi mà――",
+      "jpname": "エアメサイア",
+      "jptext": "ええ、ご自由に。もとの目的地は\n便宜的に設定したものですし――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Với lại, chính em cũng bỗng thấy muốn ngắm thêm nữa. Những chú chó ấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "あとは、私も見たくなりましたので。\n犬。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "――Hì hì hì, dễ thương quá đi mất. Không ngờ lại được tận 5 bé chihuahua vây quanh như thế.",
+      "jpname": "エアメサイア",
+      "jptext": "――ふふふっ、かわいかったですね。\nまさか5匹ものチワワに囲まれるとは。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Trainer-san, anh không sao chứ ạ? Nãy giờ thấy mấy bé cứ trèo lên chân anh mãi.",
+      "jpname": "エアメサイア",
+      "jptext": "トレーナーさん、大丈夫でしたか？\nかなり足に登られていたようですが。",
+      "choice_data_list": [
+        "A-Anh không sao. Mà em bình tĩnh thật đấy nhỉ......",
+        "À không sao đâu. Ngược lại em điềm tĩnh thật đấy nhỉ......"
+      ],
+      "jpchoice_data_list": [
+        "だ、大丈夫。君は落ち着いていたね……",
+        "だ、大丈夫。貴方は落ち着いていたね……"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng...... em xin lỗi, tại nhìn cảnh đó thấy ấm áp đáng yêu quá nên em cứ đứng ngắm mãi.",
+      "jpname": "エアメサイア",
+      "jptext": "そうですね……すみません、\n微笑ましい気持ちで眺めてしまっていました。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Ồ. Hình như có mùi hương gì thơm thoang thoảng phải không anh?",
+      "jpname": "エアメサイア",
+      "jptext": "……あら。\n何やら、いい香りがしませんか？",
+      "choice_data_list": [
+        "Ừm? ......Đúng thật. Hình như là hương hoa thì phải?"
+      ],
+      "jpchoice_data_list": [
+        "ん？……本当だ。花の香りかな？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chắc gần đây có vườn hoa đấy ạ. ......Vậy lần này chúng ta thử ghé sang hướng đó xem sao nhé.",
+      "jpname": "エアメサイア",
+      "jptext": "花壇があるのでしょうか。\n……では、今度はそちらに行ってみましょう。"
+    },
+    {
+      "name": "",
+      "text": "......Sau đó nữa, tôi vẫn tiếp tục sải bước cùng Air Messiah. Ngang qua bồn hoa nở rộ muôn sắc, dọc theo con đường kéo dài mãi ra phía trước.",
+      "jpname": "モノローグ",
+      "jptext": "……それからも、エアメサイアと歩き続けた。\n色とりどりに咲き乱れた花壇、\nその向こうまでずっと続いている道を。"
+    },
+    {
+      "name": "",
+      "text": "Bên cạnh khu vui chơi rộn rã tiếng cười giòn tan của lũ trẻ. Men theo bờ hồ nơi đàn chim nước đang nô đùa.",
+      "jpname": "モノローグ",
+      "jptext": "子どもたちの笑い声が飛び交う遊具の傍を。\n水鳥がたわむれる池のまわりを。"
+    },
+    {
+      "name": "",
+      "text": "Tôi và Air Messiah cứ thế bước đi bên nhau. Thế rồi――",
+      "jpname": "モノローグ",
+      "jptext": "自分とエアメサイアは、歩き続けた。\nそうして――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Á...... Trainer-san, anh bước dịch sang bên này một chút ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "あ……\nトレーナーさん、もう少しこちらへ。",
+      "choice_data_list": [
+        "Á! Xin lỗi nhé, cảm ơn em đã nhắc anh."
+      ],
+      "jpchoice_data_list": [
+        "っと！ごめん、教えてくれてありがとう"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trong lúc dừng nghỉ một lát trên con đèo, tôi vô tình đứng lấn vào làn đường dành riêng cho Mã Nương mất.",
+      "jpname": "モノローグ",
+      "jptext": "峠で小休憩していたところ、うっかり\nウマ娘専用道の上に立ってしまっていた。"
+    },
+    {
+      "name": "",
+      "text": "Được Air Messiah nhắc nhở, tôi vội vàng bước tránh ra ngay. Ngay lúc ấy――",
+      "jpname": "モノローグ",
+      "jptext": "エアメサイアに指摘され、\n慌ててそこから離れる。すると――"
+    },
+    {
+      "name": "Các Mã Nương",
+      "text": "Một hai, một hai! Cố-lên-nào!",
+      "jpname": "ウマ娘たち",
+      "jptext": "いっちに、いっちにー！\nファ・イ・オー！"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Ủa...... cơ mà Trainer đâu rồi nhỉ? Chả thấy chạy theo sau gì cả?",
+      "jpname": "ウマ娘A",
+      "jptext": "あれ……てか、トレーナーは？\nついてきてなくね？"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Nghe bảo xe máy bị chết máy dọc đường rồi đó. Thầy gọi thợ sửa nên dặn tụi mình cứ chạy lên đỉnh đèo chờ trước đi kìa.",
+      "jpname": "ウマ娘B",
+      "jptext": "原チャ、エンストしちゃったんだって～。\n修理呼んだから山頂で待ってろってさ。"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Úi trời. ......Này đội trưởng ơi, tụi mình giảm tốc độ chút xíu chắc cũng chả bị phát hiện đâu nhỉ!",
+      "jpname": "ウマ娘A",
+      "jptext": "ありゃま。……ねーリーダー、\nちょいペース落としてもバレなくないっすか！"
+    },
+    {
+      "name": "Mã Nương C",
+      "text": "Không được. Nào, lo tập trung hô khẩu hiệu thay vì nói chuyện phiếm đi! Một hai, một hai!",
+      "jpname": "ウマ娘C",
+      "jptext": "ダーメ。ほら、喋ってないで声出す！\nいっちに、いっちにー！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Đồng phục thể dục của Học Viện Tracen đấy ạ. Có vẻ đang chạy bền theo đội rồi.",
+      "jpname": "エアメサイア",
+      "jptext": "……トレセン学園のジャージでした。\nチームでランニング中のようですね。",
+      "choice_data_list": [
+        "Không bị đâm trúng là may rồi......"
+      ],
+      "jpchoice_data_list": [
+        "轢かれなくてよかった……"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hì hì. Chắc dù thế nào thì trước lúc đó các bạn ấy cũng sẽ phát hiện ra và né tránh kịp thôi ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "ふふっ。さすがに、その前に\n向こうが気づいて避けると思いますが。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Những buổi tập huấn an toàn kiểu đó tụi em đều được học kỹ từ hồi còn nhỏ hết cả rồi――",
+      "jpname": "エアメサイア",
+      "jptext": "そういった講習も、私たちは幼いうちに\n受けていますし――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Mấy bạn vừa nãy, thoáng cái đã chạy khuất bóng rồi anh nhỉ.",
+      "jpname": "エアメサイア",
+      "jptext": "……さっきの彼女たち、\nもう見えなくなってしまいましたね。",
+      "choice_data_list": [
+        "Đúng thật."
+      ],
+      "jpchoice_data_list": [
+        "本当だ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi nheo mắt nhìn theo con đường đèo dốc phía trước. Với tốc độ mà nếu không có xe cộ thì người thường chẳng thể nào đuổi kịp, các Mã Nương đang lao vút đi――",
+      "jpname": "モノローグ",
+      "jptext": "目を細めて、峠道の先を見上げる。\n乗り物でもなければ到底追いつけない\nスピードで、ウマ娘たちは駆けてゆく――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Một Mã Nương bước vào thời kỳ chín muồi đạt tới đỉnh cao phong độ có thể đạt tốc độ tối đa khoảng 70km một giờ.",
+      "jpname": "エアメサイア",
+      "jptext": "……本格化により全盛を迎えたウマ娘の\n最高速度は、時速約70km。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Mấy bạn vừa rồi đang chạy ở nhịp độ rèn luyện hơi nhanh một chút...... chắc cũng đạt tầm trên dưới 40km mỗi giờ đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "先刻の彼女たちは、\nやや速めのランニングペースで……\n時速40km前後は出ていたでしょうか。",
+      "choice_data_list": [
+        "Quả nhiên là...... nhanh thật đấy nhỉ.",
+        "Công nhận...... tốc độ đáng nể thật đấy nhỉ."
+      ],
+      "jpchoice_data_list": [
+        "やっぱり……速いんだなぁ",
+        "やっぱり……速いんだねぇ"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng ạ. Dù sao chúng em cũng được ví là những người sinh ra để chạy cơ mà.",
+      "jpname": "エアメサイア",
+      "jptext": "そうですね。走るために生まれてきた、\nとまで言われる私たちですから。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chỉ là, chính bởi thế nên――",
+      "jpname": "エアメサイア",
+      "jptext": "ただ、だからこそ――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em thấy thật may mắn vì bản thân mình là một Mã Nương 'bước tiếp'. Em thật lòng nghĩ như vậy đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "私は『歩む』ウマ娘でよかった、と。\nそう思います。"
+    },
+    {
+      "name": "",
+      "text": "Ánh nhìn dịu dàng em liếc sang khiến lòng tôi chợt khẽ rung lên. ......Hôm nay tôi đã cùng em ấy đi bộ suốt cả quãng đường dài. Làn gió mát rượi khẽ vuốt ve cơ thể hơi rịn mồ hôi.",
+      "jpname": "モノローグ",
+      "jptext": "静かな目配せに、はっとさせられる。\n……彼女と共に、今日はずっと歩いてきた。\n微かに汗ばんだ体を、風が心地よく撫でる。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chuyện cùng chạy với một tốc độ hẳn là điều không thể thành hiện thực được. Thế nhưng, nếu là bước đi thì khác.",
+      "jpname": "エアメサイア",
+      "jptext": "同じ速さで走ることは、叶わないでしょう。\nけれども、歩みであったなら。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Có thể sóng vai nhau, cùng ngắm chung một khung cảnh. Có thể tiến bước về phía trước ở cùng một tốc độ.",
+      "jpname": "エアメサイア",
+      "jptext": "揃って、同じ景色を見ながら。\n同じ速さで、進んでいける。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Bởi vậy em thấy mình thế này là tốt rồi.",
+      "jpname": "エアメサイア",
+      "jptext": "だから私は、これでよかった。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Từng bước từng bước một, thật chậm rãi. Chính vì là bước chân chỉ biết kiên định tích lũy từng chút một nên――",
+      "jpname": "エアメサイア",
+      "jptext": "一歩一歩、ゆっくりと。\n着実に積み重ねるほかない、\n歩みだったからこそ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em mới có thể sánh bước bên cạnh anh như thế này.",
+      "jpname": "エアメサイア",
+      "jptext": "貴方とこうして、並んでいられる。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Còn điều gì may mắn hơn thế nữa đâu cơ chứ.",
+      "jpname": "エアメサイア",
+      "jptext": "……これほど恵まれたことが、\nあるでしょうか。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Thế nên, em thấy mình là chính mình thật tốt quá. Và nữa――",
+      "jpname": "エアメサイア",
+      "jptext": "だから私は、私でよかった。\nそして――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Người đồng hành là anh thật tốt biết bao. Từ tận đáy lòng, em thật sự nghĩ như vậy đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "貴方でよかった。\n心より、そう思います。"
+    }
+  ]
+}

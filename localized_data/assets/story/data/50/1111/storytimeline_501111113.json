@@ -1,0 +1,598 @@
+{
+  "title": "Hình hài của sự gắn kết",
+  "jptitle": "絆のかたち",
+  "text_block_list": [
+    {
+      "name": "Air Messiah",
+      "text": "\"Trainer <username>, cảm ơn anh đã vất vả. Em xin gửi báo cáo ngày hôm nay.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『<username>トレーナー\n\nお疲れ様です。本日の日報をお送りします。』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Tình trạng cơ thể: 37,7°C (thân nhiệt bình thường), không đau nhức. Thực đơn: Đính kèm tài liệu 3 bữa ăn (không ăn vặt).\"",
+      "jpname": "エアメサイア",
+      "jptext": "『体調：37.7℃（平熱）、体の痛みなし\n食事内容：3食の資料を添付（間食なし）』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Báo cáo tự tập: Máy chạy bộ 1 tiếng (sáng), bơi 2 km (sáng), chạy dốc 2 lượt (tối).\"",
+      "jpname": "エアメサイア",
+      "jptext": "『自主トレ報告：トレッドミル1h（朝）、\nプール2km（朝）、坂路2本（夜）』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Báo cáo xin hết. Mong anh xác nhận giúp em. Air Messiah\"",
+      "jpname": "エアメサイア",
+      "jptext": "『以上です。ご確認お願いいたします。\n\nエアメサイア』",
+      "choice_data_list": [
+        "......Đó là nội dung báo cáo ngày mà tụi mình trao đổi mỗi ngày đấy"
+      ],
+      "jpchoice_data_list": [
+        "……っていう日報を、毎日やり取りしてるよ"
+      ]
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "Ồ, ồ...... ra là vậy à......",
+      "jpname": "新人トレーナーA",
+      "jptext": "お、おぉ～……なるほどぉ～……。"
+    },
+    {
+      "name": "",
+      "text": "Vì được hỏi \"Cậu giao tiếp với học trò phụ trách thế nào?\", tôi đã trả lời như thế, nhưng...... đồng nghiệp của tôi lại nghiêng đầu ra vẻ suy ngẫm.",
+      "jpname": "モノローグ",
+      "jptext": "『どんなふうに担当とコミュニケーションを\n取っているか？』そう尋ねられ、答えたが……\n同僚の子は、うーんと首をかしげていた。",
+      "choice_data_list": [
+        "Ơ, có chuyện gì không ổn sao?"
+      ],
+      "jpchoice_data_list": [
+        "な、何かマズい感じかな？"
+      ]
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "À, tớ thấy hoàn toàn ổn mà, siêu dễ hiểu luôn! Tớ cũng nghĩ đây là cách chia sẻ thông tin cực kỳ quan trọng đấy...... ờm thì.",
+      "jpname": "新人トレーナーA",
+      "jptext": "あ、全然いいとは思うよ、超わかりやすいし！\nすっごい大事な情報共有だなーって\n思うんだけど……えぇーっと。"
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "Nhưng mà đó là bé phụ trách của cậu đấy, thỉnh thoảng trò chuyện kiểu cởi mở thoải mái hơn một chút chẳng phải cũng tốt sao?",
+      "jpname": "新人トレーナーA",
+      "jptext": "担当ちゃんなんだしさ、もうちょっと\n砕けたやり取りとか、してもいいんじゃない？"
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "Thấy không, khoảng cách gần gũi hơn thì dễ tâm sự và nhờ vả hơn nhiều đó!",
+      "jpname": "新人トレーナーA",
+      "jptext": "ほら、距離感近いほうが相談しやすくて\n助かる～みたいなことって、あるし！",
+      "choice_data_list": [
+        "......Quả thật......"
+      ],
+      "jpchoice_data_list": [
+        "……確かに……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Việc \"trao đổi nghiêm túc\" mỗi ngày tuy cũng tốt đấy, nhưng...... nếu vì thế mà tạo cảm giác xa cách, khó mở lời tâm sự thì không hay chút nào.",
+      "jpname": "モノローグ",
+      "jptext": "『真面目なやり取り』が日常的なのは、\nまあよいとしても……それで距離感がある、\n相談し辛いと思われるのはよろしくない。"
+    },
+    {
+      "name": "",
+      "text": "Vốn dĩ Air Messiah đã rất chín chắn rồi. Tôi cũng nên nỗ lực để trở thành một người mà ngay cả một cô gái như em ấy cũng có thể nghĩ rằng \"mình có thể dựa vào\" mới được.",
+      "jpname": "モノローグ",
+      "jptext": "ただでさえエアメサイアはしっかりしている。\nそんな彼女でも『頼ってもよい』と思える、\nそういう存在になる努力はしておくべきだ。",
+      "choice_data_list": [
+        "Nhưng mà...... cởi mở ấy hả, cởi mở sao ta, ừm......"
+      ],
+      "jpchoice_data_list": [
+        "でも……砕ける、砕けるかぁ、うーん……"
+      ]
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "Vậy thì nhé! Chuyện này chỉ là bên tớ đã làm thế thôi nha――",
+      "jpname": "新人トレーナーA",
+      "jptext": "じゃあさ！　私のとこはこうしたよ～って\nいうだけなんだけど――"
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "Tớ có một cách cực kỳ đáng thử luôn đấy!",
+      "jpname": "新人トレーナーA",
+      "jptext": "おすすめのやり方、あるよ！"
+    },
+    {
+      "name": "",
+      "text": "Và rồi...... vào thứ Bảy tuần kế tiếp, đúng 5 phút trước giờ hẹn.",
+      "jpname": "モノローグ",
+      "jptext": "そして……その次の土曜日、\n集合時間のぴったり5分前のこと。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "A...... chào buổi sáng ạ. Anh cũng vừa mới tới nơi sao?",
+      "jpname": "エアメサイア",
+      "jptext": "あ……おはようございます。\nたった今到着されたところですか？",
+      "choice_data_list": [
+        "Ừ, hóa ra em cũng vậy à?",
+        "Ừ, quả nhiên em cũng tới sớm thế à?"
+      ],
+      "jpchoice_data_list": [
+        "うん、やっぱり君も？",
+        "うん、やっぱり貴方も？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng. ......Fufufu, thế này thì chẳng khác nào bây giờ mới là giờ hẹn vậy nhỉ.",
+      "jpname": "エアメサイア",
+      "jptext": "ええ。……ふふっ、\nこれでは今が集合時間のようですね。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vậy tuy hơi sớm một chút, nhưng chúng ta cùng đi chứ ạ? ――Tới khảo sát trước \"Trường đua Hanshin\".",
+      "jpname": "エアメサイア",
+      "jptext": "では少し早いですが、向かいましょうか。\n――『阪神レース場』の下見へ。",
+      "choice_data_list": [
+        "Ừ......!",
+        "Ừm......!"
+      ],
+      "jpchoice_data_list": [
+        "ああ……！",
+        "うん……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Phải rồi. Điều đồng nghiệp gợi ý chính là \"cùng nhau đi chơi xa hai người\"...... Lấy cớ này thì đúng là hơi vội vàng thật, nhưng tôi đã lấy lý do đi khảo sát trước cho giải \"Oka Sho\" năm sau.",
+      "jpname": "モノローグ",
+      "jptext": "そう。同僚に提案されたのは『2人での遠出』\n……理由付けとしては、だいぶ気が早いが、\n来年の『桜花賞』の下見ということにした。"
+    },
+    {
+      "name": "",
+      "text": "Dù sao thì, nghe nói nhờ cùng nhau trải qua khoảng thời gian khác với ngày thường mà đồng nghiệp và Mã Nương phụ trách của cô ấy đã kéo gần khoảng cách đi rất nhiều.",
+      "jpname": "モノローグ",
+      "jptext": "ともあれ、一緒に非日常を過ごすことにより、\n同僚と担当ウマ娘のほうは\nかなり距離が縮まったそうなのだ。"
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "\"Nhắc tới đi chơi thì kìa, đầu tiên là cả hai sẽ ăn diện một chút đúng không? Chính cái cảm giác đặc biệt ấy――\"",
+      "jpname": "新人トレーナーA",
+      "jptext": "『お出かけっていうとホラ、まずはお互い\nオシャレしてきたりするでしょ？\nそういう特別感が――』",
+      "choice_data_list": [
+        "......Hôm nay là thứ Bảy ngày nghỉ mà em vẫn mặc đồng phục à?",
+        "......Hôm nay là thứ Bảy ngày nghỉ mà em vẫn mặc đồng phục nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "……土曜で休日なのに、制服なんだな？",
+        "……土曜で休日なのに、制服なんだね？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ơ? Vâng, vì anh bảo là đi khảo sát nên em nghĩ mình nên ăn mặc chỉnh tề mang tính chính thức ạ......",
+      "jpname": "エアメサイア",
+      "jptext": "えっ？　ええ、下見ということでしたから、\n公的な装いをすべきかと……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Xin lỗi anh, có điều gì bất tiện sao ạ?",
+      "jpname": "エアメサイア",
+      "jptext": "すみません、何か不都合だったでしょうか？"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nhưng mà, Trainer-san cũng mặc vest...... đúng không ạ?",
+      "jpname": "エアメサイア",
+      "jptext": "でも、トレーナーさんもスーツ……ですよね？",
+      "choice_data_list": [
+        "(Đúng là thế thật, tôi lại sơ ý quá......)",
+        "(Quả đúng là vậy, tôi lại lơ đễnh mất rồi......)"
+      ],
+      "jpchoice_data_list": [
+        "（そうなんだよな、ついうっかり……）",
+        "（そうなんだよね、ついうっかり……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "......Lấy cái cớ \"khảo sát trường đua\" có lẽ đã là một sai lầm rồi. Cả em ấy lẫn tôi đều vô thức chọn mặc trang phục trang trọng mất.",
+      "jpname": "モノローグ",
+      "jptext": "……言い訳を『レースの下見』にするのは、\nまずかったかもしれない。彼女も自分も、\nついかしこまった服を選んでしまっていた。"
+    },
+    {
+      "name": "",
+      "text": "Mà thôi, giờ có hối hận về bối cảnh đã đặt ra thì cũng muộn mất rồi――",
+      "jpname": "モノローグ",
+      "jptext": "なんて、今さら状況設定を後悔しても遅く――"
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "\"Trên tàu Shinkansen thì thoải mái trò chuyện nha! Mang thật nhiều bánh kẹo theo, rồi cùng chia sẻ đủ thứ với nhau ấy!\"",
+      "jpname": "新人トレーナーA",
+      "jptext": "『新幹線の中では～、ゆっくりお喋り！\nお菓子たっくさん持ってってさ、\nいろいろシェアするの！』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vì đây sẽ là bữa ăn vào ngày trước cuộc đua, nên đứng trên góc độ đó, em đã thử chuẩn bị hộp cơm bento để ăn trên tàu trong lúc di chuyển ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "レース前日の食事ということになりますから、\nその観点で、移動中の車内で食べるための\nお弁当を用意してみました。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Nếu được, anh có thể xem qua giúp em xem dinh dưỡng có bị mất cân đối ở đâu không ạ?",
+      "jpname": "エアメサイア",
+      "jptext": "栄養などに偏りがないか、\nよければ見ていただけないでしょうか？",
+      "choice_data_list": [
+        "Đư, đương nhiên rồi......!"
+      ],
+      "jpchoice_data_list": [
+        "も、もちろん……！"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em cảm ơn anh. Xin anh cứ thẳng thắn cho em xin ý kiến góp ý ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "ありがとうございます。\nぜひ、忌憚なきご意見をお聞かせください。"
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "\"Điểm nhấn chính thì đương nhiên phải là du lịch tham quan rồi! Những nơi cả hai thích, những chỗ khiến tâm trạng phấn khích, cứ đi cho bằng hết thời gian luôn!\"",
+      "jpname": "新人トレーナーA",
+      "jptext": "『メインは、そりゃも～観光でしょ！\nお互いの好きなとこ、テンション上がるとこ、\n時間いっぱい巡りまくっちゃえ～！』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Từ ga Nigawa tuyến Hankyu Imazu, đi qua đường hầm mất khoảng 5 phút...... Quả nhiên đây vẫn là lộ trình cơ bản anh nhỉ.",
+      "jpname": "エアメサイア",
+      "jptext": "阪急今津線仁川駅から、地下道を通って\n約5分……やはりこちらが、\n基本的なルートになりますね。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Tuy nhiên, vào ngày thi đấu chính thức, cũng có thể xảy ra sự cố như tàu điện bị trễ giờ nên――",
+      "jpname": "エアメサイア",
+      "jptext": "ただ、レース当日、電車のダイヤが乱れる\nなどのトラブルも考えられますから――",
+      "choice_data_list": [
+        "Hay là chúng ta cân nhắc thêm cả lộ trình đi xe buýt nữa nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "バス中心のルートも検討しておこうか"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng, nhất định rồi ạ. Vậy mình bắt đầu lại từ chỗ nhà trọ thêm một lần nữa nhé.",
+      "jpname": "エアメサイア",
+      "jptext": "そうですね、ぜひ。ではもう1度、\n宿からスタートし直しましょう。",
+      "choice_data_list": [
+        "(......Khoan đã, đây có phải là \"tham quan\" không vậy......?)"
+      ],
+      "jpchoice_data_list": [
+        "（……あれ、これ『観光』かな……？）"
+      ]
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "\"Vì đối phương vẫn là học sinh nên cũng phải cân nhắc chút, nhưng tôi khuyên nên thức khuya hơn thường lệ một chút xíu nhé! Bọn tôi đã cùng nhau chơi game đấy.\"",
+      "jpname": "新人トレーナーA",
+      "jptext": "『相手は学生だからそこは考えなきゃだけど、\nいつもよりちょこ～っと夜更かしもおすすめ！\n私たちはね、一緒にゲームとかしたよ～』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "――Vậy thì, em xin phép dùng báo cáo trên đây để thay cho email báo cáo ngày hôm nay ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "――では、以上の報告をもちまして、\n本日の日報メールに代えさせていただきます。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Và...... nếu là ký túc xá thì cũng sắp tới giờ giới nghiêm rồi nhỉ. Xin lỗi anh, em xin phép về phòng trước ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "と……寮だと、そろそろ門限ですね。\nすみません、私は先に部屋へ戻ります。",
+      "choice_data_list": [
+        "Nh, nhanh vậy sao"
+      ],
+      "jpchoice_data_list": [
+        "は、早いね"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng, em muốn chuẩn bị trước thêm một chút cho tiết học đầu tuần...... Trainer-san cứ thoải mái nghỉ ngơi đi ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "ええ、週明けの授業の予習をもう少し\n進めておきたく……トレーナーさんは、\nどうぞゆっくり過ごされてください。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vậy, chúc anh ngủ ngon ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "では、おやすみなさいませ。"
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "......Hả. Thế hóa ra lại thành một chuyến đi chỉ toàn khảo sát cực kỳ nghiêm túc đúng nghĩa luôn ấy hả......!?",
+      "jpname": "新人トレーナーA",
+      "jptext": "……えっ。じゃあそんな感じで、\n真面目～に下見だけする旅行だったの……！？",
+      "choice_data_list": [
+        "Xin lỗi nhé, cậu đã cất công gợi ý cho mà......"
+      ],
+      "jpchoice_data_list": [
+        "せっかく提案してくれたのに、ごめん……"
+      ]
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "Kh, không không, hoàn toàn chẳng có gì phải xin lỗi cả! Ể, ra là...... thế à......",
+      "jpname": "新人トレーナーA",
+      "jptext": "い、いやいや、全然謝ることじゃないけど！\nえぇ～、そっ……かぁ～……。"
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "Mà này, nhân tiện thì cậu đang viết cái gì đấy? ......Oaa, báo cáo chi tiết dữ vậy!",
+      "jpname": "新人トレーナーA",
+      "jptext": "って、ところでソレ、何書いてるの？\n……うわぁ、細かいレポート！",
+      "choice_data_list": [
+        "Mình định tổng hợp lại thành quả của buổi khảo sát vừa rồi xem sao......"
+      ],
+      "jpchoice_data_list": [
+        "一応、下見した成果をまとめようかと……"
+      ]
+    },
+    {
+      "name": "Trainer tân binh A",
+      "text": "Ra...... ra là thế àaa......",
+      "jpname": "新人トレーナーA",
+      "jptext": "そ……そっ、かあぁ～……。"
+    },
+    {
+      "name": "",
+      "text": "Rõ ràng mục đích chính ban đầu là \"kéo gần khoảng cách\", thế mà...... hễ đã nói là \"đi khảo sát trường đua\" thì kiểu gì cũng làm khảo sát một cách nghiêm túc cho bằng được.",
+      "jpname": "モノローグ",
+      "jptext": "『距離を縮める』が主目的だったはずが……\n『レース場の下見をする』となると、\nどうしても真面目に下見をやってしまう。"
+    },
+    {
+      "name": "",
+      "text": "Đã thế, lại còn nghĩ đã mất công cùng nhau đi rồi nên làm hẳn một bản báo cáo tổng hợp đủ thứ nữa chứ. Vốn dĩ đâu có định thế này đâu mà......",
+      "jpname": "モノローグ",
+      "jptext": "おまけに、せっかく一緒に行ったのだからと、\nあれこれまとめたレポートまで作ってしまう。\nこんなはずではなかったのだが……。",
+      "choice_data_list": [
+        "......Xong rồi. Tạm thời cứ gửi đi đã――"
+      ],
+      "jpchoice_data_list": [
+        "……できた。とりあえず、送ろう――"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "! ......?",
+      "jpname": "エアメサイア",
+      "jptext": "！　……？"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "............ ......――",
+      "jpname": "エアメサイア",
+      "jptext": "…………。……――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "――――Fufufu.",
+      "jpname": "エアメサイア",
+      "jptext": "――――ふふふっ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chào anh, Trainer-san. Hôm nay cũng xin nhờ anh chỉ bảo nhiều hơn ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "こんにちは、トレーナーさん。\n本日もよろしくお願いいたします。",
+      "choice_data_list": [
+        "Ừ, nhờ cả vào em. Vậy chúng ta họp――"
+      ],
+      "jpchoice_data_list": [
+        "お願いします。じゃあ、ミーティング――"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "À, xin lỗi anh, trước khi bắt đầu. ......Có một chuyện, em muốn thưa lại với anh một lần nữa.",
+      "jpname": "エアメサイア",
+      "jptext": "あ、すみません、始める前に。\n……ひとつ、改めてお伝えしたく。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Bản báo cáo khảo sát Trường đua Hanshin. Em xin cảm ơn anh rất nhiều vì đã tổng hợp vô cùng tỉ mỉ, chu đáo như vậy.",
+      "jpname": "エアメサイア",
+      "jptext": "阪神レース場の下見レポート。\nとても丁寧にまとめていただき、\nありがとうございます。",
+      "choice_data_list": [
+        "! Ơ, ờm, cái đó là――"
+      ],
+      "jpchoice_data_list": [
+        "！え、えっと、あれは――"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em đã đọc kỹ từng dòng một rồi ạ. ......Em cảm thấy vô cùng an tâm và vững lòng.",
+      "jpname": "エアメサイア",
+      "jptext": "しっかりと、目を通しました。\n……とても、心強い気持ちになりました。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chắc chắn với sự chuẩn bị này, khi bước vào trận \"Oka Sho\" chính thức, dù có chuyện gì xảy ra cũng sẽ không sao đâu ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "きっとこれなら、『桜花賞』本番は、\n何があっても大丈夫です。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Bởi vì cùng với anh, em đã có thể chuẩn bị một cách――vững vàng, chắc chắn đến nhường này rồi mà.",
+      "jpname": "エアメサイア",
+      "jptext": "貴方と一緒に、こんなにも――\n堅実に、着実に、備えられたのですから。",
+      "choice_data_list": [
+        "......!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Trainer-san. Em đã một lần nữa cảm nhận sâu sắc lại tâm trạng của ngày ký kết hợp đồng.",
+      "jpname": "エアメサイア",
+      "jptext": "トレーナーさん。契約時の気持ちを、\n再び噛みしめることができました。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Người đồng hành cùng em, thật may mắn chính là anh.",
+      "jpname": "エアメサイア",
+      "jptext": "私と組んでくださったのが、\n貴方でよかった。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Là anh, người luôn trân trọng những điều giống như em.",
+      "jpname": "エアメサイア",
+      "jptext": "……私と同じものを大切にしてくださる、\n貴方で。",
+      "choice_data_list": [
+        "Messiah......"
+      ],
+      "jpchoice_data_list": [
+        "メサイア……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Đôi vai dường như đã căng cứng suốt bấy lâu nay...... khẽ buông lỏng xuống.",
+      "jpname": "モノローグ",
+      "jptext": "なんだかずっと張っていたようだった\n両肩から、……ふ、と力が抜ける。"
+    },
+    {
+      "name": "",
+      "text": "Có lẽ hơi kỳ lạ thật đấy. Thậm chí còn có phần hơi buồn cười nữa cũng nên. Mối quan hệ giữa tôi và em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "奇特では、あるかもしれない。\nなんならちょっと愉快でさえあるかも。\n自分と、彼女の関係は。",
+      "choice_data_list": [
+        "(Nhưng dù vậy. ......Thế này là tốt rồi.)"
+      ],
+      "jpchoice_data_list": [
+        "（それでも。……いいんだ、これで）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chúng tôi cứ như thế này. Theo hình hài này.",
+      "jpname": "モノローグ",
+      "jptext": "自分たちは、これで。この形で。"
+    },
+    {
+      "name": "",
+      "text": "Trước nụ cười của em ấy, tôi đã có thể tin chắc điều đó một cách mạnh mẽ hơn bao giờ hết......",
+      "jpname": "モノローグ",
+      "jptext": "微笑む彼女を前に、これ以上ない\n強さで、そう確信できたのだった……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Xin lỗi vì đã ngắt lời anh. Chúng ta bắt đầu buổi họp nhé ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "遮ってしまい、すみませんでした。\nミーティング、始めましょうか。",
+      "choice_data_list": [
+        "......Xin lỗi, anh nói thêm một chuyện được không?",
+        "......Xin lỗi, anh có một chuyện muốn nói được không?"
+      ],
+      "jpchoice_data_list": [
+        "……ごめん、俺からも1ついい？",
+        "……ごめん、私からも1ついい？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "? Dạ, xin mời anh ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "？　はい、どうぞ。",
+      "choice_data_list": [
+        "Anh sửa lại mẫu báo cáo ngày một chút có được không?"
+      ],
+      "jpchoice_data_list": [
+        "日報のテンプレート、少し変えていいかな"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "!",
+      "jpname": "エアメサイア",
+      "jptext": "！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Trainer <username>, cảm ơn anh đã vất vả. Em xin gửi báo cáo ngày hôm nay.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『<username>トレーナー\n\nお疲れ様です。本日の日報をお送りします。』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Tình trạng cơ thể: 37,9°C (thân nhiệt bình thường), không đau nhức. Thực đơn: Đính kèm tài liệu 3 bữa ăn + 1 bữa phụ.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『体調：37.9℃（平熱）、体の痛みなし\n食事内容：3食+間食1回の資料を添付』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Báo cáo tự tập: Đường cỏ 1200m x 2 (trưa), đường dăm gỗ 1600m x 3 (tối).\"",
+      "jpname": "エアメサイア",
+      "jptext": "『自主トレ報告：芝1200m×2（昼）、\nウッドチップ1600m×3（夜）』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Ghi chú:\"",
+      "jpname": "エアメサイア",
+      "jptext": "『備考：』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Hôm nay trong lúc chạy, em đã hình dung lại đường chạy của Trường đua Hanshin. Em vô cùng biết ơn vì ngày thứ Bảy thật ý nghĩa vừa qua.\"",
+      "jpname": "エアメサイア",
+      "jptext": "『今日は走りながら、\n阪神レース場のコースを思い浮かべました。\nとても有意義な土曜に感謝します』"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "\"Báo cáo xin hết. Mong anh xác nhận giúp em. Air Messiah\"",
+      "jpname": "エアメサイア",
+      "jptext": "『以上です。ご確認お願いいたします。\n\nエアメサイア』"
+    },
+    {
+      "name": "",
+      "text": "\"Air Messiah-san, cảm ơn em đã gửi báo cáo ngày. Anh đã xem qua rồi.\"",
+      "jpname": "モノローグ",
+      "jptext": "『エアメサイアさん\n\n日報ありがとうございます。確認しました。』"
+    },
+    {
+      "name": "",
+      "text": "\"Ghi chú:\"",
+      "jpname": "モノローグ",
+      "jptext": "『備考：』",
+      "choice_data_list": [
+        "Anh cũng đã có một khoảng thời gian vô cùng ý nghĩa"
+      ],
+      "jpchoice_data_list": [
+        "私も、とても有意義な時間を過ごせました"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Viết thêm câu \"Rất mong được tiếp tục đồng hành cùng em\" rồi nhấn nút gửi. Sau đó, tôi khẽ ngả người ra lưng ghế, vươn vai một cái.",
+      "jpname": "モノローグ",
+      "jptext": "『引き続きよろしくお願いします』と記し、\n送信ボタンをクリック。\nそれから、椅子に軽くもたれ、伸びをする。",
+      "choice_data_list": [
+        "Được rồi, ......cố lên nào!"
+      ],
+      "jpchoice_data_list": [
+        "よし、……頑張ろう！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Một bước tiến nghiêm túc, mang đậm dấu ấn của riêng chúng tôi, từ nay về sau cũng sẽ tiếp tục như thế. ......Tôi tự vực dậy tinh thần như vậy.",
+      "jpname": "モノローグ",
+      "jptext": "生真面目で、自分たちらしい一歩を、\nこれからも。\n……そう気合いを入れ直すのだった。"
+    }
+  ]
+}

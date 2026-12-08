@@ -1,0 +1,650 @@
+{
+  "title": "Viếng đền đầu năm",
+  "jptitle": "初詣",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "\"Giải thưởng URA\"―― Hằng năm URA đều tổ chức lễ vinh danh những Mã Nương có thành tích xuất sắc ở nhiều hạng mục khác nhau.",
+      "jpname": "モノローグ",
+      "jptext": "『URA賞』――URAでは毎年、\n優秀な活躍をしたウマ娘を、\n様々なカテゴリーごとに表彰する。",
+      "color_text_info_list": [
+        "Giải thưởng URA",
+        "URA"
+      ],
+      "jpcolor_text_info_list": [
+        "URA賞",
+        "URA"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Người thắng giải được quyết định qua phiếu bầu của các phóng viên, trường hợp có nhiều ứng cử viên thì xét theo số phiếu bầu. Lễ công bố diễn ra vào tháng 1 hằng năm, và năm nay thì――",
+      "jpname": "モノローグ",
+      "jptext": "受賞者は記者投票で決まり、複数の候補者が\nいる場合は得票数によって選ばれる。発表は、\n毎年1月に行われており、今年はというと――"
+    },
+    {
+      "name": "Tiếng tivi",
+      "text": "\"Mã Nương Queen Xuất Sắc Nhất Cấp Classic lần này chính là―― Cesario-san!\"",
+      "jpname": "テレビの音",
+      "jptext": "『今回の最優秀クラシック級\nクイーンウマ娘は――シーザリオさんです！』",
+      "choice_data_list": [
+        "(Quả không hổ danh, chúc mừng nhé. Thế nhưng――)",
+        "(Đúng là xuất sắc thật, chúc mừng nhé. Cơ mà――)"
+      ],
+      "jpchoice_data_list": [
+        "（さすがだ、おめでとう。でも――）",
+        "（さすがだね、おめでとう。でも――）"
+      ],
+      "color_text_info_list": [
+        "Mã Nương Queen Xuất Sắc Nhất Cấp Classic"
+      ],
+      "jpcolor_text_info_list": [
+        "最優秀クラシック級クイーンウマ娘"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi hoàn toàn hiểu chiến tích vĩ đại của Cesario khi giành chiến thắng tại \"American Oaks\", và công lao ấy xứng đáng được ngợi ca. Thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "『アメリカンオークス』を勝利した\nシーザリオの偉業、その功績はもちろん\n理解しているし、称えられるべきだ。だが――",
+      "choice_data_list": [
+        "......Heart cũng tuyệt vời lắm chứ bộ"
+      ],
+      "jpchoice_data_list": [
+        "……ハートだって、すごかった"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi cũng muốn trao cho em ấy một thứ gì đó để tôn vinh những nỗ lực suốt thời gian qua. ――Vừa nghĩ vậy, tay tôi đã tự động bắt tay vào làm rồi.",
+      "jpname": "モノローグ",
+      "jptext": "彼女にも何か、\nこれまでを称えるようなものを渡したい。\n――そう思ったら、先に手が動いていた。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Happy New Year!",
+      "jpname": "デアリングハート",
+      "jptext": "Happy New Year!",
+      "choice_data_list": [
+        "Chúc mừng năm mới em nhé"
+      ],
+      "jpchoice_data_list": [
+        "あけましておめでとうございます"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Trời ạ, sang năm mới rồi mà anh vẫn cứng nhắc thế!",
+      "jpname": "デアリングハート",
+      "jptext": "もう、今年も硬いわね！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Khoan đã, tờ giấy gì kia?",
+      "jpname": "デアリングハート",
+      "jptext": "……って、なによ、その紙？",
+      "choice_data_list": [
+        "À, cái này là......"
+      ],
+      "jpchoice_data_list": [
+        "あ、これは……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "......Lúc làm thì hăng hái mang tới lắm, nhưng đến khi sắp trao cho em ấy tôi lại thấy ngại ngần. Thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "……勢いで作って持ってきたはいいものの、\nいざ彼女に渡すとなるとためらわれた。\nしかし――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Nào, đưa em xem đi!",
+      "jpname": "デアリングハート",
+      "jptext": "ほら、見せて！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "\"Kính tặng Daring Heart. Xin tuyên dương thành tích xuất sắc trong 1 năm qua của Daring Heart.\"",
+      "jpname": "デアリングハート",
+      "jptext": "『デアリングハート殿\n貴殿の1年の活躍を称え、表彰する』"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "\"Trên lộ trình Tiara cũng như tại giải NHK Mile Cup, Daring Heart đã khuấy động mạnh mẽ giới Mã Nương bằng những màn so tài cùng các đối thủ đồng niên.\"",
+      "jpname": "デアリングハート",
+      "jptext": "『貴殿はティアラ路線、\nそしてNHKマイルカップにおいて、\n同期との対決でウマ娘界を大変に盛り上げた』"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "\"Để tham khảo, một phần thành tích của Daring Heart xin được ghi lại dưới đây\"...... Wow! Những gì em đã làm được liệt kê kín cả trang luôn......",
+      "jpname": "デアリングハート",
+      "jptext": "『参考までに、貴殿の活躍の一部を\n以下に記す』……Wow!\n私のやってきたことが、ずらりと……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Từ sự tiến bộ kể từ Trận ra mắt, cho đến cả tình hình lúc trại hè nữa...... Hì hì. ......Anh cất công tổng hợp lại giúp em đấy à.",
+      "jpname": "デアリングハート",
+      "jptext": "メイクデビューからの変化、\n夏合宿の様子まで……フフ。\n……わざわざまとめてくれたのね。",
+      "choice_data_list": [
+        "Chỉ làm bằng slide thôi, nhưng mà......"
+      ],
+      "jpchoice_data_list": [
+        "スライドで、だけど……"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Làm bằng slide á? ......Hì hì, đúng chuẩn phong cách của anh quá đi mất!",
+      "jpname": "デアリングハート",
+      "jptext": "スライドで？\n……フフッ、らしすぎるわよ！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Cơ mà sao tự dưng anh lại tặng vào dịp này? Cấp Senior chỉ vừa mới bắt đầu thôi mà.",
+      "jpname": "デアリングハート",
+      "jptext": "でも、どうしてこのタイミングなの？\nまだシニア級は始まったばかりよ。",
+      "choice_data_list": [
+        "(Chẳng lẽ lại nói là vì thấy ấm ức thay em......)"
+      ],
+      "jpchoice_data_list": [
+        "（悔しくて……とは、言えない……）"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Thôi, lý do gì cũng được hết!",
+      "jpname": "デアリングハート",
+      "jptext": "……ま、なんだっていいわ！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Em tự biết mình đỉnh cỡ nào mà. Và quan trọng là có anh...... công nhận điều đó.",
+      "jpname": "デアリングハート",
+      "jptext": "私は私のすごさをわかってる。\nそしてあなたが……評価してくれてる。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Chỉ thế thôi là quá đủ rồi! Thanks!",
+      "jpname": "デアリングハート",
+      "jptext": "それで十分よ！\nThanks!"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Để lại được anh trao bằng khen lần nữa, năm nay em cũng phải cố gắng hết mình thôi!",
+      "jpname": "デアリングハート",
+      "jptext": "またあなたから表彰してもらえるように、\n今年も頑張らないとね！",
+      "choice_data_list": [
+        "Mục tiêu năm nay...... là so tài cùng kỳ phùng địch thủ em nhỉ",
+        "Mục tiêu năm nay là đối đầu với các kỳ phùng địch thủ đúng không em"
+      ],
+      "jpchoice_data_list": [
+        "今年の目標は……ライバルとの対決だな",
+        "今年の目標は……ライバルとの対決だね"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Vâng! Em sẽ dốc toàn lực hướng thẳng tới đó. Trước mắt là giải \"Hanshin Umamusume Stakes\"...... thế nhưng――",
+      "jpname": "デアリングハート",
+      "jptext": "ええ！　ひたすら目指してくわよ。\nまずは『阪神ウマ娘ステークス』\n……だけど――"
+    },
+    {
+      "name": "Nhân viên bảo trì học viện",
+      "text": "Ơ kìa, Kraft-san! Hôm nay cháu cũng tới sớm thế! Cơ mà...... dạo này cháu chẳng phải đang cố quá sức hay sao?",
+      "jpname": "学園の整備スタッフ",
+      "jptext": "あれ、クラフトさん！　今日も早いね！\nでも……最近頑張りすぎじゃないかい？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ahaha...... Tại đang là giai đoạn nước rút mà chú! Chú cũng vất vả từ đầu năm mới quá ạ!",
+      "jpname": "ラインクラフト",
+      "jptext": "あはは……今が踏ん張りどきなので！\nおじさんも新年からお疲れさまです！"
+    },
+    {
+      "name": "",
+      "text": "Rhein Kraft từ khoảng cuối cấp Classic đã có thành tích không như ý ngay cả trong các cuộc đua nội bộ học viện, phong độ dường như có phần sa sút.",
+      "jpname": "モノローグ",
+      "jptext": "ラインクラフトは、クラシック級の\n終わりごろから学内も含めたレースでの結果\nが振るわず、どうにも調子を落としていた。",
+      "choice_data_list": [
+        "(Tôi vẫn băn khoăn không biết nguyên nhân là gì......)"
+      ],
+      "jpchoice_data_list": [
+        "（原因が気になってたけど……）"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Trông cũng chẳng giống bị đau ở đâu. Bầu không khí xung quanh cậu ấy vẫn như mọi khi......",
+      "jpname": "デアリングハート",
+      "jptext": "……どこか悪いわけじゃなさそうね。\n雰囲気もいつも通り……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Hey! Krafttttttt!!",
+      "jpname": "デアリングハート",
+      "jptext": "……Hey!\nクラフト～～～～～！！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "――Ahaha, tớ ổn mà! Hoàn toàn không phải chấn thương gì đâu!",
+      "jpname": "ラインクラフト",
+      "jptext": "――あははっ、大丈夫だよ～！\n全然、ケガとかじゃないの！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Mà nói vậy chứ chuyện này cũng chẳng phải để đùa đâu nhỉ. Cơ mà thật sự tớ không sao hết á!",
+      "jpname": "ラインクラフト",
+      "jptext": "って、笑いごとじゃないんだけどね。\nでも、本当に大丈夫だから！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Đến giải \"Hanshin Umamusume S\" có Heart-san tham dự, nhất định tớ sẽ đại hồi sinh cho cậu xem!",
+      "jpname": "ラインクラフト",
+      "jptext": "ハートさんもいる『阪神ウマ娘S』までには、\n大復活してみせるよ！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Trận chiến cự ly dặm cùng các Mã Nương Tiara cấp Senior......! Tớ cũng muốn giành chiến thắng lắm chứ!",
+      "jpname": "ラインクラフト",
+      "jptext": "シニア級のティアラウマ娘たちとの、\nマイルでの戦い……！\nわたしだって勝ちたいもん！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Hì hì. Xem ra tớ lo thừa rồi nhỉ.",
+      "jpname": "デアリングハート",
+      "jptext": "……フフ。\n余計な心配だったみたいね。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Tinh thần chiến đấu đó mới đúng là Rhein Kraft chứ! Đúng là My rival của tớ!",
+      "jpname": "デアリングハート",
+      "jptext": "そのファイティングスピリットこそ、\nラインクラフト！　My rivalだわ！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......Tớ muốn hỏi chuyện này từ lâu lắm rồi. Sao Heart-san lại――",
+      "jpname": "ラインクラフト",
+      "jptext": "……ずっと聞きたかったんだけど。\nハートさんはどうして――"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Lại coi tớ là kỳ phùng địch thủ của cậu nhiều đến thế?",
+      "jpname": "ラインクラフト",
+      "jptext": "わたしのこと、\nそんなにライバルだって思ってくれるの？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Đúng là tụi mình chạy chung rất nhiều lần thật, nhưng ngoài tớ ra còn có Cesario với Messiah-san nữa mà...... Sao lại cứ nhất định là tớ vậy......?",
+      "jpname": "ラインクラフト",
+      "jptext": "確かにたくさん一緒に走ってるけど、\nシーザリオやメサイアさんもいるわけで……\nどうして、わたしなんだろう、って……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Tớ đâu có giống chút nào với hình mẫu Queen lý tưởng của Heart-san đâu chứ......",
+      "jpname": "ラインクラフト",
+      "jptext": "わたしは、ハートさんが理想にしてる\nクイーン……みたいでは、全然、ないでしょ？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Không đâu. Cậu chính là Queen đấy.",
+      "jpname": "デアリングハート",
+      "jptext": "ううん。\nあなたは、クイーンよ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hả......",
+      "jpname": "ラインクラフト",
+      "jptext": "え……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Nói thẳng ra nhé, tớ ngưỡng mộ cậu lắm đấy! Nhất là hồi cấp Junior, tớ đã luôn nghĩ thế này――",
+      "jpname": "デアリングハート",
+      "jptext": "はっきりいって、あなたに憧れてるの！\nジュニア級の頃はとりわけ、思ってたわ――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "\"Đằng trước có một phiên bản hoàn hảo vượt trội hơn hẳn mình.\" Mục tiêu trước mắt của tớ lúc ấy chính là vượt qua cậu.",
+      "jpname": "デアリングハート",
+      "jptext": "『私の完璧な上位互換がいる』って。\nあなたを超えるのが、当面の目標だった。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Và những ngày tháng đuổi theo bóng lưng cậu...... nóng bỏng đến không tưởng. Cậu đã biến cuộc va chạm giữa trái tim với trái tim mà tớ hằng mơ ước thành hiện thực――",
+      "jpname": "デアリングハート",
+      "jptext": "そして追いかける日々は……とんでもなく、\n熱かったわ。夢見たハートとハートの\nぶつかり合いを、あなたが叶えてくれた――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Cậu đang ngự trị ngay trong trái tim tớ đấy. Nên cậu―― chính là Queen.",
+      "jpname": "デアリングハート",
+      "jptext": "私の心に君臨してるんだもの。\nあなたは――クイーンよ。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Heart-san......",
+      "jpname": "ラインクラフト",
+      "jptext": "ハートさん……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Thế nên là, Kraft à. Ở cuộc đua tới, tớ sẽ giành chiến thắng thật rực rỡ để――",
+      "jpname": "デアリングハート",
+      "jptext": "だからね、クラフト。\n次のレースで、鮮やかに勝って――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Lần này tới lượt tớ đường hoàng ngự trị trong trái tim cậu đấy nhé!",
+      "jpname": "デアリングハート",
+      "jptext": "あなたの心に、\n今度は私が君臨してみせるわ！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......Hì hì. Không đời nào đâu nhé! Người thắng sẽ là tớ, nhất định là tớ đấy!",
+      "jpname": "ラインクラフト",
+      "jptext": "……ふふっ。ダメダメ！\n勝つのはわたしっ、わたしだからね！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "――Cậu nghỉ tập sớm thế có ổn thật không đấy?",
+      "jpname": "デアリングハート",
+      "jptext": "――本当によかったの？\nトレーニング、切り上げちゃって。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ổn mà, dù sao tớ cũng tập gần xong hết bài rồi!",
+      "jpname": "ラインクラフト",
+      "jptext": "大丈夫、もうほとんど終わってたから！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hơn nữa, cảm ơn hai người vì đã cho em đi viếng đền đầu năm chung nhé!",
+      "jpname": "ラインクラフト",
+      "jptext": "それより、初詣にわたしもまぜてくれて\nありがとうございます！",
+      "choice_data_list": [
+        "Anh mới là người phải cảm ơn em vì đã đi cùng ấy chứ"
+      ],
+      "jpchoice_data_list": [
+        "こちらこそ、付き合ってくれてありがとう"
+      ]
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Giá mà Cesario với Messiah-san cũng đi được thì vui biết mấy.",
+      "jpname": "ラインクラフト",
+      "jptext": "シーザリオとメサイアさんも、\n来られたらよかったのに。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Messiah đang về quê, còn Cesario thì bận phụ giúp ở câu lạc bộ đào tạo phải không nhỉ?",
+      "jpname": "デアリングハート",
+      "jptext": "メサイアは帰省中、シーザリオは\n育成クラブのお手伝い中だったっけ？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ừ! Ngày nghỉ nào Cesario hầu như cũng qua bên đó suốt à.",
+      "jpname": "ラインクラフト",
+      "jptext": "うん！　シーザリオ、\n休日はほとんど向こうに行ってるんだ～。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Vậy à. Thế thì...... cũng hơi buồn một chút nhỉ.",
+      "jpname": "デアリングハート",
+      "jptext": "あら。\nじゃあ……ちょっと、寂しいわね。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ừm......",
+      "jpname": "ラインクラフト",
+      "jptext": "うん……。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......À phải rồi, dạo tới tớ đang định lên kế hoạch rủ mọi người đi dã ngoại đấy!",
+      "jpname": "デアリングハート",
+      "jptext": "……そうだ、私今度、みんなとの\nピクニックを企画しようと思ってたの！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Cậu nhớ hồi trại hè năm ngoái tụi mình từng làm không? Lần này là winter version của vụ đó đấy! Nhớ giữ bí mật với Cesario và Messiah nhé!",
+      "jpname": "デアリングハート",
+      "jptext": "ほら、去年夏合宿中にやったでしょう？\nあれのwinter version!\nシーザリオとメサイアにはまだ内緒ね！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Oa, nghe vui quá đi......! Khoản chọn chỗ có nắng ấm cứ giao cho tớ!",
+      "jpname": "ラインクラフト",
+      "jptext": "わぁ、楽しそう……！\n陽のあたる場所選びは任せて！"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ehehe, lại được đi dã ngoại bốn đứa với nhau nữa rồi......! Hì hì......",
+      "jpname": "ラインクラフト",
+      "jptext": "えへへ、また4人でピクニック……！\nふふっ……。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "......Giá mà một ngày nào đó, tất cả lại được cùng nhau chạy đua thì tốt biết mấy.",
+      "jpname": "ラインクラフト",
+      "jptext": "……いつかまた、\nみんなで走れるといいなぁ。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Không phải ước đâu, nhất định sẽ chạy mà! Hôm nay tụi mình cũng cầu xin luôn điều đó nhé?",
+      "jpname": "デアリングハート",
+      "jptext": "いいえ、走るのよ！\n今日はそのことも、お願いしましょうか！",
+      "choice_data_list": [
+        "Sắp tới nơi rồi đấy",
+        "Gần tới nơi rồi nhé"
+      ],
+      "jpchoice_data_list": [
+        "もうすぐつくぞ",
+        "もうすぐつくよ"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Wow...... Đông vui quá đi mất! Nhiều gian hàng ghê...... món nào trông cũng ngon hết♪",
+      "jpname": "デアリングハート",
+      "jptext": "Wow……すごい賑わい！\n屋台もたくさん……どれもおいしそうね♪",
+      "choice_data_list": [
+        "À, anh có mang theo đồ ăn bổ sung rồi đấy"
+      ],
+      "jpchoice_data_list": [
+        "あ、補食は持ってきてるから"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Hì hì, em có nói là mình đang đói bụng đâu chứ? Nhưng mà cảm ơn anh nhé.",
+      "jpname": "デアリングハート",
+      "jptext": "フフ、別にお腹が空いたわけじゃないのよ？\nでも、ありがとう。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Hả! Khoan đã, chẳng lẽ chiếc túi đựng cơm hình trái tim dễ thương kia...... là dùng để đựng đồ ăn bổ sung cho Heart-san ạ?",
+      "jpname": "ラインクラフト",
+      "jptext": "え！　もしかして、そのかわいい\nハート柄のランチバッグ……\n補食用なんですか？",
+      "choice_data_list": [
+        "Anh muốn chuẩn bị để Heart có thể ăn ngay bất cứ lúc nào"
+      ],
+      "jpchoice_data_list": [
+        "ハートがすぐ食べられるようにしたくて"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Từ chuyến sinh tồn ở trại hè năm ngoái, rồi trải qua trận quyết chiến tại \"Shuka Sho\"...... có một khoảng thời gian cân nặng của em ấy đã sụt giảm đi khá nhiều.",
+      "jpname": "モノローグ",
+      "jptext": "去年の夏合宿のサバイバルから、\n『秋華賞』の激闘を経て……彼女の体重は\n一時期、かなり減ってしまっていた。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Gần đây anh ấy bắt đầu tự làm sẵn cơm hộp để em ăn bồi bổ thêm ngoài các bữa chính đấy.",
+      "jpname": "デアリングハート",
+      "jptext": "最近は基本のご飯にプラスする用に、\nお弁当を作ってくれるようになったのよ。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Em bảo để em tự mua cũng được rồi, vậy mà anh ấy cứ khăng khăng muốn tự tính toán calo cho thật hoàn hảo cơ......",
+      "jpname": "デアリングハート",
+      "jptext": "自分で調達するって言ったんだけど、\n完璧にカロリー計算したいから……って。"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Ồoo......! Đỉnh quá, đúng là chứa chan tình yêu thương luôn......!",
+      "jpname": "ラインクラフト",
+      "jptext": "おお～……！\nすごいっ、愛ですねぇ……！",
+      "choice_data_list": [
+        "(Tình yêu thương......!?)"
+      ],
+      "jpchoice_data_list": [
+        "（愛……！？）"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Hì hì, ừm thì, đúng thế đấy. Em cảm nhận rõ tấm lòng của anh ấy lắm!",
+      "jpname": "デアリングハート",
+      "jptext": "フフッ、まあ、そうね。\n愛は感じてるわ！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "À! Đằng kia có chỗ vào cầu nguyện đúng không? Mình qua đó thôi!",
+      "jpname": "デアリングハート",
+      "jptext": "あ！　あそこでお祈りできるのよね？\n行きましょう！"
+    },
+    {
+      "name": "",
+      "text": "Tôi thành tâm chắp tay khấn nguyện. Mong rằng trong năm nay, Daring Heart sẽ――",
+      "jpname": "モノローグ",
+      "jptext": "心を込めて手を合わせ、お祈りをする。\n今年、デアリングハートが――",
+      "choice_data_list": [
+        "(Thân tâm bình an để vững bước tiến lên)",
+        "(Trở thành người mạnh mẽ nhất!)",
+        "(Tận hưởng trọn vẹn những màn so tài cùng đối thủ)"
+      ],
+      "jpchoice_data_list": [
+        "（心身無事に邁進できますように）",
+        "（最強になれますように！）",
+        "（ライバルとの戦いを楽しめますように）"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "――Trainer!",
+      "jpname": "デアリングハート",
+      "jptext": "――トレーナー！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Nào, rượu gạo ngọt đây!",
+      "jpname": "デアリングハート",
+      "jptext": "はい、甘酒！",
+      "choice_data_list": [
+        "Ơ!? Em mua từ lúc nào thế......!"
+      ],
+      "jpchoice_data_list": [
+        "あれ！？いつのまに……！"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Thấy anh chắp tay cầu nguyện nghiêm túc quá trời luôn mà. Nên em với Kraft tranh thủ đi lấy trước đấy.",
+      "jpname": "デアリングハート",
+      "jptext": "あなた、すっごく真剣みたいだったから。\nクラフトと、先にもらってきたの。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Đầy đủ dinh dưỡng, uống vào ấm bụng lắm đấy! Từ giờ trở đi, không chỉ riêng em đâu mà――",
+      "jpname": "デアリングハート",
+      "jptext": "栄養満点、あたたまるわよ！\nこの先も、私だけじゃなくて――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Anh cũng phải giữ gìn sức khỏe cho thật tốt đấy nhé, kẻo em lại lo lắng đấy!",
+      "jpname": "デアリングハート",
+      "jptext": "あなたも健康でいてくれなきゃ、\n困っちゃうんだから！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "――Trainer!",
+      "jpname": "デアリングハート",
+      "jptext": "――トレーナー！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Hì hì, hì hì hì......!",
+      "jpname": "デアリングハート",
+      "jptext": "……フフッ、フフフ……！",
+      "choice_data_list": [
+        "G-gì thế em?"
+      ],
+      "jpchoice_data_list": [
+        "な……何？"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Xin lỗi anh, tại vì...... trông mặt anh nghiêm trọng quá trời luôn ấy!",
+      "jpname": "デアリングハート",
+      "jptext": "ごめんなさい、だって……\nすごく険しい顔をしてるんだもの！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Kiểu như gồng cứng hết cả người lên ấy...... Hì hì, chẳng biết anh đã cầu xin điều gì nhưng mà――",
+      "jpname": "デアリングハート",
+      "jptext": "全身に力が入ってるというか……フフ、\nどんなお願いをしたのか知らないけど――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Có lẽ năm nay tới lượt em phải chăm lo cho anh nghỉ ngơi rồi...... nhỉ?",
+      "jpname": "デアリングハート",
+      "jptext": "今年は私があなたを、\n休ませてあげなくちゃ……かしら？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "――Trainer!",
+      "jpname": "デアリングハート",
+      "jptext": "――トレーナー！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Em vừa bàn với Kraft xong đấy, hay là lát nữa mình tập luyện chung luôn đi anh?",
+      "jpname": "デアリングハート",
+      "jptext": "クラフトと話したんだけどね、\nこのあと合同トレーニングはどうかしら？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Nếu chạy cùng với em, chắc Kraft cũng sẽ mài sắc thêm được cảm giác tranh đấu đúng không?",
+      "jpname": "デアリングハート",
+      "jptext": "私と一緒に走ったら、\nクラフトも勝負勘をより磨けそうでしょ？"
+    },
+    {
+      "name": "Rhein Kraft",
+      "text": "Nhưng mà tớ là đối thủ của cậu mà...... được cậu giúp đỡ như thế có ổn không?",
+      "jpname": "ラインクラフト",
+      "jptext": "でも、わたしライバルなのに……\n協力してもらっていいのかな？"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Chính vì là đối thủ nên mới làm thế đấy! Tớ muốn được đấu với một Kraft thật mạnh mẽ cơ!",
+      "jpname": "デアリングハート",
+      "jptext": "ライバルだから、でしょ！\n強いあなたと戦いたいの！",
+      "choice_data_list": [
+        "Được rồi, mình quay về học viện thôi nhỉ",
+        "Vậy mình cùng quay lại học viện thôi"
+      ],
+      "jpchoice_data_list": [
+        "よし、学園に戻ろうか",
+        "よし、学園に戻ろう"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Vâng! Nhờ anh lên giáo án chạy song hành thật hoàn hảo đấy nhé!",
+      "jpname": "デアリングハート",
+      "jptext": "ええ！\n完璧な併走メニュー、頼むわよ！"
+    }
+  ]
+}

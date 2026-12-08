@@ -1,0 +1,732 @@
+{
+  "title": "Giáng sinh",
+  "jptitle": "クリスマス",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Đúng ngày lễ Giáng sinh. Còn về phần tôi và Air Messiah thì lúc này――",
+      "jpname": "モノローグ",
+      "jptext": "クリスマス当日。\n自分とエアメサイアは、というと――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Á...... Trainer-san, ở đằng kia kìa anh. ――Mẹ ơi!",
+      "jpname": "エアメサイア",
+      "jptext": "あ……トレーナーさん、あちらです。\n――お母さま！"
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "Á, Messiah, Trainer-san! Xin lỗi hai đứa nhé, lại để phải ra tận đây đón bác thế này.",
+      "jpname": "エアメサイアの母親",
+      "jptext": "あ、メサイア、トレーナーさん！\nごめんなさいね、迎えに来てもらっちゃって。",
+      "choice_data_list": [
+        "Dạ không, có gì đâu ạ."
+      ],
+      "jpchoice_data_list": [
+        "いえ、とんでもないです"
+      ]
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "Không đâu không đâu...... cơ mà thật sự ổn cả chứ? Một buổi tiệc thế này――",
+      "jpname": "エアメサイアの母親",
+      "jptext": "いえいえ……本当にね、よかったのかしら？\nこんな――"
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "Toàn là những danh thủ Mã Nương đại diện cho cả một thời đại cùng các gia tộc danh giá tụ họp, con thì không nói làm gì, chứ ngay cả bác cũng được mời tới dự thế này.",
+      "jpname": "エアメサイアの母親",
+      "jptext": "時代を代表するような名ウマ娘と\n名家ばかりの集いに、あなたはともかく\n私もお呼ばれするだなんて。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Mẹ nói gì thế ạ. Nếu không có mẹ, thì làm sao có con của ngày hôm nay được chứ ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "何を仰いますか。\nお母さまなくして、今の私はあり得ませんよ。",
+      "choice_data_list": [
+        "Nào, chúng ta cùng tiến vào sảnh tiệc thôi ạ."
+      ],
+      "jpchoice_data_list": [
+        "さあ、ご一緒に会場へ向かいましょう"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Đã có rất nhiều vị khách bày tỏ mong muốn được trò chuyện cùng mẹ rồi đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "すでにたくさんの方々が、お母さまと\nお話ししたいと仰っていましたよ。"
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "Ôi chà, vậy cơ à? Tuy thật vinh hạnh nhưng...... hì hì, chắc bác hồi hộp chết mất thôi.",
+      "jpname": "エアメサイアの母親",
+      "jptext": "まあ、そうなの？\n光栄だけれど……ふふ、緊張しちゃいそう。"
+    },
+    {
+      "name": "",
+      "text": "Phải rồi. Chúng tôi đã được mời tới dự buổi tiệc giao lưu giữa các danh thủ Mã Nương và những gia tộc danh giá đã nuôi dưỡng nên họ.",
+      "jpname": "モノローグ",
+      "jptext": "そう。自分たちは、名ウマ娘と、\n彼女たちを輩出した名家たちとの\n交流会に招かれていた。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Messiah, em quay lại rồi à...... Ồ. Quý phu nhân bên cạnh đây chẳng lẽ là――",
+      "jpname": "エアグルーヴ",
+      "jptext": "メサイア、戻ったか……と。\nそちらのご婦人はもしや――"
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "Ôi chà, Air Groove-san! Tôi đã được nghe danh tiếng của cô từ lâu rồi.",
+      "jpname": "エアメサイアの母親",
+      "jptext": "まあ、エアグルーヴさん！\nお噂はかねがね。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Tôi cũng vậy ạ. Tôi cũng thường xuyên được mẹ mình kể nhiều chuyện về cô lắm.",
+      "jpname": "エアグルーヴ",
+      "jptext": "こちらこそ。母からも\nあなたの話はよくうかがっております。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Tối nay nếu được trực tiếp lắng nghe cô chia sẻ thì thật vinh hạnh cho tôi. Rất mong được nghe về phương châm giảng dạy tại CLB Mã Nương và nhiều điều nữa ạ.",
+      "jpname": "エアグルーヴ",
+      "jptext": "今宵は直接、お話をうかがえますと幸いです。\nウマ娘クラブにおける指導方針など、ぜひ。"
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "Hì hì, nếu có điều gì tôi chia sẻ được thì rất sẵn lòng. Rất mong được cô chỉ bảo thêm nhé, Air Groove-san. ......Nhân tiện, hôm nay mẹ của cô cũng tới chứ......?",
+      "jpname": "エアメサイアの母親",
+      "jptext": "ふふ、私からお話しできることがあれば。\nどうぞよろしく、エアグルーヴさん。\n……ちなみに、あなたのお母様も今日は……？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "À, vâng, mẹ tôi có tới, nhưng mà...... mẹ tôi tính tình hơi hoạt bát, hay nói đúng hơn là không chịu ngồi yên một chỗ...... để tôi đi tìm mẹ lại đây nhé?",
+      "jpname": "エアグルーヴ",
+      "jptext": "あぁ、ええ、来てはいるのですが……\n母は少々活発というか、じっとしていない\nというか……捜してきましょうか？"
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "Ôi, không cần đâu không cần đâu! Hì hì, thế à...... bác ấy vẫn chẳng hề thay đổi gì cả nhỉ.",
+      "jpname": "エアメサイアの母親",
+      "jptext": "ああ、いえいえ！　ふふ、そう……\n変わっていらっしゃらないのねえ。"
+    },
+    {
+      "name": "",
+      "text": "Air Groove vốn được mệnh danh là \"Nữ Đế\" cùng thân mẫu của cô ấy. Ngoài ra còn có――",
+      "jpname": "モノローグ",
+      "jptext": "“女帝”と名高いエアグルーヴと、その母。\n他にも――"
+    },
+    {
+      "name": "",
+      "text": "Đứng đầu là Daiichi Ruby, cùng đông đảo thành viên của \"Gia Tộc Hoa Lệ\" trứ danh.",
+      "jpname": "モノローグ",
+      "jptext": "ダイイチルビーを筆頭に、\nかの有名な“華麗なる一族”の面々。"
+    },
+    {
+      "name": "",
+      "text": "Thấp thoáng bóng dáng những nhân vật có vẻ là yếu nhân ngoại quốc, hẳn là người thân thiết bên phía Fine Motion.",
+      "jpname": "モノローグ",
+      "jptext": "海外の要人らしき人々の姿が見えるのは\n恐らくファインモーションの関係者だろう。"
+    },
+    {
+      "name": "",
+      "text": "Bên cạnh đó, khắp khán phòng còn chật kín những vị khách mang khí chất cao quý khiến ai nấy hễ trông thấy thôi là tự khắc phải chỉnh đốn lại trang phục――",
+      "jpname": "モノローグ",
+      "jptext": "それ以外にも、姿を目にするだけで\n襟を正したくなるような、\n高貴なオーラの客たちで溢れかえっている――"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng, vượt lên trên tất thảy. Người thu hút sự chú ý đặc biệt nhất tại nơi này, quả nhiên vẫn là――",
+      "jpname": "モノローグ",
+      "jptext": "けれども、そのうえで。この場において\n格別の注目度を誇っていたのは、やはり――"
+    },
+    {
+      "name": "Khách dự tiệc A",
+      "text": "Chiến thắng tại \"Queen Elizabeth II Cup\" vừa rồi thực sự vô cùng hiển hách. Được gặp mặt nữ hoàng mùa thu tô điểm cho thời đại thế này thật là vinh hạnh.",
+      "jpname": "パーティー参加者A",
+      "jptext": "『エリザベス女王杯』、\n大変ご立派な勝利でございましたね。\n時代を彩る秋の女王とお会いできて光栄です。"
+    },
+    {
+      "name": "Khách dự tiệc B",
+      "text": "Nhìn dáng vẻ cô kế thừa ý chí từ người mẹ vĩ đại và nỗ lực chạy hết mình tới cùng...... tôi thực sự vô cùng cảm kích. Xin hãy cho phép tôi được lắng nghe thêm thật nhiều câu chuyện của cô.",
+      "jpname": "パーティー参加者B",
+      "jptext": "偉大なお母上から意志を継がれ、懸命に\n走り抜いたお姿に……深く感銘を受けました。\nぜひ詳しくお話うかがわせてくださいませ。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "――Thật vô cùng vinh hạnh cho tôi ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "――光栄でございます。"
+    },
+    {
+      "name": "Khách dự tiệc C",
+      "text": "Anh chính là <username> Trainer......! Ôi, cuối cùng cũng có dịp gặp mặt rồi. Thành tích ấn tượng không ngờ tới từ một người mới như anh thực sự rất đáng nể.",
+      "jpname": "パーティー参加者C",
+      "jptext": "貴方が<username>トレーナー……！\nいや、ようやくお会いできましたな。\n新人とは思えぬご活躍、素晴らしいですね。",
+      "choice_data_list": [
+        "Dạ không, tất cả đều là nhờ sự nỗ lực của em ấy......!"
+      ],
+      "jpchoice_data_list": [
+        "いえ、全て彼女の頑張りで……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Xung quanh Air Messiah, mẹ em ấy và cả tôi nữa, dòng người khách quý cứ nối đuôi nhau ghé tới trò chuyện không ngớt, ai cũng muốn hỏi thăm đủ điều.",
+      "jpname": "モノローグ",
+      "jptext": "エアメサイアとその母、そして自分の\n周りには、賓客たちがひっきりなしに訪れ、\n色々と話を聞きたがってくれた。"
+    },
+    {
+      "name": "",
+      "text": "Thú thật tôi vốn không quen mấy chốn đông người sang trọng thế này, lại toàn gặp những vị khách phong thái nho nhã nên cứ khúm núm ngại ngùng mãi, nhưng mà――",
+      "jpname": "モノローグ",
+      "jptext": "正直自分はこういった場に慣れてもいないし、\nそのうえ品格を感じる客ばかりで、\n恐縮しきりになってしまうのだが――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "――Vâng, chiến thuật đó là do chỉ thị của Trainer ạ. ――Vâng. Đúng là tôi cũng cảm nhận được áp lực nặng nề, nhưng――",
+      "jpname": "エアメサイア",
+      "jptext": "――はい、その作戦はトレーナーの指示で。\n――ええ。重圧は確かに感じていましたが――",
+      "choice_data_list": [
+        "(Messiah...... quả nhiên em ấy giỏi thật đấy.)"
+      ],
+      "jpchoice_data_list": [
+        "（メサイアは……やっぱりすごいなぁ）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Quả nhiên phong thái điềm tĩnh vững vàng của em ấy là số một. Đó cũng chính là sức mạnh của một người sở hữu nền tảng kiên định không gì lay chuyển nổi, hôm nay tôi lại càng thấm thía điều đó hơn nữa.",
+      "jpname": "モノローグ",
+      "jptext": "やはり彼女の安定感は、随一だ。これもまた\n揺るがない堅実な足場を持っている彼女の\n強さだなと、改めて実感したのだった。"
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "......Hì hì, nhưng mà này Trainer-san à. Con bé hồi xưa nhút nhát sợ người lạ cư---ực kỳ luôn đấy nhé.",
+      "jpname": "エアメサイアの母親",
+      "jptext": "……ふふっ、でもねトレーナーさん。\nあの子、昔はす～～～っ……ごく、\n人見知りだったんですよ。",
+      "choice_data_list": [
+        "Hả."
+      ],
+      "jpchoice_data_list": [
+        "えっ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Trong lúc tôi còn đang mải thán phục không thôi, bác ấy bỗng ghé lại nói nhỏ như thế. ......Dù có muốn tin thì chuyện đó cũng khó mà tưởng tượng nổi thật.",
+      "jpname": "モノローグ",
+      "jptext": "ついつい感心してしまっていたら、\nそう軽く耳打ちされた。\n……とてもではないが、信じがたい話だ。",
+      "choice_data_list": [
+        "Chứ bây giờ em ấy chững chạc thế kia mà......"
+      ],
+      "jpchoice_data_list": [
+        "だって、今はあんなに……"
+      ]
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "Đúng vậy, bây giờ con bé chững chạc lắm. ......Nhưng mà nhé.",
+      "jpname": "エアメサイアの母親",
+      "jptext": "そう、しっかりしているんです。\n……でもね。"
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "Hồi còn bé xíu ấy...... đúng rồi, ví dụ như ngày đầu tiên tới câu lạc bộ đào tạo chẳng hạn, hồi đó dữ dội lắm luôn.",
+      "jpname": "エアメサイアの母親",
+      "jptext": "小さな頃……そう、例えば初めて\n育成クラブに顔を出した日なんかは、\nそれはもうすごかったんですよ。"
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "Nhất là con bé cứ sợ sệt mấy thầy cô huấn luyện viên. Dỗ dành thế nào cũng cứ lắc đầu nguầy nguậy không chịu, bám dính lấy sau lưng bác suốt cả buổi đấy.",
+      "jpname": "エアメサイアの母親",
+      "jptext": "特に、指導員の先生を怖がってしまって。\n何度なだめてもいやいやって首を振って、\nずぅっと私の背中にくっついていたんですよ。",
+      "choice_data_list": [
+        "Ra là từng có chuyện như vậy sao ạ......"
+      ],
+      "jpchoice_data_list": [
+        "そうだったんですか……"
+      ]
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "......Từ bao giờ không biết nữa nhỉ. Cái thói quen hễ giật mình trước người lạ là lại nép sau lưng bác hay lưng anh trai con bé ấy, tự dưng biến mất lúc nào chẳng hay.",
+      "jpname": "エアメサイアの母親",
+      "jptext": "……いつからかしらね。\n初対面の人にびっくりしても、\n私やお兄ちゃんの背中に隠れなくなったのは。",
+      "choice_data_list": [
+        "Chắc chắn là...... em ấy đã nỗ lực rất nhiều để thay đổi bản thân đấy ạ."
+      ],
+      "jpchoice_data_list": [
+        "きっと……努力して、変わったんですね"
+      ]
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "Hì hì, đúng thế!",
+      "jpname": "エアメサイアの母親",
+      "jptext": "ふふっ、そう！"
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "Lúc nào cũng là như vậy cả. ......Con bé nhà bác ấy.",
+      "jpname": "エアメサイアの母親",
+      "jptext": "いつも、そうなんです。……あの子は。",
+      "choice_data_list": [
+        "Vâng ạ. Cháu cũng...... hiểu rất rõ điều đó."
+      ],
+      "jpchoice_data_list": [
+        "はい。よく……存じております"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Một lát sau. Khi đám đông vây quanh cuối cùng cũng thưa dần, tôi quyết định cùng em ấy ra ngoài sảnh tiệc để nghỉ ngơi một chút.",
+      "jpname": "モノローグ",
+      "jptext": "しばらくのち。こちらを取り囲む人垣も\nようやくまばらになったので、\n会場を出て、少し休憩することにした。",
+      "choice_data_list": [
+        "Messiah, em vất vả rồi. Thả lỏng vai ra một chút nào."
+      ],
+      "jpchoice_data_list": [
+        "メサイア、お疲れ様。少し肩の力を抜こう"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng...... đúng rồi ạ, để em thả lỏng chút.",
+      "jpname": "エアメサイア",
+      "jptext": "はい……そうですね、そうします。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Phù............",
+      "jpname": "エアメサイア",
+      "jptext": "ふぅー…………。"
+    },
+    {
+      "name": "",
+      "text": "Với gương mặt thoáng chút ngơ ngẩn nhẹ nhõm, Air Messiah chậm rãi thở ra một hơi dài. ......Dù sao thì hẳn em ấy cũng thấm mệt rồi.",
+      "jpname": "モノローグ",
+      "jptext": "少し呆けたような表情で、\nエアメサイアがゆるゆると長く息をついた。\n……さすがに、疲れたのだろう。"
+    },
+    {
+      "name": "",
+      "text": "Lúc này tôi muốn để em ấy được thảnh thơi đầu óc một lát. Không nói gì thêm nữa, tôi chỉ lặng lẽ đứng bên cạnh em.",
+      "jpname": "モノローグ",
+      "jptext": "今しばらくはぼうっとさせてあげたい。\n特になにを話すでもなく、\nただ黙って傍に立っておくことにする。"
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, một khoảng lặng êm đềm trôi qua――",
+      "jpname": "モノローグ",
+      "jptext": "そうして、しばしの沈黙が流れた――"
+    },
+    {
+      "name": "",
+      "text": "......Ngỡ đâu sẽ yên ả như vậy, thế nhưng.",
+      "jpname": "モノローグ",
+      "jptext": "……かと思いきや。"
+    },
+    {
+      "name": "Khách dự tiệc D",
+      "text": "À, Air Messiah-san! Thì ra cô đang ở đây sao!!",
+      "jpname": "パーティー参加者D",
+      "jptext": "あ、エアメサイアさん！\nこちらにいらっしゃいましたか！！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "!",
+      "jpname": "エアメサイア",
+      "jptext": "！"
+    },
+    {
+      "name": "Khách dự tiệc D",
+      "text": "Ấy xin lỗi đã làm phiền lúc cô đang nghỉ ngơi nhé! Con gái nhà tôi nhất quyết đòi được trò chuyện với cô một câu――",
+      "jpname": "パーティー参加者D",
+      "jptext": "いやすみませんな、おくつろぎのところ！\nうちの娘がどうしてもお話ししたいと――"
+    },
+    {
+      "name": "Khách dự tiệc D",
+      "text": "......Ơ, kỳ lạ chưa?",
+      "jpname": "パーティー参加者D",
+      "jptext": "……って、ありゃ？",
+      "choice_data_list": [
+        "(Biến mất rồi sao!?)"
+      ],
+      "jpchoice_data_list": [
+        "（消えた！？）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "......Dĩ nhiên làm gì có chuyện biến mất thật được. Thế nhưng cô gái vừa đứng ngay đó quả thực đã biến khỏi tầm mắt vị khách kia――",
+      "jpname": "モノローグ",
+      "jptext": "……というわけでは、もちろんなかった。\nしかしながら確かにその場からは消えた、\n彼女は――"
+    },
+    {
+      "name": "",
+      "text": "(Níu chặt)",
+      "jpname": "モノローグ",
+      "jptext": "（ぎゅっ）"
+    },
+    {
+      "name": "",
+      "text": "Hơi thở khe khẽ. Vạt áo lễ phục bị túm nhẹ. Hơi ấm...... thoảng qua sau tấm lưng tôi.",
+      "jpname": "モノローグ",
+      "jptext": "小さな息遣い。つままれた礼服の裾。\n背中に感じる……微かな温度。",
+      "choice_data_list": [
+        "......Messiah?"
+      ],
+      "jpchoice_data_list": [
+        "……メサイア？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "!!",
+      "jpname": "エアメサイア",
+      "jptext": "！！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "X-......Xin lỗi anh ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "す、……すみません。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Em xin lỗi. Thất lễ quá rồi ạ. À...... anh muốn trò chuyện chút sao ạ......?",
+      "jpname": "エアメサイア",
+      "jptext": "……すみません。失礼しました。\nえっと……お話し、ですか……？"
+    },
+    {
+      "name": "Khách dự tiệc D",
+      "text": "Hả, à...... kh-không không không! Chính tôi mới là người đột ngột đường đột thế này, xin thứ lỗi!!",
+      "jpname": "パーティー参加者D",
+      "jptext": "え、あ……い、いやいやいや！\nこちらこそ、いきなり失礼を！！"
+    },
+    {
+      "name": "Mẹ của Air Messiah",
+      "text": "――Vậy bác xin phép về trước đây nhé. Hôm nay cảm ơn hai đứa rất nhiều! Bác xin phép. ......Gặp lại sau nhé, Messiah!",
+      "jpname": "エアメサイアの母親",
+      "jptext": "――では私は、このあたりで。\n今日は本当にありがとうございました！\n失礼します。……またね、メサイア！"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Á...... vâng ạ. Có gì con sẽ liên lạc lại với mẹ sau.",
+      "jpname": "エアメサイア",
+      "jptext": "あっ……はい。また連絡します。",
+      "choice_data_list": [
+        "Xin phép chào bác ạ......!"
+      ],
+      "jpchoice_data_list": [
+        "ではまた……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Mẹ của Air Messiah lên chiếc taxi rồi khuất dần. Bữa tiệc đã khép lại suôn sẻ, chúng tôi cũng đã tiễn bác ấy ra về chu đáo, thế nhưng――",
+      "jpname": "モノローグ",
+      "jptext": "タクシーに乗り去っていくエアメサイアの母。\nパーティーは無事に終わり、こうして\n見送りも済ませたわけだが――"
+    },
+    {
+      "name": "",
+      "text": "......Từ lúc nãy tới giờ, thái độ của Air Messiah cứ có chút gì đó là lạ.",
+      "jpname": "モノローグ",
+      "jptext": "……あれからずっと、\nエアメサイアの様子がちょっぴりおかしい。"
+    },
+    {
+      "name": "",
+      "text": "Lúc tiếp chuyện khách khứa hay mẹ mình thì em ấy vẫn tỏ ra bình thường lắm mà......",
+      "jpname": "モノローグ",
+      "jptext": "客人や母親相手であれば\nなんともなさそうにしていたのだが……。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "........................",
+      "jpname": "エアメサイア",
+      "jptext": "……………………。",
+      "choice_data_list": [
+        "(Cảm giác hơi có một bức tường ngăn cách thế nào ấy nhỉ......!?)"
+      ],
+      "jpchoice_data_list": [
+        "（微妙に、壁を感じる……！？）"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "........................",
+      "jpname": "エアメサイア",
+      "jptext": "……………………。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "............Á, anh ơi.",
+      "jpname": "エアメサイア",
+      "jptext": "…………っ、あの。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Mình đi vòng qua chỗ kia một chút...... được không ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "少し……寄り道、よろしいですか。"
+    },
+    {
+      "name": "",
+      "text": "Thế là tôi cùng Air Messiah vẫn mang dáng vẻ hơi là lạ ấy, bước tới trước quảng trường đang rực rỡ sắc màu Giáng sinh.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、やはりちょっとおかしな様子の\nエアメサイアと、クリスマスカラーに\n彩られた広場の前へとやってきた。"
+    },
+    {
+      "name": "",
+      "text": "Bằng chất giọng nhỏ nhẹ suýt nữa bị dòng người náo nhiệt át mất, em ấy ấp úng mở lời――",
+      "jpname": "モノローグ",
+      "jptext": "賑わいにあわやかき消されそうな声で、\n彼女がもごもごと切り出す――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Lẽ ra em định trao cho anh ngay tại hội trường tiệc rồi...... nhưng vì tình huống, hay đúng hơn là thời điểm chưa hợp...... nói chung là lỡ mất dịp nên.",
+      "jpname": "エアメサイア",
+      "jptext": "本当は、会場でお渡しするつもりで……\nけれど状況というか、タイミングというか、\n……とにかく、逸しましたので。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Ừm. Thế nên, nói tóm lại là――",
+      "jpname": "エアメサイア",
+      "jptext": "……えぇと。ですから、とにかく――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Xin mời anh nhận lấy ạ, Trainer-san.",
+      "jpname": "エアメサイア",
+      "jptext": "……どうぞ、トレーナーさん。"
+    },
+    {
+      "name": "",
+      "text": "Món quà Air Messiah tặng cho tôi là...... một chiếc khăn quàng cổ giản dị nhưng sờ vào rất êm tay.",
+      "jpname": "モノローグ",
+      "jptext": "エアメサイアがくれたのは……\n手触りのいい、シンプルなマフラーだった。"
+    },
+    {
+      "name": "",
+      "text": "Cảm nhận được nét tính cách chân phương của em qua món quà Giáng sinh quá đỗi chuẩn mực này, tôi bất giác khẽ mỉm cười.",
+      "jpname": "モノローグ",
+      "jptext": "非常に真っ当なクリスマスプレゼントに\n彼女らしさを感じ、つい笑みが零れる。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Dạo gần đây trời trở lạnh buốt lắm rồi ạ. ......Xin anh nhớ giữ ấm cơ thể nhé.",
+      "jpname": "エアメサイア",
+      "jptext": "ここのところ、\n特に冷え込みがきついですから。\n……どうぞ、温かくされてください。",
+      "choice_data_list": [
+        "Cảm ơn em, Messiah."
+      ],
+      "jpchoice_data_list": [
+        "ありがとう、メサイア"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Khi tôi thử quàng ngay lên cổ, Air Messiah liền nở một nụ cười như thể trút bỏ được nỗi lo trong lòng.",
+      "jpname": "モノローグ",
+      "jptext": "さっそく首に巻いてみると、\nエアメサイアはどこかほっとしたように\n笑ってくれたのだった。"
+    },
+    {
+      "name": "",
+      "text": "Vừa ngạc nhiên, tôi vừa kiểm tra món đồ bên trong chiếc túi được trao. Thứ nằm trong đó là――",
+      "jpname": "モノローグ",
+      "jptext": "驚きながら、手渡された袋の中身を\n確認する。入っていたのは――",
+      "choice_data_list": [
+        "Thú nhồi bông bằng len...... sao?"
+      ],
+      "jpchoice_data_list": [
+        "毛糸の、ぬいぐるみ……？"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Vâng ạ. ......Mạn phép khoe với anh, là do em tự tay đan đấy.",
+      "jpname": "エアメサイア",
+      "jptext": "はい。……僭越ながら、手編みです。",
+      "choice_data_list": [
+        "Tự tay đan sao!? Đỉnh quá vậy......!"
+      ],
+      "jpchoice_data_list": [
+        "手編み！？すごい……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi sửng sốt trước tạo hình được đan móc tỉ mỉ, chắc tay đến kinh ngạc. ......Tuy nhiên, dẫu vậy thì, hình thù này là――",
+      "jpname": "モノローグ",
+      "jptext": "ものすごくきっちり作りこんである見た目に\n驚愕する。\n……しかし、そのうえで、この造形は――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "............Là con voi đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "…………象です。",
+      "choice_data_list": [
+        "......Con voi......!"
+      ],
+      "jpchoice_data_list": [
+        "……象……！"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chú voi sống ở đảo phương Nam ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "南の島に、住んでいます。",
+      "choice_data_list": [
+        "......Ở đảo phương Nam......!!"
+      ],
+      "jpchoice_data_list": [
+        "……南の島に……！！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Đúng thật, chú voi đan tay cực kỳ công phu ấy đang đội trên đầu một chiếc mũ cói nhỏ xinh xắn. Thậm chí còn gắn thêm cả dải ruy băng họa tiết hoa dâm bụt nữa chứ.",
+      "jpname": "モノローグ",
+      "jptext": "確かに、きっちり作りこまれた手編みの象は、\n頭にかわいい麦わら帽子を被っていた。\nハイビスカス模様のリボンまでついている。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Anh thấy thế nào ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "……いかが、でしょうか。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Bản thân việc đan đồ bằng len thì...... vốn là lựa chọn kinh điển cho quà Giáng sinh rồi.",
+      "jpname": "エアメサイア",
+      "jptext": "毛糸の編み物自体は……\nクリスマスプレゼントとしては王道です。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Tuy nhiên thông thường người ta hay đan khăn choàng, áo len, hoặc mũ, tất chân các thứ, nên ở đây em mới cố tình chọn đan thú bông――",
+      "jpname": "エアメサイア",
+      "jptext": "しかしながら一般的にはマフラーやセーター、\nあるいは帽子、靴下といったものが多く、\nそこであえてぬいぐるみを――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Hơn nữa, nhắc tới thú nhồi bông người ta lại hay đan chó hay mèo quen thuộc, nên ở đây em lại cố tình chọn con voi――",
+      "jpname": "エアメサイア",
+      "jptext": "また、ぬいぐるみといっても\nよく見る犬や猫などではなく、\nここであえて象を――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Và rồi, giữa mùa Giáng sinh lạnh giá lại cố tình thêm yếu tố đảo phương Nam gợi cảm giác nhiệt đới vào――",
+      "jpname": "エアメサイア",
+      "jptext": "そして、クリスマスの時期にあえて\n熱帯の気配を感じさせる南の島要素を――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em đã thử...... mạnh dạn phá cách đủ kiểu như thế đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "と、いろいろ……思いきって、みたのですが。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Không biết anh thấy sao ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "……いかが、だったでしょうか。",
+      "choice_data_list": [
+        "......Ơ, ừm thì......!"
+      ],
+      "jpchoice_data_list": [
+        "……え、ええと……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thú thật―― tôi không hiểu nổi ý đồ lắm. Tự bản thân thú nhồi bông đan len dù sao cũng vẫn thuộc dạng kinh điển chứ nhỉ.",
+      "jpname": "モノローグ",
+      "jptext": "正直――わからなかった。\n毛糸の手編みのぬいぐるみ自体は\nなんだかんだで王道なのではないか。"
+    },
+    {
+      "name": "",
+      "text": "Hình con voi đúng là bất ngờ thật, nhưng yếu tố đảo phương Nam rốt cuộc có thực sự cần thiết không đây. Đâu là ý tưởng vững vàng, đâu là sự phá cách táo bạo――",
+      "jpname": "モノローグ",
+      "jptext": "象は確かに驚きだが、南の島要素は\n果たして本当に必要だったのか。\n何が堅実な発想で、何が突飛な思いきりか――",
+      "choice_data_list": [
+        "(Không hiểu nổi...... nhưng con thú bông dễ thương thật......)"
+      ],
+      "jpchoice_data_list": [
+        "（わからない……ぬいぐるみは可愛い……）"
+      ]
+    },
+    {
+      "name": "Air Messiah",
+      "text": "――Không, em xin lỗi anh ạ. Xin lỗi anh...... em lại làm anh phải bối rối rồi.",
+      "jpname": "エアメサイア",
+      "jptext": "――いえ、すみません。\nすみません……困らせてしまいました。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ừm...... thật ra em cũng hiểu rất rõ chứ. Rằng dù có cố gắng làm điều táo bạo thì kiểu gì cũng thành vụng về thôi――",
+      "jpname": "エアメサイア",
+      "jptext": "その……わかってはいるのです。\n思いきろうとしても必ず拙くはなるし――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Và vốn dĩ em cũng chẳng cần phải miễn cưỡng làm thế làm gì cả. ......Em hiểu điều đó rõ lắm chứ.",
+      "jpname": "エアメサイア",
+      "jptext": "そもそも無理にそうせずともよいのだ、と。\n……わかってはいるのです。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Ngay cả hồi lễ Valentine cũng vậy. Anh đã vui vẻ đón nhận...... món quà chẳng hề cầu kỳ bắt mắt của em.",
+      "jpname": "エアメサイア",
+      "jptext": "バレンタインの時だって。\n貴方は……私の、決して愉快ではなかった\n贈り物を、受け取ってくださいましたし。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em vốn hiểu rõ rằng chính nhờ bản thân là con người như thế này nên mới có những điều làm được, những tâm tư truyền tải được...... thế nhưng mà.",
+      "jpname": "エアメサイア",
+      "jptext": "こんな私だからできたこと、\n伝えられることがあるのだと……\nわかっては、いるのですが。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Chẳng hiểu sao anh nhỉ.",
+      "jpname": "エアメサイア",
+      "jptext": "……なぜでしょうね。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Rõ ràng là đã hiểu hết rồi. Vậy mà riêng lần này――",
+      "jpname": "エアメサイア",
+      "jptext": "わかっていたのに。\n今回ばかりは――"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Em cứ bất giác nghĩ rằng \"muốn tặng thứ gì đó thật ấn tượng, thật tuyệt vời\" mất rồi.",
+      "jpname": "エアメサイア",
+      "jptext": "『何か印象に残る、素敵なものを』と、\nつい……思ってしまって。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Chuyện xảy ra ở bữa tiệc cũng thế đấy ạ.",
+      "jpname": "エアメサイア",
+      "jptext": "パーティーでの一件だって、そうです。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Lại đi trốn sau lưng anh như thế. Cái trò xấu hổ đó...... hồi còn bé xíu em mới làm thôi vậy mà.",
+      "jpname": "エアメサイア",
+      "jptext": "貴方の背中に、隠れてしまうだなんて。\nあんなみっともないこと……\n小さな頃しかやらなかったのに。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "......Sao lại thế này được nhỉ. Chỉ riêng đối với anh, em lại cứ trở nên thế này mãi.",
+      "jpname": "エアメサイア",
+      "jptext": "……なぜなのでしょうね。\n貴方に対してばかり、こんな。"
+    },
+    {
+      "name": "Air Messiah",
+      "text": "Thật sự là...... tại sao lại như vậy được chứ――?",
+      "jpname": "エアメサイア",
+      "jptext": "本当に……なぜ、なのでしょう――？"
+    }
+  ]
+}

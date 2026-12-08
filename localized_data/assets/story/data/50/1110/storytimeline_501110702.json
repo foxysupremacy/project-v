@@ -1,0 +1,324 @@
+{
+  "title": "Lớp học nấu ăn cùng Cee-chan",
+  "jptitle": "シーちゃんとお料理教室",
+  "text_block_list": [
+    {
+      "name": "Cesario",
+      "text": "--Nào, công việc cũng đã xong xuôi cả rồi.",
+      "jpname": "シーザリオ",
+      "jptext": "――さて、用事も済ませたことですし。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Chúng ta đi thôi anh, tới \"Lớp học nấu ăn cho gia đình vận động viên\" nào♪",
+      "jpname": "シーザリオ",
+      "jptext": "行きましょうか、\n『アスリート一家のお料理教室』♪"
+    },
+    {
+      "name": "",
+      "text": "Được Cesario dẫn đi, nơi tôi đặt chân tới là một góc của CLB Đào tạo Mã Nương, nơi mẹ em ấy làm hướng dẫn viên.",
+      "jpname": "モノローグ",
+      "jptext": "シーザリオに連れられ、やってきたのは\n彼女の母が指導員を務める\nウマ娘育成クラブの一角だった。"
+    },
+    {
+      "name": "Ông bố ở CLB Đào tạo",
+      "text": "Ô, Cee-chan với Trainer-san tới rồi à. Hôm nay chơi cho thật vui nhé!",
+      "jpname": "育成クラブのパパ",
+      "jptext": "シーちゃんにトレーナーさん、いらっしゃい。\n今日は楽しんでいってね！",
+      "choice_data_list": [
+        "Tôi không phải hội viên, liệu có tham gia được không ạ?"
+      ],
+      "jpchoice_data_list": [
+        "会員ではないですが、参加しても？"
+      ]
+    },
+    {
+      "name": "Bà mẹ ở CLB Đào tạo",
+      "text": "Nếu là Trainer thì cô hoan nghênh nhiệt liệt luôn♪ Hồi nhỏ Cee-chan cũng hay bám dính lấy mẹ để theo cùng lắm đấy. Phải không nào?",
+      "jpname": "育成クラブのママ",
+      "jptext": "貴方なら大歓迎よ♪　シーちゃんも、\nママにべったりひっついて来てたもの。ねぇ？"
+    },
+    {
+      "name": "Cesario",
+      "text": "Thật tình. Chuyện đó là chuyện ngày xưa rồi mà? ......Trainer, chúng ta đi thôi anh.",
+      "jpname": "シーザリオ",
+      "jptext": "もう。それ、昔の話ですよね？\n……トレーナー、行きましょう。"
+    },
+    {
+      "name": "Cesario",
+      "text": "--Ra vậy, chủ đề hôm nay là \"Cơm hộp tạo hình vận động viên cho con yêu\" ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "――なるほど、今日のテーマは\n『我が子へのアスリートキャラ弁』ですか。"
+    },
+    {
+      "name": "Bà mẹ ở CLB Đào tạo",
+      "text": "Hai đứa Cee-chan cứ tưởng tượng ra là được rồi! Kiểu như sau này nếu làm cho con mình thì sẽ làm thế nào ấy.",
+      "jpname": "育成クラブのママ",
+      "jptext": "シーちゃんたちは想像で大丈夫よ！\n将来、作ってあげるならどうする？　って。",
+      "choice_data_list": [
+        "Vậy thì hai anh em mình sẽ làm――",
+        "Vậy thì hai chúng ta sẽ làm――"
+      ],
+      "jpchoice_data_list": [
+        "なら、俺たちは――",
+        "なら、私たちは――"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Vâng. Hướng về đứa trẻ mà hai chúng ta sẽ dìu dắt...... phải không anh. Nào, mình cùng làm một hộp cơm thật đầy đủ dinh dưỡng nhé!",
+      "jpname": "シーザリオ",
+      "jptext": "はい。2人で導く子に向けて……ですね。\n栄養満点なお弁当を作りましょう！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Phần hình thức bên ngoài của hộp cơm để tính sau, còn tỷ lệ tinh bột và chất đạm thì――",
+      "jpname": "シーザリオ",
+      "jptext": "お弁当の外見はあとで考えるとして、\n糖質とタンパク質の配分は――"
+    },
+    {
+      "name": "Cesario",
+      "text": "Được rồi, xong xuôi♪ Còn mọi người xung quanh thì sao nhỉ――",
+      "jpname": "シーザリオ",
+      "jptext": "よし、できました♪\n他の皆さんは――"
+    },
+    {
+      "name": "Cesario",
+      "text": "Oa! Nào là PriFi rồi Carrot Man...... Toàn những hộp cơm tạo hình tuyệt đẹp cả♪",
+      "jpname": "シーザリオ",
+      "jptext": "わぁ！\nプリファイにキャロットマン……\n素敵なキャラ弁ばかりですね♪"
+    },
+    {
+      "name": "Cesario",
+      "text": "(Bố của Mã Nương chạy cự ly ngắn cho nhiều tinh bột và chất đạm hơn để phát triển sức bật cùng cơ bắp)",
+      "jpname": "シーザリオ",
+      "jptext": "（スプリンターウマ娘のお父さんは瞬発力と\n筋力を伸ばすため、糖質とタンパク質多め）"
+    },
+    {
+      "name": "Cesario",
+      "text": "(Còn mẹ của Mã Nương chạy cự ly dài lại tăng thêm lượng tinh bột để duy trì sức bền......)",
+      "jpname": "シーザリオ",
+      "jptext": "（ステイヤーウマ娘のお母さんは持久力維持\nのため、より糖質を多くしている……）",
+      "choice_data_list": [
+        "Hộp cơm nào trông cũng tuyệt thật đấy nhỉ",
+        "Hộp cơm nào trông cũng khéo quá nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "どれもいいお弁当だな",
+        "どれもいいお弁当だね"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Vâng. Cơ mà, nói thế nào nhỉ......",
+      "jpname": "シーザリオ",
+      "jptext": "ええ。\nですが、何と言いますか……。"
+    },
+    {
+      "name": "Ông bố ở CLB Đào tạo",
+      "text": "\"Nếu tính là thực đơn vận động viên thì vẫn còn sơ hở\" à?",
+      "jpname": "育成クラブのパパ",
+      "jptext": "『アスリート食にしては詰めが甘い』？"
+    },
+    {
+      "name": "Cesario",
+      "text": "! Dạ không, ý cháu là――",
+      "jpname": "シーザリオ",
+      "jptext": "！\nいえっ、その――"
+    },
+    {
+      "name": "Ông bố ở CLB Đào tạo",
+      "text": "Không sao đâu Cee-chan, cháu cứ nói thật đi. Bọn chú cũng cố tình làm thế cả đấy.",
+      "jpname": "育成クラブのパパ",
+      "jptext": "いいんだよシーちゃん、正直に言っちゃって。\n俺たちもあえてやってるんだから。",
+      "choice_data_list": [
+        "Cố tình làm thế ạ?"
+      ],
+      "jpchoice_data_list": [
+        "あえて、ですか？"
+      ]
+    },
+    {
+      "name": "Ông bố ở CLB Đào tạo",
+      "text": "Đúng vậy. Con bé nhà chú vừa giảm cân thành công xong lại thắng gọn gàng ở cuộc đua, nên chú bỏ thêm món thưởng cho con bé đấy.",
+      "jpname": "育成クラブのパパ",
+      "jptext": "そうそう。うちの子、減量に成功して\nちゃーんとレースで勝ってきたから、\nそのご褒美を入れてあるんだ。"
+    },
+    {
+      "name": "Bà mẹ ở CLB Đào tạo",
+      "text": "Còn bé nhà cô cứ bảo muốn có làn da căng bóng như City-chan, thế nên cô thử bỏ thêm mấy món làm đẹp da vào đấy♪",
+      "jpname": "育成クラブのママ",
+      "jptext": "うちはシチーちゃんみたいなツヤツヤお肌に\nなりたいって言うから、\n美肌効果高めのおかずを入れてみたんだ～♪"
+    },
+    {
+      "name": "Cesario",
+      "text": "--......",
+      "jpname": "シーザリオ",
+      "jptext": "――……。"
+    },
+    {
+      "name": "Bà mẹ ở CLB Đào tạo",
+      "text": "Tuy có lệch khỏi sự hoàn hảo một chút, nhưng đằng nào cũng nấu rồi thì chẳng phải ai cũng muốn con mình thấy vui khi ăn sao?",
+      "jpname": "育成クラブのママ",
+      "jptext": "完璧からは外れるけど、どうせなら\n食べることを楽しんでもらいたいじゃない？"
+    },
+    {
+      "name": "Bà mẹ ở CLB Đào tạo",
+      "text": "Ăn đồ ngon, chạy thật thỏa thích rồi lớn lên khỏe mạnh, chắc đấy gọi là tấm lòng cha mẹ nhỉ.",
+      "jpname": "育成クラブのママ",
+      "jptext": "おいしいものを食べて、いっぱい走って\nすくすく育ってほしい親心、ってヤツかしら。"
+    },
+    {
+      "name": "Cesario",
+      "text": "......Ra là vậy.",
+      "jpname": "シーザリオ",
+      "jptext": "……そっか。"
+    },
+    {
+      "name": "Cesario",
+      "text": "......Bữa ăn là thứ để mang lại niềm vui cho người thưởng thức nhỉ. Đó là điều ngày xưa cháu đã được mọi người dạy bảo――",
+      "jpname": "シーザリオ",
+      "jptext": "……食事は相手に喜んでもらうもの、\nでしたね。\n昔、皆さんに教わったことでした――"
+    },
+    {
+      "name": "Bà mẹ ở CLB Đào tạo",
+      "text": "Đừng ỉu xìu thế chứ, không sao đâu nào. Vì làm cha mẹ nên mới có những góc nhìn riêng như vậy mà.",
+      "jpname": "育成クラブのママ",
+      "jptext": "しょげない、しょげない。\n親だからこそ見えるものもあるんだから。"
+    },
+    {
+      "name": "Ông bố ở CLB Đào tạo",
+      "text": "Đúng đấy. Thậm chí ở tuổi của Cee-chan, đáng lẽ cháu vẫn nên ở phía được người khác làm cơm hộp cho mới phải chứ nhỉ?",
+      "jpname": "育成クラブのパパ",
+      "jptext": "そうそう。むしろ、シーちゃんはまだ\nお弁当を作ってもらう側でもいい歳じゃない？"
+    },
+    {
+      "name": "Cesario",
+      "text": "Khô, không có chuyện đó đâu ạ! Cháu cũng lớn rồi mà......!",
+      "jpname": "シーザリオ",
+      "jptext": "そ、そんなことはありません！\n私も大きくなりましたから……！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Cháu đã vào Học Viện Tracen rồi, ngày ngày sát cánh cùng Trainer――",
+      "jpname": "シーザリオ",
+      "jptext": "トレセン学園にも入学して、\n日々、トレーナーと二人三脚を――"
+    },
+    {
+      "name": "Bà mẹ ở CLB Đào tạo",
+      "text": "Ừ ừ♪ Lúc nãy hai đứa cũng hợp sức làm chăm chỉ lắm mà.",
+      "jpname": "育成クラブのママ",
+      "jptext": "うんうん♪\nさっきも2人で頑張っていたものね。"
+    },
+    {
+      "name": "Ông bố ở CLB Đào tạo",
+      "text": "Cee-chan ngày xưa cầm con dao thôi mà cũng run lẩy bẩy, thế mà giờ đây......",
+      "jpname": "育成クラブのパパ",
+      "jptext": "包丁を握るのもびくびくしていた\nシーちゃんがなぁ……。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Ư ư ư...! Đã bảo là chuyện đó qua rồi màaa......!",
+      "jpname": "シーザリオ",
+      "jptext": "～～～っ！\nですからぁ～……！"
+    },
+    {
+      "name": "",
+      "text": "Được vây quanh và cưng chiều bởi những người thuộc thế hệ cha mẹ, Cesario trông ngây thơ hơn thường ngày, đúng với lứa tuổi của em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "親世代の人たちに囲まれ、可愛がられる\nシーザリオはいつもよりあどけなく、\n年相応に見えたのだった。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Trời cũng tối muộn hẳn rồi nhỉ. Hôm nay cảm ơn anh nhiều ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "すっかり遅くなってしまいましたね。\n今日はありがとうございました。",
+      "choice_data_list": [
+        "Anh mới phải cảm ơn, hôm nay vui lắm"
+      ],
+      "jpchoice_data_list": [
+        "こちらこそ、楽しかったよ"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "......Nếu vậy thì tốt quá rồi ạ.",
+      "jpname": "シーザリオ",
+      "jptext": "……でしたら、よかったです。",
+      "choice_data_list": [
+        "Lại còn được thấy một Cesario hiếm thấy nữa chứ",
+        "Lại còn được thấy cả khía cạnh đáng yêu của em nữa chứ nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "珍しいシーザリオが見られたしね",
+        "可愛い一面も見られたし？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Hiếm thấy sao ạ?",
+      "jpname": "シーザリオ",
+      "jptext": "珍しい、ですか？",
+      "choice_data_list": [
+        "Bình thường toàn là em ở phía chăm sóc cho người khác mà, đúng không?"
+      ],
+      "jpchoice_data_list": [
+        "たいてい、誰かの面倒を見る側でしょ"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Đúng thật...... Có lẽ vì họ là những \"người thầy\" từ thuở nhỏ của em, nên lần nào cũng bị mọi người chăm lo từng chút một.",
+      "jpname": "シーザリオ",
+      "jptext": "確かに……。幼い頃からの『先生』だからか、\n毎回、世話を焼かれてしまって。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Em vẫn còn non nớt quá...... Trong mắt mọi người, có lẽ em mãi vẫn chỉ là \"Cee-chan\" thuở nào thôi.",
+      "jpname": "シーザリオ",
+      "jptext": "まだまだ未熟な私は……皆さんの中では、\n『シーちゃん』のままなのかもしれません。"
+    },
+    {
+      "name": "Cesario",
+      "text": "......Với tư cách một người dẫn dắt thế hệ đi sau, em phải cố gắng hơn nữa để được mọi người đối xử bình đẳng mới được!",
+      "jpname": "シーザリオ",
+      "jptext": "……後進を導く指導者として、対等に\n扱ってもらえるように頑張らないと、ですね！"
+    },
+    {
+      "name": "Cesario",
+      "text": "Ơ? Đá, đáng yêu sao ạ?",
+      "jpname": "シーザリオ",
+      "jptext": "えっ？\nか、かわいい、ですか？",
+      "choice_data_list": [
+        "Kiểu như cô con gái khi ở bên bố mẹ ấy nhỉ?"
+      ],
+      "jpchoice_data_list": [
+        "親と一緒にいる時の娘、みたいな？"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "......À. Chuyện đó có khi đúng thật ạ. Mọi người ai cũng thương yêu em như con gái ruột vậy.",
+      "jpname": "シーザリオ",
+      "jptext": "……あぁ。それはあるかもしれませんね。\n皆さん本当の娘みたいにかわいがってくれて。"
+    },
+    {
+      "name": "Cesario",
+      "text": "Nhưng mà...... Về phần mình, em muốn sớm được nhìn nhận ngang hàng, như những người cùng dẫn dắt các chân chạy tương lai.",
+      "jpname": "シーザリオ",
+      "jptext": "ですが……私としては、未来の走者を導く者\n同士、早く対等に見てもらいたいんです。",
+      "choice_data_list": [
+        "Anh luôn ủng hộ em mà"
+      ],
+      "jpchoice_data_list": [
+        "応援しているよ"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Vâng......! Bây giờ trông có thể giống một ước muốn ngây ngô đáng yêu của trẻ nhỏ, nhưng một ngày nào đó nhất định......!",
+      "jpname": "シーザリオ",
+      "jptext": "はい……！　今は子どもの微笑ましい願望に\n映るかもしれませんが、いつかきっと……！"
+    }
+  ]
+}

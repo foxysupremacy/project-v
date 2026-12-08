@@ -1,0 +1,384 @@
+{
+  "title": "Hãy đảm bảo lằn ranh an toàn!",
+  "jptitle": "セーフティラインを確保せよ！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Tôi cùng Daring Heart đến thăm tòa tháp để ngắm cảnh.",
+      "jpname": "モノローグ",
+      "jptext": "景色を見ようと、\nデアリングハートと共にタワーを訪れた。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "What a beautiful view! Trời quang đãng, cảnh đẹp thật đấy♪",
+      "jpname": "デアリングハート",
+      "jptext": "What a beautiful view!\n晴れていて、景色が綺麗ね♪",
+      "choice_data_list": [
+        "Ừ, nhìn xa tít tắp luôn nhỉ!",
+        "Ừm, nhìn rõ tận đằng xa luôn đấy!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、どこまでもよく見えるな！",
+        "うん、どこまでもよく見えるね！"
+      ]
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "――Ồ! Cậu hiểu chuyện đấy! Đây là chỗ ruột của bọn tôi mà.",
+      "jpname": "タップダンスシチー",
+      "jptext": "――お！　アンタ、わかってるな！\nここ、アタシたちのお気に入りの場所なんだ。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Ở đây có thể nhìn rõ đường chân trời luôn đó! Biết đâu còn thấy được cả quê hương của bọn El nữa♪",
+      "jpname": "エルコンドルパサー",
+      "jptext": "ここなら、地平線がはっきり見えますから！\nエルたちの故郷も見えるかも♪"
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "Yes! Phía bên kia đường chân trời kia, chắc chắn là Kentucky đó nhỉ!",
+      "jpname": "タイキシャトル",
+      "jptext": "イエス！　あの地平線の向こう側は、\nきっとケンタッキーですネ！"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "No. Kentucky nằm về―― hướng đằng kia.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "No.\nケンタッキーは――あちらの、方角だ。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Wow! Mọi người cũng đến đây à! Hihi, em hiểu mà. Ai rồi cũng muốn tìm ngắm quê hương của mình nhỉ♪",
+      "jpname": "デアリングハート",
+      "jptext": "Wow!　みなさんいらしてたんですね！\nフフッ、わかります。\n故郷を見つけたくなりますよね♪"
+    },
+    {
+      "name": "",
+      "text": "Chúng tôi đã có khoảng thời gian vui vẻ bên nhau như thế được một lúc, nhưng rồi――",
+      "jpname": "モノローグ",
+      "jptext": "そうやって、しばらくみんなで\n楽しい時間を過ごしていたのだが――"
+    },
+    {
+      "name": "Khách nữ",
+      "text": "Này...... khoan đã, cái này―― có sao không vậy!?",
+      "jpname": "女性客",
+      "jptext": "ちょっと……ねえ、これ――大丈夫なの！？"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Hả!? Gì thế gì thế!? Có chuyện gì vậy ạ......!?",
+      "jpname": "エルコンドルパサー",
+      "jptext": "ケ！？　なになに！？\nどうしたんでしょう……！？"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Này...... đằng kia! Có khói bốc lên kìa!",
+      "jpname": "タップダンスシチー",
+      "jptext": "おい……あれ！　煙が上がってるぞ！",
+      "choice_data_list": [
+        "Hả!?"
+      ],
+      "jpchoice_data_list": [
+        "え！？"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhìn theo hướng Tap Dance City chỉ, trên sàn có thứ gì đó trông giống túi giấy―― và từ trong túi đang bốc lên làn khói trắng!",
+      "jpname": "モノローグ",
+      "jptext": "タップダンスシチーの指した方を見ると、\n床に何か紙袋のようなものがあり――\n袋から、白い煙が上がっている！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Đùa à...... chẳng lẽ là vật thể khả nghi!? ......Nguy rồi đây.",
+      "jpname": "デアリングハート",
+      "jptext": "うそ……もしかして不審物！？\n……まずいわね。"
+    },
+    {
+      "name": "",
+      "text": "Tiếng xôn xao lan rộng, bầu không khí căng thẳng ngày càng tăng cao. Có vẻ những vị khách khác cũng bắt đầu nhận ra sự việc.",
+      "jpname": "モノローグ",
+      "jptext": "ざわめきが広がり、緊張がどんどん\n広がっていく。どうやら他の客たちも\nこの事態に気づき始めているようだ。",
+      "choice_data_list": [
+        "(Gay rồi...... cứ thế này thì mọi người sẽ hoảng loạn mất)"
+      ],
+      "jpchoice_data_list": [
+        "（まずい……このままじゃパニックになる）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Đây là đài quan sát trên cao tách biệt khỏi mặt đất. Vật thể khả nghi tất nhiên đáng lo, nhưng nếu bị nỗi bất an nuốt chửng thì chuyện còn rắc rối hơn nữa hoàn toàn có thể xảy ra.",
+      "jpname": "モノローグ",
+      "jptext": "ここは地上から離れた展望台。不審物は\nもちろん心配だが、不安に飲み込まれれば、\nもっと厄介なことだって起こり得る。"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "......――Calm down―― Đây là Mission―― Hãy đảm bảo an toàn cho mọi người.",
+      "jpname": "シンボリクリスエス",
+      "jptext": "……――Calm down――これは、\nMissionだ――人々の安全を――確保せよ。"
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "Right...! Đúng thế đó nhỉ! Không thể để các em nhỏ phải khóc đâu!",
+      "jpname": "タイキシャトル",
+      "jptext": "Right...!　そうデスネ！\n小さい子たちを泣かせるわけには\nいきまセーン！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Vâng, chắc chắn có việc chúng ta làm được. Trước hết―― hãy trấn an mọi người đã!",
+      "jpname": "デアリングハート",
+      "jptext": "ええ、私たちにできることがあるはず。\nまずは――みんなを落ち着かせましょう！"
+    },
+    {
+      "name": "",
+      "text": "Tap Dance City và Symboli Kris S phụ giúp nhân viên bảo vệ hướng dẫn mọi người.",
+      "jpname": "モノローグ",
+      "jptext": "タップダンスシチーとシンボリクリスエスは、\n警備員を手伝って人々の誘導を。"
+    },
+    {
+      "name": "",
+      "text": "El Condor Pasa và Taiki Shuttle bắt chuyện để giúp mọi người bình tĩnh lại.",
+      "jpname": "モノローグ",
+      "jptext": "エルコンドルパサーとタイキシャトルは、\nみんなに話しかけて落ち着かせた。"
+    },
+    {
+      "name": "",
+      "text": "Còn Daring Heart và tôi thì đang giải thích tình hình cho các du khách nước ngoài――",
+      "jpname": "モノローグ",
+      "jptext": "そしてデアリングハートと自分は\n外国人観光客への説明を行っていたのだが――"
+    },
+    {
+      "name": "Khách nữ",
+      "text": "Ahhh! No, don't go that way!",
+      "jpname": "女性客",
+      "jptext": "Ahhh!\nNo, don't go that way!",
+      "choice_data_list": [
+        "(Hả, chuyện gì thế!?)",
+        "(Hả, gì vậy!?)"
+      ],
+      "jpchoice_data_list": [
+        "（え、何だ！？）",
+        "（え、何！？）"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "!! Nguy rồi, Trainer! Đứa bé...... đang đi về phía cái túi giấy kia――",
+      "jpname": "デアリングハート",
+      "jptext": "！！　まずいわ、トレーナー！\n子どもが……あの紙袋の方へ――"
+    },
+    {
+      "name": "",
+      "text": "Tôi nhìn theo hướng Daring Heart chỉ. Một em nhỏ không hề hay biết chiếc túi giấy đang bốc khói mà lại tiến đến gần......!",
+      "jpname": "モノローグ",
+      "jptext": "デアリングハートが指す方を見る。\n小さな子どもが煙の出ている紙袋に気づかず、\n近づいてしまっている……！"
+    },
+    {
+      "name": "",
+      "text": "――Ngay khoảnh khắc nhận ra, cơ thể tôi đã tự động lao đi.",
+      "jpname": "モノローグ",
+      "jptext": "――気づいた瞬間、体は勝手に動いていた。"
+    },
+    {
+      "name": "",
+      "text": "(Xoạt xoạt――!!!!)",
+      "jpname": "モノローグ",
+      "jptext": "（ズザザッ――！！！！）"
+    },
+    {
+      "name": "",
+      "text": "Tôi lao vút về phía trước gần như lăn trên sàn, vươn tay ra―― rồi dùng cả hai tay ôm trọn lấy thân hình nhỏ bé ấy.",
+      "jpname": "モノローグ",
+      "jptext": "ほとんど床を転がるようにして前進し、\n手を伸ばし――両手でしっかりと、\n小さな体を抱き止めた。"
+    },
+    {
+      "name": "Khách nữ",
+      "text": "――! Thank you for saving my child...!",
+      "jpname": "女性客",
+      "jptext": "――!　Thank you for\nsaving my child...!"
+    },
+    {
+      "name": "Tap Dance City",
+      "text": "Amazing! Tuyệt lắm......! Cậu khá đấy chứ!",
+      "jpname": "タップダンスシチー",
+      "jptext": "Amazing!　見事だな……！\nやるじゃないか、アンタ！"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Trainer......! Hihi, ngầu quá đi. ――Cứ như hero trong phim hành động vậy.",
+      "jpname": "デアリングハート",
+      "jptext": "トレーナー……！　フフ、すごいわ。\n――まるでアクション映画のheroみたい。"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, cuộc kiểm tra kỹ lưỡng được tiến hành―― và người ta xác nhận thứ bên trong túi giấy chỉ là đá khô, hoàn toàn không có nguy hiểm gì.",
+      "jpname": "モノローグ",
+      "jptext": "その後、詳しい調査が行われ――\n紙袋の中身はドライアイスで、\n危険性はなかったということがわかった。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "May quá...... mọi thứ lại yên bình như cũ rồi. Nhờ công của vị hero ngay bên cạnh em đấy nhỉ?",
+      "jpname": "デアリングハート",
+      "jptext": "よかったわ……もうすっかり元通りね。\n私の隣にいるheroのおかげかしら？",
+      "choice_data_list": [
+        "Không đâu, lúc đó anh chỉ hành động theo bản năng thôi mà"
+      ],
+      "jpchoice_data_list": [
+        "いや、無我夢中だっただけだよ"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Ý anh là cơ thể tự động phản ứng trước khi kịp nghĩ sao? Hihi, thế chẳng phải đúng chuẩn hành động của một hero còn gì♪",
+      "jpname": "デアリングハート",
+      "jptext": "無意識に体が動いていた、ってこと？\nフフ、まさにheroの行動じゃない、それ♪"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Anh tuyệt thật đấy. Thật sự cho em thấy bao nhiêu là khía cạnh khác nhau.",
+      "jpname": "デアリングハート",
+      "jptext": "……すごいわ、あなたって。\n本当、いろんな顔を見せてくれる。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Cả dáng vẻ Cool và clever――",
+      "jpname": "デアリングハート",
+      "jptext": "Coolでcleverな姿も――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Lẫn dáng vẻ Scared nữa――",
+      "jpname": "デアリングハート",
+      "jptext": "Scaredな姿だって――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Em muốn ngắm nhìn kỹ hơn nữa. Từng khoảnh khắc một. Gương mặt của anh ngay 'lúc này', thật trọn vẹn――",
+      "jpname": "デアリングハート",
+      "jptext": "……もっとよく見たいわ。ひとつひとつを。\n『今』のあなたの表情を、きちんと――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "................",
+      "jpname": "デアリングハート",
+      "jptext": "………………。",
+      "choice_data_list": [
+        "......Có chuyện gì thế?",
+        "......Sao thế em?"
+      ],
+      "jpchoice_data_list": [
+        "……どうかしたか？",
+        "……どうかした？"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Hihi, em lạ thật đấy nhỉ. Tự dưng lại nghĩ vẩn vơ rồi. Kiểu như 'ước gì khoảnh khắc này kéo dài thêm nữa' ấy.",
+      "jpname": "デアリングハート",
+      "jptext": "……フフ、おかしいわね、私。\n変なことを考えてしまったの。\n『今がもっと続けばいいのに』なんて。",
+      "choice_data_list": [
+        "――!"
+      ],
+      "jpchoice_data_list": [
+        "――！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Quả thực rất khác với thường ngày. Với em ấy, điều quan trọng luôn là 'hiện tại' không ngừng được làm mới. Vậy mà lại muốn nó 'kéo dài thêm' sao――",
+      "jpname": "モノローグ",
+      "jptext": "確かにいつもと違う。彼女にとって\n重要なのは常に更新され続ける『今』だった。\nそれをもっと『続けたい』だなんて――"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Ở bên anh vui lắm đấy. Từ phim học đường, phim thảm họa, cho đến cả phim hành động nữa.",
+      "jpname": "デアリングハート",
+      "jptext": "あなたとなら楽しいわ。スクールドラマに\nパニック映画、アクション映画まで。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Vì lúc nào anh cũng diễn hết mình cả mà.",
+      "jpname": "デアリングハート",
+      "jptext": "だってあなた、いつだって全力で\n演じ切ってくれるんだもの。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Chỉ cần có anh ở bên, em cũng có thể mãi là một heroine tuyệt vời―― It's so exciting! ♪",
+      "jpname": "デアリングハート",
+      "jptext": "あなたが隣にいてくれれば、\n私も素敵なheroineでいられる――\nIt's so exciting! ♪",
+      "choice_data_list": [
+        "Từ giờ anh cũng sẽ cho em thấy nhiều biểu cảm mới nữa",
+        "Vậy lúc này em không cần nghĩ ngợi gì khác đâu",
+        "Chính em mới có biểu cảm tuyệt vời lắm đấy!",
+        "Chính em mới có biểu cảm cực kỳ tuyệt đấy!"
+      ],
+      "jpchoice_data_list": [
+        "これからも新しい表情を見せていくよ",
+        "なら今は、他のことは何も考えなくていい",
+        "君こそすごくいい表情だった！",
+        "貴方こそすごくいい表情だった！"
+      ]
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Chỉ cần có anh ở bên, em cũng có thể mãi là một heroine tuyệt vời―― It's so exciting! ♪",
+      "jpname": "デアリングハート",
+      "jptext": "あなたが隣にいてくれれば、\n私も素敵なheroineでいられる――\nIt's so exciting! ♪",
+      "choice_data_list": [
+        "Từ giờ anh cũng sẽ cho em thấy nhiều biểu cảm mới nữa",
+        "Vậy lúc này em không cần nghĩ ngợi gì khác đâu",
+        "Chính em mới có biểu cảm tuyệt vời lắm đấy!",
+        "Chính em mới có biểu cảm cực kỳ tuyệt đấy!"
+      ],
+      "jpchoice_data_list": [
+        "これからも新しい表情を見せていくよ",
+        "なら今は、他のことは何も考えなくていい",
+        "君こそすごくいい表情だった！",
+        "貴方こそすごくいい表情だった！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "――Chắc chắn không chỉ hiện tại, tương lai cũng sẽ ngập tràn muôn vàn sắc màu. Vì thế tôi nói rằng tôi sẽ rất vui nếu em ấy tiếp tục dõi theo.",
+      "jpname": "モノローグ",
+      "jptext": "――きっと今だけじゃなく、\n未来もたくさんの彩りに溢れている。\nだから見守ってくれたら嬉しい、と告げた。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "Vâng, tất nhiên rồi. Em mong chờ lắm đấy. Điểm tựa của em...... hero của em.",
+      "jpname": "デアリングハート",
+      "jptext": "ええ、もちろん。とっても楽しみよ。\n私の止まり木……私の、hero。"
+    },
+    {
+      "name": "",
+      "text": "Tôi đề nghị em ấy hãy hướng mắt ngắm nhìn khung cảnh. Bên ngoài trời đã tối hẳn, từ trên tháp có thể nhìn thấy cảnh đêm tuyệt đẹp.",
+      "jpname": "モノローグ",
+      "jptext": "景色に目を移してごらん、と提案した。\nもう外は暗くなっていて、\nタワーからは綺麗な夜景が見える。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "......Hihi, đúng nhỉ. Chỉ cần có khung cảnh này thôi là chẳng cần gì thêm nữa. Em sẽ không nghĩ gì hết...... ít nhất là lúc này.",
+      "jpname": "デアリングハート",
+      "jptext": "……フフ、そうね。この景色さえあれば、\n他にはなにもいらない。\nなにも考えないわ……今は。"
+    },
+    {
+      "name": "",
+      "text": "Việc tôi hoàn thành được vai trò của bản thân―― việc cho em ấy thấy nhiều biểu cảm khác nhau―― tất cả đều là vì biểu cảm của em rất tuyệt vời, tôi nói với em ấy như vậy.",
+      "jpname": "モノローグ",
+      "jptext": "自分が役割を全うできたこと――\n色んな表情を見せられたこと――\nどれも君の表情が素敵だったからだと告げた。"
+    },
+    {
+      "name": "",
+      "text": "Tôi nói rằng việc tôi hoàn thành được vai trò―― cho em thấy bao nhiêu biểu cảm―― tất cả đều nhờ gương mặt em lúc đó tuyệt vời biết bao.",
+      "jpname": "モノローグ",
+      "jptext": "自分が役割を全うできたこと――\n色んな表情を見せられたこと――どれも\n貴方の表情が素敵だったからだと告げた。"
+    },
+    {
+      "name": "Daring Heart",
+      "text": "...Thanks. Vậy từ giờ trở đi em xin thề sẽ luôn tỏa sáng rực rỡ ngay bên cạnh anh.",
+      "jpname": "デアリングハート",
+      "jptext": "...Thanks.　ならこれからも私は\n隣で輝き続けると誓うわ。"
+    }
+  ]
+}
