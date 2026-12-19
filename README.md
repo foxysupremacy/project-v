@@ -1,9 +1,9 @@
-# Project V (Story only)
+# project-v (Story only)
 
-Kho lưu trữ bản dịch tiếng Việt cho trò chơi **Umamusume: Pretty Derby**, sử dụng với patch [Hachimi](https://hachimi.noccu.art).
+Kho lưu trữ bản dịch tiếng Việt cho **UM:PD**, sử dụng với patch [Hachimi](https://hachimi.noccu.art).
 
 > [!NOTE]
-> Nhánh **`dev`** hiện đang trong quá trình phát triển và cập nhật liên tục. Bản dịch tập trung vào phần **cốt truyện (Story)** bằng tiếng Việt, trong khi phần giao diện người dùng (UI), kỹ năng và các dữ liệu hệ thống nền được giữ bằng tiếng Anh từ [UmaTL / hachimi-tl-en](https://github.com/UmaTL/hachimi-tl-en).
+> Nhánh **`dev`** hiện đang trong quá trình phát triển và cập nhật liên tục. Bản dịch tập trung vào các phần **cốt truyện (Story), một số phần giao diện người dùng (UI), kỹ năng và các dữ liệu hệ thống nền** bằng tiếng Việt, một số phần giao diện người dùng (UI), kỹ năng và các dữ liệu hệ thống nền chưa dịch vẫn đang ở tiếng Anh từ [UmaTL / hachimi-tl-en](https://github.com/UmaTL/hachimi-tl-en).
 
 ---
 
@@ -16,14 +16,13 @@ Theo cấu hình trong [`localized_data/`](./localized_data):
   - Tiêu đề cốt truyện nhân vật (nhóm `92` trong `text_data_dict.json`).
   - Lời thoại nhân vật / hệ thống (home, career, đăng nhập, v.v. trong `character_system_text_dict.json`; một số dòng chưa dịch vẫn giữ nguyên bản tiếng Anh).
   - Font hỗ trợ tiếng Việt (`assets/bobonwenttomaccascalibrib.otf`), được đóng gói sẵn cho cả Windows (`includes_win`) và Android (`includes_android`).
-- **Tiếng Anh (từ UmaTL / hachimi-tl-en):**
-  - Giao diện (UI), menu, mô tả kỹ năng, từ điển hệ thống (`localize_dict.json`, `hashed_dict.json`, `text_data_dict.json`, v.v.) và các asset đồ họa đi kèm (`atlas/`, `textures/`, `uianimation/`, `lyrics/`).
+  - Giao diện (UI), menu, mô tả kỹ năng, từ điển hệ thống (`localize_dict.json`, `hashed_dict.json`, `text_data_dict.json`, v.v.) và các asset đồ họa đi kèm (`atlas/`, `textures/`, `uianimation/`, `lyrics/`) (một số phần chưa dịch vẫn đang tạm giữ ở Tiếng Anh).
 
 ---
 
 ## Thiết lập nhánh `dev` vào Hachimi
 
-Project V phân phối bản dịch thông qua chỉ mục GitHub trên nhánh `dev`:
+project-v phân phối bản dịch thông qua chỉ mục GitHub trên nhánh `dev`:
 
 - **Index URL (`index.json`):**
   ```text
@@ -62,7 +61,7 @@ Nếu gặp lỗi chính tả, xưng hô, tràn khung chữ hoặc thiếu/lỗi
 
 ## Nguồn dữ liệu & Bản quyền
 
-- Dữ liệu gốc của trò chơi thuộc bản quyền của **Cygames**. Project V là dự án cộng đồng phi lợi nhuận và không liên kết dưới bất kỳ hình thức nào với nhà phát triển hoặc nhà phát hành trò chơi.
+- project-v là dự án cộng đồng phi lợi nhuận và không liên kết dưới bất kỳ hình thức nào với nhà phát triển hoặc nhà phát hành trò chơi.
 - Bản dịch giao diện tiếng Anh, từ điển nền và các asset UI được lấy từ [UmaTL / hachimi-tl-en](https://github.com/UmaTL/hachimi-tl-en) ([UmaTL](https://github.com/noccu/umamusu-translate)) cùng các cộng tác viên của họ.
 - Theo điều khoản sử dụng dữ liệu của nguồn gốc **UmaTL**:
   - Dữ liệu trong kho lưu trữ này **không** được phát hành theo giấy phép mã nguồn mở (open license).
