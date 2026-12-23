@@ -37,20 +37,20 @@
   "ordinal_form": "(((n+9)%10)<3 && ((n+90)%100)>10) ? ((n+9)%10) : 3",
   "ordinal_types": ["$st", "$nd", "$rd", "$th"],
   "months": [
-    "Jan.",
-    "Feb.",
-    "Mar.",
-    "Apr.",
-    "May.",
-    "Jun.",
-    "Jul.",
-    "Aug.",
-    "Sep.",
-    "Oct.",
-    "Nov.",
-    "Dec."
+    "Tháng 1",
+    "Tháng 2",
+    "Tháng 3",
+    "Tháng 4",
+    "Tháng 5",
+    "Tháng 6",
+    "Tháng 7",
+    "Tháng 8",
+    "Tháng 9",
+    "Tháng 10",
+    "Tháng 11",
+    "Tháng 12"
   ],
-  "month_text_format": "$(half) $(month)",
+  "month_text_format": "$(month) $(half)",
   "text_common_best_fit": true,
   "systext_cue_lines": {
     "training": 3
