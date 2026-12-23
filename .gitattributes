@@ -1,0 +1,13 @@
+# Enforce LF line endings for text files so Git blobs stay consistent across OSes
+*.json text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Binary assets must never undergo line-ending conversion
+*.png binary
+*.otf binary
+localized_data/includes_* binary
+localized_data/extra_asset_bundle_* binary
