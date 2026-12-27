@@ -1,48 +1,77 @@
 {
   "windows": {
-    "bundle_name": "BSTCOVHZWGJCRBPVZMFSUPQUWSYVLWNE"
+    "bundle_name": "WGXUUW34WG22MVLEJG7LVGXZPUVCTFPE"
+  },
+  "android": {
+    "bundle_name": "ERVMGL3KCRWSIIBABMVQLS5H6OVW5GL7"
   },
   "data": {
     "motion_parameter_list": {
       "4": {
         "text_param_list": {
           "0": {
-            "text": "Target"
+            "text": "Đang xử lý"
           }
         }
       },
-      "7": {
+      "5": {
         "text_param_list": {
           "0": {
-            "text": "left"
+            "text": "Mục tiêu",
+            "scale": {
+                "x": 0.75,
+                "y": 0.75,
+                "z": 1.0
+              }
           }
         }
       },
       "8": {
         "text_param_list": {
           "0": {
-            "text": "Turns"
+            "text": "còn lại"
           }
         }
       },
-      "14": {
+      "9": {
         "text_param_list": {
           "0": {
-            "text": "End"
+            "text": "Lượt"
           }
         }
       },
       "15": {
         "text_param_list": {
           "0": {
-            "text": "after\nturn end"
+            "text": "Kết thúc"
           }
         }
       },
-      "19": {
+      "16": {
         "text_param_list": {
           "0": {
-            "text": "turn(s)"
+            "text": "sau khi\nkết thúc lượt"
+          }
+        }
+      },
+      "17": {
+        "text_param_list": {
+          "0": {
+            "text": "Cuộc họp\nđánh giá"
+          }
+        }
+      },
+      "20": {
+        "text_param_list": {
+          "0": {
+            "text": "lượt"
+          }
+        }
+      },
+      "21": {
+        "text_param_list": {
+          "0": {
+            "text": "Cuộc họp vào"
           }
         }
       }
