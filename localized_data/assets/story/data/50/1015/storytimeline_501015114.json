@@ -1,0 +1,320 @@
+{
+    "title": "Truy tìm đối thủ!",
+    "jptitle": "ライバルを探せ！",
+    "text_block_list": [
+        {
+            "name": "",
+            "text": "Trước ngày chính thức của Satsuki Sho, TM Opera O đang tìm đối thủ. Thế nhưng――",
+            "jpname": "モノローグ",
+            "jptext": "『皐月賞』本番までに、ライバルを探す\nテイエムオペラオー。しかし――"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Ôi, vì sao? Vì sao mọi người đều không nhận vai đối thủ của ta!?",
+            "jpname": "テイエムオペラオー",
+            "jptext": "嗚呼、なぜだ？　なぜみんな、\nボクのライバル役を引き受けてくれない！？"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Vở opera thì phải có đối thủ chứ!? Sao không chịu trở thành Bá tước Friedrich để đánh bại ta!?",
+            "jpname": "テイエムオペラオー",
+            "jptext": "歌劇に好敵手はつきものだろう！？\nなぜフリードリヒ伯爵となり、\nボクを討とうとしないのか！？"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Lý do từ chối ta cũng không hiểu chút nào! Kiểu \"ngại chết đi được……\" hay \"nếu bị bạn bè phát hiện thì chỉ có chết\".",
+            "jpname": "テイエムオペラオー",
+            "jptext": "断る理由もまったくわからない！\n『めっちゃハズい……』とか\n『友バレしたら死ぬしかない』とか。"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Cậu có hiểu không, Trainer-kun?",
+            "jpname": "テイエムオペラオー",
+            "jptext": "わからないよな、トレーナー君？",
+            "choice_data_list": [
+                "Cũng đúng đấy!",
+                "Ừ thì cũng phải!"
+            ],
+            "jpchoice_data_list": [
+                "まあな！",
+                "まあね！"
+            ]
+        },
+        {
+            "name": "",
+            "text": "Tôi gật đầu hết mức. Nhưng…… có lẽ người ta không muốn dính dáng tới cô ấy nếu có thể.",
+            "jpname": "モノローグ",
+            "jptext": "全力でうなずく。\nが……できれば関わりたくないと\n思われているのだろう。"
+        },
+        {
+            "name": "Meisho Doto",
+            "text": "Opera O-san. À…… xin lỗi ạ.",
+            "jpname": "メイショウドトウ",
+            "jptext": "オペラオーさん。\nあの……ごめんなさい～。"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Kết quả thế nào, Doto? Bên đó cũng không có thành quả à?",
+            "jpname": "テイエムオペラオー",
+            "jptext": "どうだった、ドトウ？\nそっちも成果なしか？"
+        },
+        {
+            "name": "Meisho Doto",
+            "text": "Tôi định bắt chuyện với những người có vẻ sẽ dự Satsuki Sho, nói \"hãy đến làm đối thủ của Opera O-san\"……",
+            "jpname": "メイショウドトウ",
+            "jptext": "皐月賞に出られそうな人に\n『ぜひオペラオーさんのライバルに』って\n話しかけようとしたんですけれど……。"
+        },
+        {
+            "name": "Meisho Doto",
+            "text": "Nhưng với thực lực của mình thì quá sợ…… tôi không dám bắt chuyện…… ạ.",
+            "jpname": "メイショウドトウ",
+            "jptext": "私の実力では恐れ多くて……\n声をかけられませんでしたぁ……。"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Cái gì!? Chưa kịp chiêu mộ đã đầu hàng sao!? Đức tính khiêm nhường cũng phải có mức độ chứ, Doto!",
+            "jpname": "テイエムオペラオー",
+            "jptext": "なんと！　勧誘する前から降伏か！？\n謙譲の美徳にも程があるぞ、ドトウ！",
+            "choice_data_list": [
+                "Thế này thì hơi quá thật……"
+            ],
+            "jpchoice_data_list": [
+                "これはさすがに厳しいかな……"
+            ]
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Không, Trainer-kun. Vẫn còn một ứng cử viên. Một Mã Nương chắc chắn sẽ dự Satsuki Sho.",
+            "jpname": "テイエムオペラオー",
+            "jptext": "いや、トレーナー君。候補者はまだ1人いる。\n『皐月賞』に確実に出られそうなウマ娘が。"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Nhưng mà, riêng cô ấy thì không tóm được. Vì sao cô ấy không xuất hiện…….",
+            "jpname": "テイエムオペラオー",
+            "jptext": "だが、どうしても彼女だけ捕まらないんだ。\nなぜ姿を現さないのか……。"
+        },
+        {
+            "name": "Admire Vega",
+            "text": "Nào…… thoát ra được rồi. Hôm nay cũng phải nhanh lên mới được…….",
+            "jpname": "アドマイヤベガ",
+            "jptext": "さて……うまく抜け出せた。\n今日も早いうちに……。"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "――!?",
+            "jpname": "テイエムオペラオー",
+            "jptext": "――！？"
+        },
+        {
+            "name": "Admire Vega",
+            "text": "……!!",
+            "jpname": "アドマイヤベガ",
+            "jptext": "……！！"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Ô, ô ô, cậu là……!",
+            "jpname": "テイエムオペラオー",
+            "jptext": "お、おおお、君は……！"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Người duy nhất mãi không tìm thấy! Và――",
+            "jpname": "テイエムオペラオー",
+            "jptext": "ずっと見つからなかった1人！\nそして――"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Chính là fan nhiệt thành đã đến dinner show của ta hồi cuối năm ngoái đây!",
+            "jpname": "テイエムオペラオー",
+            "jptext": "昨年の暮れ、ボクのディナーショーに\n来てくれた、熱心なファンではないか！"
+        },
+        {
+            "name": "Admire Vega",
+            "text": "Đ-đừng đùa chứ……. Lúc đó tôi chỉ tình cờ đi ngang qua thôi…….",
+            "jpname": "アドマイヤベガ",
+            "jptext": "じょ、冗談言わないで……。\nあれはただ通りかかっただけで……。"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Ta nghe rồi. Cậu có vẻ gần như chắc chắn sẽ xuất phát tại Satsuki Sho nhỉ?",
+            "jpname": "テイエムオペラオー",
+            "jptext": "聞いたよ。君は『皐月賞』の出走を、\nほぼ確実にしているらしいね？"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Vậy thì vừa hay! Từ fan thăng cấp ba bậc, cậu sẽ làm đối thủ của ta chứ!?",
+            "jpname": "テイエムオペラオー",
+            "jptext": "ならばちょうどいい！　ファンから3階級\n特進で、ボクのライバルにならないか！？"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Người sánh được với ta chỉ có cậu thôi! Admire Vega xinh đẹp ơi!",
+            "jpname": "テイエムオペラオー",
+            "jptext": "ボクの相手が務まるのは、君しかいないよ！\n麗しのアドマイヤベガ！"
+        },
+        {
+            "name": "Admire Vega",
+            "text": "Tôi có xinh đẹp gì đâu…….",
+            "jpname": "アドマイヤベガ",
+            "jptext": "別に麗しくないし……。"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Ta thấy có chút duyên phận với cậu! Nên là, kiểu gì cũng phải phân thắng bại!",
+            "jpname": "テイエムオペラオー",
+            "jptext": "君とはどことなく因縁を感じる！\nだから、なんとなく決着をつけなければ！"
+        },
+        {
+            "name": "Admire Vega",
+            "text": "Có ý kéo tôi vào bằng mọi giá à? Người này…….",
+            "jpname": "アドマイヤベガ",
+            "jptext": "なにがなんでも引っ張り込む気？\nこの人……。"
+        },
+        {
+            "name": "",
+            "text": "Admire Vega đang bị ép quá mức.",
+            "jpname": "モノローグ",
+            "jptext": "アドマイヤベガはグイグイ押されていた。"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Nào, lễ phong tước. Cậu vừa được bổ nhiệm làm đối thủ của ta ngay tại đây.",
+            "jpname": "テイエムオペラオー",
+            "jptext": "さあ叙勲式だ。君はたった今、\nこの場でボクのライバルに任命された。"
+        },
+        {
+            "name": "Admire Vega",
+            "text": "Tôi xin kính cẩn…… từ chối. Hãy để tôi yên.",
+            "jpname": "アドマイヤベガ",
+            "jptext": "謹んで……お断り。\n私のことは放っておいて。"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Vậy à vậy à, mừng cho cậu nhé, đối thủ của ta. Trong tiếng Pháp thì gọi là rival nhỉ.",
+            "jpname": "テイエムオペラオー",
+            "jptext": "そうかそうか、よかったなマイライバル。\nフランス語でいえば、リヴァルか。"
+        },
+        {
+            "name": "Admire Vega",
+            "text": "Cái nào cũng được, tôi không nhận.",
+            "jpname": "アドマイヤベガ",
+            "jptext": "どっちでもいいし、引き受けてないから。"
+        },
+        {
+            "name": "Meisho Doto",
+            "text": "À thì…… Opera O-san. Có phải Ayabe-san đang khó chịu lắm không ạ?",
+            "jpname": "メイショウドトウ",
+            "jptext": "あのぉ……オペラオーさん。もしかして\nアヤベさん、嫌がってるんじゃ？",
+            "color_text_info_list": [
+                "Ayabe"
+            ],
+            "jpcolor_text_info_list": [
+                "アヤベ"
+            ]
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Ha ha ha, Doto nói gì vậy. Hay là cậu mở mắt ra mà nhìn đấy?",
+            "jpname": "テイエムオペラオー",
+            "jptext": "ははは、何を言うドトウ。もしかして君は\n目を開いて、物を見ているのかい？"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Nếu thế thì hãy nhắm mắt, bịt tai lại, và cảm nhận bằng trái tim. Xem này, người này đang vui đấy.",
+            "jpname": "テイエムオペラオー",
+            "jptext": "だったら目を閉じて耳もふさぎ、心で\n感じるといい。ほら、この者は喜んでいる。"
+        },
+        {
+            "name": "Admire Vega",
+            "text": "Cũng phải nhìn một chút chứ……!",
+            "jpname": "アドマイヤベガ",
+            "jptext": "少しは見なさいよ……！"
+        },
+        {
+            "name": "",
+            "text": "Cuộc trò chuyện hoàn toàn không ăn khớp……. TM Opera O vẫn tiến hành theo lộ trình định sẵn.",
+            "jpname": "モノローグ",
+            "jptext": "会話が完全にかみ合っていない……。\nテイエムオペラオーは既定路線に沿って\n話を進める。"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Nhưng cậu thì…… kiểu đó nhỉ? Dù nói này nói nọ, cậu vẫn sẽ dự Satsuki Sho chứ?",
+            "jpname": "テイエムオペラオー",
+            "jptext": "でも君は……アレだろう？　なんだかんだ\n言いながら、『皐月賞』には出るのだろう？"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Vậy thì chỉ có thể thi đấu với ta thôi chứ. Nếu thế thì đã là đối thủ rồi nhỉ?",
+            "jpname": "テイエムオペラオー",
+            "jptext": "だったらボクと競うしかないではないか。\nであるなら、もうライバルだろう？"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Hay sao nào? Cậu định rút lui à?",
+            "jpname": "テイエムオペラオー",
+            "jptext": "それとも何かい？\n出走回避する気なのかい？"
+        },
+        {
+            "name": "Admire Vega",
+            "text": "Chuyện đó……. Khụ…….",
+            "jpname": "アドマイヤベガ",
+            "jptext": "それは……。\nくぅ……。"
+        },
+        {
+            "name": "Admire Vega",
+            "text": "Tôi sẽ không…… rút lui. Vì tôi cũng có…… thứ để đuổi theo.",
+            "jpname": "アドマイヤベガ",
+            "jptext": "出走回避は……しない。\n私にも……追いかけてるものがあるから。"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Vậy à vậy à! Thế thì quả nhiên cậu là đối thủ của ta rồi!",
+            "jpname": "テイエムオペラオー",
+            "jptext": "そうかそうか！　ではやはり君は\nボクのライバルということだね！"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Rất mong được hợp tác, Admire Vega thân yêu. Không―― Ayabe-san!",
+            "jpname": "テイエムオペラオー",
+            "jptext": "よろしく、親愛なるアドマイヤベガ。\nいや――アヤベさん！"
+        },
+        {
+            "name": "TM Opera O",
+            "text": "Ha ha ha ha!",
+            "jpname": "テイエムオペラオー",
+            "jptext": "はーっはっはっは！"
+        },
+        {
+            "name": "Admire Vega",
+            "text": "Khụ…… tôi cứ trốn mãi……. Vậy mà cuối cùng vẫn bị bắt…….",
+            "jpname": "アドマイヤベガ",
+            "jptext": "くっ……ずっと逃げてたのに……\n最後の最後で捕まってしまうなんて……。"
+        },
+        {
+            "name": "",
+            "text": "Thế là vai đối thủ của Satsuki Sho đã bị ép gán cho Admire Vega.",
+            "jpname": "モノローグ",
+            "jptext": "こうして『皐月賞』のライバル役は、\n無理矢理アドマイヤベガに決まった。"
+        },
+        {
+            "name": "",
+            "text": "Có được đối thủ mong muốn, ý chí của TM Opera O tự cho là đúng mà tăng vọt!",
+            "jpname": "モノローグ",
+            "jptext": "待望のライバルを得て、\nテイエムオペラオーのやる気は\n独善的にグングンと上がっていった！"
+        },
+        {
+            "name": "Meisho Doto",
+            "text": "Opera O-san thật ghê gớm……. Có thể rủ người ta mạnh dạn đến mức này…….",
+            "jpname": "メイショウドトウ",
+            "jptext": "オペラオーさん、すごい……。\nここまで強気に誘えるなんて……。"
+        },
+        {
+            "name": "Meisho Doto",
+            "text": "Nhưng mà, liệu có ổn không ạ? Dù sao thì cũng hơi quá cưỡng ép…….",
+            "jpname": "メイショウドトウ",
+            "jptext": "でも、よかったんでしょうか？\nさすがに強引すぎな気も……。"
+        }
+    ]
+}

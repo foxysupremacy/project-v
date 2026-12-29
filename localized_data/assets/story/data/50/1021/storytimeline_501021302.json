@@ -1,0 +1,514 @@
+{
+    "title": "Cơ hội trúng thưởng!",
+    "jptitle": "福引チャンス！",
+    "text_block_list": [
+        {
+            "name": "",
+            "text": "Lúc chạng vạng. Trên phố mua sắm, tôi vừa đi vừa cắn miếng bánh croquette cùng Tamamo Cross thì――",
+            "jpname": "モノローグ",
+            "jptext": "夕暮れ時。商店街でタマモクロスと\nコロッケをかじりながら歩いていると――"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Hử, gì vậy? Phía trước có một đám đông tụ tập…….",
+            "jpname": "タマモクロス",
+            "jptext": "ん、なんや？\n前の方に、人だかりが……。"
+        },
+        {
+            "name": "Người khu phố mua sắm",
+            "text": "Nào nào, Lễ hội Rút thăm May mắn Lớn đón Năm mới đang diễn ra đó nha! Giải đặc biệt là \"Phiếu du lịch suối nước nóng\"!",
+            "jpname": "商店街の人",
+            "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+            "color_text_info_list": [
+                "Phiếu du lịch suối nước nóng"
+            ],
+            "jpcolor_text_info_list": [
+                "温泉旅行券"
+            ]
+        },
+        {
+            "name": "Người khu phố mua sắm",
+            "text": "Giải nhất là \"Bánh hamburger cà rốt thượng hạng\", giải nhì là \"Một núi cà rốt\", giải ba là \"Một củ cà rốt\"!",
+            "jpname": "商店街の人",
+            "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+        },
+        {
+            "name": "Người khu phố mua sắm",
+            "text": "Nào nào, rút thăm vui ơi là vui đây! Bé Mã Nương nhỏ nhắn kia, không thử một lần sao?",
+            "jpname": "商店街の人",
+            "jptext": "さあさ、楽しい楽しい福引だよ！　そこの\n小さいウマ娘ちゃん、やっていかないかい？"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ai là bé Mã Nương nhỏ nhắn chứ! Đừng có đối xử như con mẫu giáo nha!",
+            "jpname": "タマモクロス",
+            "jptext": "誰が小さいウマ娘ちゃんや！\n園児扱いすんなや！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Nhưng chú già ơi, chú gan dữ. Tui sẽ vơ sạch hết quà, làm chú trợn mắt luôn.",
+            "jpname": "タマモクロス",
+            "jptext": "けどおっちゃん、ええ度胸や。\n景品根こそぎかっさらって、度肝抜いたるわ。",
+            "choice_data_list": [
+                "Nhưng chỉ có một tờ phiếu rút thăm thôi……"
+            ],
+            "jpchoice_data_list": [
+                "福引券1枚しかないけど……"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Bịch! Ít vậy hả!",
+            "jpname": "タマモクロス",
+            "jptext": "ズコーッ！　少なっ！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Mà kệ. Tui sẽ trúng giải hấp dẫn nhất, làm chú rưng rưng nước mắt luôn đó.",
+            "jpname": "タマモクロス",
+            "jptext": "まあええわ。1番の目玉を引き当てて、\n涙目にさせたろやないかい。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Vậy nha Trainer, tui đi trước đây!",
+            "jpname": "タマモクロス",
+            "jptext": "ほなトレーナー、いくでー！"
+        },
+        {
+            "name": "",
+            "text": "Cùng nắm cần gạt, với tốc độ nhanh như tia chớp, bọn tôi quay rầm rầm cái lồng quay số!",
+            "jpname": "モノローグ",
+            "jptext": "一緒にレバーを掴み、稲妻の如き速さで、\n抽選器をガラガラと回した！"
+        },
+        {
+            "name": "",
+            "text": "Kết quả là――",
+            "jpname": "モノローグ",
+            "jptext": "その結果は――"
+        },
+        {
+            "name": "Người khu phố mua sắm",
+            "text": "Ối chà! Chúc mừng quý khách!! Giải đặc biệt \"Phiếu du lịch suối nước nóng\" đã xuất hiện rồiiii!!",
+            "jpname": "商店街の人",
+            "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+        },
+        {
+            "name": "",
+            "text": "Đã nhận được \"<itemname>\"",
+            "jpname": "モノローグ",
+            "jptext": "『<itemname>』を獲得した",
+            "color_text_info_list": [
+                "<itemname>"
+            ],
+            "jpcolor_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Gì vậy ta, suối nước nóng à. Không phải đồ ăn hả…….",
+            "jpname": "タマモクロス",
+            "jptext": "なーんや温泉か。食いもんやないん……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Cái gìếếếếếếếê!!? Suối nước nóng hả―!?",
+            "jpname": "タマモクロス",
+            "jptext": "でぇぇぇぇええええええ！？　温泉～！？"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ồ, ồ, ồ…….",
+            "jpname": "タマモクロス",
+            "jptext": "お、お、お……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Suối nước nóooong!?",
+            "jpname": "タマモクロス",
+            "jptext": "温泉～～～！？",
+            "choice_data_list": [
+                "Vừa rồi em nói cùng một câu hai lần rồi phải không?",
+                "Vừa rồi em nói giống hệt hai lần rồi đấy nhỉ?"
+            ],
+            "jpchoice_data_list": [
+                "今、同じこと2回言ったよな？",
+                "今、同じこと2回言ったよね？"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Đồ ngốc to! Sao anh lại là người tsukkomi chứ!? Phải ngược lại mới đúng chứ!",
+            "jpname": "タマモクロス",
+            "jptext": "どアホ！　なんでアンタがツッコむんや！？\n逆やろ！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Nhưng mà…… biết làm sao đây. Tui lại trúng giải đặc biệt…….",
+            "jpname": "タマモクロス",
+            "jptext": "でも……どどど、どうしたらええねん。\nウチが特賞やなんて……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ngẫm nghĩ xem nhận cái này thì làm gì, không biết nữa…… không biết thật…….",
+            "jpname": "タマモクロス",
+            "jptext": "こんなんもらっても、どうしたらええか、\nわからへん……。わからへんわ……。"
+        },
+        {
+            "name": "",
+            "text": "Tamamo Cross, người nói sẽ làm tôi rưng rưng nước mắt, ngược lại chính em ấy lại đỏ hoe mắt.",
+            "jpname": "モノローグ",
+            "jptext": "涙目にさせると言ったタマモクロスが、\n逆に涙ぐんでいた。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Một chuyến du lịch chơi bời ư, hồi nhỏ dù có năn nỉ cỡ nào cũng không được đi…….",
+            "jpname": "タマモクロス",
+            "jptext": "お遊びの旅行やなんて、ガキの頃はどんなに\nせがんでも行かれへんかったのに……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Thế này thì biết làm thế nào……. Không tiếp nhận nổi đâu…….",
+            "jpname": "タマモクロス",
+            "jptext": "こんなん、どないしたら……。\n受け止めきれんわ……。",
+            "choice_data_list": [
+                "Vậy trả lại nhé?"
+            ],
+            "jpchoice_data_list": [
+                "なら返す？"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Trả lại á! Đã vất vả lắm mới trúng được.",
+            "jpname": "タマモクロス",
+            "jptext": "返すかい！　せっかく当たったのに。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Đúng rồi! Vậy cái phiếu du lịch suối nước nóng đó, anh giữ hộ tui được không?",
+            "jpname": "タマモクロス",
+            "jptext": "せや！　ならその温泉旅行券、\nアンタが持っといてくれへんか？"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Chuyến du lịch đó là giải phụ. Mấy cuộc thi hài kịch ấy, thắng là được nhận giải phụ mà, đúng không?",
+            "jpname": "タマモクロス",
+            "jptext": "その旅行は副賞や。\n漫才とかのグランプリでも、優勝したら\n副賞がもらえるやろ？"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Chuyến du lịch suối nước nóng đó là phần thưởng khi tui chinh phục Twinkle Series. Sao?",
+            "jpname": "タマモクロス",
+            "jptext": "その温泉旅行は、ウチがトゥインクル・\nシリーズを制した時のご褒美や。どや？",
+            "choice_data_list": [
+                "Nghe hay đấy"
+            ],
+            "jpchoice_data_list": [
+                "いいと思うよ"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Được đó! Vậy nhờ anh nha! Suối nước nóng à. Cuối cùng vận may cũng tới với tui rồi sao…….",
+            "jpname": "タマモクロス",
+            "jptext": "よっしゃ！　ほな頼むで！　温泉かぁ。\nついにウチにも運が向いてきたんかな……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ấy, không phải lúc mừng vội. Vì phần thưởng mà mình cũng phải dốc sức chứ!",
+            "jpname": "タマモクロス",
+            "jptext": "おっと浮かれてる場合やないで。\nご褒美のためにも気ぃ入れていかんと！"
+        },
+        {
+            "name": "",
+            "text": "Một roi thúc tinh thần quất vào tim. Nhờ trúng được suối nước nóng, gan chiến đấu của Tamamo Cross rực cháy như nước sôi.",
+            "jpname": "モノローグ",
+            "jptext": "心に気合いのムチが入る。温泉を引き当てた\nことで、タマモクロスのガッツは、\n熱湯のように燃え盛っていた。"
+        },
+        {
+            "name": "Người khu phố mua sắm",
+            "text": "Chúc mừng quý khách, giải nhất―! Phần thưởng là \"Bánh hamburger cà rốt thượng hạng\"!",
+            "jpname": "商店街の人",
+            "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+        },
+        {
+            "name": "",
+            "text": "Đã nhận được \"<itemname>\"",
+            "jpname": "モノローグ",
+            "jptext": "『<itemname>』を獲得した",
+            "color_text_info_list": [
+                "<itemname>"
+            ],
+            "jpcolor_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ồồ, trúng ông trùm đồ ăn làm sẵn rồi! Cái này thì bụng cũng no nê luôn!",
+            "jpname": "タマモクロス",
+            "jptext": "おおお、お惣菜のボスが当たったでー！\nこれなら腹も大満足やー！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Mà nhìn buồn cười ghê. Bánh hamburger lại cắm cà rốt vào…….",
+            "jpname": "タマモクロス",
+            "jptext": "しっかし、おもろい見た目よなあ。\nハンバーグに、にんじんが刺さっとる……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Này, vì sao cà rốt lại bị chọt vào, anh có biết không?",
+            "jpname": "タマモクロス",
+            "jptext": "なあ、なんでにんじんがツッコまれたんか、\nアンタわかるか？"
+        },
+        {
+            "name": "",
+            "text": "Lý do cà rốt bị chọt vào……. Suy nghĩ một lúc, tôi nảy ra ý…….",
+            "jpname": "モノローグ",
+            "jptext": "にんじんがツッコまれた理由……。\nしばらく考えて思いついたのは……。",
+            "choice_data_list": [
+                "Vì bánh hamburger bị boke à?"
+            ],
+            "jpchoice_data_list": [
+                "ハンバーグがボケたから？"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Bánh hamburger…… bị boke? Rồi cà rốt thì…….",
+            "jpname": "タマモクロス",
+            "jptext": "ハンバーグが……ボケた？\nそんで、にんじんが……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ha ha ha ha! Làm gì có chuyện đó! Anh còn tung cú boke hay hơn cả bánh hamburger nữa ấy.",
+            "jpname": "タマモクロス",
+            "jptext": "だーっはっはっは！　んなワケあるかーい！\nアンタの方が、ハンバーグより\nええボケするやんか。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Haizz, cười xong lại càng đói bụng hơn.",
+            "jpname": "タマモクロス",
+            "jptext": "はぁ～、笑ったら余計、腹減ってしもたわ。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Vậy cái này đem về thôi. Rồi cùng ăn bữa tối nha!",
+            "jpname": "タマモクロス",
+            "jptext": "ほなこれ、もらって帰ろか。\nそんで一緒に晩飯や！"
+        },
+        {
+            "name": "",
+            "text": "Sau đó, cùng thưởng thức chiếc bánh hamburger cà rốt thượng hạng được tặng, bọn tôi có một bữa tối vui vẻ.",
+            "jpname": "モノローグ",
+            "jptext": "その後、もらった特上にんじんハンバーグを\nともにつつきながら、楽しい夕飯タイムを\n過ごした。"
+        },
+        {
+            "name": "Người khu phố mua sắm",
+            "text": "Giải nhì―!! Phần thưởng là \"Một núi cà rốt\"!",
+            "jpname": "商店街の人",
+            "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+        },
+        {
+            "name": "",
+            "text": "Đã nhận được \"<itemname>\"",
+            "jpname": "モノローグ",
+            "jptext": "『<itemname>』を獲得した",
+            "color_text_info_list": [
+                "<itemname>"
+            ],
+            "jpcolor_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ồồ, chỗ cà rốt này…… tất cả hả? Trúng lớn rồi!",
+            "jpname": "タマモクロス",
+            "jptext": "おおお、このにんじん……全部？\nやったでー！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Một núi…… là Một núi đó!! Một trong những từ tui thích nhất đó!",
+            "jpname": "タマモクロス",
+            "jptext": "山盛り……山盛りや！！\nウチの大好きな言葉の1つや！",
+            "choice_data_list": [
+                "Em còn thích những từ nào nữa?",
+                "Em còn thích những từ nào khác nữa?"
+            ],
+            "jpchoice_data_list": [
+                "他はどんな言葉が好きなんだ？",
+                "他はどんな言葉が好きなの？"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Còn có \"giảm nửa giá\" với \"hàng giảm giá\" với mấy từ đó.",
+            "jpname": "タマモクロス",
+            "jptext": "他は『半額』とか『見切り品』とか\nその辺やな。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Nào, số cà rốt này, gửi một nửa về quê thôi.",
+            "jpname": "タマモクロス",
+            "jptext": "さてと、このにんじん、\n半分は実家に送ってやるかな。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Kèm lá thư \"Con trúng rồi đó!\" nữa. Chắc chắn họ sẽ vui lắm.",
+            "jpname": "タマモクロス",
+            "jptext": "『福引で当たったで！』って手紙も添えて。\nきっと喜ぶで。",
+            "choice_data_list": [
+                "Nhân tiện thì gửi luôn ảnh kỷ niệm nữa, thấy sao?",
+                "Nhân tiện thì gửi luôn ảnh kỷ niệm nữa, thế nào?"
+            ],
+            "jpchoice_data_list": [
+                "せっかくなら記念写真も送るとか、どうだ？",
+                "せっかくなら記念写真も送るとか、どう？"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ồ, ảnh kỷ niệm! Hay đó nha!",
+            "jpname": "タマモクロス",
+            "jptext": "おおっ、記念写真！　それええな！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Vậy thì chụp với nụ cười rạng rỡ nào! Trainer, đứng cạnh nhau đi!",
+            "jpname": "タマモクロス",
+            "jptext": "なら満面の笑みで撮ったろ！\nトレーナー、横並べや！"
+        },
+        {
+            "name": "",
+            "text": "Tamamo Cross tạo dáng chữ V trước núi cà rốt. Nghe nói em trai và em gái em ấy khi thấy bức ảnh đã vui mừng reo lên \"Giỏi quá, giỏi quá!\".",
+            "jpname": "モノローグ",
+            "jptext": "山盛りにんじんの前でVサインをする\nタマモクロス。その写真を見た弟と妹は\n『すごいすごい！』と大喜びだったらしい。"
+        },
+        {
+            "name": "Người khu phố mua sắm",
+            "text": "Giải ba―! Phần thưởng là \"Một củ cà rốt\"!",
+            "jpname": "商店街の人",
+            "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+        },
+        {
+            "name": "",
+            "text": "Đã nhận được \"<itemname>\"",
+            "jpname": "モノローグ",
+            "jptext": "『<itemname>』を獲得した",
+            "color_text_info_list": [
+                "<itemname>"
+            ],
+            "jpcolor_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Một củ!? Chán phèo!!",
+            "jpname": "タマモクロス",
+            "jptext": "1本！？　しょうもな！！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Nhưng mà, kệ đi. Đồ ăn thì có bao nhiêu cũng chẳng ngại.",
+            "jpname": "タマモクロス",
+            "jptext": "でも、まあええか。食いもんなら、\nいくらあっても困らへんし。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Trước đây cũng từng có lần thất vọng hơn rồi. Nếu nói món quà làm tui thất vọng nhất thì…….",
+            "jpname": "タマモクロス",
+            "jptext": "前にもっとガッカリした時もあったしな。\n1番ガッカリした景品といえば……。",
+            "choice_data_list": [
+                "Là gì vậy?",
+                "Là cái gì thế?"
+            ],
+            "jpchoice_data_list": [
+                "なんだったんだ？",
+                "なんだったの？"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Hồi nhỏ, có lần đang đói cồn cào mà người ta phán \"Là món phụ kiện của giải khuyến khích đấyyy\".",
+            "jpname": "タマモクロス",
+            "jptext": "ガキの頃、めっちゃ腹減ってる時に\n『残念賞のアクセサリーでぇぇぇす』って\n言われた時があってな。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Tui tính thử xem có ăn được không mà không nổi. Ít ra cũng cho tui mấy cái bánh kẹo chứ.",
+            "jpname": "タマモクロス",
+            "jptext": "なんとか食えんか思ったけど無理やったわ。\nせめて駄菓子でもくれっちゅーねん。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Vậy chúng ta vừa đi vừa nhai rộn rạo thôi. Tui cũng cho anh mấy cái lá nữa.",
+            "jpname": "タマモクロス",
+            "jptext": "ほんならポリポリ食いながら行こかー。\nアンタにも葉っぱ、やるさかい。"
+        },
+        {
+            "name": "",
+            "text": "Tamamo Cross đưa tôi mấy cái lá. Dù chỉ một củ cà rốt, có vẻ cũng đỡ đói được chút.",
+            "jpname": "モノローグ",
+            "jptext": "タマモクロスは葉っぱをくれた。\nにんじん1本でも、少しは腹の足しに\nなったようだ。"
+        },
+        {
+            "name": "Người khu phố mua sắm",
+            "text": "Trượt rồi! Quà tham gia là \"khăn giấy\" nhé.",
+            "jpname": "商店街の人",
+            "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+        },
+        {
+            "name": "",
+            "text": "Đã nhận được \"<itemname>\"",
+            "jpname": "モノローグ",
+            "jptext": "『<itemname>』を獲得した",
+            "color_text_info_list": [
+                "<itemname>"
+            ],
+            "jpcolor_text_info_list": [
+                "<itemname>"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Hụt! Này này! Là tui rưng rưng nước mắt đây chứ!",
+            "jpname": "タマモクロス",
+            "jptext": "がくしっ！　っておい！\nこっちが涙目やんか！",
+            "choice_data_list": [
+                "Khóc thì cũng có khăn giấy lau nước mắt mà",
+                "Khóc thì cũng có khăn giấy lau nước mắt đấy"
+            ],
+            "jpchoice_data_list": [
+                "泣いても涙ふけるな",
+                "泣いても涙ふけるね"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Hahaha, đúng ha! Với khăn giấy thì lại hóa ra trúng rồi còn gì!",
+            "jpname": "タマモクロス",
+            "jptext": "ははは、せやな！　ティッシュで\nむしろ当たりちゅーもんや！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Mà, đừng hòng lừa được tui! Nếu không phải trượt thì có khóc đâu!",
+            "jpname": "タマモクロス",
+            "jptext": "って、ごまかされるかーい！　そもそも\nハズレやなかったら泣くこともないやろ！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Haiz, xui thật đó……. Rốt cuộc cuộc đời tui lúc nào cũng thế này sao…….",
+            "jpname": "タマモクロス",
+            "jptext": "はぁーあ、ツイてへんなぁ……。\n結局ウチの人生、ずっとこんなんか……。"
+        },
+        {
+            "name": "",
+            "text": "Thua trong màn thử vận may nhỏ bé, Tamamo Cross ủ rũ…….",
+            "jpname": "モノローグ",
+            "jptext": "ささやかな運試しに敗れ、タマモクロスは\nしょんぼりしていた……。"
+        }
+    ]
+}

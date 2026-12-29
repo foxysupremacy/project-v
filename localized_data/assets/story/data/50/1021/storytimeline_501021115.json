@@ -1,0 +1,608 @@
+{
+    "title": "Hy vọng chào đời",
+    "jptitle": "生まれ落ちた希望",
+    "text_block_list": [
+        {
+            "name": "Tamamo Cross",
+            "text": "Ba…… ba…… nghe nói ba ngã gục rồi…….",
+            "jpname": "タマモクロス",
+            "jptext": "お父ちゃんが……お父ちゃんが……\n倒れたやて……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Lén…… cố sức gồng gánh…… vậy mà…….",
+            "jpname": "タマモクロス",
+            "jptext": "ナイショで……無理して踏ん張ってたって、\nそんな……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Vậy, vậy ba giờ đang ở đâu!? Bệnh viện à. Ừ, hiểu rồi!",
+            "jpname": "タマモクロス",
+            "jptext": "それで、それでお父ちゃんは今どこに！？\n病院やな。うんわかった！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Trainer!",
+            "jpname": "タマモクロス",
+            "jptext": "トレーナー！",
+            "choice_data_list": [
+                "Quay về Osaka thôi!"
+            ],
+            "jpchoice_data_list": [
+                "戻ろう、大阪へ！"
+            ]
+        },
+        {
+            "name": "",
+            "text": "Từ Kyoto đến Fuchu. Rồi lại trở về Osaka. Tôi cùng Tamamo Cross thực hiện một chuyến đi quay đầu như chong chóng.",
+            "jpname": "モノローグ",
+            "jptext": "京都から府中へ。そしてまた大阪へ。\nタマモクロスとトンボ返りの旅をする\nことになった。"
+        },
+        {
+            "name": "Em trai của Tamamo Cross",
+            "text": "Chị Tama ơi…… Ba không sao chứ?",
+            "jpname": "タマモクロスの弟",
+            "jptext": "タマねぇね……。お父ちゃん、大丈夫やった？"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ừ, khỏi lo. Bác sĩ nói chỉ cần nghỉ ngơi chút là ba khỏe lại thôi.",
+            "jpname": "タマモクロス",
+            "jptext": "ああ、心配あらへん。お医者さんは\n少し休めば元気になる言うてたで。"
+        },
+        {
+            "name": "",
+            "text": "Trên đường từ bệnh viện về, tôi đã ghé nhà Tamamo Cross. Trong lời giải thích của em ấy có vài chỗ không đúng sự thật.",
+            "jpname": "モノローグ",
+            "jptext": "病院に寄った帰り、タマモクロスの実家に\n来た。タマモクロスの説明には少し嘘が\nあった。"
+        },
+        {
+            "name": "",
+            "text": "\"Không nguy hiểm tính mạng, nhưng phải nằm nghỉ một thời gian. Chưa biết khi nào hồi phục\" — đó là nhận định của bác sĩ.",
+            "jpname": "モノローグ",
+            "jptext": "『命に別状はないが、しばらくは安静。\n回復はいつになるかわからない』というのが\n医者の見立てだった。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Mấy đứa đừng lo, cứ chơi đi. Chị sẽ xoay xở được mà.",
+            "jpname": "タマモクロス",
+            "jptext": "オマエらは心配せんで、遊んどきや。\n姉ちゃんがなんとかしたるからな。"
+        },
+        {
+            "name": "",
+            "text": "Tamamo Cross dỗ dành em trai và em gái. Còn biểu cảm của em ấy thì…….",
+            "jpname": "モノローグ",
+            "jptext": "弟や妹をなだめるタマモクロス。\nその表情からは……。"
+        },
+        {
+            "name": "",
+            "text": "Vẻ dữ dằn thường ngày biến mất, khuôn mặt dần dần trở nên hiền dịu.",
+            "jpname": "モノローグ",
+            "jptext": "普段の荒々しい感じは消え、\n少しずつ優しい顔になっていった。"
+        },
+        {
+            "name": "",
+            "text": "Và rồi――",
+            "jpname": "モノローグ",
+            "jptext": "そして――"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Xin lỗi nhé, bắt anh đi cùng mua đồ cho bữa tối. Thế này là đủ rồi.",
+            "jpname": "タマモクロス",
+            "jptext": "すまんな、夕飯の買い出しまで\n付き合ってもろて。これでよしと。",
+            "choice_data_list": [
+                "Tamamo, tôi có chuyện muốn nói."
+            ],
+            "jpchoice_data_list": [
+                "タマモ、話がある"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Chuyện……? Gì vậy?",
+            "jpname": "タマモクロス",
+            "jptext": "話……？　なんや？",
+            "choice_data_list": [
+                "Em định nghỉ đua thật à?",
+                "Em định nghỉ đua thật sao?"
+            ],
+            "jpchoice_data_list": [
+                "辞める気なのか？レース",
+                "辞める気なの？レース"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "……!? Anh, sao lại nói thế…….",
+            "jpname": "タマモクロス",
+            "jptext": "……！？　アンタ、なんでそんな……。",
+            "choice_data_list": [
+                "Nhìn mặt là hiểu ngay.",
+                "Nhìn mặt là hiểu ngay đấy."
+            ],
+            "jpchoice_data_list": [
+                "顔を見ればわかる",
+                "顔を見ればわかるよ"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "……Thiệt tình, chịu thua anh luôn đó.",
+            "jpname": "タマモクロス",
+            "jptext": "……ったく、かなわへんな、アンタには。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "……Nhà phải có người ở chứ. Ba thì chưa biết sẽ ra sao mà.",
+            "jpname": "タマモクロス",
+            "jptext": "……誰かが家におらんとあかんやろ。\nお父ちゃんが、どうなるかわからんとなりゃ。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Tui chạy là vì gia đình mà……. Nếu có chuyện còn cần thiết hơn cả chạy bộ, thì…… đành chịu thôi chứ sao…….",
+            "jpname": "タマモクロス",
+            "jptext": "ウチは家族のために走っとるんや……。\n走るよりもっと必要なことがあるとなりゃ、\n仕方ないやんか……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Tenno Sho Mùa Xuân……. Hiếu với ba mẹ, ít nhất cũng làm được một việc rồi. Vậy thì…….",
+            "jpname": "タマモクロス",
+            "jptext": "『天皇賞（春）』……。親孝行の1つは、\nどうにかできたしな。だったら……。",
+            "choice_data_list": [
+                "Nghỉ rồi, em không thấy hối hận sao?",
+                "Nghỉ rồi, em không thấy hối hận à?"
+            ],
+            "jpchoice_data_list": [
+                "辞めて、後悔しないのか？",
+                "辞めて、後悔しない？"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "……………………",
+            "jpname": "タマモクロス",
+            "jptext": "……………………。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "……Tui nghĩ là không đâu. Không chinh phục được Twinkle Series thì đúng là tiếc. Nhưng…….",
+            "jpname": "タマモクロス",
+            "jptext": "……せんと思う。トゥインクル・シリーズを\n制覇できんかったんは残念や。けど……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Tui đã cố hết sức, dồn toàn lực mà. Không có gì phải hối tiếc. Hối tiếc gì chứ…… một chút…… cũng không…….",
+            "jpname": "タマモクロス",
+            "jptext": "できる限り、全力でやったんや。\n心残りなんてあらへん。心残りなんて……\nなんにも……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "…………!?",
+            "jpname": "タマモクロス",
+            "jptext": "………………！？"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Sao…… sao anh lại……. Thôi, không có gì…….",
+            "jpname": "タマモクロス",
+            "jptext": "なんで……なんでオマエが……。\nいや、なんでもあらへん……。"
+        },
+        {
+            "name": "",
+            "text": "Tamamo Cross dứt bỏ tâm tư, sáng hôm sau, nhân lúc đi thăm bệnh, cô báo lại với gia đình.",
+            "jpname": "モノローグ",
+            "jptext": "タマモクロスは想いを断ち切り、\n翌朝、お見舞いがてら、家族に報告した。"
+        },
+        {
+            "name": "Mẹ của Tamamo Cross",
+            "text": "Vậy Tama…… con…… định nghỉ đua thật à?",
+            "jpname": "タマモクロスの母親",
+            "jptext": "ほなタマ……アンタ、\nレース辞める言うんか？"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "……Vâng. Ba tạm thời chưa cử động được, con sẽ chăm sóc ba và lũ nhỏ. Con không còn thời gian để chạy nữa.",
+            "jpname": "タマモクロス",
+            "jptext": "……せや。しばらく動けんお父ちゃんや、\nチビたちの面倒見る。走ってる場合やない。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Con…… con phải chống đỡ chứ……. Số một của con là gia đình! Nên…….",
+            "jpname": "タマモクロス",
+            "jptext": "ウチが……ウチが支えな……。\nウチの1番は家族なんや！　せやから……。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "……Anh Trainer, phiền anh chút được không?",
+            "jpname": "タマモクロスの父親",
+            "jptext": "……トレーナーさん、ちとええか？"
+        },
+        {
+            "name": "",
+            "text": "Người gọi tôi lại là người ba đang nằm trên giường bệnh.",
+            "jpname": "モノローグ",
+            "jptext": "自分に話しかけてきたのは、\n病床のお父さんだった。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Tama ấy…… sau này sẽ thế nào? Từ giờ trở đi đã không theo nổi nữa rồi à?",
+            "jpname": "タマモクロスの父親",
+            "jptext": "タマはこの先……どないなんや？\nもう、こっから先は厳しいんか？"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Ba đã nghe đủ điều rồi. Con nhà nghèo thì không chạy nổi. Đứa yếu ớt thì không chạy nổi.",
+            "jpname": "タマモクロスの父親",
+            "jptext": "いろいろ言われてきた。\n貧しい子は走らへん。体の弱い子は走らへん。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Nhưng mà, ba mẹ vẫn luôn tin ở Tama. Anh nhìn thấy thế nào? Đến đây thôi sao?",
+            "jpname": "タマモクロスの父親",
+            "jptext": "でもな、俺らはタマを信じてきたんや。\nアンタの目から見てどうなんや？\nここまでなんか？"
+        },
+        {
+            "name": "",
+            "text": "……Nhìn đôi mắt ấy, tôi nghĩ. Thứ được đòi hỏi không phải là lời an ủi cho phải phép.",
+            "jpname": "モノローグ",
+            "jptext": "……その目を見て、思った。求められて\nいるのは、空気を読んだ気休めではない。"
+        },
+        {
+            "name": "",
+            "text": "Tôi phải dồn toàn lực để nặn ra đánh giá chân thực và tầm nhìn về Tamamo Cross.",
+            "jpname": "モノローグ",
+            "jptext": "タマモクロスの飾りのない評価を、見通しを\n全力でひねり出さなければならない。"
+        },
+        {
+            "name": "",
+            "text": "Phán đoán ấy quyết định tương lai của cả gia đình. Từ góc nhìn của tôi, Tamamo Cross của đến nay và từ nay là――",
+            "jpname": "モノローグ",
+            "jptext": "その判断に、家族の行く末がかかっている。\n自分の目から見て、これまでとこれからの\nタマモクロスは――"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Trainer. Tui sẽ ăn đàng hoàng. Từng chút một cũng được, nhưng mà đàng hoàng.",
+            "jpname": "タマモクロス",
+            "jptext": "トレーナー。ウチな、ちゃんと食うで。\n少しずつでも、ちゃんと。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Đúng thế…… đúng là vậy nhỉ……. Vũ khí của tui là…… một tia lóe sáng trong khoảnh khắc!",
+            "jpname": "タマモクロス",
+            "jptext": "せや……せやったな……。\nウチの武器は……一瞬の閃き！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Đây chính là \"Tia chớp trắng\" mới—!!",
+            "jpname": "タマモクロス",
+            "jptext": "これが新“白い稲妻”やー！！"
+        },
+        {
+            "name": "",
+            "text": "Tôi nhớ lại…… quỹ đạo của tia chớp……. Tia chớp trắng từ trước đến nay luôn bò sát mặt đất và miệt mài lao đi. Và từ đây trở đi――",
+            "jpname": "モノローグ",
+            "jptext": "思い出す……稲妻の軌跡を……。白い稲妻は\nずっと地を這い、疾走し続けてきた。\nそしてこれから――"
+        },
+        {
+            "name": "",
+            "text": "Tôi đã có lòng tin. Chừng nào còn sức gan dạ này, còn trái tim tuyệt vời này――",
+            "jpname": "モノローグ",
+            "jptext": "確信があった。この肝っ玉の強さ、\nハートの素晴らしさがある限り――",
+            "choice_data_list": [
+                "Tamamo Cross―― nên chạy."
+            ],
+            "jpchoice_data_list": [
+                "タマモクロスは――走るべきです"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Hả!? Trainer!?",
+            "jpname": "タマモクロス",
+            "jptext": "な！？　トレーナー！？",
+            "choice_data_list": [
+                "Bởi vì em sẽ thắng được! Từ giờ trở đi cũng chắc chắn!"
+            ],
+            "jpchoice_data_list": [
+                "なぜなら勝てるからです！この先も必ず！"
+            ]
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "……Vậy à. Thế thì tốt.",
+            "jpname": "タマモクロスの父親",
+            "jptext": "……そうか。そんならええ。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Tama, chưa phải lúc con quay về. Chạy đi, Tama.",
+            "jpname": "タマモクロスの父親",
+            "jptext": "タマ、まだ帰ってくるときやない。\n走れ、タマ。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Nhưng mà, ba……!! Con là vì gia đình――",
+            "jpname": "タマモクロス",
+            "jptext": "せやけど、お父ちゃん……！！\nウチは家族のため――"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Con chạy mới chính là vì gia đình đấy! Là điều quan trọng nhất!",
+            "jpname": "タマモクロスの父親",
+            "jptext": "オマエが走るんが、家族のためなんや！\n1番の！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "…………Hả?",
+            "jpname": "タマモクロス",
+            "jptext": "…………ぇ？"
+        },
+        {
+            "name": "",
+            "text": "Những lời ấy chất chứa một tình cảm mãnh liệt.",
+            "jpname": "モノローグ",
+            "jptext": "強い思いのこもった言葉だった。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Con không biết đâu. Lúc con chạy trên đường đua, cả nhà đã vui mừng hớn hở thế nào.",
+            "jpname": "タマモクロスの父親",
+            "jptext": "知らんやろ。オマエがレースで走ってる時、\nどんなに家族がはしゃいだか。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Vui đến dường nào. Con từ bé đã mê chạy nhảy, vậy mà lúc ấy lại rạng rỡ đến thế…….",
+            "jpname": "タマモクロスの父親",
+            "jptext": "どれほど嬉しかったか。\n昔っから駆けっこが好きやったオマエが、\nあんなに生き生きと……。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Từ ngày con chào đời…… vợ chồng ba vẫn luôn mong mỏi một ngày như thế này.",
+            "jpname": "タマモクロスの父親",
+            "jptext": "オマエが生まれた日から……ウチら夫婦は\nずっと、こんな日を待ち望んどったんや。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Đứa con này là hy vọng. Là hy vọng của ba mẹ, những người đã không được may mắn. Chắc chắn con sẽ hạnh phúc, và mang lại ánh sáng cho ba mẹ…….",
+            "jpname": "タマモクロスの父親",
+            "jptext": "この子は希望や。恵まれへんかった\nウチらの希望や。きっと幸せになって、\nウチらに光をくれる……。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Tất nhiên cũng có những lúc khó khăn. Từ đây cũng có thể sẽ còn nữa. Nhưng mà…….",
+            "jpname": "タマモクロスの父親",
+            "jptext": "そりゃ苦しい時もあった。こっからも\nあるかもしれん。でもな……。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Chỉ cần con chạy thật khỏe mạnh, tất cả đều tan biến. Tan biến sạch đấy.",
+            "jpname": "タマモクロスの父親",
+            "jptext": "オマエが元気に走ってくれれば、\n全部吹き飛んだ。吹き飛んだんや。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Không phải chạy để đỡ đần gia đình mới là hy vọng. Chỉ cần chạy thôi đã là hy vọng! Chỉ vậy thôi đã là hy vọng rồi!",
+            "jpname": "タマモクロスの父親",
+            "jptext": "走りで家を支えてくれるのが希望やない。\n走るだけで希望！　それだけで希望なんや！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ba…….",
+            "jpname": "タマモクロス",
+            "jptext": "お父ちゃん……。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "……Làm đến cùng rồi thì nghỉ cũng được. Nhưng nếu vì ba mẹ mà con nghỉ giữa chừng, thì ba mẹ gắng gượng vì cái gì chứ.",
+            "jpname": "タマモクロスの父親",
+            "jptext": "……やり通した後なら、辞めてもええ。\nでもウチらのために途中で辞めさせたら、\nなんのために頑張ってきたんや。"
+        },
+        {
+            "name": "Cha của Tamamo Cross",
+            "text": "Tama, hãy chạy! Ba đã đặt toàn bộ giấc mơ―― lên con rồi đấy.",
+            "jpname": "タマモクロスの父親",
+            "jptext": "タマ、走れ！\n夢は――オマエに全部乗せとるんや。"
+        },
+        {
+            "name": "Em trai của Tamamo Cross",
+            "text": "Đúng rồi, chị Tama! Chạy đi!",
+            "jpname": "タマモクロスの弟",
+            "jptext": "そうや、タマねぇね！　走ってくれ！"
+        },
+        {
+            "name": "",
+            "text": "Em trai của Tamamo Cross cũng tiếp lời.",
+            "jpname": "モノローグ",
+            "jptext": "タマモクロスの弟も続いた。"
+        },
+        {
+            "name": "Em trai của Tamamo Cross",
+            "text": "Em thích lúc chị Tama chạy lắm! Hơn hẳn lúc ở nhà chơi với em!",
+            "jpname": "タマモクロスの弟",
+            "jptext": "タマねぇねの走るとこ、おれ好きや！\n家にいて、遊んでくれるよりずっと！"
+        },
+        {
+            "name": "Em gái của Tamamo Cross",
+            "text": "Vâng! Nghe chuyện đua vui lắm mà. Cả mấy tấm ảnh chị gửi nữa!",
+            "jpname": "タマモクロスの妹",
+            "jptext": "うん！　レースのお話、たのしいもんっ。\nおくってくれるお写真も！"
+        },
+        {
+            "name": "Mẹ của Tamamo Cross",
+            "text": "Tama…… chuyện nhà cửa sẽ xoay xở được. Nên…… chạy đi con. Hãy tiếp sức cho ba con.",
+            "jpname": "タマモクロスの母親",
+            "jptext": "タマ……家のことはなんとかなるさかい。\nせやから……走ってや。\nお父ちゃんに元気をあげてや。"
+        },
+        {
+            "name": "Mẹ của Tamamo Cross",
+            "text": "Đối với ba con, con là―― \"tất cả\" đấy.",
+            "jpname": "タマモクロスの母親",
+            "jptext": "この人にとってアンタは――\n『すべて』なんや。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Mẹ…… ba……. Mọi người…….",
+            "jpname": "タマモクロス",
+            "jptext": "お母ちゃん……お父ちゃん……。\nオマエら……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Ra là vậy, đúng là thế nhỉ. Bản thân việc con chạy…… chính là hy vọng…….",
+            "jpname": "タマモクロス",
+            "jptext": "そうか、せやったんやな。\nウチが走ること自体が……希望……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Vậy thì…… thì làm tới đi chứ. Con sẽ chạy. Và thắng!",
+            "jpname": "タマモクロス",
+            "jptext": "だったら……だったら、やったろやないか。\nウチは走るで。そして勝つ！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Takarazuka Kinen tiếp theo! Vì thế, ba phải thắng bệnh tật đấy! Còn lũ nhỏ thắng nỗi cô đơn!",
+            "jpname": "タマモクロス",
+            "jptext": "次の『宝塚記念』！　だから、お父ちゃんは\n病気に勝ってや！　チビたちは寂しさに！"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Con sẽ dẫn đầu! Nên, nên là nhất định sẽ thắng! Làm tới thôi, cả nhà mình ơi!!",
+            "jpname": "タマモクロス",
+            "jptext": "ウチが先頭を切ったる！　だから、だから\n絶対勝つんや！　やるで、みんなで！！"
+        },
+        {
+            "name": "Em trai của Tamamo Cross",
+            "text": "Vâng, vâng…… chị Tama ơi!!",
+            "jpname": "タマモクロスの弟",
+            "jptext": "うん、うん……タマねぇね！！"
+        },
+        {
+            "name": "",
+            "text": "――Tiếng nói đoàn kết của cả gia đình vang lên trong bệnh viện ở Osaka. Kết luận đã được đưa ra.",
+            "jpname": "モノローグ",
+            "jptext": "――大阪の病院に響く、一家団結の声。\n結論は出た。"
+        },
+        {
+            "name": "",
+            "text": "Tamamo Cross sẽ tiếp tục chạy. Cùng với gia đình như một khối thống nhất.",
+            "jpname": "モノローグ",
+            "jptext": "タマモクロスはこれからも走り続ける。\n家族と一丸になって。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Trở lại rồi…… Tokyo.",
+            "jpname": "タマモクロス",
+            "jptext": "戻ってきたな……東京へ。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Dù nghỉ tui cũng không thấy hối tiếc. Tui đã thực sự nghĩ vậy. Tui đã dốc toàn lực theo cách của mình. Nhưng…….",
+            "jpname": "タマモクロス",
+            "jptext": "辞めても心残りはない。そう思ったんは\n本当や。ウチなりに全力でやってきた。\nでも……。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Dù vậy…… trong lòng tui vẫn có một tia lửa nhỏ không chịu tắt.",
+            "jpname": "タマモクロス",
+            "jptext": "それでも……自分の中に少しだけ\n消えない火花があったんや。",
+            "choice_data_list": [
+                "Tia lửa đó là tinh thần chiến đấu?"
+            ],
+            "jpchoice_data_list": [
+                "その火花は闘争心？"
+            ]
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Không phải. Gần giống, nhưng hơi khác. Thứ mà tui không sao dập tắt được…….",
+            "jpname": "タマモクロス",
+            "jptext": "ちゃう。近いけど、少しちゃう。\nウチがどうしても消せんかったんは……。"
+        },
+        {
+            "name": "Oguri Cap",
+            "text": "……Chào mừng về nhà, Tama.",
+            "jpname": "オグリキャップ",
+            "jptext": "……おかえり、タマ。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Oguri……. Bà ra tận đây đón tui à?",
+            "jpname": "タマモクロス",
+            "jptext": "オグリ……。\nわざわざ迎えに来てくれたんか。"
+        },
+        {
+            "name": "Oguri Cap",
+            "text": "Ừ……. Chuyện đó, tôi có chần chừ…… nhưng vẫn muốn đến.",
+            "jpname": "オグリキャップ",
+            "jptext": "うん……。その、迷ったが……\nそれでも来たかったから。"
+        },
+        {
+            "name": "Oguri Cap",
+            "text": "Tôi cứ có cảm giác bà ấy sẽ không quay về nữa. À…… ừ…… chào mừng trở về, Tama.",
+            "jpname": "オグリキャップ",
+            "jptext": "もしかしたら帰ってこないような気がして。\nえと……その……おかえり、タマ。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Câu đó nói lúc nãy rồi mà.",
+            "jpname": "タマモクロス",
+            "jptext": "もう言うたで、それさっき。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "(Oguri…… sao vậy. Rốt cuộc là sao nhỉ……)",
+            "jpname": "タマモクロス",
+            "jptext": "（オグリ……なんでや。\nなんでなんやろうな……）"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "(Đúng là bà rất giống mình. Chuyện lớn lên ở vùng quê, chuyện không được sinh ra may mắn. Nhưng……)",
+            "jpname": "タマモクロス",
+            "jptext": "（確かにオマエはウチによう似とる。\n地方育ちやから、生まれに\n恵まれへんかったところも。でも……）"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "(Sao lúc đó, gương mặt bà lại hiện lên trong đầu mình? Ngay ở ranh giới quan trọng nhất khi mình đã nghĩ tới giải nghệ)",
+            "jpname": "タマモクロス",
+            "jptext": "（なんであの時、オマエの顔が浮かんだんや？\n引退を考えた、1番大事な瀬戸際で）"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "(Rốt cuộc mình đang để tâm điều gì? Mình không hiểu rõ lắm, nhưng……)",
+            "jpname": "タマモクロス",
+            "jptext": "（一体なにが気になるんや？\nようわからんが……でも……）"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Nhìn mặt bà thế này…… tui nghĩ lại rồi. Tui sao mà bỏ bà đi đâu được chứ.",
+            "jpname": "タマモクロス",
+            "jptext": "こうして顔見て……改めて思ったわ。\nウチがオマエをほっぽって、\nどっか行くわけないやろ。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Này, Trainer?",
+            "jpname": "タマモクロス",
+            "jptext": "なあトレーナー？",
+            "choice_data_list": [
+                "Phải nhỉ……",
+                "Đúng thế nhỉ……"
+            ],
+            "jpchoice_data_list": [
+                "そうだな……",
+                "そうだね……"
+            ]
+        },
+        {
+            "name": "",
+            "text": "Trong ánh mắt Tamamo Cross nhìn Oguri Cap…… có rất nhiều sắc màu đang hiện lên.",
+            "jpname": "モノローグ",
+            "jptext": "タマモクロスの、オグリキャップを\n見る目には……さまざまな色が浮かんでいた。"
+        },
+        {
+            "name": "Tamamo Cross",
+            "text": "Nào, tiến thôi, Takarazuka Kinen! Ở đó, Oguri, tui sẽ cho bà thấy. Bước chạy của tui sau khi đã thông suốt hết!",
+            "jpname": "タマモクロス",
+            "jptext": "さあ行くで『宝塚記念』！\nそこでオグリ、オマエに見せたるわ。\n吹っ切れたウチの走りをな！"
+        }
+    ]
+}
