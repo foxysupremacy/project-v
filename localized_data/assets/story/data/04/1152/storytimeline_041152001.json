@@ -1,0 +1,378 @@
+{
+  "title": "Một khung cảnh thật đỗi bình thường",
+  "jptitle": "それは、ごくありふれた風景",
+  "text_block_list": [
+    {
+      "name": "Trainer đồng khóa A",
+      "text": "A~~!! Lại không ký được hợp đồng nữa rồi~~!!",
+      "jpname": "同期トレーナーA",
+      "jptext": "あ～～！！\nまた契約できなかったよ～～！！"
+    },
+    {
+      "name": "Trainer đồng khóa B",
+      "text": "Mình cũng thế. Người ta từ chối rồi, bảo sẽ ký với bên khác. Cứ tưởng lần này sẽ được chứ.",
+      "jpname": "同期トレーナーB",
+      "jptext": "僕もだよ。他と契約するって断られちゃった。\n今度こそはって、思ってたんだけどなぁ。",
+      "choice_data_list": [
+        "Tôi cũng vậy......",
+        "Tôi cũng thế thôi......"
+      ],
+      "jpchoice_data_list": [
+        "俺も同じく……",
+        "私も同じく……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Đối với những Trainer tân binh như tôi, ký được hợp đồng với một Mã Nương chính là bức tường cao chót vót đầu tiên chắn ngang trước mắt.",
+      "jpname": "モノローグ",
+      "jptext": "自分たちのような新米トレーナーにとって、\nウマ娘との契約は、最初に立ちはだかる非常に高い壁だ。"
+    },
+    {
+      "name": "",
+      "text": "Tôi vừa phụ giúp các Trainer tiền bối, vừa tham gia hội thảo, vừa làm đủ thứ việc lặt vặt hằng ngày, tất cả chỉ để hướng tới việc ký hợp đồng với một Mã Nương.",
+      "jpname": "モノローグ",
+      "jptext": "先輩トレーナーたちの手伝いやセミナーへの参加、\n日々の雑務をこなしながら、ウマ娘との契約を目指していく。"
+    },
+    {
+      "name": "",
+      "text": "Tôi luôn chăm chỉ thu thập thông tin không ngừng, hễ phát hiện ra Mã Nương nào triển vọng là chạy ngay đi xem tập luyện. Không thể chần chừ được.",
+      "jpname": "モノローグ",
+      "jptext": "常に情報収集は欠かさず、有望なウマ娘を見つければ、\nすぐにトレーニング見学へ向かう。モタモタしてはいられない。",
+      "choice_data_list": [
+        "(Khả năng hành động và sự quyết đoán của tôi đang bị thử thách——)"
+      ],
+      "jpchoice_data_list": [
+        "（行動力や決断力が試されているんだ――）"
+      ]
+    },
+    {
+      "name": "Trainer đồng khóa A",
+      "text": "Nhưng mà... đúng là sắp phải quyết định thật rồi đấy. Chỉ khi ký hợp đồng xong thì mới thực sự đứng ở vạch xuất phát với tư cách một Trainer được mà!",
+      "jpname": "同期トレーナーA",
+      "jptext": "でも……本当にそろそろ決めないとね。契約してやっと、\nトレーナーとして、スタート地点に立てるんだから！",
+      "choice_data_list": [
+        "Ừ, đúng vậy thật",
+        "Ừ, đúng rồi đấy"
+      ],
+      "jpchoice_data_list": [
+        "ああ、そうだな",
+        "うん、そうだね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Dạo gần đây, vì nhận ra thật khó để chọn bừa một người ngay từ đầu, nên tôi bắt chuyện với nhiều Mã Nương và đi xem họ tập luyện.",
+      "jpname": "モノローグ",
+      "jptext": "最近は、決め打ちが難しいとわかったので、\n複数のウマ娘に声をかけ、トレーニングを見学していた。"
+    },
+    {
+      "name": "",
+      "text": "Với suy nghĩ rằng nếu cảm thấy bản thân có thể đồng hành cùng Mã Nương nào đó, tôi sẽ mở lời đề nghị ký hợp đồng.",
+      "jpname": "モノローグ",
+      "jptext": "その中で『このウマ娘とならやっていけそうだ』と思ったら、\n契約を申し込むというわけだ。",
+      "choice_data_list": [
+        "(A... kia rồi)"
+      ],
+      "jpchoice_data_list": [
+        "（あ……いた）"
+      ]
+    },
+    {
+      "name": "Trainer tràn đầy nhiệt huyết",
+      "text": "Được rồi, kể từ hôm nay chúng ta chính thức là cộng sự nhé! Có gì khó khăn cứ nói với tôi bất cứ lúc nào! Mong được hợp tác cùng em!!",
+      "jpname": "溌剌としたトレーナー",
+      "jptext": "よしっ、これで今日から正式なパートナーだ！\n困ったことはなんでも言ってくれ！　よろしくな！！"
+    },
+    {
+      "name": "Mã Nương năng động",
+      "text": "Vâng, xin hãy chỉ bảo cho em thật nhiều ạ!",
+      "jpname": "元気なウマ娘",
+      "jptext": "はい、よろしくお願いしますっ！"
+    },
+    {
+      "name": "Mã Nương năng động",
+      "text": "A... chào anh, Trainer-san!",
+      "jpname": "元気なウマ娘",
+      "jptext": "あ……こんにちは、トレーナーさん！",
+      "choice_data_list": [
+        "Không lẽ... em đã chốt được Trainer phụ trách rồi à?"
+      ],
+      "jpchoice_data_list": [
+        "もしかして、担当トレーナー決まった？"
+      ]
+    },
+    {
+      "name": "Mã Nương năng động",
+      "text": "Đúng vậy ạ. Ngay vừa nãy luôn! Dù dạo gần đây anh đã tới xem em tập luyện... em xin lỗi anh nhiều ạ!",
+      "jpname": "元気なウマ娘",
+      "jptext": "そうなんです。たった今！\n最近トレーニング見てもらってたのに……すみませんっ！",
+      "choice_data_list": [
+        "Không sao đâu... đừng bận tâm nhé! Cố lên nha!",
+        "Đừng nghĩ ngợi gì nhé! Em cố gắng thi đấu thật tốt nha!"
+      ],
+      "jpchoice_data_list": [
+        "いや……気にしないで！頑張ってね！",
+        "ううん……気にしないで！頑張ってね！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chuyện thế này đã là lần thứ mấy rồi nhỉ... Thế nhưng, tôi không hề có ý định vội vàng ký đại một bản hợp đồng.",
+      "jpname": "モノローグ",
+      "jptext": "こういうことも、もう何度目か――\nけれど、焦って契約を結ぶつもりはなかった。"
+    },
+    {
+      "name": "",
+      "text": "Bởi lẽ tốt hơn hết vẫn là hiểu rõ năng lực và tính cách của nhau trước. Dù sao cả hai cũng sẽ gắn bó với nhau một chặng đường dài mà.",
+      "jpname": "モノローグ",
+      "jptext": "お互いの能力や人柄を、よく知ってからの方がいいはずだ。\n長い間、一緒にやっていくのだから。"
+    },
+    {
+      "name": "",
+      "text": "Tôi quyết định hôm khác sẽ quay lại quan sát tiếp, rồi ngoái nhìn lại các Mã Nương đang tập luyện lần cuối trước khi rời đi.",
+      "jpname": "モノローグ",
+      "jptext": "また日を改めて視察に来ようと決め、\n最後に一度、トレーニング中のウマ娘たちを眺める。"
+    },
+    {
+      "name": "Maurice",
+      "text": "...Nhanh hơn ban nãy nữa... nào.",
+      "jpname": "モーリス",
+      "jptext": "……さっきより、速く……いくぞっ。"
+    },
+    {
+      "name": "",
+      "text": "Mã Nương nào cũng dốc hết sức mình vào buổi tập, ai nấy trông đều thật rực rỡ và tỏa sáng.",
+      "jpname": "モノローグ",
+      "jptext": "どのウマ娘も一様にトレーニングへと打ち込んでおり、\nみんな、とても眩しく見えた。"
+    },
+    {
+      "name": "Mã Nương bộc trực",
+      "text": "Chúc mừng cậu ký được hợp đồng với Trainer nhé! Nhìn người đó đầy nhiệt huyết lắm, hợp với cậu cực kỳ luôn.",
+      "jpname": "サバサバしたウマ娘",
+      "jptext": "トレーナーとの契約、おめでとう！\nガッツがありそうな人で、アンタにピッタリだね。"
+    },
+    {
+      "name": "Mã Nương năng động",
+      "text": "Cảm ơn cậu nha! Người đó còn từng có kinh nghiệm làm Trainer phụ nữa, đáng tin cậy lắm. Vừa nghe đề nghị là tớ đồng ý ngay luôn!",
+      "jpname": "元気なウマ娘",
+      "jptext": "ありがとう！　サブトレーナー経験もあって、頼もしくって。\n契約の話もらってすぐ、オッケーしちゃった！"
+    },
+    {
+      "name": "Mã Nương bộc trực",
+      "text": "Thế là nhất rồi còn gì? Tớ nghe nói có những người nhận được cả đống lời mời, tới mức tự mình tuyển chọn Trainer nữa cơ.",
+      "jpname": "サバサバしたウマ娘",
+      "jptext": "それが一番じゃない？　中には大量のオファーもらって、\n自分でトレーナー選抜する娘もいるとか、聞くけどさ。"
+    },
+    {
+      "name": "Maurice",
+      "text": "...Em có nghe kể là Grass-senpai từng như vậy đấy. Giữa bao nhiêu là Trainer-san, chị ấy đã tự chọn người phụ trách hiện tại.",
+      "jpname": "モーリス",
+      "jptext": "……グラス先輩がそうだったって、聞いたよ。\nたくさんのトレーナーさんの中から、今の担当さんにしたって。"
+    },
+    {
+      "name": "Mã Nương năng động",
+      "text": "Grass Wonder-senpai ấy hả! Sở hữu tài năng áp đảo cỡ đó thì chắc hẳn phải tranh giành nhau dữ lắm nhỉ!",
+      "jpname": "元気なウマ娘",
+      "jptext": "グラスワンダー先輩かぁ！\nあれくらい圧倒的な才能があると、争奪戦だろうねー！"
+    },
+    {
+      "name": "Mã Nương bộc trực",
+      "text": "Thôi nào, với những Mã Nương bình thường như bọn mình thì đó là chuyện trên mây rồi. Tớ cũng phải cố để ít nhất còn có người ngỏ lời đã!",
+      "jpname": "サバサバしたウマ娘",
+      "jptext": "ま、一般ウマ娘にとっては雲の上の話よ。\nひとつでも声かかるように、アタシも頑張ろーっと！"
+    },
+    {
+      "name": "Maurice",
+      "text": "Ừ...! Mình cũng sẽ cố gắng hết sức...!",
+      "jpname": "モーリス",
+      "jptext": "うん……！\n僕も頑張るぞ……！"
+    },
+    {
+      "name": "",
+      "text": "Một ngày nọ sau khi kết thúc buổi học nghiệp vụ. Như thường lệ, tôi cùng các Trainer đồng khóa ra đường đua quan sát——",
+      "jpname": "モノローグ",
+      "jptext": "ある日の講習終わり。今日も今日とて、\n同期トレーナーたちとコースへ視察に行くと――"
+    },
+    {
+      "name": "Giảng viên",
+      "text": "Bây giờ chúng ta sẽ tiến hành đo thời gian. Mọi người chuẩn bị xong thì hãy vào cổng xuất phát nhé.",
+      "jpname": "教官",
+      "jptext": "それでは、タイム測定を行いましょう。\nみなさん、準備が整ったら、ゲートインしてください。"
+    },
+    {
+      "name": "Trainer đồng khóa A",
+      "text": "Nghe bảo có đo thời gian kìa! Đúng lúc ghê luôn!",
+      "jpname": "同期トレーナーA",
+      "jptext": "タイム測定だって！　いいタイミングだったね！"
+    },
+    {
+      "name": "Trainer đồng khóa B",
+      "text": "Ừ, có vẻ sắp được xem phong độ tốt nhất hiện tại của họ rồi đấy.",
+      "jpname": "同期トレーナーB",
+      "jptext": "ああ、今のベストの走りが見られそうだな。"
+    },
+    {
+      "name": "Mã Nương bộc trực",
+      "text": "Nhìn kìa, các Trainer đang tới xem tụi mình tập đấy. ——Lên tinh thần nào.",
+      "jpname": "サバサバしたウマ娘",
+      "jptext": "見て、トレーナーたちが見に来てる。\n――気合い入れてこ。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Mình phải cho họ thấy... thành quả tập luyện của mình mới được.",
+      "jpname": "モーリス",
+      "jptext": "トレーニングの成果……見せるぞっ。"
+    },
+    {
+      "name": "Giảng viên",
+      "text": "Buổi tập hôm nay đến đây thôi. Dựa vào thành tích vừa rồi, mỗi người hãy tự nhìn lại quá trình tập luyện vừa qua nhé!",
+      "jpname": "教官",
+      "jptext": "今日のトレーニングは、ここまでにしましょう。\n各自、今日のタイムをもとに、これまでの振り返りを行うように！"
+    },
+    {
+      "name": "Các Mã Nương",
+      "text": "Vâng ạ!",
+      "jpname": "ウマ娘たち",
+      "jptext": "はいっ！"
+    },
+    {
+      "name": "Các bạn đồng khóa",
+      "text": "Khoan... tớ qua bắt chuyện chút đây! Chắc mình cũng qua thử xem sao.",
+      "jpname": "同期たち",
+      "jptext": "ちょっと……声かけてくる！\n僕も行ってこようかな。",
+      "choice_data_list": [
+        "Ơ, khoan đã...!"
+      ],
+      "jpchoice_data_list": [
+        "え、ちょっ……！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Mã Nương nào trông cũng rất ổn nên tôi còn đang do dự không biết nên làm gì——",
+      "jpname": "モノローグ",
+      "jptext": "どのウマ娘もよさそうに見えたので、\n自分はどうしたものかと逡巡していると――"
+    },
+    {
+      "name": "",
+      "text": "Đúng lúc đó, tôi bắt gặp một Mã Nương.",
+      "jpname": "モノローグ",
+      "jptext": "ひとりのウマ娘を見つけた。",
+      "choice_data_list": [
+        "(Em ấy, nếu tôi nhớ không nhầm là...)"
+      ],
+      "jpchoice_data_list": [
+        "（あの娘は、確か……）"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Hộc... hộc... hộc...!",
+      "jpname": "モーリス",
+      "jptext": "はっ……はっ……はっ……！"
+    },
+    {
+      "name": "",
+      "text": "Tôi cảm nhận được sự chân thành và thẳng thắn từ em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "ひたむきで、真っすぐだと思った。"
+    },
+    {
+      "name": "",
+      "text": "Dáng chạy không mang tật xấu khiến tôi thấy ở em ấy còn rất nhiều tiềm năng để phát triển, và ánh mắt nghiêm túc khi sải bước cũng để lại ấn tượng thật đẹp.",
+      "jpname": "モノローグ",
+      "jptext": "癖がないフォームは、伸びしろになると感じたし、\n真剣な眼差しで走る姿は、好印象だった。"
+    },
+    {
+      "name": "",
+      "text": "Nghĩ vậy, tôi cảm thấy đây có lẽ là một cơ duyên không tồi, liền quyết định bước tới bắt chuyện.",
+      "jpname": "モノローグ",
+      "jptext": "そう思うと悪くない気がしてきて、\n声をかけることにした。",
+      "choice_data_list": [
+        "À... em ơi, anh hỏi chút được không?",
+        "À... em ơi, nói chuyện với anh một lát được không?"
+      ],
+      "jpchoice_data_list": [
+        "あの……君、いいかな",
+        "あの……貴方、いいかな"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "............? ...A, anh gọi em ạ?",
+      "jpname": "モーリス",
+      "jptext": "…………？\n……あ、僕ですか？",
+      "choice_data_list": [
+        "Anh muốn được xem em chạy nhiều hơn nữa",
+        "Anh muốn thấy thêm dáng chạy của em nữa"
+      ],
+      "jpchoice_data_list": [
+        "君の走りを、もっと見せてほしいんだ",
+        "貴方の走りを、もっと見せてほしいの"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Muốn xem... em chạy ạ...? ...——!",
+      "jpname": "モーリス",
+      "jptext": "僕の、走りを……？\n……――！"
+    },
+    {
+      "name": "Maurice",
+      "text": "Không lẽ nào, hợp đồ——",
+      "jpname": "モーリス",
+      "jptext": "もしかして、契や――"
+    },
+    {
+      "name": "Maurice",
+      "text": "A, nói vậy thì đường đột quá nhỉ...!",
+      "jpname": "モーリス",
+      "jptext": "あっ、それはいきなりすぎるか……！"
+    },
+    {
+      "name": "",
+      "text": "Có vẻ như em ấy rất cởi mở với việc ký hợp đồng cùng Trainer.",
+      "jpname": "モノローグ",
+      "jptext": "どうやら、彼女はトレーナーとの契約に前向きのようだ。"
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng... hợp đồng với Trainer là chuyện hệ trọng ảnh hưởng tới cả sự nghiệp của một Mã Nương. Để em ấy không phải hối tiếc——",
+      "jpname": "モノローグ",
+      "jptext": "しかし……トレーナーとの契約は、ウマ娘にとって、\nキャリアにも関わる重要なこと。彼女が後悔しないためにも――",
+      "choice_data_list": [
+        "Vậy trước hết mình cứ đặt thời gian thử nghiệm... em thấy sao?"
+      ],
+      "jpchoice_data_list": [
+        "まずはお試し期間ってことで……どうかな？"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "...! Vâng, được ạ! Em tên là Maurice.",
+      "jpname": "モーリス",
+      "jptext": "……！　はい、大丈夫です！\n僕、モーリスっていいます。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Em vui lắm khi được anh bắt chuyện. Em sẽ cố gắng hết sức mình... xin anh hãy giúp đỡ em ạ!",
+      "jpname": "モーリス",
+      "jptext": "声をかけてもらえて、嬉しいです。\n一生懸命、頑張りますので……よろしくお願いします！",
+      "choice_data_list": [
+        "Rất mong được đồng hành cùng em, Maurice!",
+        "Cùng cố gắng hết sức nhé, Maurice!"
+      ],
+      "jpchoice_data_list": [
+        "よろしく、モーリス！",
+        "よろしくね、モーリス！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Thế là—— một Trainer bình thường và một Mã Nương bình thường đã có cuộc gặp gỡ giản dị như thế đấy.",
+      "jpname": "モノローグ",
+      "jptext": "こうして――平凡なひとりのトレーナーとウマ娘は、\nささやかな出会いを果たしたのだった。"
+    }
+  ]
+}

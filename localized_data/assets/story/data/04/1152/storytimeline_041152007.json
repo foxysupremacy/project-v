@@ -1,0 +1,410 @@
+{
+  "title": "Chỉ tiến gần thêm một bước thôi",
+  "jptitle": "近づく、一歩だけ",
+  "text_block_list": [
+    {
+      "name": "Maurice",
+      "text": "Hộc, hộc, hộc... được rồi...! Tập trung, tập trung... ——haa!",
+      "jpname": "モーリス",
+      "jptext": "はあっ、はあっ、はあっ……よし……！\n集中、集中……――はああっ！",
+      "choice_data_list": [
+        "Tốt lắm! Còn 2 lượt chạy nước rút khứ hồi nữa!",
+        "Chuẩn rồi đấy! Thêm 2 lượt chạy đi về nữa nhé em!"
+      ],
+      "jpchoice_data_list": [
+        "いいぞ！往復ダッシュあと2回！",
+        "いいよ！往復ダッシュあと2回！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Một ngày nọ khi trại hè đã bước vào giai đoạn cuối. Hôm nay Maurice vẫn chăm chỉ dốc lòng vào bài tập.",
+      "jpname": "モノローグ",
+      "jptext": "夏合宿も終盤に差し掛かった、ある日。\n今日もモーリスは、真摯にトレーニングに励んでいた。"
+    },
+    {
+      "name": "",
+      "text": "Ngày mai là ngày nghỉ cuối cùng của trại hè. Trước sự nỗ lực dốc hết tâm sức của em ấy suốt mùa hè này, tôi muốn tặng em ấy một chút phần thưởng khích lệ.",
+      "jpname": "モノローグ",
+      "jptext": "明日は、夏合宿最後の休息日。この夏、全身全霊でメニューを\nこなしてくれた彼女の努力に対して、何か労いを与えたい。",
+      "choice_data_list": [
+        "(Để nghĩ thử xem nên làm gì nhỉ)"
+      ],
+      "jpchoice_data_list": [
+        "（ちょっと、考えておこうかな）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Pháo hoa, lễ hội mùa hè... Vì em ấy rất ngoan nên kiểu kinh điển chắc cũng vui thôi, nhưng đã cất công rồi thì tôi muốn làm điều gì khiến chính Maurice thật sự thích thú...",
+      "jpname": "モノローグ",
+      "jptext": "花火、夏祭り……素直な娘だから王道でも喜んでくれるとは思うが、\nせっかくなら“モーリスが喜んでくれる”何かをしてあげたい……。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Bố em là diễn viên kịch cổ trang... anh có biết bộ Loạn Chiến và Vỏ Kiếm không ạ?",
+      "jpname": "モーリス",
+      "jptext": "僕の父さんが、時代劇役者をやっていて……\n『戦乱と鞘』って、知ってますか？",
+      "choice_data_list": [
+        "Kịch cổ trang à... nhắc mới nhớ, gần đây có một——"
+      ],
+      "jpchoice_data_list": [
+        "時代劇……そういえば、この近くに――"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Và rồi, tới đúng ngày nghỉ——",
+      "jpname": "モノローグ",
+      "jptext": "そうして、休養日当日――"
+    },
+    {
+      "name": "Maurice",
+      "text": "Ơ... đi chơi sao ạ? Cùng với Trainer-san ạ?",
+      "jpname": "モーリス",
+      "jptext": "えっ……お出かけ……？\nトレーナーさんと一緒に、ですか？",
+      "choice_data_list": [
+        "Ừ. Anh muốn thưởng cho sự cố gắng của em suốt mùa hè này mà!"
+      ],
+      "jpchoice_data_list": [
+        "うん。この夏の頑張りを労おうと思って！"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Vâ, vâng ạ...! Được chứ ạ. Em đi chuẩn bị ngay đây!",
+      "jpname": "モーリス",
+      "jptext": "は、はい……！　大丈夫です。\n僕、すぐ用意してきますねっ。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Ồ... ở quán ven biển cũng có bán Hac—— à không, Hachimi nữa nè...! Còn có cả vị giới hạn chỉ bán ở đây nữa...",
+      "jpname": "モーリス",
+      "jptext": "へえ……海の家でも売ってるんですね、はっ――じゃなくて、\nはちみー……！　ここにしかない、限定のもある……。",
+      "choice_data_list": [
+        "Hôm nay em cứ thoải mái thêm tất cả các loại topping đi nhé!"
+      ],
+      "jpchoice_data_list": [
+        "今日はトッピング、全種類入れてもいいよ！"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "T, tất cả các loại luôn ạ...? Như thế thì quá tay lắm ạ...!",
+      "jpname": "モーリス",
+      "jptext": "ぜ、全種類ですか……？\nそれは、さすがに……！"
+    },
+    {
+      "name": "Maurice",
+      "text": "Xa xỉ quá mức mất thôi...! Em hồi hộp tới mức chắc chẳng còn nếm nổi vị gì mất!",
+      "jpname": "モーリス",
+      "jptext": "とっても、贅沢すぎるかも……！\n緊張で、味がわからなくなりそうです！",
+      "choice_data_list": [
+        "Em đã cố gắng xứng đáng chừng đó mà!",
+        "Suốt hè qua em đã chăm chỉ đến thế cơ mà!"
+      ],
+      "jpchoice_data_list": [
+        "それぐらい、君は頑張った！",
+        "それぐらい、貴方は頑張った！"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Thật, thật sự ổn chứ ạ...?",
+      "jpname": "モーリス",
+      "jptext": "ほ、本当にいいんですか……？",
+      "choice_data_list": [
+        "Mình tự phối ra ly Hacchi bá đạo nhất luôn đi em!"
+      ],
+      "jpchoice_data_list": [
+        "カスタマイズで最強の“はっち”にしよう！"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "(A... Hacchi... anh ấy vẫn nhớ cách gọi của mình à...)",
+      "jpname": "モーリス",
+      "jptext": "（あ……はっち……\n僕の言い方、覚えてくれてるんだ……）"
+    },
+    {
+      "name": "Maurice",
+      "text": "À thì... v, vậy thì—— các loại hạt, kem tươi, sốt sô-cô-la...",
+      "jpname": "モーリス",
+      "jptext": "えっと……そ、それじゃあ――\nナッツと、ホイップクリームと、チョコソースと……。",
+      "choice_data_list": [
+        "Còn gì nữa không? Gì nữa nào?"
+      ],
+      "jpchoice_data_list": [
+        "それと？あとは？"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "...Thêm sô-cô-la chip... tăng lượng kem tươi... với lại thêm cả sữa tươi... được không anh...?",
+      "jpname": "モーリス",
+      "jptext": "……チョコチップの追加と……ホイップも増量……\nあと、牛乳も追加……で、お願いしてもいいですか……？",
+      "choice_data_list": [
+        "Được rồi. Anh đi mua ngay đây!"
+      ],
+      "jpchoice_data_list": [
+        "わかった。買ってくるよ！"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Ưm ưm~...!",
+      "jpname": "モーリス",
+      "jptext": "んん～……！"
+    },
+    {
+      "name": "Maurice",
+      "text": "...Trainer-san. Em... hạnh phúc lắm ạ. Rất rất hạnh phúc luôn!",
+      "jpname": "モーリス",
+      "jptext": "……トレーナーさん。\n僕……幸せです。とってもっ！",
+      "choice_data_list": [
+        "(Thật là một cô bé thẳng thắn đáng yêu...)"
+      ],
+      "jpchoice_data_list": [
+        "（素直な娘だなぁ……）"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Tại Trainer-san cứ chiều em hoài... nên hôm nay em lỡ nũng nịu mất rồi... hì hì.",
+      "jpname": "モーリス",
+      "jptext": "トレーナーさんが、甘えさせてくれるから……\n今日は、甘えちゃいました……ふふ。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Em sẽ uống thật chậm rãi, trân trọng từng ngụm một.",
+      "jpname": "モーリス",
+      "jptext": "ゆっくり、大事に飲もうっと。"
+    },
+    {
+      "name": "",
+      "text": "Sau khi uống hết ly nước mua ở quán ven biển, tôi dẫn Maurice tới một nơi.",
+      "jpname": "モノローグ",
+      "jptext": "海の家で購入したドリンクを飲み終えたあと。\nモーリスをある場所まで案内した。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Oa... chỗ này, hình như em thấy quen quen...!",
+      "jpname": "モーリス",
+      "jptext": "わあ……ここ、見たことあるかも……！"
+    },
+    {
+      "name": "Maurice",
+      "text": "Có vẻ hay xuất hiện trong phim cổ trang lắm... à, là phim trường nổi tiếng sao anh?",
+      "jpname": "モーリス",
+      "jptext": "時代劇とかでよく使われてる気が……\nあ、有名なロケ地なんですかね？"
+    },
+    {
+      "name": "Maurice",
+      "text": "...Khoan đã? Chẳng lẽ nào... nơi này là——",
+      "jpname": "モーリス",
+      "jptext": "……あれ？\nというか……ここって、もしかして――",
+      "choice_data_list": [
+        "Ồ, em nhận ra rồi à?!"
+      ],
+      "jpchoice_data_list": [
+        "お、気づいた！？"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Đây là nơi bố em bị chém trong phim Loạn Chiến và Vỏ Kiếm mà...!",
+      "jpname": "モーリス",
+      "jptext": "『戦乱と鞘』で、父さんが斬られた場所だ……！",
+      "choice_data_list": [
+        "Chính xác!"
+      ],
+      "jpchoice_data_list": [
+        "正解！"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Oa, tuyệt quá trời... đúng là thật nè...! Uoa~...!",
+      "jpname": "モーリス",
+      "jptext": "わあっ、すごい……本当だ……！\nうわー……！"
+    },
+    {
+      "name": "Maurice",
+      "text": "Cảnh bố em bị chém em đã tua đi tua lại xem bao nhiêu lần rồi! Màn đấu kiếm ở đây ngầu hết sẩy luôn...",
+      "jpname": "モーリス",
+      "jptext": "父さんが斬られるところは、何度も観返しました！\nあそこの殺陣、最高にかっこよかったな……。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Cả bố em lẫn diễn viên chính đều cử động nhanh kinh khủng. Khí thế cũng áp đảo quá chừng...!",
+      "jpname": "モーリス",
+      "jptext": "父さんも、主役の人も、動きが\nすっごい速くて。気迫もすごくて……！"
+    },
+    {
+      "name": "Maurice",
+      "text": "Hàaaa...——",
+      "jpname": "モーリス",
+      "jptext": "はーーー……。"
+    },
+    {
+      "name": "",
+      "text": "Thấy Maurice đang xúc động dâng trào... tôi liền đưa cho em ấy món đồ dùng để chụp ảnh kỷ niệm thuê ở cửa hàng lưu niệm gần đó.",
+      "jpname": "モノローグ",
+      "jptext": "感じ入っている様子のモーリスに……記念撮影用として、\nこの近くにあるお土産屋で貸し出しているものを見せた。",
+      "choice_data_list": [
+        "Ở đây có cả cái này nữa nè, em có muốn cầm thử không?"
+      ],
+      "jpchoice_data_list": [
+        "こんなのもあったけど、持ってみる？"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Ồồ...! ...Em mượn chút được không ạ?",
+      "jpname": "モーリス",
+      "jptext": "おお……！　……お借りしていいですか？"
+    },
+    {
+      "name": "Maurice",
+      "text": "Cái đầu này vẫn chưa rụng đâu... Để ta cho ngươi thấy nỗi đáng sợ của con chuột cùng đường vùng vẫy là thế nào!",
+      "jpname": "モーリス",
+      "jptext": "『まだ、この首は落ちちゃいねぇ……\n足掻く窮鼠の恐ろしさ、見せてやるよ』"
+    },
+    {
+      "name": "Maurice",
+      "text": "Hừ. Hà. Haa!",
+      "jpname": "モーリス",
+      "jptext": "ふっ。はっ。はあっ！"
+    },
+    {
+      "name": "Maurice",
+      "text": "............A ha ha.",
+      "jpname": "モーリス",
+      "jptext": "…………あははっ。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Em chẳng làm được giống như thế chút nào.",
+      "jpname": "モーリス",
+      "jptext": "全然、あんなふうにできないや。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Dân chuyên nghiệp đúng là đỉnh thật nhỉ... Quả nhiên bố em đúng là chuyên nghiệp trong số những người chuyên nghiệp.",
+      "jpname": "モーリス",
+      "jptext": "すごいよなぁ、プロって……。\nやっぱ父さんって、プロ中のプロだよなぁ。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Em cũng mong trong lĩnh vực của riêng mình... một ngày nào đó có thể trở nên giống như bố vậy.",
+      "jpname": "モーリス",
+      "jptext": "僕も、僕の分野で……\n父さんみたいになれたらいいな。"
+    },
+    {
+      "name": "",
+      "text": "Rồi sau khi cùng Maurice dạo quanh bối cảnh chiến trường xưa. Lúc hai đứa sóng bước bên nhau dưới bầu trời đầy sao...",
+      "jpname": "モノローグ",
+      "jptext": "そうして、モーリスと合戦場を見て回ったあと。\n星空の下をふたりで歩いていると……。"
+    },
+    {
+      "name": "Maurice",
+      "text": "A————",
+      "jpname": "モーリス",
+      "jptext": "あ――――"
+    },
+    {
+      "name": "Maurice",
+      "text": "Sao băng kìa...!",
+      "jpname": "モーリス",
+      "jptext": "流れ星……！",
+      "choice_data_list": [
+        "Thật kìa...!"
+      ],
+      "jpchoice_data_list": [
+        "本当だ……！"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Trainer-san cũng thấy rồi đúng không ạ. Tuy chỉ thoáng qua thôi... nhưng nó sáng đẹp quá anh nhỉ!",
+      "jpname": "モーリス",
+      "jptext": "見られましたか、トレーナーさんも。\n一瞬でしたけど……光ってましたね！",
+      "choice_data_list": [
+        "Ừ, anh thấy rõ luôn! Đẹp thật đấy",
+        "Anh có thấy mà! Đẹp đến ngẩn người luôn"
+      ],
+      "jpchoice_data_list": [
+        "ああ、見えたよ！綺麗だった",
+        "うん、見えたよ！綺麗だった"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "...Trainer-san, hôm nay em cảm ơn anh nhiều lắm ạ.",
+      "jpname": "モーリス",
+      "jptext": "……トレーナーさん、今日はありがとうございました。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Vì đã cho em... được nhìn thấy những điều tuyệt vời đến thế này.",
+      "jpname": "モーリス",
+      "jptext": "僕に……こんなに、素敵なものを見せてくれて。",
+      "choice_data_list": [
+        "Riêng vụ sao băng thì chính anh cũng không ngờ tới luôn đấy",
+        "Chuyện này thì đúng là nằm ngoài dự tính của anh thật"
+      ],
+      "jpchoice_data_list": [
+        "これに関しては、俺も予想外だったけどね",
+        "これに関しては、私も予想外だったけどね"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Dẫu có vậy đi chăng nữa! Mọi chuyện hôm nay... em đều vui lắm ạ.",
+      "jpname": "モーリス",
+      "jptext": "だとしても、です！\n今日のこと、全部……嬉しかったです。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Bởi em cảm nhận rõ ràng rằng... Trainer-san đã vì em mà nghĩ cho em, chuẩn bị mọi thứ cho em.",
+      "jpname": "モーリス",
+      "jptext": "だって、トレーナーさんが……僕のために。\n僕のことを考えて用意してくれたことが、伝わってきたから。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Vậy nên, mình hãy lại dành thời gian bên nhau nữa nhé. Lần tới—— vì em muốn được hiểu thêm về anh.",
+      "jpname": "モーリス",
+      "jptext": "だから、また、ふたりで過ごしましょう。\n今度は――あなたのことを、知りたいので。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Những điều về Trainer-san đã luôn thấu hiểu em—— nếu anh chịu kể cho em nghe nhiều hơn nữa thì em sẽ vui lắm.",
+      "jpname": "モーリス",
+      "jptext": "僕を知ってくれた、トレーナーさんのこと――\nもっと、教えてくれると嬉しいです。"
+    },
+    {
+      "name": "Maurice",
+      "text": "——Xin hãy để em cũng được bước lại gần anh nhé.",
+      "jpname": "モーリス",
+      "jptext": "――僕にも、歩み寄らせてください。",
+      "choice_data_list": [
+        "Maurice..."
+      ],
+      "jpchoice_data_list": [
+        "モーリス……"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "............E hê hê.",
+      "jpname": "モーリス",
+      "jptext": "…………えへへっ。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Lần tới, chúng mình sẽ đi đâu đây anh nhỉ?",
+      "jpname": "モーリス",
+      "jptext": "次は、どこに行きましょうか？"
+    }
+  ]
+}

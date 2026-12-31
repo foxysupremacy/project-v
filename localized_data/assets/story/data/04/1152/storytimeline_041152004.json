@@ -1,0 +1,424 @@
+{
+  "title": "Một sở trường nho nhỏ của em",
+  "jptitle": "ちょっとした僕の特技",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Vài ngày kể từ khi tôi chính thức ký hợp đồng với Maurice——",
+      "jpname": "モノローグ",
+      "jptext": "モーリスと正式に契約を結んでから、数日――"
+    },
+    {
+      "name": "Trainer tiền bối",
+      "text": "Ừ, giáo án cơ bản như thế này là ổn rồi đấy. Phần còn lại cứ vừa theo dõi tình hình vừa điều chỉnh dần là được.",
+      "jpname": "先輩トレーナー",
+      "jptext": "うん、基本的なメニューは、これで大丈夫。\nあとは様子を見ながら整えていけばいいよ。"
+    },
+    {
+      "name": "",
+      "text": "Vừa lắng nghe lời khuyên từ tiền bối, tôi vừa tỉ mỉ thiết kế thực đơn dinh dưỡng và giáo án tập luyện sao cho hợp với Maurice nhất.",
+      "jpname": "モノローグ",
+      "jptext": "先輩にアドバイスをもらいながら、モーリスに合わせた\nトレーニングと食事メニューを丁寧に考えていった。",
+      "choice_data_list": [
+        "(Muốn cho Maurice xem sớm quá)"
+      ],
+      "jpchoice_data_list": [
+        "（早くモーリスに見せたいな）"
+      ]
+    },
+    {
+      "name": "Trainer tiền bối",
+      "text": "Mà nói đi cũng phải nói lại, Mã Nương cậu ký hợp đồng... tên Maurice nhỉ. Chẳng có đặc điểm nào nổi bật cả, kiểu... bình thường quá ấy.",
+      "jpname": "先輩トレーナー",
+      "jptext": "にしても、君が契約したウマ娘……モーリスか。\n目立つ特徴はないっていうか……普通、だよなぁ。",
+      "choice_data_list": [
+        "Đúng là thế ạ... nhưng em tin cứ mài giũa thì nhất định sẽ tỏa sáng"
+      ],
+      "jpchoice_data_list": [
+        "確かに……でも磨けば光るって、信じてます"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Cái này... là do Trainer-san làm ạ? Cho em sao?",
+      "jpname": "モーリス",
+      "jptext": "これ……トレーナーさんが？\n僕のために？",
+      "choice_data_list": [
+        "Xin lỗi em nha, anh làm hơi mất thời gian một chút..."
+      ],
+      "jpchoice_data_list": [
+        "ごめん、時間かかっちゃったけど……"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Không có đâu ạ...! Nó chi tiết và dễ hiểu quá trời luôn... khác hẳn hoàn toàn so với lúc em tự nghĩ một mình.",
+      "jpname": "モーリス",
+      "jptext": "いえ……！　すごく細かくて、わかりやすくて……\n僕がひとりで考えてたのとは、全然違います。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Đúng là Trainer-san có khác thật.",
+      "jpname": "モーリス",
+      "jptext": "さすが、トレーナーさんですね。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Vì em mà anh đã... thật sự, thật sự cảm ơn anh nhiều lắm ạ.",
+      "jpname": "モーリス",
+      "jptext": "僕のために、本当に……本当に、ありがとうございます。"
+    },
+    {
+      "name": "Maurice",
+      "text": "À, ngay từ hôm nay em bắt đầu tập theo giáo án này luôn được không anh?",
+      "jpname": "モーリス",
+      "jptext": "あの、今日からさっそく、\nこのメニューで始めてもいいですか？",
+      "choice_data_list": [
+        "Ừ, tất nhiên rồi!",
+        "Được chứ, em cứ bắt đầu đi!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、もちろん！",
+        "うん、もちろん！"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "(Dù đây chẳng phải giáo án dễ thở gì... nhưng nó được căn chỉnh đúng ở ngưỡng em cố hết sức thì vừa kịp hoàn thành)",
+      "jpname": "モーリス",
+      "jptext": "（決して楽なメニューじゃないけれど……\n僕がギリギリでクリアできるようなラインで、調整されている）"
+    },
+    {
+      "name": "Maurice",
+      "text": "(Điều đó có nghĩa là... anh ấy đang đặt kỳ vọng vào mình nhỉ. Rằng nếu là mình thì nhất định sẽ làm được)",
+      "jpname": "モーリス",
+      "jptext": "（期待されてる……って、ことだよね。\n僕なら、きっとやれるって）"
+    },
+    {
+      "name": "Maurice",
+      "text": "Trainer-san...",
+      "jpname": "モーリス",
+      "jptext": "トレーナーさん……。"
+    },
+    {
+      "name": "Maurice",
+      "text": "——...Làm thôi nào.",
+      "jpname": "モーリス",
+      "jptext": "――……やるぞっ。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Tập trung, tập trung, tập trung——",
+      "jpname": "モーリス",
+      "jptext": "集中、集中集中――"
+    },
+    {
+      "name": "Maurice",
+      "text": "Yaaaaaa...!!",
+      "jpname": "モーリス",
+      "jptext": "やああああ……っ！！"
+    },
+    {
+      "name": "Maurice",
+      "text": "Thế nào rồi ạ...! Em... chạy có ổn không anh?",
+      "jpname": "モーリス",
+      "jptext": "どうでしょう……！\n僕……よく走れてましたか？",
+      "choice_data_list": [
+        "Ừ, chạy tốt hơn hẳn lúc đua mô phỏng luôn!",
+        "Tuyệt lắm, tốt hơn nhiều so với cuộc đua mô phỏng đấy!"
+      ],
+      "jpchoice_data_list": [
+        "ああ、模擬レースよりいい走りだった！",
+        "うん、模擬レースよりいい走りだった！"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Tuyệt quá...! Em cũng thấy hơi tự tin lên một chút rồi ạ.",
+      "jpname": "モーリス",
+      "jptext": "やったぁ……！\n少し、手応えもあったんです。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Vì em đã chạy tập trung hơn mọi khi mà.",
+      "jpname": "モーリス",
+      "jptext": "いつもより、集中して走れたから。",
+      "choice_data_list": [
+        "Tập trung sao?"
+      ],
+      "jpchoice_data_list": [
+        "集中……？"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Vâng. Sự tập trung là một trong số ít điểm mạnh hiếm hoi của em nên là...!",
+      "jpname": "モーリス",
+      "jptext": "はい。集中力って、僕の数少ない取り柄なので……！"
+    },
+    {
+      "name": "Maurice",
+      "text": "Khi nghĩ rằng mình phải đáp lại tấm lòng của Trainer-san đang cố gắng hết mình vì em... tự nhiên em lại tập trung được rất tốt.",
+      "jpname": "モーリス",
+      "jptext": "僕のために一生懸命なトレーナーさんに『応えるぞ』って\n思ったら……ちゃんと集中、できました。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Em đã quyết định sẽ cùng Trainer-san cố gắng đi xa đến đâu cũng được rồi mà!",
+      "jpname": "モーリス",
+      "jptext": "僕、トレーナーさんと一緒に\nどこまでも頑張っていくって……決めたので！",
+      "choice_data_list": [
+        "Ừ... hai đứa mình cùng cố gắng nhé!",
+        "Nhất định nhé... cùng đồng hành với anh nào!"
+      ],
+      "jpchoice_data_list": [
+        "ああ……ふたりで頑張っていこうな！",
+        "うん……ふたりで頑張っていこうね！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi tự hỏi Mã Nương nghiêm túc và thẳng thắn hết mực này sẽ đi tới đâu, sẽ làm nên điều gì——",
+      "jpname": "モノローグ",
+      "jptext": "この真面目で、ただひたすらに真っすぐなウマ娘が\nどこへ行くのか、なにを成し遂げるのか――"
+    },
+    {
+      "name": "",
+      "text": "Với tư cách Trainer phụ trách của em ấy, tôi muốn được tận mắt dõi theo chặng đường đó.",
+      "jpname": "モノローグ",
+      "jptext": "担当トレーナーとして、見守っていきたい。"
+    },
+    {
+      "name": "Maurice",
+      "text": "E hê hê... được rồi nào. Em đi chạy thêm lượt nữa đây ạ!",
+      "jpname": "モーリス",
+      "jptext": "えへへ……よーしっ。\nもう一本、行ってきます！"
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, mỗi ngày Maurice đều cẩn thận hoàn thành từng bài tập trong giáo án một.",
+      "jpname": "モノローグ",
+      "jptext": "こうしてモーリスは、トレーニングメニューを\n毎日ひとつひとつ丁寧にこなしていった。"
+    },
+    {
+      "name": "",
+      "text": "——Vài ngày sau.",
+      "jpname": "モノローグ",
+      "jptext": "――数日後。"
+    },
+    {
+      "name": "",
+      "text": "Để đo lường năng lực hiện tại, chúng tôi quyết định tiến hành một buổi bấm giờ.",
+      "jpname": "モノローグ",
+      "jptext": "現状の能力を測るため、\nタイム測定を行うことになった。"
+    },
+    {
+      "name": "",
+      "text": "Cự ly là 1400m. Bởi nhìn chung, Maurice có vẻ thích hợp với các cự ly ngắn hơn.",
+      "jpname": "モノローグ",
+      "jptext": "距離は1400m。モーリスは比較的、\n短距離に適性があるように見えたからだ。"
+    },
+    {
+      "name": "Maurice",
+      "text": "...Phù.",
+      "jpname": "モーリス",
+      "jptext": "……ふう。"
+    },
+    {
+      "name": "",
+      "text": "Dẫu vậy, quá trình tập luyện bài bản mới chỉ vừa bắt đầu. Thế mạnh hay đặc điểm riêng rồi sẽ sớm lộ rõ hơn thôi.",
+      "jpname": "モノローグ",
+      "jptext": "とはいえ、本格的なトレーニングは始めたばかり。\n強みや特徴は、これからはっきりと見えてくるはず。"
+    },
+    {
+      "name": "",
+      "text": "Trước mắt thì——",
+      "jpname": "モノローグ",
+      "jptext": "ひとまず――",
+      "choice_data_list": [
+        "Cứ chạy bình thường như mọi khi là được nha!",
+        "Không cần áp lực đâu, chạy như mọi ngày nhé em!"
+      ],
+      "jpchoice_data_list": [
+        "いつも通り走ればいいからなー！",
+        "いつも通り走ればいいからねー！"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "Vâng ạ! Nhờ anh bấm giờ giúp em nhé!",
+      "jpname": "モーリス",
+      "jptext": "はい！　よろしくお願いしまーす！"
+    },
+    {
+      "name": "",
+      "text": "Nụ cười dịu dàng ấy khiến tôi thấy yên lòng. Lúc nào và ở đâu, Maurice vẫn luôn giữ nguyên vẻ bình thản ấy.",
+      "jpname": "モノローグ",
+      "jptext": "穏やかな笑顔に安心する。\nいつどんな時も変わらないのが、モーリスなのだ。"
+    },
+    {
+      "name": "Maurice",
+      "text": "...Được rồi.",
+      "jpname": "モーリス",
+      "jptext": "……よし。",
+      "choice_data_list": [
+        "Vào vị trí—— xuất phát!!"
+      ],
+      "jpchoice_data_list": [
+        "位置について――スタート！！"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "————Tập trung.",
+      "jpname": "モーリス",
+      "jptext": "――――集中。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Tập trung, tập trung, tập trung————",
+      "jpname": "モーリス",
+      "jptext": "集中、集中、集中――――"
+    },
+    {
+      "name": "Maurice",
+      "text": "Tập trung, tập trung, tập trung, tập trung————...!!",
+      "jpname": "モーリス",
+      "jptext": "集中、集中、集中、集中――――……！！"
+    },
+    {
+      "name": "",
+      "text": "Ngay khoảnh khắc đó, cả thế giới xung quanh Maurice—— biến đổi hoàn toàn.",
+      "jpname": "モノローグ",
+      "jptext": "瞬間、モーリスを取り巻く世界が――変わった。"
+    },
+    {
+      "name": "",
+      "text": "Tựa hồ mọi sức cản của gió đã tan biến, cứ như em ấy vừa được giải thoát khỏi cả trọng lực vậy.",
+      "jpname": "モノローグ",
+      "jptext": "まるで風の抵抗が消え、\n重力から解放されたかのように。"
+    },
+    {
+      "name": "",
+      "text": "Nhẹ nhàng, uyển chuyển. Thế nhưng—— từng bước chân vẫn cắm chắc xuống mặt đường mà lao vút đi.",
+      "jpname": "モノローグ",
+      "jptext": "軽やかに、柔らかに。けれど――\n一歩一歩を確実に踏みしめ、駆けてゆく。"
+    },
+    {
+      "name": "",
+      "text": "Bỏ lại tất cả ở phía sau mà tiến về phía trước——!",
+      "jpname": "モノローグ",
+      "jptext": "全てを置き去りにして、前をゆく――！",
+      "choice_data_list": [
+        "(Rốt cuộc, chuyện gì đang xảy ra thế này——)"
+      ],
+      "jpchoice_data_list": [
+        "（いったい、何が起きて――）"
+      ]
+    },
+    {
+      "name": "Maurice",
+      "text": "——Mình sẽ làm được.",
+      "jpname": "モーリス",
+      "jptext": "――やるんだ。"
+    },
+    {
+      "name": "Maurice",
+      "text": "Em sẽ từng bước một——",
+      "jpname": "モーリス",
+      "jptext": "僕は、ひとつずつ――"
+    },
+    {
+      "name": "Maurice",
+      "text": "Vượt qua hết tất cả——!",
+      "jpname": "モーリス",
+      "jptext": "越えてゆく――！"
+    },
+    {
+      "name": "Maurice",
+      "text": "Haaaaaaa——!!!",
+      "jpname": "モーリス",
+      "jptext": "はああああ――っ！！！"
+    },
+    {
+      "name": "",
+      "text": "Tôi không thể tin nổi vào mắt mình. Tốc độ kinh hoàng phát ra từ đôi chân đầy nội lực ấy.",
+      "jpname": "モノローグ",
+      "jptext": "信じられなかった。\nその力強い脚から生み出される、凄まじい速さが。"
+    },
+    {
+      "name": "",
+      "text": "Tôi hoàn toàn không thể tin nổi.",
+      "jpname": "モノローグ",
+      "jptext": "信じられなかった。"
+    },
+    {
+      "name": "",
+      "text": "Liệu Mã Nương vừa xé gió lướt qua trước mắt tôi hướng thẳng về vạch đích kia——",
+      "jpname": "モノローグ",
+      "jptext": "ゴールをめがけて、\n目の前で疾風のごとく駆け抜けてゆく、あのウマ娘が――"
+    },
+    {
+      "name": "",
+      "text": "Có thực sự là Maurice mà tôi vẫn biết hay không.",
+      "jpname": "モノローグ",
+      "jptext": "本当に自分が知っている\nあのモーリスなのか、と。"
+    },
+    {
+      "name": "Maurice",
+      "text": "...Thời gian, thế nào rồi ạ...?!",
+      "jpname": "モーリス",
+      "jptext": "……タイムっ、\nどうでしたか……っ！？",
+      "choice_data_list": [
+        "(Thế nào gì nữa chứ, cái này là——)"
+      ],
+      "jpchoice_data_list": [
+        "（どうもこうも、これは――）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chỉ có thể dùng từ phi thường để diễn tả thành tích ấy. Với kỷ lục của các Mã Nương cùng giai đoạn, đây chắc chắn là con số bỏ xa phần còn lại——",
+      "jpname": "モノローグ",
+      "jptext": "驚異的なタイムとしか、いいようがなかった。\nこの時期のウマ娘の記録では、間違いなく断然トップ――"
+    },
+    {
+      "name": "",
+      "text": "Thậm chí đó còn là tốc độ đáng kinh ngạc đủ để so kè sòng phẳng với cả những Mã Nương đang tung hoành ở tuyến đầu.",
+      "jpname": "モノローグ",
+      "jptext": "それどころか、第一線で活躍するウマ娘たちとも\n張り合えるような、驚くべき速さだった。",
+      "choice_data_list": [
+        "Maurice, em rốt cuộc là——...",
+        "Maurice, em thực sự là——..."
+      ],
+      "jpchoice_data_list": [
+        "モーリス、君は――……",
+        "モーリス、貴方は――……"
+      ]
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Maurice đã lập nên một kỳ tích đáng kinh ngạc!!",
+      "jpname": "実況",
+      "jptext": "『モーリス、驚くべき快挙です！！』"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Thống trị cả hai hạng cự ly dặm và trung bình—— toàn thắng 3/3 trận G1 ở Hong Kong!!",
+      "jpname": "実況",
+      "jptext": "『マイルと中距離、二階級制覇を果たし――\n香港GⅠレースで3戦3勝！！』"
+    },
+    {
+      "name": "Bình luận viên",
+      "text": "Quả thật là một chiến công vĩ đại! Đế vương cự ly dặm đã chạm tới cảnh giới của thần thánh rồi——!!",
+      "jpname": "実況",
+      "jptext": "『まさに偉業です！　マイルの帝王は、\n神の領域に達しました――！！』"
+    },
+    {
+      "name": "",
+      "text": "Liệu em ấy có phải là một Quái vật rồi sẽ bước lên đỉnh cao nhất hay chăng?",
+      "jpname": "モノローグ",
+      "jptext": "やがて頂に登り詰める、\n“怪物”なのだろうか？"
+    }
+  ]
+}
