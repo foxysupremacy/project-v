@@ -1,0 +1,392 @@
+{
+  "title": "Cuộc gặp gỡ nhỏ bé",
+  "jptitle": "小さな出会い",
+  "text_block_list": [
+    {
+      "name": "???",
+      "text": "(Ư ử~...)",
+      "jpname": "？？？",
+      "jptext": "（くぅ～……）"
+    },
+    {
+      "name": "Air Groove",
+      "text": "...Hửm?",
+      "jpname": "エアグルーヴ",
+      "jptext": "……む？"
+    },
+    {
+      "name": "",
+      "text": "Trên đường quay về học viện. Chẳng hiểu từ đâu vang lên một âm thanh khẽ khàng, đáng yêu—",
+      "jpname": "モノローグ",
+      "jptext": "学園へと戻る道の途中。なにやら、\nか細く可愛らしい音が聞こえてきたが――",
+      "choice_data_list": [
+        "Bụng em đói à?",
+        "Bụng em đói à?"
+      ],
+      "jpchoice_data_list": [
+        "お腹すいたのか？",
+        "お腹すいた？"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Đồ ngốc, có phải tiếng bụng tôi sôi đâu!! Tai ngươi gắn vào để làm cảnh đấy à, thật tình!!",
+      "jpname": "エアグルーヴ",
+      "jptext": "たわけっ、私の腹の虫ではない！！\n貴様の耳は飾りか、全く！！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Vừa nãy nghe kiểu gì chẳng là tiếng kêu!",
+      "jpname": "エアグルーヴ",
+      "jptext": "今のはどう聞いても、鳴き声だっただろうが！",
+      "choice_data_list": [
+        "Tiếng kêu..."
+      ],
+      "jpchoice_data_list": [
+        "鳴き声……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi nhìn quanh tìm xem tiếng kêu phát ra từ đâu. Thế là...",
+      "jpname": "モノローグ",
+      "jptext": "いったいどこから、とあたりを見渡してみる。\nすると……。"
+    },
+    {
+      "name": "Cún con",
+      "text": "Ư ử... ư ử...",
+      "jpname": "子犬",
+      "jptext": "くぅー……くぅーん……。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Cún con...?",
+      "jpname": "エアグルーヴ",
+      "jptext": "子犬……？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Nó bị thương rồi. Vết mổ này... chắc bị lũ quạ sống quanh đây tấn công rồi.",
+      "jpname": "エアグルーヴ",
+      "jptext": "ケガをしているな。突かれた痕……\n付近に棲息するカラスにでも襲われたか。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Vòng cổ thì... không có. Hừm.",
+      "jpname": "エアグルーヴ",
+      "jptext": "首輪は……していないな。ふむ。",
+      "choice_data_list": [
+        "Trước mắt cứ sơ cứu đã...!"
+      ],
+      "jpchoice_data_list": [
+        "とりあえず手当てを……！"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Khoan đã. Không do dự khi làm việc thiện là đức tính tốt, nhưng nếu xử lý không đúng cách thì sẽ biến thành hành động ngu ngốc đấy.",
+      "jpname": "エアグルーヴ",
+      "jptext": "待て。善行を迷わんのは美徳であっても、\n処置が適切でなければ愚行に堕ちるぞ。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Trước tiên phải hỏi ý kiến người có chuyên môn đã. Nếu nhớ không nhầm thì gặp động vật hoang quanh đây phải gọi—",
+      "jpname": "エアグルーヴ",
+      "jptext": "まずは専門家に話を聞くべきだ。\n確か、この付近で野良を見かけた場合は――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "...Xin lỗi đã làm phiền. Tôi là Air Groove, học viên của Học viện Tracen.",
+      "jpname": "エアグルーヴ",
+      "jptext": "……お世話になっております。\nトレセン学園生徒の\nエアグルーヴという者です。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Tôi phát hiện một chú cún con bị thương và không có vòng cổ ở bãi sông gần trường—",
+      "jpname": "エアグルーヴ",
+      "jptext": "首輪のない、負傷した子犬を\n学園付近の河川敷で発見したのですが――"
+    },
+    {
+      "name": "",
+      "text": "Nhận được liên lạc từ Air Groove, người của hội bảo hộ lập tức chạy tới sơ cứu cho chú cún con.",
+      "jpname": "モノローグ",
+      "jptext": "エアグルーヴからの連絡を受け、\nすぐに駆けつけてくれた保護団体の人が、\n子犬の手当てをしてくれた。"
+    },
+    {
+      "name": "Nhân viên hội bảo hộ",
+      "text": "—Ừm, thế là xong rồi đó! Vết thương cũng nhẹ thôi nên bé sẽ sớm khỏe lại thôi ạ.",
+      "jpname": "保護団体の女性",
+      "jptext": "――うん、これでよしっと！\nケガ自体は軽いものでしたから、\nすぐ元気になりますよ。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Vậy ạ...! May quá rồi. Thành thật cảm ơn cô đã hỗ trợ nhanh chóng.",
+      "jpname": "エアグルーヴ",
+      "jptext": "そうですか……！　何よりです。\n素早いご対応、誠にありがとうございました。"
+    },
+    {
+      "name": "Nhân viên hội bảo hộ",
+      "text": "Bên này mới phải cảm ơn chứ! Cảm ơn em đã xử lý thật đúng cách. ...Nào, bé cũng nói 'cảm ơn' đi.",
+      "jpname": "保護団体の女性",
+      "jptext": "こちらこそ！　適切な対応、感謝します。\n……ほら、あなたも『ありがとう』って。"
+    },
+    {
+      "name": "Cún con",
+      "text": "Gâu, gâu! Ư ử~.",
+      "jpname": "子犬",
+      "jptext": "わふ、わふ！　くぅ～ん。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Á... này, đừng có quậy thế! Khỏe nhanh quá rồi đấy, lại bung vết thương bây giờ!",
+      "jpname": "エアグルーヴ",
+      "jptext": "うわっ……こら、あまり暴れるな！\nすぐ元気になり過ぎだ、傷が開くぞ！"
+    },
+    {
+      "name": "Cún con",
+      "text": "Gâu! Gâu gâu!!",
+      "jpname": "子犬",
+      "jptext": "わふ！　わふっ！！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Hừ... ha ha. Đúng là hết cách với nhóc này mà, thật tình.",
+      "jpname": "エアグルーヴ",
+      "jptext": "ふっ……はは。\n仕方のないやつだな、全く。",
+      "choice_data_list": [
+        "(Ồ, em ấy cười rồi!)"
+      ],
+      "jpchoice_data_list": [
+        "（あ、笑った！）"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Hửm? ...Này, gì đấy ngươi. Có chuyện muốn nói à.",
+      "jpname": "エアグルーヴ",
+      "jptext": "ん？　……おい、なんだ貴様。\n言いたい事でもあるのか。",
+      "choice_data_list": [
+        "Đâu, có gì đâu...",
+        "Đâu, có gì đâu..."
+      ],
+      "jpchoice_data_list": [
+        "いや、何も～……",
+        "いえ、何も～……"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Nói dối, thái độ của ngươi dễ đoán lắm đấy! Nói mau, cái đồ—",
+      "jpname": "エアグルーヴ",
+      "jptext": "嘘をつけ、貴様の態度はわかりやすいぞ！\n言ってみろ、この――"
+    },
+    {
+      "name": "Nhân viên hội bảo hộ",
+      "text": "À, à thì~... xin lỗi vì đã làm phiền hai người đang bận. Cho tôi hỏi chút được không...?",
+      "jpname": "保護団体の女性",
+      "jptext": "あ、あの～……お取込み中すみません。\nちょっとよろしいでしょうか……？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "...! K-Không có bận gì đâu ạ. Có chuyện gì thế cô?",
+      "jpname": "エアグルーヴ",
+      "jptext": "……！　と、取り込んではいません。\nなんでしょう？"
+    },
+    {
+      "name": "Nhân viên hội bảo hộ",
+      "text": "A ha ha... ừm. Về chuyện sắp tới của bé cún này—",
+      "jpname": "保護団体の女性",
+      "jptext": "あはは……えっと。\nこの子の今後についてなのですが――"
+    },
+    {
+      "name": "Nhân viên hội bảo hộ",
+      "text": "—Chuyện là vậy đó, hiện tại tiếc là lồng bên tôi đều chật kín cả rồi...",
+      "jpname": "保護団体の女性",
+      "jptext": "――というわけで、今、残念ながら\nうちのケージは満員でして……。"
+    },
+    {
+      "name": "Nhân viên hội bảo hộ",
+      "text": "Trong thời gian tìm người nhận nuôi, em có thể tạm giữ bé giúp tôi được không?",
+      "jpname": "保護団体の女性",
+      "jptext": "引き取り手が見つかるまでの間、\nこの子を預かって頂けないでしょうか？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Tôi sao ạ?",
+      "jpname": "エアグルーヴ",
+      "jptext": "私が、ですか？"
+    },
+    {
+      "name": "Nhân viên hội bảo hộ",
+      "text": "Biết là làm khó em nhưng xin hãy giúp với! Bé này cũng quấn em lắm mà...!",
+      "jpname": "保護団体の女性",
+      "jptext": "無理を承知で、どうかお願いします！\nこの子もあなたには懐いていますし……！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "N-Nhưng mà... trong khuôn viên học viện về cơ bản nghiêm cấm mang thú cưng vào ạ.",
+      "jpname": "エアグルーヴ",
+      "jptext": "し、しかし……学園内は基本的に\nペットの立ち入りは厳禁なのです。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Hơn nữa... tôi cũng chưa từng có kinh nghiệm nuôi chó. Không biết liệu mình có chăm sóc chu toàn nổi không...",
+      "jpname": "エアグルーヴ",
+      "jptext": "それに……私は犬を飼った経験もありません。\n十全に世話をしてやれるかどうか……。"
+    },
+    {
+      "name": "",
+      "text": "Air Groove ấp úng như vậy, nhưng nhớ lại nụ cười lúc nãy thì tôi đoán lòng em ấy hẳn đang nghĩ khác. Vậy nên—",
+      "jpname": "モノローグ",
+      "jptext": "口ごもるエアグルーヴだが、先ほどの笑顔を\n思うに、彼女の本心はきっと別の所にある。\nそこで――",
+      "choice_data_list": [
+        "Vậy để tôi giữ hộ ở phòng tôi nhé...",
+        "Vậy để tôi giữ hộ ở phòng tôi nhé...",
+        "Nhất định em sẽ làm tốt thôi",
+        "Nhất định em sẽ làm tốt thôi"
+      ],
+      "jpchoice_data_list": [
+        "なら俺の部屋で預かろうかな～",
+        "なら私の部屋で預かろうかな～",
+        "きっと君なら大丈夫だ",
+        "きっと貴方なら大丈夫だよ"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Air Groove ấp úng như vậy, nhưng nhớ lại nụ cười lúc nãy thì tôi đoán lòng em ấy hẳn đang nghĩ khác. Vậy nên—",
+      "jpname": "モノローグ",
+      "jptext": "口ごもるエアグルーヴだが、先ほどの笑顔を\n思うに、彼女の本心はきっと別の所にある。\nそこで――",
+      "choice_data_list": [
+        "Vậy để tôi giữ hộ ở phòng tôi nhé...",
+        "Vậy để tôi giữ hộ ở phòng tôi nhé...",
+        "Nhất định em sẽ làm tốt thôi",
+        "Nhất định em sẽ làm tốt thôi"
+      ],
+      "jpchoice_data_list": [
+        "なら俺の部屋で預かろうかな～",
+        "なら私の部屋で預かろうかな～",
+        "きっと君なら大丈夫だ",
+        "きっと貴方なら大丈夫だよ"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Cái gì cơ?! Ngươi nói thế là đã tính hết mọi tình huống có thể xảy ra rồi đấy hả?!",
+      "jpname": "エアグルーヴ",
+      "jptext": "なんだと！？　貴様、それはあらゆる事態を\n想定したうえで言っているのだろうな！？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Nuôi một sinh vật sống đâu phải cứ chiều chuộng, cưng nựng suông là được!",
+      "jpname": "エアグルーヴ",
+      "jptext": "生き物を飼うという事はだな、\nただ甘やかし可愛がるだけではいかんのだぞ！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Huống hồ lại là chó, vất vả hơn tưởng tượng nhiều lắm! Nào là dắt đi dạo mỗi ngày, huấn luyện vừa độ, chải lông nữa—",
+      "jpname": "エアグルーヴ",
+      "jptext": "まして犬ともなればその苦労は想像以上！\n日々の散歩に適度な躾、ブラッシングなど――"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Vậy mà ngươi lại định giữ hết cho riêng mình...!",
+      "jpname": "エアグルーヴ",
+      "jptext": "それを貴様、独り占めに……！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "...Á.",
+      "jpname": "エアグルーヴ",
+      "jptext": "……はっ。",
+      "choice_data_list": [
+        "Chó dễ thương thật mà",
+        "Chó dễ thương thật mà"
+      ],
+      "jpchoice_data_list": [
+        "可愛いよな、犬",
+        "可愛いよね、犬"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "............Th-Thôi im đi!!",
+      "jpname": "エアグルーヴ",
+      "jptext": "………………ぇぇええい黙れ！！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Sao tôi có thể giao cho kẻ vô tư lự như ngươi được chứ! Tôi sẽ xin phép đặc cách rồi tự mình chăm sóc bé này!",
+      "jpname": "エアグルーヴ",
+      "jptext": "貴様のようなちゃらんぽらんに任せられるか！\n特例にて許可を頂き、この子は私が預かるっ！"
+    },
+    {
+      "name": "",
+      "text": "...Tiếng kêu mừng rỡ của chú cún con vang lên ngay dưới chân Air Groove.",
+      "jpname": "モノローグ",
+      "jptext": "……子犬の嬉しそうな鳴き声が、\nエアグルーヴの足元で響いたのだった。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Làm tốt... sao?",
+      "jpname": "エアグルーヴ",
+      "jptext": "大丈夫……だと？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Ngươi... chuyện này liên quan đến sinh mạng của bé đấy. Đừng có nói bừa linh tinh—",
+      "jpname": "エアグルーヴ",
+      "jptext": "貴様……この子の命に関わる話なのだぞ。\nあまり適当な事を口にすると――",
+      "choice_data_list": [
+        "Tôi không nói bừa đâu"
+      ],
+      "jpchoice_data_list": [
+        "適当じゃない"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "...Dựa vào đâu chứ.",
+      "jpname": "エアグルーヴ",
+      "jptext": "……何を根拠に。",
+      "choice_data_list": [
+        "Vì tôi là Trainer của em!",
+        "Vì tôi là Trainer của em!"
+      ],
+      "jpchoice_data_list": [
+        "俺が君のトレーナーであること！",
+        "私が貴方のトレーナーであること！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Chính vì là Trainer phụ trách nên tôi biết chắc Air Groove là người hoàn toàn đáng tin để giao việc này... tôi nói với em ấy như vậy.",
+      "jpname": "モノローグ",
+      "jptext": "担当だからこそ、エアグルーヴがこの件を\n絶対に任せられる子だと知っている……\nと伝えた。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "............Hừ.",
+      "jpname": "エアグルーヴ",
+      "jptext": "…………ふん。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Nói thật là sự lạc quan của ngươi làm tôi phát bực đấy. Nhưng—tôi sẽ đáp lại sự tin tưởng đó.",
+      "jpname": "エアグルーヴ",
+      "jptext": "貴様の楽観ぶりは正直、腹立たしい。\nだが――信頼には応えよう。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "...Nào, lại đây.",
+      "jpname": "エアグルーヴ",
+      "jptext": "……よし、おいで。"
+    },
+    {
+      "name": "",
+      "text": "...Tiếng kêu mừng rỡ của chú cún con vang lên ngay dưới chân Air Groove.",
+      "jpname": "モノローグ",
+      "jptext": "……子犬の嬉しそうな鳴き声が、\nエアグルーヴの足元で響いたのだった。"
+    }
+  ]
+}

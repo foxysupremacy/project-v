@@ -1,0 +1,428 @@
+{
+  "title": "Cơ hội bốc thăm trúng thưởng!",
+  "jptitle": "福引チャンス！",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Sau buổi tập buổi chiều, khi ghé qua khu phố mua sắm để mua thêm dụng cụ thì...",
+      "jpname": "モノローグ",
+      "jptext": "午後のトレーニング後、\n器具の買い出しに商店街に立ち寄ると……。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Hửm. Cái gì đằng kia thế.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……ん。なんだ、アレは。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Nào nào, Lễ hội Bốc thăm Trúng thưởng Đầu xuân đang diễn ra đây~! Giải Đặc biệt chính là 'Vé du lịch suối nước nóng'!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、新春・大福引祭り開催中だよ～！\n特賞はなんと『温泉旅行券』！",
+      "color_text_info_list": [
+        "Vé du lịch suối nước nóng"
+      ],
+      "jpcolor_text_info_list": [
+        "温泉旅行券"
+      ]
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Giải Nhất là 'Hamburg cà rốt thượng hạng', giải Nhì là 'Cà rốt chất núi', giải Ba là 'Một củ cà rốt'!",
+      "jpname": "商店街の人",
+      "jptext": "1等は『特上にんじんハンバーグ』\n2等は『にんじん山盛り』\n3等は『にんじん1本』！"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Nào nào, trò quay số vừa vui vừa hấp dẫn đây! Ai cũng tham gia được nhé~!",
+      "jpname": "商店街の人",
+      "jptext": "さあさ、楽しい楽しい福引だよ！\nどなたでもどうぞ～！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Bốc thăm trúng thưởng à. Nhắc mới nhớ, ban nãy có nhận được 1 tấm phiếu nhỉ.",
+      "jpname": "ナリタブライアン",
+      "jptext": "福引か。そういえば先ほど、\n券を1枚もらっていたな。",
+      "choice_data_list": [
+        "Em quay thử xem?"
+      ],
+      "jpchoice_data_list": [
+        "引いてみる？"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Không dùng thì có nghĩa lý gì chứ.",
+      "jpname": "ナリタブライアン",
+      "jptext": "使わなければ意味がないだろ。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Hửm.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……ん。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Mau đưa phiếu cho tôi đi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "早く券を渡せ。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Chị hai bảo việc quay số trúng thưởng vốn là vai trò của tôi đấy. Cứ chờ xem đi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "姉貴いわく、福引を回すのは\n私の役目らしくてな。まあ見ていろ。"
+    },
+    {
+      "name": "",
+      "text": "Tôi đưa tấm phiếu cho Narita Brian đang tự tin một cách kỳ lạ.",
+      "jpname": "モノローグ",
+      "jptext": "妙に自信のある\nナリタブライアンに券を渡す。"
+    },
+    {
+      "name": "",
+      "text": "Và rồi Narita Brian hăng hái quay mạnh tay quay của lồng xổ số!",
+      "jpname": "モノローグ",
+      "jptext": "そしてナリタブライアンが勇んで\n抽選器のレバーを回した！"
+    },
+    {
+      "name": "",
+      "text": "Và kết quả là--",
+      "jpname": "モノローグ",
+      "jptext": "その結果は――"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Trời ơi! Xin chúc mừừừừng!! Giải Đặc biệt 'Vé du lịch suối nước nóng', ra rồi đây~~~~!!",
+      "jpname": "商店街の人",
+      "jptext": "なんとっ！　おめでとうございまぁぁぁす！！\n特賞『温泉旅行券』、出ましたぁ～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Ồ... Giải Đặc biệt sao.",
+      "jpname": "ナリタブライアン",
+      "jptext": "ほぉ……特賞か。",
+      "choice_data_list": [
+        "Giỏi quá trời luôn!",
+        "Đỉnh quá đi mất!"
+      ],
+      "jpchoice_data_list": [
+        "すごいじゃないか！",
+        "すごいじゃない！"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Haha, anh mừng hơi lố rồi đấy. Làm y hệt như chị hai vậy.",
+      "jpname": "ナリタブライアン",
+      "jptext": "ははっ、喜びすぎだ。\nまるで姉貴みたいじゃないか。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Mỗi lần tôi quay trúng thưởng là chị ấy lại vỗ tay bôm bốp chào đón...",
+      "jpname": "ナリタブライアン",
+      "jptext": "福引を回して、景品を取るたびに\n何度も両手を叩いて迎えて……。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Thôi, nhắc chuyện cũ làm gì. Phần thưởng này tôi đưa cho anh đấy.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……と、昔話もなんだな。\n景品はアンタに渡しておこう。",
+      "choice_data_list": [
+        "Sao thế?"
+      ],
+      "jpchoice_data_list": [
+        "どうして？"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Còn hỏi sao nữa. Vốn dĩ chủ nhân tấm phiếu là anh mà.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……どうしてって。\n元々券の所有者はアンタだろ。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Tôi chỉ là người quay giùm thôi. Quyền nhận phần thưởng nằm ở phía anh mới đúng.",
+      "jpname": "ナリタブライアン",
+      "jptext": "私は福引を引いたまで。\n報酬を受け取る権利はアンタの方にある。",
+      "choice_data_list": [
+        "Nhưng dù sao cũng hiếm lắm mới trúng mà..."
+      ],
+      "jpchoice_data_list": [
+        "でもせっかくだから……"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Haiz. Đúng là đồ cứng nhắc nghiêm túc quá mức.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……はあ。生真面目な奴め。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Vậy khi nào tới lúc, tôi sẽ xin dùng nó vào thời điểm tôi muốn nhé. Như thế được chứ?",
+      "jpname": "ナリタブライアン",
+      "jptext": "では時が来たら、私の使いたいタイミングで\n使わせてもらうぞ。それでいいな？"
+    },
+    {
+      "name": "",
+      "text": "Thế là tôi đã trao tấm vé du lịch suối nước nóng lại cho Narita Brian.",
+      "jpname": "モノローグ",
+      "jptext": "こうして温泉旅行券は、\nナリタブライアンに渡したのだった。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Xin chúc mừng, giải Nhất~! Phần thưởng là 'Hamburg cà rốt thượng hạng' ạ!",
+      "jpname": "商店街の人",
+      "jptext": "おめでとうございます、1等賞～！\n賞品は『特上にんじんハンバーグ』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Hừm... Lại là một phần thưởng nghe ngon lành đây.",
+      "jpname": "ナリタブライアン",
+      "jptext": "ふむ……また美味そうな景品だ。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Ồ~, mắt tinh đấy nhé! Thật ra giá của miếng hamburg này là... thì thầm thì thầm.",
+      "jpname": "商店街の人",
+      "jptext": "おお～、お目が高い！　実はこの\nハンバーグのお値段は……ごにょごにょ。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Cái gì!? Vô lý! Thứ đồ cao cấp thế mà lại đem làm giải thưởng trò quay số tầm thường này sao!?",
+      "jpname": "ナリタブライアン",
+      "jptext": "何！？　バカな！\nそんな高級品が福引如きの景品だと！？"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Nuốt nước bọt.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……ごくり。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Tôi khuyên là nên ăn ngay đi nhé. Món ăn nào cũng phải giữ độ tươi mới là quan trọng nhất đấy!",
+      "jpname": "商店街の人",
+      "jptext": "オススメはすぐに食べることだね。\nどんな食品も鮮度が1番大事さ！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "............",
+      "jpname": "ナリタブライアン",
+      "jptext": "…………。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Mau quay về thôi, Trainer. Rồi đi chuẩn bị cơm sẵn đi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "早く戻るぞ、トレーナー。\nそして米を準備しろ。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Phải đến khi chén sạch miếng thịt này thì trò bốc thăm mới kết thúc...!",
+      "jpname": "ナリタブライアン",
+      "jptext": "この肉を喰らうまでが福引だ……！"
+    },
+    {
+      "name": "",
+      "text": "Thế là tôi cùng Narita Brian bước đi nhanh hơn hẳn thường ngày để quay về học viện.",
+      "jpname": "モノローグ",
+      "jptext": "いつもよりも早歩きなナリタブライアンと\n学園に戻ったのだった。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Giải Nhì đây~~!! Phần thưởng là 'Cà rốt chất núi' ạ!",
+      "jpname": "商店街の人",
+      "jptext": "2等賞～！！\n賞品は『にんじん山盛り』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Ồ, trúng rồi à.",
+      "jpname": "ナリタブライアン",
+      "jptext": "おっ、当たったか。",
+      "choice_data_list": [
+        "Brian giỏi quá!"
+      ],
+      "jpchoice_data_list": [
+        "ブライアン、すごい！"
+      ]
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Cũng cừ lắm đấy nhóc! Trúng tận giải Nhì luôn cơ mà!",
+      "jpname": "商店街の人",
+      "jptext": "やるじゃないか、嬢ちゃん！\n2等を当てるなんて！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Thôi đi, cỡ này có gì đáng khen đâu. Ngại lắm.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……やめろ、この程度で\n褒めるな。恥ずかしい。",
+      "choice_data_list": [
+        "Nhưng giỏi thật mà!"
+      ],
+      "jpchoice_data_list": [
+        "でもすごい！"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Đã bảo thôi đi mà. Thiệt tình.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……だからやめろって。ったく。"
+    },
+    {
+      "name": "",
+      "text": "Thế là tôi chia nhau số cà rốt trúng thưởng với Narita Brian đang có chút ngượng ngùng.",
+      "jpname": "モノローグ",
+      "jptext": "ちょっとだけ照れていたナリタブライアンと、\n景品のにんじんを分け合ったのだった。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Giải Ba đây~! Phần thưởng là 'Một củ cà rốt' ạ!",
+      "jpname": "商店街の人",
+      "jptext": "3等賞～！\n賞品は『にんじん1本』です！"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Giải Ba à.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……3等か。",
+      "choice_data_list": [
+        "Nhưng trúng được là may mắn rồi mà"
+      ],
+      "jpchoice_data_list": [
+        "でも当たっただけラッキーだよ"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "............ ...Hừ.",
+      "jpname": "ナリタブライアン",
+      "jptext": "…………\n……ふっ。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Cũng phải. Bốc thăm trúng thưởng vốn là như vậy mà.",
+      "jpname": "ナリタブライアン",
+      "jptext": "そうだな。福引とはそういうものだ。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Cũng may phần thưởng là cà rốt. Là loại rau ăn được nên coi như vẫn gặp may rồi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "幸いにも景品はにんじん。\n食える野菜な分、運がよかった。"
+    },
+    {
+      "name": "",
+      "text": "Có vẻ ngay cả với em ấy, dù ghét rau củ nhưng cà rốt vẫn là ngoại lệ. Tôi liền nhường phần thưởng đó cho em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "野菜が苦手な彼女でも、にんじんは別らしい。\n景品は彼女に譲ったのだった。"
+    },
+    {
+      "name": "Người ở khu phố mua sắm",
+      "text": "Tiếc quá, trật rồi! Quà tham gia là 'Khăn giấy' nhé~.",
+      "jpname": "商店街の人",
+      "jptext": "残念、はずれ！\n参加賞は『ティッシュ』だよ～。"
+    },
+    {
+      "name": "",
+      "text": "Đã nhận được '<itemname>'",
+      "jpname": "モノローグ",
+      "jptext": "『<itemname>』を獲得した",
+      "color_text_info_list": [
+        "<itemname>"
+      ],
+      "jpcolor_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "............Trật à.",
+      "jpname": "ナリタブライアン",
+      "jptext": "…………ハズレ、か。",
+      "choice_data_list": [
+        "Cũng có lúc thế này mà"
+      ],
+      "jpchoice_data_list": [
+        "こういう時もあるよ"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Chà, bốc thăm mà không có ô trật thì cũng chán lắm.",
+      "jpname": "ナリタブライアン",
+      "jptext": "まあ、ハズレがない福引もつまらんしな。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Mọi chuyện đều là sự sắp đặt của duyên số. Chính vì không biết quay xong thứ gì sẽ lòi ra nên nó mới thú vị.",
+      "jpname": "ナリタブライアン",
+      "jptext": "全ては巡り合わせ。回した結果何が顔を\n出すか、わからんからこそ面白いものだ。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Dĩ nhiên là trúng thưởng vẫn thích hơn.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……もちろん、当たりの方がよかったが。"
+    },
+    {
+      "name": "",
+      "text": "Thế là suốt một lúc sau đó, cái đuôi của Narita Brian cứ ỉu xìu rũ xuống...",
+      "jpname": "モノローグ",
+      "jptext": "しばらくナリタブライアンの尻尾は\nしおしおになっていたのだった……。"
+    }
+  ]
+}

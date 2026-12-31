@@ -1,0 +1,604 @@
+{
+  "title": "Dồn nén",
+  "jptitle": "溜",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Sau Trận ra mắt một thời gian, để bổ sung kinh nghiệm chạy giữa đông đảo đối thủ, chúng tôi đã tổ chức các trận đua mô phỏng, nhưng...",
+      "jpname": "モノローグ",
+      "jptext": "デビュー戦を終えてからしばらく、\n“大勢でのレース経験”を補強すべく\n模擬レースを行っていたのだが――"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Hộc... hà... ...Hạng 3, sao...",
+      "jpname": "ナリタブライアン",
+      "jptext": "ぜぇ……はぁっ……。\n……3着、か……っ。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Chết tiệt...!",
+      "jpname": "ナリタブライアン",
+      "jptext": "……クソ……ッ！"
+    },
+    {
+      "name": "",
+      "text": "Vừa về nhất xong lại rớt xuống hạng 6. Rồi trận kế tiếp lại về nhất, thứ hạng cứ trồi sụt thất thường.",
+      "jpname": "モノローグ",
+      "jptext": "1着を取ったかと思えば6着。だがその次は\nまた1着と安定しない着順が続いていた。",
+      "choice_data_list": [
+        "(Cứ thế này thì em ấy căng thẳng tích tụ mất...)",
+        "(Cứ thế này thì em ấy căng thẳng tích tụ mất...)"
+      ],
+      "jpchoice_data_list": [
+        "（この状態じゃストレスも溜まるよな……）",
+        "（この状態じゃストレスも溜まるよね……）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Nhưng qua những trận đua mô phỏng này, vấn đề của em ấy cũng dần lộ rõ. Đó là...",
+      "jpname": "モノローグ",
+      "jptext": "だがこの模擬レースを通して見えてきた\n彼女の課題もあった。その課題とは――"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Aaaaaah!",
+      "jpname": "ウマ娘A",
+      "jptext": "だああああっ！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Hự!",
+      "jpname": "ナリタブライアン",
+      "jptext": "……っ！　ふっ！"
+    },
+    {
+      "name": "",
+      "text": "Hễ bị đối thủ áp sát so kè là bất kể thời điểm nào, em ấy cũng lao vào đua tranh cho tới khi đối phương chịu thua mới thôi.",
+      "jpname": "モノローグ",
+      "jptext": "競走相手に競りかけられると、\nどんなタイミングでも\n相手が引き下がるまで競い合ってしまうこと。"
+    },
+    {
+      "name": "",
+      "text": "Và kết quả là trong một cuộc đua có nhiều đối thủ...",
+      "jpname": "モノローグ",
+      "jptext": "そしてその結果、\n複数人相手のレースでは……。"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Haaah!",
+      "jpname": "ウマ娘B",
+      "jptext": "はあっ！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "! Đừng hòng vượt qua tôi!",
+      "jpname": "ナリタブライアン",
+      "jptext": "！　抜かせるかッ！"
+    },
+    {
+      "name": "",
+      "text": "...Narita Brian không thể chạy theo đúng nhịp độ vốn có của mình nữa.",
+      "jpname": "モノローグ",
+      "jptext": "――ナリタブライアン本来のペースで\n走れなくなること。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Hộc... hộc...",
+      "jpname": "ナリタブライアン",
+      "jptext": "はぁっ……はぁっ……。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Chậc...",
+      "jpname": "ナリタブライアン",
+      "jptext": "チッ……。",
+      "choice_data_list": [
+        "(Tôi muốn làm gì đó giúp em ấy nhưng...)",
+        "(Tôi muốn làm gì đó giúp em ấy nhưng...)"
+      ],
+      "jpchoice_data_list": [
+        "（なんとかしてあげたいが……）",
+        "（なんとかしてあげたいけど……）"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Này!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "おいっ！",
+      "choice_data_list": [
+        "Hả!?"
+      ],
+      "jpchoice_data_list": [
+        "はい！？"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Anh là Trainer của Brian phải không? Dạo này nhỏ đó có bị tụt phong độ không đấy?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "アンタ、ブライアンのトレーナーだろ？\n最近アイツ調子でも悪いのかい？"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Thật tình, đừng có vừa mới debut xong đã tự mãn nhé.",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ったく、デビューしたからって\n浮かれてんじゃないよ。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Sức mạnh quái vật mà tôi thấy lúc đấu tay đôi hồi trước giờ chẳng thấy đâu cả.",
+      "jpname": "ヒシアマゾン",
+      "jptext": "前にタイマンで見たデタラメな強さが\nどこにもありゃしないじゃないか。",
+      "choice_data_list": [
+        "Nếu đấu 1 chọi 1 thì Brian là mạnh nhất mà",
+        "Nếu đấu 1 chọi 1 thì Brian là mạnh nhất mà"
+      ],
+      "jpchoice_data_list": [
+        "1対1ならブライアンは最強だからな",
+        "1対1ならブライアンは最強だからね"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hừ... Chuyện đó thì tôi cũng phải công nhận. Hồi trước tôi cũng thua tan tác còn gì...",
+      "jpname": "ヒシアマゾン",
+      "jptext": "うぐっ……。それは認めざるを得ないけどね。\nこの前だってボロ負けしたし……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Khừ~, thôi đi! Đừng có nhắc lại trận đấu tay đôi tôi thua nữa!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "くぅ～～～～、もうっ！\n負けたタイマンを思い出させんじゃないよ！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Mau kéo phong độ của Brian lại giùm tôi đi! Có hạ gục được kẻ bất bại đó thì mới xứng danh chị đại HishiAma chứ!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "さっさとブライアンの調子を戻しとくれ！\n無欠のアイツを討ち取ってこそ、\nヒシアマ姐さんってもんなんだ。",
+      "color_text_info_list": [
+        "HishiAma"
+      ],
+      "jpcolor_text_info_list": [
+        "ヒシアマ"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Nhịn bao nhiêu thì lúc so tài thật tôi sẽ bung hết sức mà chiến thắng đấy!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "今ガマンしている分、勝負の時は\nぶっ放して勝利してやるからね！",
+      "choice_data_list": [
+        "(Nhịn bao nhiêu thì bung hết sức bấy nhiêu...)"
+      ],
+      "jpchoice_data_list": [
+        "（我慢した分、ぶっ放す……）"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Có chuyện gì thế, Trainer?",
+      "jpname": "ナリタブライアン",
+      "jptext": "なんだ、トレーナー。",
+      "choice_data_list": [
+        "Em có muốn thắng không?",
+        "Em có muốn thắng không?"
+      ],
+      "jpchoice_data_list": [
+        "君は勝ちたいか？",
+        "貴方は勝ちたい？"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Chậc... đương nhiên rồi. Đời nào có Mã Nương nào tự dưng muốn thua chứ.",
+      "jpname": "ナリタブライアン",
+      "jptext": "チッ……当然だろ。\nわざわざ負けたいというウマ娘がどこにいる。",
+      "choice_data_list": [
+        "Vậy em thử đổi cách so tài xem sao?",
+        "Vậy em thử đổi cách so tài xem sao?"
+      ],
+      "jpchoice_data_list": [
+        "なら勝負の仕方を変えてみないか？",
+        "なら勝負の仕方を変えてみない？"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Anh nói thế là có ý gì?",
+      "jpname": "ナリタブライアン",
+      "jptext": "……それはどういうことだ？"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Ý anh là giữa chừng dù có bị áp sát cũng đừng so kè mà phải kìm lại sao?",
+      "jpname": "ナリタブライアン",
+      "jptext": "……つまり、途中競りかけられても\n勝負をせずに抑えろと？"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Anh đang bảo tôi cụp đuôi bỏ chạy khỏi cuộc chiến ngay trước mắt đấy à?",
+      "jpname": "ナリタブライアン",
+      "jptext": "私に目の前の勝負から、\n尻尾を巻いて逃げろと言っているのか？",
+      "choice_data_list": [
+        "Không phải ý đó!"
+      ],
+      "jpchoice_data_list": [
+        "そういうことじゃなくて！"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Vậy ý anh là gì?",
+      "jpname": "ナリタブライアン",
+      "jptext": "……じゃあ、どういうことだ。",
+      "choice_data_list": [
+        "Không phải kìm hay chạy, mà là dồn nén lại",
+        "Không phải kìm hay chạy, mà là dồn nén lại"
+      ],
+      "jpchoice_data_list": [
+        "抑えるでも逃げるでもなくて、溜め込むんだ",
+        "抑えるでも逃げるでもなくて、溜め込むの"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Dồn nén lại?",
+      "jpname": "ナリタブライアン",
+      "jptext": "……溜め込む？"
+    },
+    {
+      "name": "",
+      "text": "Mọi vấn đề của em ấy đều bắt nguồn từ ý chí chiến đấu mãnh liệt mà em ấy mang trong mình.",
+      "jpname": "モノローグ",
+      "jptext": "彼女の問題は全て、彼女が抱える\n苛烈な闘争心からきていたものだ。"
+    },
+    {
+      "name": "",
+      "text": "Vậy thì nếu dồn nén ý chí chiến đấu ấy lại, biến nó thành sức mạnh rồi bùng nổ một lượt...",
+      "jpname": "モノローグ",
+      "jptext": "ならばその闘争心を溜め込み、\n力に変えて、一気に爆発させれば。",
+      "choice_data_list": [
+        "Em sẽ có 'lối chạy của riêng mình'",
+        "Em sẽ có 'lối chạy của riêng mình'"
+      ],
+      "jpchoice_data_list": [
+        "“君専用の走り”ができるはず",
+        "“貴方専用の走り”ができるはず"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Lối chạy dành riêng cho tôi, sao.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……私専用の、走り。",
+      "choice_data_list": [
+        "Vì trong đua tốc độ, ai cán đích trước là người thắng mà",
+        "Vì trong đua tốc độ, ai cán đích trước là người thắng mà"
+      ],
+      "jpchoice_data_list": [
+        "レースは最初にゴールした者が勝者だからな",
+        "レースは最初にゴールした者が勝者だからね"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...",
+      "jpname": "ナリタブライアン",
+      "jptext": "…………\n……。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Nói rõ hơn xem nào.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……もっと詳しく話せ。"
+    },
+    {
+      "name": "",
+      "text": "Vài ngày sau, đã có tới 7 Mã Nương đăng ký tham gia trận đua mô phỏng do chúng tôi tổ chức.",
+      "jpname": "モノローグ",
+      "jptext": "後日、開催した模擬レースには、\n7名ものウマ娘が名乗りを上げた。"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Nếu là Brian-san lúc này thì cả tôi cũng thấy mình có cơ hội thắng...!",
+      "jpname": "ウマ娘A",
+      "jptext": "今のブライアンさんなら、\n私でも勝てる気がする……！"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Tớ cũng vậy! Nhất định, nhất định không chịu thua đâu!",
+      "jpname": "ウマ娘B",
+      "jptext": "あたしも！　絶対絶対、\nまっけないんだからっ！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Trainer.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……トレーナー。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "'Dồn nén lại rồi bùng nổ', đúng không?",
+      "jpname": "ナリタブライアン",
+      "jptext": "『溜め込んで、爆発させる』だったか。",
+      "choice_data_list": [
+        "Ừ",
+        "Ừ"
+      ],
+      "jpchoice_data_list": [
+        "ああ",
+        "うん"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Còn thời điểm tung chiêu?",
+      "jpname": "ナリタブライアン",
+      "jptext": "タイミングは？",
+      "choice_data_list": [
+        "Anh giao cho em tự quyết",
+        "Anh giao cho em tự quyết"
+      ],
+      "jpchoice_data_list": [
+        "君に任せる",
+        "貴方に任せる"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cũng giống như cách em ấy phát huy trọn vẹn sức mạnh khi đấu 1 chọi 1, bản năng thi đấu của em ấy vô cùng xuất sắc.",
+      "jpname": "モノローグ",
+      "jptext": "1対1では遺憾なく力が発揮できるように、\n彼女の勝負勘は素晴らしいものがある。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Hừ.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……フン。"
+    },
+    {
+      "name": "",
+      "text": "Narita Brian không nói thêm lời nào nữa, lặng lẽ tiến về phía cổng xuất phát. Và rồi...",
+      "jpname": "モノローグ",
+      "jptext": "ナリタブライアンはそれ以上言うことなく、\nゲートへと向かう。そして――"
+    },
+    {
+      "name": "",
+      "text": "(Cạch!)",
+      "jpname": "モノローグ",
+      "jptext": "（ガコン！）"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "Hạng 1 là của tôi!!",
+      "jpname": "ウマ娘A",
+      "jptext": "アタシが1着をもらうんだーっ！！"
+    },
+    {
+      "name": "Mã Nương B",
+      "text": "Này, tôi không nhường đâu đấy! Hihi, tôi đi trước nhé!",
+      "jpname": "ウマ娘B",
+      "jptext": "なっ、譲らないしっ！\nえへへっ、お先！"
+    },
+    {
+      "name": "",
+      "text": "Ngay khi cổng mở, 2 Mã Nương lập tức lao lên tranh chấp ngôi đầu đầy khí thế. Còn Narita Brian thì...",
+      "jpname": "モノローグ",
+      "jptext": "ゲートが開くと同時に2人のウマ娘が\n勢いよく先頭を争う。ナリタブライアンは――"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Tôi đứng cạnh đây được chứ. Cho tôi xem cùng với.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "隣、失礼するよ。\n私にも見学させてくれ。",
+      "choice_data_list": [
+        "Vâng, mời chị"
+      ],
+      "jpchoice_data_list": [
+        "どうぞ"
+      ]
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ồ. Trông anh điềm tĩnh hơn trước nhiều nhỉ. Bộ tìm ra lời giải mới rồi sao?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "おや。以前と比べて随分と余裕があるね。\n何か新しい解法でも見つけたかな？"
+    },
+    {
+      "name": "Trainer dày dạn",
+      "text": "Mà nhóm dẫn đầu kia tranh nhau sướng mắt thật đấy~. Thế này thì chắc Narita Brian cũng sẽ nhập cuộc so kè...",
+      "jpname": "中堅トレーナー",
+      "jptext": "しかしあの先頭、気持ちよく争ってるな～。\nなら、ナリタブライアンも勝負に乗って……。"
+    },
+    {
+      "name": "Trainer dày dạn",
+      "text": "Không á!? Brian vẫn ở nhóm giữa! Vẫn đang kìm nhịp!",
+      "jpname": "ベテラントレーナー",
+      "jptext": "ない！？　ブライアンはまだ中団！\n抑えたままだ！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ồ, hiếm thấy đấy. Con bé đó mà chịu không tự lao vào tranh chấp cơ à...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "ほう、珍しいな。\nあの子が自ら競り合いにいかないとは……。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "(Chết tiệt... bứt rứt quá, sốt ruột quá. Tôi muốn chạy lên phía trước...!)",
+      "jpname": "ナリタブライアン",
+      "jptext": "（クソッ……じれったい、\nもどかしい。前を走りたい……！）"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "(Phiền phức, thật quá phiền phức! Bị khiêu khích mà không được đuổi theo. Con mồi đang ở ngay trước mắt rồi mà!)",
+      "jpname": "ナリタブライアン",
+      "jptext": "（煩わしい、煩わしすぎる！\n仕掛けられて追えぬなど。\n獲物は目の前にあるというのに！）"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "(Thôi mặc kệ, ngay bây giờ tôi muốn tóm lấy tấm lưng kia...!!)",
+      "jpname": "ナリタブライアン",
+      "jptext": "（ああもう、今すぐにあの背を……！！）"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Haha... ra là vậy.",
+      "jpname": "ナリタブライアン",
+      "jptext": "ははっ……そうか。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Đây chính là dồn nén sao. Anh dám bảo tôi làm chuyện điên rồ thật đấy...!",
+      "jpname": "ナリタブライアン",
+      "jptext": "……これが溜めるということか。\n無茶苦茶なことをしろと言いやがる……！"
+    },
+    {
+      "name": "Trainer dày dạn",
+      "text": "Ồ, sắp vào khúc cua số 4 rồi. Dẫn đầu vẫn không đổi... nhỉ.",
+      "jpname": "中堅トレーナー",
+      "jptext": "おっと、もうすぐ第4コーナーに入るか。\n先頭は変わらず……ですかね。"
+    },
+    {
+      "name": "Trainer dày dạn",
+      "text": "Dù có hơi chững lại nhưng thế này là ngã ngũ rồi. Chuyện Brian tụt phong độ xem ra là thật đấy.",
+      "jpname": "ベテラントレーナー",
+      "jptext": "モタつく展開はあったがこれで決まりだな。\nブライアンがスランプというのは本当らしい。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "...Sai rồi. Tính toán kiểu đó không khớp đâu. Nhiệt lượng của con bé không hề cạn đi, trái lại ngay lúc này...",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……違う。それでは計算が合わない。\n彼女の熱は尽きるどころか、むしろ今も……。",
+      "choice_data_list": [
+        "(Đúng rồi, vẫn chưa kết thúc ở đây đâu)"
+      ],
+      "jpchoice_data_list": [
+        "（そう、これで終わりじゃない）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Narita Brian vẫn đang chờ đợi. Thời điểm dành riêng cho em ấy, khoảnh khắc tung đòn tuyệt hảo nhất do chính em ấy lựa chọn.",
+      "jpname": "モノローグ",
+      "jptext": "ナリタブライアンは待っていた。\n自分だけのタイミングを、\n自身が思う最高の仕掛け時を。"
+    },
+    {
+      "name": "",
+      "text": "Và ngay khi vượt qua khúc cua số 4...",
+      "jpname": "モノローグ",
+      "jptext": "そして第4コーナーを過ぎれば――"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "(Hạ gục chỉ trong chớp mắt. Chỉ cần tháo cũi ra, việc còn lại là vặn cổ chiến thắng thôi.)",
+      "jpname": "ナリタブライアン",
+      "jptext": "（仕留めるのは一瞬。檻を解けば、\n後は勝利の首をもぎ取るだけ）"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...À, tôi chờ giây phút này mãi rồi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……ああ、待ち望んだぞ。"
+    },
+    {
+      "name": "Mã Nương A",
+      "text": "? Cái gì vừa rồi thế...",
+      "jpname": "ウマ娘A",
+      "jptext": "？　今のって……。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Haaaaaah!",
+      "jpname": "ナリタブライアン",
+      "jptext": "はぁああああああっ！"
+    },
+    {
+      "name": "Mã Nương A & B",
+      "text": "Ái!?",
+      "jpname": "ウマ娘A＆B",
+      "jptext": "ひゃあっ！？"
+    },
+    {
+      "name": "Trainer dày dạn",
+      "text": "C-cái gì thế!? Narita Brian lao lên dẫn đầu với khí thế kinh khủng quá...!",
+      "jpname": "中堅トレーナー",
+      "jptext": "な、なんです！？　すごい勢いで\nナリタブライアンが先頭に……！"
+    },
+    {
+      "name": "Trainer dày dạn",
+      "text": "Nhanh quá! Sao lại có thể bứt tốc như thế được chứ! Không ai đuổi kịp nổi nữa rồi!!",
+      "jpname": "ベテラントレーナー",
+      "jptext": "速い！　なぜ、あんな加速ができる！\n誰も追えないじゃないか！！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "! ...Sắc bén đến mức nào thế này. Đây là lối chạy hiện tại của em ấy sao...!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "！　……なんて鋭さだ。\nこれが今の彼女の走り……！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Không, dùng từ 'lối chạy' sao gói gọn nổi chứ! Đây đã là... một cuộc 'săn mồi' rồi...!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "いや、走りなんて表現で収められるか！\nこれはもはや……『狩り』だ……！"
+    },
+    {
+      "name": "",
+      "text": "...Narita Brian lao đi tựa như mũi tên rời cung. Không, tựa như loài chim săn mồi đang bổ nhào xuống con mồi.",
+      "jpname": "モノローグ",
+      "jptext": "――ナリタブライアンは放たれた矢のように。\nいや獲物を捕食しようとする猛禽類のように。"
+    },
+    {
+      "name": "",
+      "text": "Chẳng mảy may bận tâm tới đám đông khán giả đang dán mắt dõi theo, em ấy một mình lao thẳng qua vạch đích...!",
+      "jpname": "モノローグ",
+      "jptext": "食い入るように見つめる観衆など関せず、\n1人ゴールへと飛び込んだ……！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Hộc... hộc... ...Hừ.",
+      "jpname": "ナリタブライアン",
+      "jptext": "はぁ……はぁ……。\n……ふっ。",
+      "choice_data_list": [
+        "Đây chính là lối chạy của em đấy",
+        "Đây chính là lối chạy của em đấy"
+      ],
+      "jpchoice_data_list": [
+        "これが君の走りだったんだな",
+        "これが貴方の走りだったんだね"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "...Hừ, hahaha!",
+      "jpname": "ナリタブライアン",
+      "jptext": "…………ふっ、\nはははっ！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Đừng có nói bậy. Tôi chưa từng nếm trải cảm giác nào như thế này bao giờ.",
+      "jpname": "ナリタブライアン",
+      "jptext": "バカ言うな。こんなの今まで\n味わったことがない感覚だ。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Dạy tôi thứ này xong anh tính sao đây. Chẳng phải sẽ gây nghiện mất sao...!",
+      "jpname": "ナリタブライアン",
+      "jptext": "こんなものを教えてどうする。\n病みつきになるじゃないか……！"
+    },
+    {
+      "name": "",
+      "text": "Vừa dứt cuộc đua mà Narita Brian chẳng lộ chút mệt mỏi nào, ánh mắt rực cháy đầy sảng khoái.",
+      "jpname": "モノローグ",
+      "jptext": "ナリタブライアンはレース直後の\n疲れを全く見せず、晴れやかに燃えていた。"
+    },
+    {
+      "name": "",
+      "text": "...Tôi cảm giác mình và em ấy lại cùng nhau tiến thêm một bước trên con đường phía trước.",
+      "jpname": "モノローグ",
+      "jptext": "――こうしてまた1歩、\n彼女との道を進めた気がしたのだった。"
+    }
+  ]
+}

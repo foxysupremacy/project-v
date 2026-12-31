@@ -1,0 +1,488 @@
+{
+  "title": "Những chiến binh đói khát",
+  "jptitle": "飢えた戦士たち",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Để ăn một bữa, tôi cùng Narita Brian ghé vào căn tin.",
+      "jpname": "モノローグ",
+      "jptext": "食事をとるため、ナリタブライアンと\nカフェテリアにやってきた。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Tôi đi gọi món đây.",
+      "jpname": "ナリタブライアン",
+      "jptext": "注文してくる。",
+      "choice_data_list": [
+        "Em chọn xong rồi à?",
+        "Em chọn xong rồi à?"
+      ],
+      "jpchoice_data_list": [
+        "もう決めたのか？",
+        "もう決めたの？"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Từ sáng tôi đã quyết là phải ăn thịt dày bản rồi. Ngoài món đó ra tôi không nhận.",
+      "jpname": "ナリタブライアン",
+      "jptext": "朝から分厚い肉と決めていた。\nそれ以外は受けつけん。"
+    },
+    {
+      "name": "Cả hai",
+      "text": "Bác ơi, cho 1 suất bít tết siêu dày!",
+      "jpname": "2人",
+      "jptext": "おばちゃん、極厚ステーキ1つッ！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Ồ, trùng hợp ghê đấy Brian. Không ngờ cậu cũng gọi đúng món này.",
+      "jpname": "ヒシアマゾン",
+      "jptext": "っと、奇遇じゃないかブライアン。\nまさか同じ注文するなんてね。"
+    },
+    {
+      "name": "Cô chủ căn tin",
+      "text": "Bác xin lỗi nhé. Bít tết siêu dày chỉ còn đúng 1 suất thôi đấy.",
+      "jpname": "カフェのおばちゃん",
+      "jptext": "ごめんねぇ。\n極厚ステーキ、残り1食なのよ～。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "......Tôi gọi trước. Đưa cho tôi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……私の注文が早かった。こっちにくれ。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hả!? Cậu nói gì thế, rõ ràng là cùng lúc mà!?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "はあっ！？　なに言ってんだい、\n同時だっただろう！？"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Từ sáng tôi đã quyết ăn bít tết rồi. Tôi không có ý định nhường đâu.",
+      "jpname": "ナリタブライアン",
+      "jptext": "朝からステーキと決めていた。\n譲るつもりはない。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Tôi đây cũng thèm bít tết lắm rồi! Không nhường được đâu!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "アタシだって、口ン中すっかり\nステーキになってんだ！　譲れないねぇ！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Đã đến nước này thì đấu tay đôi đi! Ai thắng được ăn bít tết. Sao hả!?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "こうなりゃタイマンだ！\n勝った方がステーキを食う。どうだいっ！？"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Chậc...... đành chịu thôi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "チッ……仕方ない。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Nội dung thi đấu thì...... Trainer của Brian này, anh đứng ra chọn cho công bằng đi!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "勝負の内容は……ブライアンのトレーナー、\nここは公平にアンタが決めてくれ！！",
+      "choice_data_list": [
+        "Thôi đừng đấu nữa, chọn món khác không?",
+        "Thi tốc độ! Đại chiến ăn hết bánh bao ớt habanero!",
+        "Thi sức bền! Đại chiến Dance DE Fever!",
+        "Thi sức mạnh! Trận chiến menko không khoan nhượng!"
+      ],
+      "jpchoice_data_list": [
+        "勝負はやめて、別のメニューにしない？",
+        "スピード勝負！ハバネロ肉まん完食対決！",
+        "スタミナ勝負！ダンスDEフィーバー！",
+        "パワー勝負！仁義なきメンコバトル！"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Này, tôi đã bảo là đang thèm thịt dày bản rồi mà. Anh không nghe à?",
+      "jpname": "ナリタブライアン",
+      "jptext": "おい、分厚い肉の気分だと言っただろう。\n聞いてなかったのか？",
+      "choice_data_list": [
+        "Ăn món thịt khác đi"
+      ],
+      "jpchoice_data_list": [
+        "他の肉料理を食べよう"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Không được. Tôi muốn cảm giác cắn ngập răng cơ.",
+      "jpname": "ナリタブライアン",
+      "jptext": "ダメだ。喰らいつく感覚がほしい。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Ý cậu là muốn miếng dày cỡ \"Suất tonkatsu siêu bự\" kia à?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "あの『特大トンカツ定食』くらいの\n厚さがほしいってことかい？"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Tonkatsu...... hừm, cũng không tệ. Hay chọn món đó đi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "トンカツ……ふむ、悪くないな。\nそっちにするか。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Được rồi! Vậy chúng ta đấu tay đôi để giành \"Suất tonkatsu siêu bự\" nhé!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "よっしゃ！\n『特大トンカツ定食』をめぐって勝負だね！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Tại sao? Bít tết tôi nhường cậu đấy. Đấu nữa có ý nghĩa gì đâu.",
+      "jpname": "ナリタブライアン",
+      "jptext": "なぜだ？　ステーキは譲るんだ。\nやる意味ないだろ。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hả......? À, phải rồi! Đáng lẽ tôi không nên nhắc tới tonkatsu!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "え……？　あーっ、そうか！\nトンカツなんて言うんじゃなかったッ！！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Khốn kiếppp!! Rõ ràng tôi đang bật chế độ chiến đấu rồi cơ mà!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ちっくしょ～～！\nこちとら戦闘モードだったのにぃーー！！"
+    },
+    {
+      "name": "",
+      "text": "Narita Brian đã ăn suất tonkatsu dày bản và ra về đầy thỏa mãn.",
+      "jpname": "モノローグ",
+      "jptext": "分厚いトンカツを食べて満足した\nナリタブライアンだった。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Nghe thú vị đấy chứ! Brian cũng không phản đối chứ?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "面白そうだねぇ！\nブライアンも異存はないだろッ？"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Ừ, đúng ý tôi lắm......!",
+      "jpname": "ナリタブライアン",
+      "jptext": "ああ、望むところだ……！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hề hề, bên trong cái này có ớt habanero siêu cay đấy......! Ngửi mùi thôi đã thấy \"đáng gờm\" rồi!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "へへっ、この中に激辛のハバネロが……！\n匂いで“ヤバさ”がわかるよ！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Tôi sẽ ngấu nghiến hết trước cả khi kịp cảm thấy cay!",
+      "jpname": "ナリタブライアン",
+      "jptext": "辛さを感じる間もなく喰らってやる！",
+      "choice_data_list": [
+        "Sẵn sàng...... Bắt đầu!!"
+      ],
+      "jpchoice_data_list": [
+        "よーい……スタートッ！！"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hộc, hộc! Nhồm nhoàm! Cái này...... c-cay quá......!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "はふっはふっ！　モグモグッ！\nこいつは……か、からっっ……！！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Tôi sẽ...... bỏ xa cả vị giác luôn!",
+      "jpname": "ナリタブライアン",
+      "jptext": "私は……味を置き去りにするッ！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "C-cái gì chứ......? Nhanh quá! Cậu nhai kiểu gì mà tốc độ kinh khủng thế!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "なん、だって……？\n速いっ！　なんてスピードで噛んでんだッ！！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Không nghĩ, không cảm! Cắn nát rồi nuốt chửng!",
+      "jpname": "ナリタブライアン",
+      "jptext": "考えず、感じずッ！　噛み潰し、飲み込むッ！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Bít tết tôi xơi đay. Xin lỗi nhé.",
+      "jpname": "ナリタブライアン",
+      "jptext": "ズデーギはいだだく。悪いな。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Chẳng lẽ cậu bất chấp đau rát cả cổ họng để giành chiến thắng sao!?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "まさか喉を痛めてまで\n勝ちにいったのかい！？"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Ha ha, tôi bái phục cậu rồi đấy! Suất bít tết siêu dày là của cậu!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ハハッ、恐れ入ったよ！\n極厚ステーキはアンタのもんだ！！"
+    },
+    {
+      "name": "",
+      "text": "Dù tả tơi thảm hại, Narita Brian vẫn thưởng thức trọn suất bít tết siêu dày......!",
+      "jpname": "モノローグ",
+      "jptext": "満身創痍ながら、極厚ステーキを食べる\nナリタブライアンだった……！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Tôi sẽ ngấu nghiến hết trước cả khi kịp cảm thấy cay!",
+      "jpname": "ナリタブライアン",
+      "jptext": "辛さを感じる間もなく喰らってやる！",
+      "choice_data_list": [
+        "Sẵn sàng...... Bắt đầu!!"
+      ],
+      "jpchoice_data_list": [
+        "よーい……スタートッ！！"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Ngoàm ngoàm ngoàm...... ực!",
+      "jpname": "ナリタブライアン",
+      "jptext": "ガツガツガツガツッ……ぐっ！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "......Cay quá!! Vẫn chưa đủ nhanh sao!?",
+      "jpname": "ナリタブライアン",
+      "jptext": "……辛いッ！！　速さが足りないか！？"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Ồ kìa, tay ngừng rồi kìa! Vậy thì tôi xin phép đi trước nha!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "おやおや、手が止まってるねえ！\nんじゃ、お先に失礼するよーーッ！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Cảm giác như lưỡi đang bị thiêu cháy vậy! Khốn kiếp...... không thể chịu nổi nữa......!!",
+      "jpname": "ナリタブライアン",
+      "jptext": "舌が焼かれている気分だ！\nクソッ……これ以上は……ッッ！！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Phê phê phê! Bít hêh là của hôi nhá!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ふぇっふぇっふぇっ！\nフヘーヒはアタヒのもんだ！！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Chậc...... muốn ăn bít tết thì lo mà làm nguội miệng đi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "チッ……ステーキを食うなら、口を冷やせ。"
+    },
+    {
+      "name": "",
+      "text": "Bại trận trong cuộc thi, Narita Brian đành ngậm ngùi lỡ hẹn với đĩa bít tết......",
+      "jpname": "モノローグ",
+      "jptext": "勝負に破れ、ナリタブライアンは\nステーキにありつけなかった……。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hề, không phải nghiền nát đối thủ, mà là cuộc chiến với chính bản thân mình đây mà!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "へっ、相手を潰すんじゃなくて、\n自分との戦いになるわけだッ！",
+      "choice_data_list": [
+        "Bụi bay mù mịt lắm, chuyển chỗ đi"
+      ],
+      "jpchoice_data_list": [
+        "埃が舞うから、場所を移そう"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Chậc...... lại đi chọn cách phiền phức thế này.",
+      "jpname": "ナリタブライアン",
+      "jptext": "チッ……面倒な方法選びやがって。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Ồ, chỗ này có vẻ ổn đấy! Nào, ra hiệu bắt đầu đi anh!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "おっ、ここらへんがよさそうだね！\nよし、開始の合図をしてくれ！",
+      "choice_data_list": [
+        "Trận chiến vũ đạo, bắt đầu!!"
+      ],
+      "jpchoice_data_list": [
+        "ダンスバトル、スタート！！"
+      ]
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Nào, Brian! Cùng nhảy đến khi kiệt sức luôn đi!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "さぁ、ブライアン！\nカラカラになるまで踊ろうか！"
+    },
+    {
+      "name": "",
+      "text": "Màn so tài khốc liệt xoay quanh đĩa bít tết chính thức khai màn......!!",
+      "jpname": "モノローグ",
+      "jptext": "ステーキをめぐる熾烈な\nバトルの幕が上がった……！！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hề...... cũng \"thấm\" phết rồi đấy chứ? Sao không chịu bỏ cuộc đi......!?",
+      "jpname": "ヒシアマゾン",
+      "jptext": "へっ……結構“キてる”んじゃないか？\nギブアップしたらどうだい……！？"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Nói nhảm. Tới đây mới chỉ là...... khởi động thôi!!",
+      "jpname": "ナリタブライアン",
+      "jptext": "バカ言え。ここまでは……\nウォーミングアップだッッ！！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "C-cái gì, thật hả......!? Trái tim cậu làm bằng gì thế hả!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "なっ、マジか……！？\nどんな心臓してんだいッ！！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "G-giới hạn rồi! Tôi không nhúc nhích nổi lấy một ngón tay nữa......",
+      "jpname": "ヒシアマゾン",
+      "jptext": "げ、限界だぁ～～！\nもう指1本動かないよ……。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Xong chưa? Thế thì phần thịt tôi lấy nhé.",
+      "jpname": "ナリタブライアン",
+      "jptext": "終わりか？　それじゃあ肉はもらうぞ。"
+    },
+    {
+      "name": "",
+      "text": "Giành chiến thắng tuyệt đối, Narita Brian tận hưởng suất bít tết siêu dày cho đến khi thỏa mãn!",
+      "jpname": "モノローグ",
+      "jptext": "完全勝利を収めたナリタブライアンは\n極厚ステーキを心行くまで堪能した！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Khự!! ............C-cái gì thế này!?",
+      "jpname": "ナリタブライアン",
+      "jptext": "ッ！！　…………な、なんだ！？"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Cơ thể không chịu nghe lời nữa......!",
+      "jpname": "ナリタブライアン",
+      "jptext": "体が言うことを聞かない……！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "......Hề hề, bên này cũng suýt toi đấy. Nhưng thắng vẫn là thắng thôi!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "……へへっ、こっちも危なかった。\nけど、勝ちは勝ちだよ！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Hộc, hộc...... khốn kiếp. ......Cậu lấy đi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "はぁはぁ……クソッ。\n……持ってけ。"
+    },
+    {
+      "name": "",
+      "text": "Thua trận trong cuộc chiến vũ đạo, Narita Brian đành tuột mất suất bít tết.",
+      "jpname": "モノローグ",
+      "jptext": "ダンスバトルに敗北し、\nステーキを食べ逃すナリタブライアンだった。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hay đấy, dùng sức mạnh áp đảo đối thủ luôn à. Đúng là chỉ kẻ thắng trận mới xứng đáng với miếng thịt!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "いいねえ、相手を力でねじ伏せるわけか。\nこの戦いの勝者こそ肉にふさわしいってね！！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Hừ, tôi không nhường thịt đâu!",
+      "jpname": "ナリタブライアン",
+      "jptext": "フン、肉は譲らん！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Được rồi, bắt đầu ngay nào. Luật chơi là kiểu \"lật bài\" truyền thống nhé!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "よーし、さっそく始めようか。\nルールはオーソドックスな『おこし』だ！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hây da!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "せいやっ！！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Một phát lật 2 tấm luôn à, khá đấy. ......Nhưng mà!",
+      "jpname": "ナリタブライアン",
+      "jptext": "一気に2枚か、やるな。……だが！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Chỉ một đòn là hạ màn thôi!!",
+      "jpname": "ナリタブライアン",
+      "jptext": "一撃で、仕舞いだッッ！！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "T-thẻ menko bay vút lên rồi! Cứ như núi lửa phun trào vậy......!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "メ、メンコが舞った！\nまるで噴火だッ……！！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Không cần chơi tiếp nữa đâu. Thắng bại đã rõ rồi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "これ以上やる意味はない。勝負アリだ。"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Hề hề, được xem một màn đã mắt quá! Suất bít tết siêu dày xứng đáng thuộc về cậu!!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "ヘヘッ、いいもん見せてもらった！\n極厚ステーキはアンタにふさわしいよ！！"
+    },
+    {
+      "name": "",
+      "text": "Đắm chìm trong dư vị chiến thắng, Narita Brian tận hưởng trọn vẹn suất bít tết siêu dày!",
+      "jpname": "モノローグ",
+      "jptext": "ナリタブライアンは勝利の余韻に\n浸りながら極厚ステーキを堪能できた！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Hừm!!",
+      "jpname": "ナリタブライアン",
+      "jptext": "フンッ！！"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "Khí thế tốt đấy, nhưng...... nó chẳng nhúc nhích tí nào cả. Dồn thêm lực vào nữa đi!",
+      "jpname": "ヒシアマゾン",
+      "jptext": "気合いはいいけど……ビクともしてないね。\nもっと力を込めるんだよ！"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Chậc...... không ổn rồi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "チッ……上手くいかん。"
+    },
+    {
+      "name": "",
+      "text": "Dù thử bao nhiêu lần thẻ menko cũng không chịu lật, Narita Brian đành chịu thua.",
+      "jpname": "モノローグ",
+      "jptext": "いくらやってもメンコはひっくり返らず、\nナリタブライアンは勝負に敗れた。"
+    }
+  ]
+}

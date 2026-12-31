@@ -1,0 +1,400 @@
+{
+  "title": "Đại chiến làm bồn hoa",
+  "jptitle": "花壇制作大作戦",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Nghe thấy tiếng ồn ào náo nhiệt vọng lại, tôi thử ra phía vườn hoa xem sao thì――",
+      "jpname": "モノローグ",
+      "jptext": "なにやら賑やかな声がするので、\n畑の方を見に行ってみると――"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Nói tóm lại desu nhé, phía kia sẽ trồng hoa loa kèn Amaryllis! Thêm nữa là hoa lay ơn Gladiolus, hoa thược dược Dahlia! Và chốt hạ bằng hoa dâm bụt Hibiscus!!",
+      "jpname": "エルコンドルパサー",
+      "jptext": "つまりデスね、向こうにアマリリス！\nさらにはグラジオラス、ダリアと！\n極めつきにはハイビスカスをっ！！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "...Tóm lại là toàn màu đỏ rực rỡ chứ gì.",
+      "jpname": "エアグルーヴ",
+      "jptext": "……とにかく赤くて華やかだな。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Đam mê, rực cháy, cuồng nhiệt!! Cực kỳ hợp với chủ đề \"Bồn hoa mùa hè\" dēsu!!",
+      "jpname": "エルコンドルパサー",
+      "jptext": "情熱、灼熱、熱狂的っ！！\n『夏の花壇』のテーマにぴったりデース！！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Chà, tôi hiểu là em đã suy nghĩ đủ kiểu theo cách của mình rồi. Dù xem ra hơi khó để thực hiện đấy.",
+      "jpname": "エアグルーヴ",
+      "jptext": "まあ、お前なりに色々と考えたのは伝わった。\n実現は少々難しそうではあるがな。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "...Special Week, ý kiến của em thế nào?",
+      "jpname": "エアグルーヴ",
+      "jptext": "……スペシャルウィーク、\nお前の意見はどうだ？"
+    },
+    {
+      "name": "Special Week",
+      "text": "Ơ, ờm...! À thì, nhắc tới hoa mùa hè, em vẫn nghĩ ngay tới \"hướng dương\" cơ.",
+      "jpname": "スペシャルウィーク",
+      "jptext": "え、えっと……！　その、夏の花っていえば\n私はやっぱり『ヒマワリ』かなぁって思って。"
+    },
+    {
+      "name": "Special Week",
+      "text": "Gần quê em cũng có cánh đồng hoa hướng dương, nên em muốn được ngắm chúng dưới bầu trời mùa hè của học viện nữa...!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "実家の近くにもヒマワリ畑があったので、\n学園の夏空の下でも見られたらなぁって……！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Hừm, hướng dương à. Vừa an toàn vừa kinh điển đấy. Dù với một bồn hoa mới làm thì thiếu tính mới mẻ cũng là điểm yếu――",
+      "jpname": "エアグルーヴ",
+      "jptext": "ふむ、ヒマワリか。王道の安定感があるな。\n新たに作る花壇としては目新しさがないのは\n弱点でもあるが――",
+      "choice_data_list": [
+        "Em làm bồn hoa mới à?",
+        "Em làm bồn hoa mới à?"
+      ],
+      "jpchoice_data_list": [
+        "新しい花壇を作るのか？",
+        "新しい花壇を作るの？"
+      ]
+    },
+    {
+      "name": "Special Week",
+      "text": "A, Trainer-san của Air Groove-san! Chào ạ!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "あ、エアグルーヴさんのトレーナーさん！\nこんにちはっ。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Bọn tôi đang bàn phương án trồng thêm hoa mùa hè ở đây.",
+      "jpname": "エアグルーヴ",
+      "jptext": "ここへ新たに夏の花を植えることになってな。\n方針を打ち合わせているところだ。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Ban đầu đây là việc tôi nhờ ủy viên mỹ quan Grass Wonder phụ trách, nhưng――",
+      "jpname": "エアグルーヴ",
+      "jptext": "元はと言えば美化委員のグラスワンダーに\n依頼した案件だったのだが――"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Grass bị sốt nằm bẹp từ hôm qua dēsu. Nhưng cậu ấy có tinh thần trách nhiệm ngút trời lắm, hễ còn vướng việc gì là chẳng chịu nằm yên ngủ đâu.",
+      "jpname": "エルコンドルパサー",
+      "jptext": "グラス、昨日から熱でばったりデース。\nでも責任感バリバリなので、何か抱えている\nと大人しく寝てません。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Thế nên bọn em kéo cậu ấy về giường ngay, rồi tụi em đứng ra nghĩ ý tưởng thay cậu ấy dēsu!",
+      "jpname": "エルコンドルパサー",
+      "jptext": "なのでバリッと引っぺがして、アタシたちが\n代わりに案を考えてきましたデース！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Tấm lòng rất đáng khen, nhưng phương án nào cũng có mặt được mặt chưa được.",
+      "jpname": "エアグルーヴ",
+      "jptext": "素晴らしい心掛けだが、\nどちらの意見にも良し悪しがあるな。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "...Nói thử để tôi tham khảo xem nào.",
+      "jpname": "エアグルーヴ",
+      "jptext": "……参考までに聞かせろ。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "\"Phương án giản dị nhưng thực tế\" hay \"Phương án rực rỡ nhưng khó thực hiện\"... nếu là ngươi, ngươi chọn bên nào?",
+      "jpname": "エアグルーヴ",
+      "jptext": "『地味だが現実的な案』『派手だが困難な案』\n……貴様ならば、どちらを取る？",
+      "choice_data_list": [
+        "Phương án giản dị nhưng thực tế",
+        "Phương án rực rỡ nhưng khó thực hiện"
+      ],
+      "jpchoice_data_list": [
+        "地味だが現実的な案",
+        "派手だが実現困難な案"
+      ]
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Ưm ưm ưm, chọn phương án chắc ăn dēsu à. Đúng là lựa chọn đậm chất Trainer-san của tiền bối dēsu.",
+      "jpname": "エルコンドルパサー",
+      "jptext": "むむむ、堅実にいきますデスか。\n先輩のトレーナーさんっぽい選択デース。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Chà, cũng xứng danh loài hoa biểu tượng của mùa hè, có rất nhiều cách bày trí đẹp mắt.",
+      "jpname": "エアグルーヴ",
+      "jptext": "まあ、夏の花の代名詞として君臨している\nだけあって、魅せ方も多くある。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Tôi cũng sẽ cố giữ chút rực rỡ để em hài lòng, rồi cùng chốt chi tiết bồn hoa nào.",
+      "jpname": "エアグルーヴ",
+      "jptext": "お前も納得出来る派手さも叶えつつ、\n花壇の詳細を詰めていくとしよう。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Em được thêm cả màu đỏ vào nữa dēsu ạ!?",
+      "jpname": "エルコンドルパサー",
+      "jptext": "赤も入れてもらえますデスかっ！？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "...Ừ, thêm cả màu đỏ đi.",
+      "jpname": "エアグルーヴ",
+      "jptext": "……赤も入れよう。"
+    },
+    {
+      "name": "",
+      "text": "Sau đó, khi buổi họp chốt chi tiết đã tạm ổn, trong giờ nghỉ Air Groove bỗng nhiên gợi chuyện.",
+      "jpname": "モノローグ",
+      "jptext": "そして、詳細詰めの会議も一段落ついた頃、\n休憩中にエアグルーヴがふと切り出した。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Phải rồi, nhắc tới hoa hướng dương―― các em có biết truyền thuyết về loài hoa này không?",
+      "jpname": "エアグルーヴ",
+      "jptext": "そうだ、ヒマワリといえば――\nこの花にまつわる寓話を知っているか？"
+    },
+    {
+      "name": "Special Week",
+      "text": "Hồi nhỏ mẹ em từng kể rồi ạ! Ờm, hình như là...",
+      "jpname": "スペシャルウィーク",
+      "jptext": "昔、お母ちゃんに聞いたことがあります！\nええっと、確か……。"
+    },
+    {
+      "name": "Special Week",
+      "text": "Có một cô gái đem lòng yêu thần Mặt Trời, cô cứ mãi ngước nhìn bầu trời và đuổi theo mặt trời suốt, đến cuối cùng cơ thể biến thành loài hoa ấy đúng không ạ?",
+      "jpname": "スペシャルウィーク",
+      "jptext": "太陽の神様に恋をした女の子が、\nずっと空を見つめて太陽を追い続けていたら、\nやがて体がお花に変わったんですよね。"
+    },
+    {
+      "name": "Special Week",
+      "text": "Lúc em hỏi \"sao hoa hướng dương lại cứ quay về phía mặt trời mà nở?\", mẹ em đã kể chuyện đó cho em nghe đấy ạ!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "『どうしてヒマワリは太陽の方を向いて\n咲くの』って聞いたら、教えてもらえました！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Hừm. Em hiểu biết nhiều thật đấy, Special Week.",
+      "jpname": "エアグルーヴ",
+      "jptext": "ふふ。\n博識ではないか、スペシャルウィーク。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Ch-ch-chờ chút đã dēsu! Cô gái đó biến thành hoa luôn dēsu á!?",
+      "jpname": "エルコンドルパサー",
+      "jptext": "ちょちょちょ、待ってくださいデース！\n女の子が花になっちゃったんデスかっ！？"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Nghe sao thấy ghê ghê... hay đúng hơn là hơi buồn dēsu...",
+      "jpname": "エルコンドルパサー",
+      "jptext": "なんかソレ、怖い……というか、\nちょっと悲しい話デース……。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Chà... cũng có nhiều cách hiểu cho rằng đó là bi kịch của kẻ say mê đến điên cuồng.",
+      "jpname": "エアグルーヴ",
+      "jptext": "まあ……恋に狂った故の悲劇、と\n捉える解釈も多いな。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Nhưng tôi lại có một cảm nhận khác.",
+      "jpname": "エアグルーヴ",
+      "jptext": "だが私は、異なる感想を抱いた。",
+      "choice_data_list": [
+        "Cảm nhận thế nào?"
+      ],
+      "jpchoice_data_list": [
+        "どんな感想？"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "Người thiếu nữ ấy đã không ngừng hướng về thứ xa vời chẳng thể chạm tới. Niềm đam mê và lòng dũng cảm đó thật đáng trân trọng.",
+      "jpname": "エアグルーヴ",
+      "jptext": "乙女は、届かぬほど遠いものに憧れ続けた。\nその情熱と勇気は、称賛に値する。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Và hẳn là cô ấy... đã trở thành điều mà mình khao khát.",
+      "jpname": "エアグルーヴ",
+      "jptext": "そして彼女は、きっと……\n成りたいものに成ったのだ。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Một đóa hoa rực rỡ như vầng dương mùa hè, phản chiếu bóng hình của thứ mà cô ấy ngày đêm mong mỏi.",
+      "jpname": "エアグルーヴ",
+      "jptext": "焦がれるものの姿を写し取ったかのような、\n夏の太陽を思わせる大輪の花に。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Với tôi, cả ý chí kiên cường của người thiếu nữ lẫn đóa hoa thanh cao kia đều thật đẹp.",
+      "jpname": "エアグルーヴ",
+      "jptext": "私は、乙女の強き意志も気高き花も、\nどちらも美しく思うよ。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "...Ồồồồồồ~...",
+      "jpname": "エルコンドルパサー",
+      "jptext": "……おぉ～～～～～～～。",
+      "choice_data_list": [
+        "Ồồồồ......"
+      ],
+      "jpchoice_data_list": [
+        "おぉ～～～～……"
+      ]
+    },
+    {
+      "name": "Air Groove",
+      "text": "...G-gì thế. Này, sao cả lũ lại đồng thanh thế hả!!",
+      "jpname": "エアグルーヴ",
+      "jptext": "……な、なんだ。\nおい、揃いも揃ってなんなんだ！！"
+    },
+    {
+      "name": "Special Week",
+      "text": "T-tự nhiên thấy... Air Groove-san...",
+      "jpname": "スペシャルウィーク",
+      "jptext": "な、なんだか……エアグルーヴさん……。"
+    },
+    {
+      "name": "Special Week",
+      "text": "Lãng mạn quá đi mất~~...!!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "ロマンチックでしたぁぁ～……！！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Hự...! M-mọi người mau quên hết câu vừa rồi đi!!",
+      "jpname": "エアグルーヴ",
+      "jptext": "くっ……！\nい、今のは全員忘れろ！！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Đây là mệnh lệnh!! Rõ chưa hả!?",
+      "jpname": "エアグルーヴ",
+      "jptext": "命令だ！！　いいなっ！？"
+    },
+    {
+      "name": "Special Week",
+      "text": "À, ờm! Dù em cũng có đưa ra ý kiến, nhưng em thấy ý tưởng của El-chan hay lắm ạ.",
+      "jpname": "スペシャルウィーク",
+      "jptext": "あ、あの！　私も、案は出しましたけど\nエルちゃんのアイディア、いいと思いますっ。"
+    },
+    {
+      "name": "Special Week",
+      "text": "Nếu trong học viện có một bồn hoa như thế, hẳn ai nhìn vào cũng thấy tràn đầy năng lượng...!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "学園の中にそんな花壇があったら、\n元気になれそうですし……！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Ồ... vẫn quyết tâm chọn thử thách sao.",
+      "jpname": "エアグルーヴ",
+      "jptext": "ほう……あくまで挑戦を選ぶか。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "――Phải thế mới xứng là thành viên của Học viện Tracen chứ.",
+      "jpname": "エアグルーヴ",
+      "jptext": "――それでこそトレセン学園の一員、だな。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Nhận lời! Tôi sẽ chỉ huy thật hoàn hảo cho các em xem.",
+      "jpname": "エアグルーヴ",
+      "jptext": "承った！\n指揮は私が完璧に執ってみせよう。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Bức tranh đỏ thắm mê hoặc mọi ánh nhìn, dù có muôn vàn khó khăn chúng ta cũng sẽ biến nó thành hiện thực!",
+      "jpname": "エアグルーヴ",
+      "jptext": "誰をも魅了する真紅の共演、\n万難を排して実現するぞ！"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Trước tiên phải gom đủ dụng cụ cần thiết! Mọi người, theo tôi!",
+      "jpname": "エアグルーヴ",
+      "jptext": "まずは必需品の確保だ！\n者ども、続け！"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Ô, ồồ~... khí thế và uy lực khủng khiếp quá...! Quả đúng là \"Nữ Đế\" dēsu...!",
+      "jpname": "エルコンドルパサー",
+      "jptext": "お、おぉぉ～……凄まじい熱気、迫力……！\nまさしく“女帝”デース……！"
+    },
+    {
+      "name": "Special Week",
+      "text": "Á á... chẳng lẽ tụi mình lỡ châm ngòi cho một nhân vật quá tầm rồi sao...!?",
+      "jpname": "スペシャルウィーク",
+      "jptext": "あわわ……私たち、もしかしてすごい人に\n火をつけちゃった……！？"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "――Nhắc mới nhớ, em từng nghe người ta kể thế này dēsu.",
+      "jpname": "エルコンドルパサー",
+      "jptext": "――そういえば、聞いたことがあるデスよ。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Ngay cả trên đường đua, Air Groove-senpai cũng chỉ nở nụ cười khi đối đầu với những đối thủ càng hùng mạnh, trong tình thế càng cam go...!",
+      "jpname": "エルコンドルパサー",
+      "jptext": "レースでもエアグルーヴ先輩は、\nより強大な相手に、より困難な状況で\n激突する時にこそ笑う……と！"
+    },
+    {
+      "name": "Special Week",
+      "text": "L-là sao cơ...?",
+      "jpname": "スペシャルウィーク",
+      "jptext": "ど、どういうこと……！？"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Nghe bảo gặp đối thủ càng đáng để nghiền nát... càng đáng để khuất phục thì chị ấy lại càng thích thú dēsu.",
+      "jpname": "エルコンドルパサー",
+      "jptext": "より潰しがいのある……屈服させがいのある\n相手に出会った時こそ、楽しくなるそうデス。"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Người ta gọi khoảnh khắc ấy là... \"Nụ cười hung mãnh của Nữ Đế\" dēsu...!!",
+      "jpname": "エルコンドルパサー",
+      "jptext": "それをして人々は呼びますデース……\n『女帝の獰猛なる笑み』とっ……！！"
+    },
+    {
+      "name": "Special Week",
+      "text": "H-hiieee~~...!!",
+      "jpname": "スペシャルウィーク",
+      "jptext": "ひえぇぇ～……！！"
+    },
+    {
+      "name": "Special Week",
+      "text": "M-mẹ ơi... không biết con có hoàn thành yên ổn nổi không nữa...!?",
+      "jpname": "スペシャルウィーク",
+      "jptext": "お、お母ちゃん……\n私、無事にやり遂げられるべか……！？"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Bồn hoa đỏ rực à... hừ, hừ hừ hừ.",
+      "jpname": "エアグルーヴ",
+      "jptext": "真っ赤な花壇か……ふ、ふふふ。"
+    },
+    {
+      "name": "Air Groove",
+      "text": "Thú vị đấy! Ngứa tay lắm rồi đây...!!",
+      "jpname": "エアグルーヴ",
+      "jptext": "面白い！　腕が鳴るな……！！"
+    },
+    {
+      "name": "",
+      "text": "...Thấy em ấy có vẻ vui nên tôi cũng kệ vậy.",
+      "jpname": "モノローグ",
+      "jptext": "……なんだか楽しそうだったので、\nよしとした。"
+    }
+  ]
+}

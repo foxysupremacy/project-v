@@ -1,0 +1,212 @@
+{
+  "title": "Mê thịt",
+  "jptitle": "肉食",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một lần khi đi ăn ramen, tôi tình cờ bắt gặp Narita Brian và Biwa Hayahide.",
+      "jpname": "モノローグ",
+      "jptext": "ラーメン屋に行った時のこと。たまたま、\nナリタブライアンとビワハヤヒデを見かけた。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "......Cảm ơn vì bữa ăn. Ngon lắm.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……ごちそうさま。\n美味かった。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ừ, cảm ơn vì bữa ăn.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "うん、ごちそうさまでした。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "......Vậy em đi trước đây.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……じゃあ、私はこれで。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Em đi luôn sao? Ăn xong thì nên nghỉ một chút chứ......",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "もう行くのか？\n食事後は少し休んだ方が……。",
+      "choice_data_list": [
+        "Hai chị em ăn trưa cùng nhau à?"
+      ],
+      "jpchoice_data_list": [
+        "一緒に昼ご飯？"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "......Anh à. Chỉ tình cờ gặp nhau thôi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……アンタか。\nたまたま一緒になっただけだ。"
+    },
+    {
+      "name": "Chủ quán ramen",
+      "text": "Ồ, xin chào quý khách! Chọn xong món thì cứ gọi tôi nhé!",
+      "jpname": "ラーメン屋の店主",
+      "jptext": "おっ、いらっしゃい！\n注文が決まったら言ってください！"
+    },
+    {
+      "name": "Chủ quán ramen",
+      "text": "Hiện quán đang có món \"thịt xá xíu đặc biệt đầy ắp\" đấy!",
+      "jpname": "ラーメン屋の店主",
+      "jptext": "今なら『こだわりチャーシュー\nマシマシ』でご提供してますんで！",
+      "choice_data_list": [
+        "Thịt xá xíu đầy ắp......"
+      ],
+      "jpchoice_data_list": [
+        "チャーシューマシマシ……"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Món đó ngon lắm đấy. Nhai miếng nào là ứa nước thịt miếng nấy.",
+      "jpname": "ナリタブライアン",
+      "jptext": "あれは美味いぞ。\n噛んでも噛んでも肉汁という感じだった。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Em ăn thiên về thịt hơi quá rồi đấy......? Rau ở trên tô em cũng gắp hết sang cho chị rồi còn gì.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "少し肉に偏りすぎではないか……？\n載っていた野菜も、私に移していただろう。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "......Chắc chị nhìn nhầm thôi.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……気のせいだろ。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Nhầm sao được, chị thấy hết đấy nhé. Em cũng nên ăn thêm chút rau đi chứ......!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "気のせいなものか、見ていたぞ。\nもう少し野菜もだな……！"
+    },
+    {
+      "name": "Chủ quán ramen",
+      "text": "Áhaha! Nhưng nếu quý khách thích là tôi vui rồi!",
+      "jpname": "ラーメン屋の店主",
+      "jptext": "あっはは！　でも気に入ってもらえたなら\n嬉しいですよ！"
+    },
+    {
+      "name": "Chủ quán ramen",
+      "text": "Quý khách mê đến thế thì hay để tôi tặng thêm chút thịt xá xíu nhé?",
+      "jpname": "ラーメン屋の店主",
+      "jptext": "そんなに気に入ってくれたなら\n追加でチャーシューのサービス、どうっすか？"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Được sao?",
+      "jpname": "ナリタブライアン",
+      "jptext": "いいのか？",
+      "choice_data_list": [
+        "Em ăn nhiều quá đấy",
+        "Hay là nhận tấm lòng của chú ấy đi?"
+      ],
+      "jpchoice_data_list": [
+        "食べすぎだよ",
+        "お言葉に甘えたら？"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "......Cũng phải. Ăn nhiều quá thì người sẽ nặng nề.",
+      "jpname": "ナリタブライアン",
+      "jptext": "……そうだな。\n食いすぎると動きが鈍くなる。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ừ, chị thấy đó là quyết định sáng suốt đấy. Cậu cũng khuyên đúng lắm.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "うん、賢明な判断だと思う。\n君も、いい助言だ。",
+      "choice_data_list": [
+        "Cảm ơn chị......?"
+      ],
+      "jpchoice_data_list": [
+        "ありがとうございます……？"
+      ]
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Chậc, chị hai cứ hở tí là xen vào, ra vẻ làm chị quá mức.",
+      "jpname": "ナリタブライアン",
+      "jptext": "チッ、姉貴はいちいち\nお節介というか、姉貴面しすぎだ。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Vậy sao? Nhưng sự thật chị là chị em mà――",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "そうか？\nだが姉なのは事実だろう――"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Này, Brian! Không được chạy về đâu đấy! Đi từ từ thôi!",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "おい、ブライアン！\n走って帰るんじゃないぞ！　ゆっくりだ！"
+    },
+    {
+      "name": "",
+      "text": "Tôi mỉm cười dõi theo cuộc trò chuyện của hai chị em, rồi gọi một tô mì đầy ắp thịt xá xíu.",
+      "jpname": "モノローグ",
+      "jptext": "姉妹のやり取りを微笑ましく見守りつつ、\nチャーシューマシマシ麺を頼んだのであった。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "......Cũng phải. Phải ăn cho hết mới được!",
+      "jpname": "ナリタブライアン",
+      "jptext": "……そうだな。\n食い尽くすまでだ！"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Hai người đừng có làm liều thế chứ......! Mà khoan, chỉ ăn mỗi xá xíu thôi à!?",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "君たち、そんな無茶を……！\nというか、チャーシューのみでいいのか！？"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Được hết. Ông chủ, cho tôi thêm xá xíu.",
+      "jpname": "ナリタブライアン",
+      "jptext": "いける。\nオヤジ、チャーシューを追加でくれ。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "......Thật tình.",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "……まったく。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "............Phù. Thứ này nặng đô hơn em tưởng.",
+      "jpname": "ナリタブライアン",
+      "jptext": "…………ふう。\n想像以上の大物だった。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Ông chủ quán cảm động trước sức ăn của em quá nên cứ bê thêm ra liên tục nhỉ......",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "あの店主、お前の食べっぷりに感動して\n次々おかわりを持ってきたな……。"
+    },
+    {
+      "name": "Biwa Hayahide",
+      "text": "Em có sao không, Brian? Rõ ràng là vượt quá khẩu phần hợp lý rồi đấy......",
+      "jpname": "ビワハヤヒデ",
+      "jptext": "大丈夫か、ブライアン？\n明らかに適切な食事量を超えているが……。"
+    },
+    {
+      "name": "Narita Brian",
+      "text": "Không sao...... đằng nào lát nữa em cũng, chạy tiêu hết thôi...... mà......",
+      "jpname": "ナリタブライアン",
+      "jptext": "問題ない……どうせすぐ、\n走って消費する……からな……。"
+    },
+    {
+      "name": "",
+      "text": "Dù đã thỏa thích thưởng thức xá xíu, nhưng Narita Brian trông hơi khó chịu vì ăn quá no......",
+      "jpname": "モノローグ",
+      "jptext": "チャーシューを満喫したが、食べ過ぎで\nやや苦しげなナリタブライアンであった……。"
+    }
+  ]
+}
