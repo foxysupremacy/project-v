@@ -1,0 +1,484 @@
+{
+  "title": "Gửi trọn tấm lòng đến anh",
+  "jptitle": "誠意を貴方へ",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Vì Eishin Flash bảo muốn đi mua sắm nên trên đường về chúng tôi đã ghé trung tâm thương mại.",
+      "jpname": "モノローグ",
+      "jptext": "エイシンフラッシュが\n買い物をしたいとのことで、\n帰りにショッピングモールに寄った。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Em xin lỗi, Trainer-san. Đã làm phiền anh phải đi cùng em.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "申し訳ありません、トレーナーさん。\nお付き合いいただいて。",
+      "choice_data_list": [
+        "Nhân tiện em định mua gì thế?"
+      ],
+      "jpchoice_data_list": [
+        "ちなみに何を買う予定？"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Em muốn mua chút quà cảm ơn tặng những người đã giúp đỡ em ở Nhật ạ. Em đã bỏ ống heo tiết kiệm để mua rồi.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "日本でお世話になっている方たちへ、\n感謝の品を、と思いまして。\n貯金箱に購入資金を貯めていたんです。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Em có lập sẵn danh sách đồ cần mua nên sẽ không tốn nhiều thời gian của anh đâu. ――Vậy chúng ta đi thôi ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "買う品のリストは作ってありますので、\nそれほどお時間は取らせません。\n――では、行きましょう。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Cho Falcon-san thì mua gối ngủ ngon, cho Jordan-san thì mua chiếc túi nhỏ này......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……ファルコンさんには安眠枕、\nジョーダンさんにはこのポーチを……。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Cho Golshi-san thì mua tượng Moai này...... cho Nakayama-san thì mua ly giữ nhiệt bằng thiếc......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ゴルシさんにはこのモアイ像の置物……\nナカヤマさんには錫のタンブラー……。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "――Được rồi. Chỉ còn lại phần của 1 người cuối cùng. Cơ mà số tiền bỏ ra rẻ hơn nhiều so với ngân sách dự kiến......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "――さて。残るはあと1人分です。\nしかし、想定予算よりも\n結構安かったですね……。",
+      "choice_data_list": [
+        "Người còn lại là ai vậy?"
+      ],
+      "jpchoice_data_list": [
+        "残りは誰の分？"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đương nhiên là―― quà dành cho anh rồi ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "それはもちろん――貴方への贈り物です。",
+      "choice_data_list": [
+        "Đâu cần khách sáo thế đâu"
+      ],
+      "jpchoice_data_list": [
+        "そんなのいいのに"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Không được đâu ạ. Vì anh chính là người đã giúp đỡ em nhiều nhất mà.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "そういうわけにはいきません。\n貴方には、1番お世話になっていますから。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Ngân sách vẫn còn dư dả, nên nếu được em muốn hỏi mong muốn của anh để chọn cho chuẩn ạ――",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "予算にも余裕が出たことですし、\nよければ貴方のご希望をお聞きして\n決めたいのですが――",
+      "choice_data_list": [
+        "Anh muốn xem nhiều thứ rồi mới quyết định",
+        "Chỉ cần là món em chọn thì gì anh cũng thích!",
+        "Gì cũng được, miễn là do em chọn cho anh!"
+      ],
+      "jpchoice_data_list": [
+        "いろいろ見て決めたい",
+        "君が選んでくれたものならなんでも！",
+        "貴方が選んでくれたものならなんでも！"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Ngân sách vẫn còn dư dả, nên nếu được em muốn hỏi mong muốn của anh để chọn cho chuẩn ạ――",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "予算にも余裕が出たことですし、\nよければ貴方のご希望をお聞きして\n決めたいのですが――",
+      "choice_data_list": [
+        "Anh muốn xem nhiều thứ rồi mới quyết định",
+        "Chỉ cần là món em chọn thì gì anh cũng thích!",
+        "Gì cũng được, miễn là do em chọn cho anh!"
+      ],
+      "jpchoice_data_list": [
+        "いろいろ見て決めたい",
+        "君が選んでくれたものならなんでも！",
+        "貴方が選んでくれたものならなんでも！"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Em hiểu rồi ạ. Vậy thì hai ta cùng đi dạo xem một vòng nhé.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "承知しました。それでは、2人で\n見て回りましょう。"
+    },
+    {
+      "name": "",
+      "text": "Đang đi loanh quanh trong cửa hàng một lúc thì...... tôi nhận ra Eishin Flash đang chăm chú nhìn một món đồ.",
+      "jpname": "モノローグ",
+      "jptext": "そうしてしばらく店をうろうろしていると……\nエイシンフラッシュが、\nある品物を凝視しているのに気づいた。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "............",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "…………。"
+    },
+    {
+      "name": "",
+      "text": "Nhìn kỹ thì đó là chiếc đồng hồ bấm giờ có gắn hình bọ rùa. Nhớ không nhầm thì em ấy rất thích bọ rùa――",
+      "jpname": "モノローグ",
+      "jptext": "見ると、テントウムシの飾りがついた\nストップウォッチだった。そういえば、\n彼女はテントウムシが好きだったはずだ――"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......A. Em xin lỗi ạ. Em lỡ bị phân tâm mất――",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……あ。申し訳ありません。\nつい気を取られて――",
+      "choice_data_list": [
+        "......Chọn chiếc đồng hồ bấm giờ đó đi"
+      ],
+      "jpchoice_data_list": [
+        "……そのストップウォッチにしよう"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Hả? Trainer-san cũng chọn chiếc đồng hồ bấm giờ này――",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "えっ？　トレーナーさんも\nこのストップウォッチを――"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Khoan đã ạ. ......Chẳng lẽ, là vì em......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……待ってください。\n……もしかして、私のために……。",
+      "choice_data_list": [
+        "......Bị em nhìn thấu ngay rồi nhỉ",
+        "......Bị em phát hiện ngay mất rồi"
+      ],
+      "jpchoice_data_list": [
+        "……すぐばれたな",
+        "……すぐばれたね"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Em hiểu chứ ạ. Anh vẫn luôn dịu dàng như vậy.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……わかりますよ。\n相変わらず、優しい人ですね。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nhưng mà em vẫn muốn tặng anh món quà do chính tay mình chọn. Vì đây là dấu ấn của lòng biết ơn ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ですがやはり、私から貴方のための品を\n贈らせていただきたいんです。\nこれは、感謝の印ですから。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Tấm lòng đó của anh em rất vui, nhưng mà――",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……そのお気持ちは嬉しいのですが――",
+      "choice_data_list": [
+        "Coi niềm vui đó là món quà của em đi"
+      ],
+      "jpchoice_data_list": [
+        "その嬉しさを贈り物ということに"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "............Ư.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "…………っ。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Em, hiểu rồi ạ. Vậy thì em xin phép được nhận lấy lòng tốt của anh......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……わかり、ました。\nそれでは、ご厚意に甘えさせて\nいただきます……。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Em sẽ trân trọng và sử dụng thật cẩn thận ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "大事に、使わせていただきますね。"
+    },
+    {
+      "name": "",
+      "text": "Thấy em ấy vui thế là tốt rồi, thế là tôi bảo Eishin Flash đứng đợi rồi đi thanh toán trước.",
+      "jpname": "モノローグ",
+      "jptext": "喜んでもらえてよかった、ということで、\nエイシンフラッシュに待っていてもらい、\nひとまず会計に向かった。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "............ ......A, cái này......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "…………。\n……あっ、これ……。"
+    },
+    {
+      "name": "",
+      "text": "Vừa bước ra khỏi cửa hàng, tôi liền trao món quà cho Eishin Flash.",
+      "jpname": "モノローグ",
+      "jptext": "店を出て早速、エイシンフラッシュへ\nプレゼントを渡した。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Cảm ơn anh rất nhiều ạ. Trainer-san.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……ありがとうございます。\nトレーナーさん。",
+      "choice_data_list": [
+        "Vậy mình về thôi nhé"
+      ],
+      "jpchoice_data_list": [
+        "じゃあ、帰ろうか"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Xin anh đợi một chút ạ. Trước khi về――",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……待ってください。その前に――"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Xin anh hãy nhận lấy thứ này ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "これを、受け取ってください。",
+      "choice_data_list": [
+        "Cái này là......?"
+      ],
+      "jpchoice_data_list": [
+        "これは……？"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Anh thử mở ra xem đi ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……開けてみてください。"
+    },
+    {
+      "name": "",
+      "text": "Được em ấy giục, tôi mở ra...... bên trong là một chiếc khung ảnh.",
+      "jpname": "モノローグ",
+      "jptext": "促されて開くと……\n中には、写真立てが入っていた。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Quả nhiên, em cũng muốn tặng anh một thứ có thể lưu giữ lại thành hình hài.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……やはり、私からも\n形に残るものを贈りたくて。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Và có một tấm ảnh em rất muốn đặt vào khung ảnh đó ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "その写真立てには、\n飾っていただきたい写真があるんです。",
+      "choice_data_list": [
+        "Ảnh gì vậy?"
+      ],
+      "jpchoice_data_list": [
+        "どんな写真？"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Chính là tấm ảnh kỷ niệm chiến thắng cuộc đua của em và anh đấy ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "私と貴方の、レース勝利記念の写真、です。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đó mới chính là minh chứng cho việc em đã hoàn thành trọn vẹn bổn phận của mình―― và em nghĩ nó sẽ là món quà khiến anh vui nhất.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "それこそが、私が成すべき務めを\n果たした証であり――貴方に、最も\n喜んでいただける贈り物となると思います。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Fufu. Anh hãy mong chờ nhé――",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……ふふ。楽しみにしていてください――"
+    },
+    {
+      "name": "",
+      "text": "Nhận được món quà tuyệt vời từ Eishin Flash, tôi lại một lần nữa tự hứa cả hai sẽ cùng nhau cố gắng.",
+      "jpname": "モノローグ",
+      "jptext": "エイシンフラッシュから素敵なプレゼントを\n受け取り、また2人で頑張っていこうと\n改めて誓ったのだった。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Gì cũng được...... sao ạ. Thế nhưng, em vẫn muốn chọn món đồ khiến anh hài lòng nhất――",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "なんでも……ですか。\nしかし、やはり最も喜んでいただける品を\n選びたいですから――"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "――Ưm. Đây quả là bài toán khó đấy ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "――ううん。難しい問題ですね。",
+      "choice_data_list": [
+        "Em không cần phải nghĩ sâu quá đâu――"
+      ],
+      "jpchoice_data_list": [
+        "そんなに深く考えなくても――"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "――Xin anh chờ một lát ạ. Trong vòng 12 phút 30 giây, em nhất định sẽ tìm ra món quà tốt nhất dành cho anh.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "――少々お待ちください。\n12分30秒以内に、きっと貴方にとって\nベストの品を見つけてまいりますので。"
+    },
+    {
+      "name": "",
+      "text": "......Nói xong câu đó, Eishin Flash liền đi mất chẳng kịp để tôi ngăn lại.",
+      "jpname": "モノローグ",
+      "jptext": "……エイシンフラッシュはそう言うと、\n止める間もなく行ってしまった。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Còn 7 phút 18 giây. Ưm―― mãi vẫn chưa thấy món nào thật ưng ý......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……あと7分18秒。\nううん――なかなかこれといった品は……。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "――Không được nóng vội. toi, toi, toi...... Phải kiểm tra sơ đồ tầng rồi sắp xếp lại suy nghĩ――",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "――焦ってはダメ。toi,toi,toi……\nフロアの地図を確認して考えを――"
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "A~! Đúng là Flash-san thật này! Chào nhé~♪ Trùng hợp quá đi~!",
+      "jpname": "スマートファルコン",
+      "jptext": "あーっ！　やっぱりフラッシュさんだ！\nやっほ～♪　偶然だね～！"
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "......Ủa khoan? Flash-san đi một mình à? Nhớ sáng nay cậu bảo có hẹn đi chơi với Trainer-san mà......",
+      "jpname": "スマートファルコン",
+      "jptext": "……ってあれ？　フラッシュさん1人？\n確か朝、今日はトレーナーさんと\nお出かけの予定だって……。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "――Falcon-san. Đúng là vậy, nhưng mà thực ra lúc này――",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "――ファルコンさん。\nそうなんですが、実は今――"
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "À ra vậy ra vậy~...... quà tặng cho Trainer-san ha~.",
+      "jpname": "スマートファルコン",
+      "jptext": "なるほどなるほど～……\nトレーナーさんへのプレゼントね～。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "――Trước đây Trainer-san từng bảo thích chiếc chén trà gốm Arita chiếu trên tivi......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "――以前トレーナーさんは\nテレビに出た有田焼の湯呑を\n良いと仰っていたことがありました……。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Lúc xem chương trình về Bắc Âu, anh ấy cũng từng khen một chiếc đèn bàn trông rất tinh tế――",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……北欧特集の番組の時は\nテーブルランプをおしゃれだと\n仰ったこともありましたね――"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nếu vậy thì đáp án suy luận ra sẽ là...... Không, ngoài ra còn―― ưm......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "となると、推測される答えは……。\nいえ、他にも――ううん……。"
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Ư, ư~m...... Hình như cậu hơi nghĩ quá lên rồi đấy?",
+      "jpname": "スマートファルコン",
+      "jptext": "う、うう～ん……\nちょっと考えすぎじゃないかな？"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đúng là mình đang bị bế tắc rồi...... Thời gian chỉ còn 5 phút 28 giây. Liệu có thể tìm được món phù hợp nhất không đây......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "確かに、詰まってしまっています……。\n時間はあと5分28秒。果たして最適な品を\n見つけることができるか……。"
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Ưm~...... để xem nào. Flash-san à, những lúc thế này nhé――",
+      "jpname": "スマートファルコン",
+      "jptext": "ん～……そうだなあ。\nフラッシュさん、こういう時はね――"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "――Để anh phải chờ lâu rồi ạ. Trainer-san.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "――お待たせいたしました。\nトレーナーさん。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đây là...... quà dành cho anh ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "これが……貴方への贈り物です。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Bên trong là...... bánh ngọt ạ. Với tư cách là con gái của chủ tiệm bánh, em đã mua nó ở một cửa hàng mà em có thể tự tin giới thiệu.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "中身は……ケーキです。\nケーキ屋の娘として、自信を持って\nおすすめできる店で買いました。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Chắc hẳn, à...... về hương vị thì em nghĩ sẽ làm anh hài lòng ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "きっと、その……味には、\nご満足いただけるかと、思うのですが。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "............À thì. Anh có thích không ạ?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "…………その。\n喜んでいただけた、でしょうか？",
+      "choice_data_list": [
+        "Tất nhiên rồi!"
+      ],
+      "jpchoice_data_list": [
+        "もちろん！"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......! May quá rồi......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……！　よかった……。"
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "――Ồ~! Vậy là anh ấy vui lắm rồi ha! Tuyệt quá đi! Flash-san!",
+      "jpname": "スマートファルコン",
+      "jptext": "――おお～！　じゃあ喜んでもらえたんだ！\nやったね！　フラッシュさん！"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đúng vậy...... đúng hệt như lời khuyên mà Falcon-san đã cho mình vậy.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "はい……ファルコンさんにいただいた\nアドバイス通りでした。"
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "He he~, thấy chưa nào~. Những lúc thế này, điều quan trọng đâu phải là đi tìm một đáp án đạt điểm 100 tuyệt đối đâu.",
+      "jpname": "スマートファルコン",
+      "jptext": "むっふっふ～、そうでしょ～。\nこういう時に大事なのは、100点満点の\n答えを探すことじゃないんだよね。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Điều quan trọng nhất chính là truyền đạt trọn vẹn tấm lòng chân thành của mình. Đúng thật là như thế nhỉ......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "最も大事なのは、自分の真心を伝えること。\nまさに、その通りでしたね……。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Không biết giờ này anh ấy có đang thưởng thức thật ngon lành không...... mong là vậy.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "今ごろ、美味しく食べてもらえていたら\n……いいな。"
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+{
+  "title": "Bậc thầy kim châm 'an tâm nhaaa' xuất☆hiện",
+  "jptitle": "あんし～ん笹針師、参☆上",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "Một ngày nọ, khi tôi đưa <chrname> đến phòng y tế để kiểm tra tình trạng cơ thể thì――",
+      "jpname": "モノローグ",
+      "jptext": "ある日、<chrname>の体の調子を\n見てもらうため、保健室へやって来ると――"
+    },
+    {
+      "name": "???",
+      "text": "À, vâng vâng! Quý kha... nhầm, học viên đây rồi!",
+      "jpname": "？？？",
+      "jptext": "あっ、はいはーい！　お客さ……じゃない、\n生徒さんね！"
+    },
+    {
+      "name": "???",
+      "text": "Chấn thương? Bệnh tật? Hay chăm sóc tâm lý? Thôi thì cứ giao hết cả cục cho tôi lo!",
+      "jpname": "？？？",
+      "jptext": "ケガ？　病気？　それともメンタルケア？\nま、ぜーんぶドドンと任せちゃってよ！",
+      "choice_data_list": [
+        "......Cô là ai thế!?"
+      ],
+      "jpchoice_data_list": [
+        "……誰ですか！？"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "Hả? Đương nhiên đang ở trong phòng y tế thì... chắc là cô y tế có hơi hướm kỳ ảo một tí? Kiểu vậy đó?",
+      "jpname": "？？？",
+      "jptext": "え？　そりゃー保健室にいるんだから……\nちょっぴりファンタスティックな保健の先生？\n的な？",
+      "choice_data_list": [
+        "Không phải đâu nhỉ......?"
+      ],
+      "jpchoice_data_list": [
+        "違いますよね……？"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "Ahaha, quả nhiên không lừa nổi cậu à. Đành giới thiệu đàng hoàng bình thường vậy nhé.",
+      "jpname": "？？？",
+      "jptext": "あっはっは、さすがに騙されないか。\nやっぱ普通に名乗る感じでいくわね。"
+    },
+    {
+      "name": "???",
+      "text": "Khụ! Chẳng giấu gì mọi người, chính tôi đây là――",
+      "jpname": "？？？",
+      "jptext": "ぉほん！　何を隠そう、このあたしこそ――"
+    },
+    {
+      "name": "???",
+      "text": "Vị cứu tinh (có lẽ) dẫn lối cho bao Mã Nương! Bậc thầy kim châm huyền thoại (tự phong) sở hữu đôi tay kỳ diệu!",
+      "jpname": "？？？",
+      "jptext": "数多のウマ娘を（たぶん）導く救世主！\n奇跡の腕を持つ（自称）伝説的笹針師！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Tên tôi là 'Anshinzawa Sasami'!! Wao, an tâm nhaaa~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "その名も、『安心沢　刺々美』よっ！！\nワォ、あんし～ん☆",
+      "choice_data_list": [
+        "............"
+      ],
+      "jpchoice_data_list": [
+        "…………"
+      ],
+      "color_text_info_list": [
+        "Anshinzawa Sasami"
+      ],
+      "jpcolor_text_info_list": [
+        "安心沢　刺々美"
+      ]
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Êê~? Có thật không vậy~~?",
+      "jpname": "マヤノトップガン",
+      "jptext": "ええ～？　ほんとかなぁ～～？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Wao, trông cứ như không an tâm tí nào vậy~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "ワォ、あんし～んしてなさそ～う☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Thôi nào thôi nào, tạm gác sang một bên đã. Giới thiệu xong rồi, châm phập một phát luôn nhé?",
+      "jpname": "安心沢刺々美",
+      "jptext": "まあまあまあまあ、とりあえずね。\n自己紹介も済んだし、ブスッといっとく？"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Kh-không đâu...... Không phải... không phải em sợ đâu nhé! Tại em ghét bị đau lắm!",
+      "jpname": "マヤノトップガン",
+      "jptext": "い、いかない……別に……別に怖くないけど！\n痛いのはやだもんっ！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Ahaha! Không cần phải sợ đâu nhé? Chỉ dùng cây kim châm bí truyền chọc nhẹ vào kiểu bí huyệt thôi mà.",
+      "jpname": "安心沢刺々美",
+      "jptext": "あっはっは！　怖がらなくていいのよ？\n秘伝の笹針でちょっと秘孔的なのを突くだけ。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Rồi sau đó ấy à, đảm bảo tiến bộ vù vù... ầm ầm... nói chung là kinh khủng khiếp luôn đấy!",
+      "jpname": "安心沢刺々美",
+      "jptext": "そしたらもー、メキメキと……モリモリと……\nとにかくすんんんごいことになるんだから！",
+      "choice_data_list": [
+        "(Đáng ngờ cực kỳ......)"
+      ],
+      "jpchoice_data_list": [
+        "（ものすごく怪しい……）"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "À! Nói trước là không hề đáng ngờ đâu nhé! Chưa từng thất bại lần nào đâu đấy!",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ！　言っとくけど怪しくないわよ！\n失敗したことなんか1度もないんだから！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Sư phụ tôi ấy.",
+      "jpname": "安心沢刺々美",
+      "jptext": "……師匠は。",
+      "choice_data_list": [
+        "'Sư phụ' cơ à!?"
+      ],
+      "jpchoice_data_list": [
+        "師匠『は』！？"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Thôi nào, với tôi đây cũng là công việc đầu tiên nên xét rộng ra thì chưa từng thất bại bao giờ đâu!",
+      "jpname": "安心沢刺々美",
+      "jptext": "まーまーあたしだってこれが初仕事なんだし\n広義じゃ失敗したことないわよ！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Tôi còn có kinh nghiệm suốt 10 năm pha trà... nhầm, tu luyện dưới trướng vị sư phụ huyền thoại nữa cơ mà.",
+      "jpname": "安心沢刺々美",
+      "jptext": "伝説の師匠の元で10年もの間お茶くみ……\nじゃない、修行した経験もあるんだから。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Wao, an tâm nhaaa~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "ワォ、あんし～ん☆",
+      "choice_data_list": [
+        "(Đáng ngờ đến mức tỏa hào quang luôn......!)"
+      ],
+      "jpchoice_data_list": [
+        "（迸るほどに怪しい……！）"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Quả nhiên không thể nghe theo mấy lời này được. Tôi định đưa <chrname> rời đi thì――",
+      "jpname": "モノローグ",
+      "jptext": "さすがにこんな話に乗るわけにはいかない。\n<chrname>を連れ、\n出て行こうとしたのだが――"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Ch-chờ đã, chờ đã chờ đã, chờ một chút đi mà!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ま、待って待って待って、待ってってば！！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Em là Mayano Top Gun-chan đúng không!? Mã Nương thiên tài ngây thơ hồn nhiên, luôn chạy vì giấc mơ lấp lánh rực rỡ!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "あなたマヤノトップガンちゃんでしょっ！？\n天真爛漫！　キラキラを夢見て走る\n天才肌ウマ娘っ！！",
+      "choice_data_list": [
+        "......Cô biết em ấy à"
+      ],
+      "jpchoice_data_list": [
+        "……知ってるんですか"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Biết chứ sao không! Tôi có xem mà!! Tôi là fan đấy!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "そりゃ知ってるわよ！　見たもの！！\nファンだものっ！！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Tôi tới đây để cổ vũ cho hai người đó! Dù thế này thôi nhưng tôi thực sự muốn giúp sức đấy!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "あたし、あなたたちを応援しに来たの！\n手助けしに来たのよ、これでもっ！！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Thế nên làm ơn đi mà~~~!! Cho tôi một cơ hội đi~~!",
+      "jpname": "安心沢刺々美",
+      "jptext": "だからお願いぃ～～～！！\nあたしにチャンスをちょうだいよぉ～！！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Ư...... Trông hơi tội nghiệp thật. Với lại cô ấy cũng bảo là fan của Maya nữa......!",
+      "jpname": "マヤノトップガン",
+      "jptext": "うっ……ちょっぴりかわいそう。\nそれに、マヤのファンだって言うし……！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Làm ơn đi làm ơn đi mà! Tôi cho chọn cả vị trí bí huyệt luôn đấy!",
+      "jpname": "安心沢刺々美",
+      "jptext": "お願いお願いお願いっ！\n秘孔の場所も選ばせてあげるから！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Tuyệt đối không thất bại đâu mà~!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ぜ～ったい失敗しないからぁ～！！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Có lẽ thế.",
+      "jpname": "安心沢刺々美",
+      "jptext": "……多分。",
+      "choice_data_list": [
+        "'Có lẽ' á!?"
+      ],
+      "jpchoice_data_list": [
+        "多分！？"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "À không, kiểu chắc chắn gần sát với có lẽ? Đại khái vậy? ......Thôi bỏ qua mấy chi tiết nhỏ nhặt đi!",
+      "jpname": "安心沢刺々美",
+      "jptext": "あーいや多分に程近い絶対？　みたいな？\n……まあ細かいことはいいのよ！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Quan trọng hơn là cậu định nhắm vào bí huyệt nào!? Tăng năng lực, tăng sức khỏe...... hay tăng cả sức hấp dẫn nữa nha~!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "それよりどんな秘孔を狙っちゃう！？\n能力アップに健康度アップ……\n魅力アップな～んてのもあるわよ！！"
+    },
+    {
+      "name": "",
+      "text": "......Dù thoang thoảng mùi nguy hiểm kinh khủng, nhưng biết đâu lại có hiệu quả thần kỳ thật thì sao...... không chừng đấy.",
+      "jpname": "モノローグ",
+      "jptext": "……恐ろしく危険な香りもするのだが、\nひょっとするとすごい効果が出る可能性も\nなくはない……かもしれない。"
+    },
+    {
+      "name": "",
+      "text": "Nên làm thế nào đây......?",
+      "jpname": "モノローグ",
+      "jptext": "どうしようか……？",
+      "choice_data_list": [
+        "Nhắm vào bí huyệt giúp trở thành Mã Nương mạnh mẽ",
+        "Nhắm vào bí huyệt giúp chiến thắng cuộc đua",
+        "Nhắm vào bí huyệt giúp khỏe mạnh dồi dào",
+        "Nhắm vào bí huyệt tăng sức hấp dẫn",
+        "Thấy bất an nên thôi vậy"
+      ],
+      "jpchoice_data_list": [
+        "強いウマ娘になれる秘孔を狙う",
+        "レースで勝てる秘孔を狙う",
+        "元気で健康になれる秘孔を狙う",
+        "魅力アップの秘孔を狙う",
+        "不安なのでやめておく"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Hừm hừm, 'bí huyệt giúp trở thành Mã Nương mạnh mẽ' nhỉ!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ほむほむ、\n『強いウマ娘になれる秘孔』ね！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Vậy tôi châm phập một phát nhé? Được chứ? ......Chắc chắn 100% là được chứ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃあブスッといくわよ？　いいのね？\n……本ッッッッッッッ当に、いいのね？",
+      "choice_data_list": [
+        "Có",
+        "Không"
+      ],
+      "jpchoice_data_list": [
+        "はい",
+        "いいえ"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "OK OK cứ để tôi lo! Kim châm hãy hiện ra! Bí huyệt hãy lộ diện!",
+      "jpname": "安心沢刺々美",
+      "jptext": "おっけーおっけー任しといて！\n出でよ笹針！　見つかれ秘孔！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Nào thả lỏng ra nhé~...... Wao, an tâm nhaaa~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "さあ力を抜いて～……ワォ、あんし～ん☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Phập một phát nào!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ブスッとな！！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Áu......!?",
+      "jpname": "マヤノトップガン",
+      "jptext": "あうっ……！？"
+    },
+    {
+      "name": "",
+      "text": "Châm phập đại thành công!",
+      "jpname": "モノローグ",
+      "jptext": "ブスッと大成功！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Nghe này nghe này, Trainer-chan!",
+      "jpname": "マヤノトップガン",
+      "jptext": "聞いて聞いて、トレーナーちゃん！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "À nha à nha, người em cứ bồng bềnh nhẹ tênh ấy~! Có khi em sẽ chạy lấp lánh hơn bình thường nữa đấy~☆",
+      "jpname": "マヤノトップガン",
+      "jptext": "あのねあのね、体がフワフワ～ってするの！\nいつもよりキラキラって走れちゃうかもー☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Hả, thành công rồi? Thật á!? Ơ!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "……えっ、成功？　マジ！？　え！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Không thể tin nổi~~~!! Tôi đã làm kiểu gì thế nhỉ~?!?! Đúng là thiên tài mà~~~~!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "うっそ～～～！！\nあたし、どうやったんだろ～！？！？\n天才～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "<chrname> tràn đầy sức mạnh khác hẳn trước kia!",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は見違えるほど\n力をみなぎらせていた！"
+    },
+    {
+      "name": "",
+      "text": "Có vẻ như em ấy đã nắm bắt được tiềm năng mới. Tôi cảm nhận được em ấy vừa tiến thêm một bước lớn tới ước mơ......!",
+      "jpname": "モノローグ",
+      "jptext": "どうやら可能性を掴み取ったようだ。\n夢に向けて大きく前進したのを感じた……！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Trainer-cha~n......",
+      "jpname": "マヤノトップガン",
+      "jptext": "トレーナーちゃぁ～ん……。"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Sao thấy kỳ kỳ lắm anh ơi~...... Người em cứ mềm nhũn... ra ấy~......",
+      "jpname": "マヤノトップガン",
+      "jptext": "なんか変だよぉ～……。\n体がね、へにゃ～って……するのぉ～……。"
+    },
+    {
+      "name": "",
+      "text": "<chrname> xuống phong độ thấy rõ......",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、目に見えて\n調子を崩していた……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "À~...... ờ thì, cái đó... nhỉ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ～……まあ、その……ね？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Wao, tạm biệt nhaaa~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、さようなら～☆"
+    },
+    {
+      "name": "",
+      "text": "Tôi vô cùng hối hận vì đã tin vào lời mời mọc đáng ngờ kia......",
+      "jpname": "モノローグ",
+      "jptext": "怪しい誘いになど乗るべきでなかった……と、\n大いに後悔したのだった。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Hừm hừm, 'nhắm vào bí huyệt giúp chiến thắng cuộc đua' nhỉ!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ほむほむ、\n『レースで勝てる秘孔を狙う』ね！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Vậy tôi châm phập một phát nhé? Được chứ? ......Chắc chắn 100% là được chứ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃあブスッといくわよ？　いいのね？\n……本ッッッッッッッ当に、いいのね？",
+      "choice_data_list": [
+        "Có",
+        "Không"
+      ],
+      "jpchoice_data_list": [
+        "はい",
+        "いいえ"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "OK OK cứ để tôi lo! Kim châm hãy hiện ra! Bí huyệt hãy lộ diện!",
+      "jpname": "安心沢刺々美",
+      "jptext": "おっけーおっけー任しといて！\n出でよ笹針！　見つかれ秘孔！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Nào thả lỏng ra nhé~...... Wao, an tâm nhaaa~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "さあ力を抜いて～……ワォ、あんし～ん☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Phập một phát nào!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ブスッとな！！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Áu......!?",
+      "jpname": "マヤノトップガン",
+      "jptext": "あうっ……！？"
+    },
+    {
+      "name": "",
+      "text": "Châm phập đại thành công!",
+      "jpname": "モノローグ",
+      "jptext": "ブスッと大成功！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Nghe này nghe này, Trainer-chan!",
+      "jpname": "マヤノトップガン",
+      "jptext": "聞いて聞いて、トレーナーちゃん！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "À nha à nha, người em cứ bồng bềnh nhẹ tênh ấy~! Có khi em sẽ chạy lấp lánh hơn bình thường nữa đấy~☆",
+      "jpname": "マヤノトップガン",
+      "jptext": "あのねあのね、体がフワフワ～ってするの！\nいつもよりキラキラって走れちゃうかもー☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Hả, thành công rồi? Thật á!? Ơ!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "……えっ、成功？　マジ！？　え！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Không thể tin nổi~~~!! Tôi đã làm kiểu gì thế nhỉ~?!?! Đúng là thiên tài mà~~~~!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "うっそ～～～！！\nあたし、どうやったんだろ～！？！？\n天才～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Tôi cảm nhận được kỹ thuật của <chrname> đã tăng lên rõ rệt!",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>の技量が\n大きくアップしているのを感じた！"
+    },
+    {
+      "name": "",
+      "text": "Có vẻ như em ấy đã nắm bắt được tiềm năng mới. Tôi cảm nhận được em ấy vừa tiến thêm một bước lớn tới ước mơ......!",
+      "jpname": "モノローグ",
+      "jptext": "どうやら可能性を掴み取ったようだ。\n夢に向けて大きく前進したのを感じた……！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Trainer-cha~n......",
+      "jpname": "マヤノトップガン",
+      "jptext": "トレーナーちゃぁ～ん……。"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Sao thấy kỳ kỳ lắm anh ơi~...... Người em cứ mềm nhũn... ra ấy~......",
+      "jpname": "マヤノトップガン",
+      "jptext": "なんか変だよぉ～……。\n体がね、へにゃ～って……するのぉ～……。"
+    },
+    {
+      "name": "",
+      "text": "<chrname> xuống phong độ thấy rõ......",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、目に見えて\n調子を崩していた……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "À~...... ờ thì, cái đó... nhỉ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ～……まあ、その……ね？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Wao, tạm biệt nhaaa~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、さようなら～☆"
+    },
+    {
+      "name": "",
+      "text": "Tôi vô cùng hối hận vì đã tin vào lời mời mọc đáng ngờ kia......",
+      "jpname": "モノローグ",
+      "jptext": "怪しい誘いになど乗るべきでなかった、と\n大いに後悔したのだった……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Hừm hừm, 'nhắm vào bí huyệt giúp khỏe mạnh dồi dào' nhỉ!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ほむほむ、\n『元気で健康になれる秘孔を狙う』ね！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Vậy tôi châm phập một phát nhé? Được chứ? ......Chắc chắn 100% là được chứ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃあブスッといくわよ？　いいのね？\n……本ッッッッッッッ当に、いいのね？",
+      "choice_data_list": [
+        "Có",
+        "Không"
+      ],
+      "jpchoice_data_list": [
+        "はい",
+        "いいえ"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "OK OK cứ để tôi lo! Kim châm hãy hiện ra! Bí huyệt hãy lộ diện!",
+      "jpname": "安心沢刺々美",
+      "jptext": "おっけーおっけー任しといて！\n出でよ笹針！　見つかれ秘孔！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Nào thả lỏng ra nhé~...... Wao, an tâm nhaaa~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "さあ力を抜いて～……ワォ、あんし～ん☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Phập một phát nào!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ブスッとな！！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Áu......!?",
+      "jpname": "マヤノトップガン",
+      "jptext": "あうっ……！？"
+    },
+    {
+      "name": "",
+      "text": "Châm phập đại thành công!",
+      "jpname": "モノローグ",
+      "jptext": "ブスッと大成功！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Nghe này nghe này, Trainer-chan!",
+      "jpname": "マヤノトップガン",
+      "jptext": "聞いて聞いて、トレーナーちゃん！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "À nha à nha, người em cứ bồng bềnh nhẹ tênh ấy~! Có khi em sẽ chạy lấp lánh hơn bình thường nữa đấy~☆",
+      "jpname": "マヤノトップガン",
+      "jptext": "あのねあのね、体がフワフワ～ってするの！\nいつもよりキラキラって走れちゃうかもー☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Hả, thành công rồi? Thật á!? Ơ!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "……えっ、成功？　マジ！？　え！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Không thể tin nổi~~~!! Tôi đã làm kiểu gì thế nhỉ~?!?! Đúng là thiên tài mà~~~~!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "うっそ～～～！！\nあたし、どうやったんだろ～！？！？\n天才～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "Toàn thân <chrname> rạng rỡ, căng tràn sức sống như sắp tỏa sáng! Năng lượng khỏe mạnh đang tuôn trào......!",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>の全身が、今にも\n光り輝きそうなほどツヤツヤしていた！\n健康的なエネルギーが迸っている……！"
+    },
+    {
+      "name": "",
+      "text": "Có vẻ như em ấy đã nắm bắt được tiềm năng mới. Tôi cảm nhận được em ấy vừa tiến thêm một bước lớn tới ước mơ......!",
+      "jpname": "モノローグ",
+      "jptext": "どうやら可能性を掴み取ったようだ。\n夢に向けて大きく前進したのを感じた……！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Trainer-cha~n......",
+      "jpname": "マヤノトップガン",
+      "jptext": "トレーナーちゃぁ～ん……。"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Sao thấy kỳ kỳ lắm anh ơi~...... Người em cứ mềm nhũn... ra ấy~......",
+      "jpname": "マヤノトップガン",
+      "jptext": "なんか変だよぉ～……。\n体がね、へにゃ～って……するのぉ～……。"
+    },
+    {
+      "name": "",
+      "text": "<chrname> xuống phong độ thấy rõ......",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、目に見えて\n調子を崩していた……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "À~...... ờ thì, cái đó... nhỉ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ～……まあ、その……ね？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Wao, tạm biệt nhaaa~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、さようなら～☆"
+    },
+    {
+      "name": "",
+      "text": "Tôi vô cùng hối hận vì đã tin vào lời mời mọc đáng ngờ kia......",
+      "jpname": "モノローグ",
+      "jptext": "怪しい誘いになど乗るべきでなかった、と\n大いに後悔したのだった……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Hừm hừm, 'nhắm vào bí huyệt tăng sức hấp dẫn' nhỉ!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ほむほむ、\n『魅力アップの秘孔を狙う』ね！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Vậy tôi châm phập một phát nhé? Được chứ? ......Chắc chắn 100% là được chứ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃあブスッといくわよ？　いいのね？\n……本ッッッッッッッ当に、いいのね？",
+      "choice_data_list": [
+        "Có",
+        "Không"
+      ],
+      "jpchoice_data_list": [
+        "はい",
+        "いいえ"
+      ]
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "OK OK cứ để tôi lo! Kim châm hãy hiện ra! Bí huyệt hãy lộ diện!",
+      "jpname": "安心沢刺々美",
+      "jptext": "おっけーおっけー任しといて！\n出でよ笹針！　見つかれ秘孔！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Nào thả lỏng ra nhé~...... Wao, an tâm nhaaa~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "さあ力を抜いて～……ワォ、あんし～ん☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Phập một phát nào!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ブスッとな！！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Áu......!?",
+      "jpname": "マヤノトップガン",
+      "jptext": "あうっ……！？"
+    },
+    {
+      "name": "",
+      "text": "Châm phập đại thành công!",
+      "jpname": "モノローグ",
+      "jptext": "ブスッと大成功！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Nghe này nghe này, Trainer-chan!",
+      "jpname": "マヤノトップガン",
+      "jptext": "聞いて聞いて、トレーナーちゃん！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "À nha à nha, người em cứ bồng bềnh nhẹ tênh ấy~! Có khi em sẽ chạy lấp lánh hơn bình thường nữa đấy~☆",
+      "jpname": "マヤノトップガン",
+      "jptext": "あのねあのね、体がフワフワ～ってするの！\nいつもよりキラキラって走れちゃうかもー☆"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Hả, thành công rồi? Thật á!? Ơ!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "……えっ、成功？　マジ！？　え！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Không thể tin nổi~~~!! Tôi đã làm kiểu gì thế nhỉ~?!?! Đúng là thiên tài mà~~~~!!",
+      "jpname": "安心沢刺々美",
+      "jptext": "うっそ～～～！！\nあたし、どうやったんだろ～！？！？\n天才～～～～！！"
+    },
+    {
+      "name": "",
+      "text": "<chrname> tỏa ra sức hút khiến ai đi ngang qua cũng muốn ngoái lại nhìn!",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、道行く誰もが\n振り返りたくなる魅力を溢れさせていた！"
+    },
+    {
+      "name": "",
+      "text": "Có vẻ như em ấy đã nắm bắt được tiềm năng mới. Tôi cảm nhận được em ấy vừa tiến thêm một bước lớn tới ước mơ......!",
+      "jpname": "モノローグ",
+      "jptext": "どうやら可能性を掴み取ったようだ。\n夢に向けて大きく前進したのを感じた……！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Trainer-cha~n......",
+      "jpname": "マヤノトップガン",
+      "jptext": "トレーナーちゃぁ～ん……。"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Sao thấy kỳ kỳ lắm anh ơi~...... Người em cứ mềm nhũn... ra ấy~......",
+      "jpname": "マヤノトップガン",
+      "jptext": "なんか変だよぉ～……\n体がね、へにゃ～って……するのぉ～……。"
+    },
+    {
+      "name": "",
+      "text": "<chrname> xuống phong độ thấy rõ......",
+      "jpname": "モノローグ",
+      "jptext": "<chrname>は、目に見えて\n調子を崩していた……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "À~...... ờ thì, cái đó... nhỉ?",
+      "jpname": "安心沢刺々美",
+      "jptext": "あ～……まあ、その……ね？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Wao, tạm biệt nhaaa~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、さようなら～☆"
+    },
+    {
+      "name": "",
+      "text": "Tôi vô cùng hối hận vì đã tin vào lời mời mọc đáng ngờ kia......",
+      "jpname": "モノローグ",
+      "jptext": "怪しい誘いになど乗るべきでなかった、と\n大いに後悔したのだった……。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Hả!? Đ-đừng nói thế chứ~......",
+      "jpname": "安心沢刺々美",
+      "jptext": "ええ！？　そ、そう言わずに～……。",
+      "choice_data_list": [
+        "Thôi bỏ qua đi",
+        "Nghĩ lại xem nào"
+      ],
+      "jpchoice_data_list": [
+        "やめておく",
+        "考え直す"
+      ]
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "――Này cô kia! Cô xâm nhập trái phép vào học viện đấy à!?",
+      "jpname": "駿川たづな",
+      "jptext": "――こらっ、あなた！\n学園に不法侵入しましたねっ！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Ái chà!? Chết rồi, bị phát hiện mất!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ぎゃはー！？　やば、見つかった！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Wao, rút lui thôi~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、退散～☆"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "Ơ!? Đ-đứng lại đã nào!!",
+      "jpname": "駿川たづな",
+      "jptext": "あ！？　ま、待ちなさぁーいっ！！"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Ưm...... Chị ấy trông tiếc hùi hụi nhưng biết sao được nhỉ.",
+      "jpname": "マヤノトップガン",
+      "jptext": "うーん……お姉さん残念そうだったけど、\n仕方ないよねっ。"
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Mình đã hứa là chính đôi tay của Trainer-chan sẽ làm Maya trở nên lấp lánh rồi mà♪",
+      "jpname": "マヤノトップガン",
+      "jptext": "トレーナーちゃんの手で、マヤを\nキラキラにするって……約束したもんね♪",
+      "choice_data_list": [
+        "Ừ, đúng vậy",
+        "Ừ, đúng nhỉ"
+      ],
+      "jpchoice_data_list": [
+        "だな",
+        "だね"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Anshinzawa rốt cuộc là ai vậy nhỉ...... Có nghĩ cũng chẳng ra được gì nên tôi quyết định quên luôn chuyện hôm nay.",
+      "jpname": "モノローグ",
+      "jptext": "安心沢とは何者だったのか……\n考えても仕方がなさそうなので、\n今日の一件は忘れることにした。"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Ối chà, bấm nhầm rồi à? Thôi chuyện đó cũng hay xảy ra lắm mà!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ありゃま、間違えちゃった？\nまーあるある、あるわよねーそういうの！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Vậy nói lại cho tôi nghe nào. Cậu định nhắm vào bí huyệt nào đây!?",
+      "jpname": "安心沢刺々美",
+      "jptext": "じゃ、もう1回教えてちょーだいな。\nどの秘孔狙っちゃう！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Câu giờ quá đi~! Ấy mà khoan đã, tốn nhiều thời gian thế này thì――",
+      "jpname": "安心沢刺々美",
+      "jptext": "焦らすわね～！？\nいやでも待って、こんな時間かけてると――"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "――Này cô kia! Cô xâm nhập trái phép vào học viện đấy à!?",
+      "jpname": "駿川たづな",
+      "jptext": "――こらっ、あなた！\n学園に不法侵入しましたねっ！？"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "Ái chà!? Chết rồi, bị phát hiện mất!",
+      "jpname": "安心沢刺々美",
+      "jptext": "ぎゃはー！？　やば、見つかった！"
+    },
+    {
+      "name": "Anshinzawa Sasami",
+      "text": "......Wao, rút lui thôi~☆",
+      "jpname": "安心沢刺々美",
+      "jptext": "……ワォ、退散～☆"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "Ơ!? Đ-đứng lại đã nào!!",
+      "jpname": "駿川たづな",
+      "jptext": "あ！？　ま、待ちなさぁーいっ！！"
+    },
+    {
+      "name": "",
+      "text": "......Mải phân vân mãi, cuối cùng mọi chuyện lại trôi qua lãng xẹt.",
+      "jpname": "モノローグ",
+      "jptext": "……いつまでも悩んでいたら、\nなんだかうやむやになってしまった。"
+    },
+    {
+      "name": "",
+      "text": "Chẳng hiểu rốt cuộc chuyện gì vừa xảy ra...... Tôi và <chrname> nhìn nhau rồi cùng nghiêng đầu thắc mắc.",
+      "jpname": "モノローグ",
+      "jptext": "いったいなんだったのか……\n<chrname>と顔を見合わせ、\n首をひねるのだった。"
+    }
+  ]
+}

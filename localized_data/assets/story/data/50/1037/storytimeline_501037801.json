@@ -1,0 +1,418 @@
+{
+  "title": "Khoảng thời gian ấy là một món quà",
+  "jptitle": "その時間は贈り物",
+  "text_block_list": [
+    {
+      "name": "",
+      "text": "——Sắp đến White Day rồi. Tôi muốn tặng Eishin Flash một món quà đáp lễ......",
+      "jpname": "モノローグ",
+      "jptext": "――もうすぐ、ホワイトデーだ。\nエイシンフラッシュに\n何かお返しをしたいのだが……。",
+      "choice_data_list": [
+        "Ưm......"
+      ],
+      "jpchoice_data_list": [
+        "うう～ん……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Mấy ngày nay tôi cứ lướt các cửa hàng trực tuyến mãi mà chẳng ưng được món nào. Quả nhiên vẫn nên ra tận tiệm chọn trực tiếp——",
+      "jpname": "モノローグ",
+      "jptext": "ここ数日ネットショップを眺めているが\nどれも、しっくりこない。やはりここは\n実際に店に行って選んだほうが――"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Trainer-san, nãy giờ anh cứ rên rỉ vì chuyện gì vậy ạ?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "トレーナーさん、\n先ほどからなにを唸っているのですか？",
+      "choice_data_list": [
+        "Á! Em ở đây à!?",
+        "Ôi! Em ở đây từ nãy sao!?"
+      ],
+      "jpchoice_data_list": [
+        "うわっ！いたのか！？",
+        "うわっ！いたの！？"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Em vẫn ở đây suốt mà. Em có gọi anh mấy lần rồi nhưng không thấy anh phản hồi......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ずっといました。\n何度か声をかけたのですが、\n反応がなく……。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Thế rốt cuộc có chuyện gì vậy ạ?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "それで、どうなさったんですか？",
+      "choice_data_list": [
+        "K-không sao! Chẳng có gì đâu!"
+      ],
+      "jpchoice_data_list": [
+        "だ、大丈夫！なんでもないよ！"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nein, trông anh chẳng giống vậy chút nào đâu ạ. Cử chỉ của anh nói thẳng ra là rất đáng ngờ đấy.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "Nein,とてもそうは見えません。\n挙動も、はっきり言って不審でしたよ。",
+      "choice_data_list": [
+        "......Dù sao cũng không có gì đâu! Anh đi đây!"
+      ],
+      "jpchoice_data_list": [
+        "……とにかくなんでもないから！じゃ！"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Ơ, khoan đã......!?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "あっ、ちょ……！？"
+    },
+    {
+      "name": "",
+      "text": "Dù sao thì cũng không thể đi hỏi chính người nhận quà về chuyện quà White Day được.",
+      "jpname": "モノローグ",
+      "jptext": "さすがにホワイトデーの相談を\n渡す本人にするわけにはいかない。"
+    },
+    {
+      "name": "",
+      "text": "Tuy hơi thấy có lỗi, nhưng tôi đành vội vàng chuồn khỏi chỗ đó.",
+      "jpname": "モノローグ",
+      "jptext": "少し申し訳ない気持ちになりつつも、\n慌ててその場から逃げ出した。"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "——Phát hiện Trainer-san của Flash-san ở phía trước.",
+      "jpname": "ミホノブルボン",
+      "jptext": "――前方にフラッシュさんの\nトレーナーさんを確認しました。"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "À, chào anh ạ! Anh đang đi mua sắm sao? Hôm nay thời tiết đẹp quá, dễ chịu thật đấy.",
+      "jpname": "ニシノフラワー",
+      "jptext": "あっ、こんにちは！　お買いものですか？\n今日はお天気もよくて、気持ちいいですよね。",
+      "choice_data_list": [
+        "Đúng lúc quá!"
+      ],
+      "jpchoice_data_list": [
+        "ちょうどよかった！"
+      ]
+    },
+    {
+      "name": "Hai người",
+      "text": "?",
+      "jpname": "2人",
+      "jptext": "？"
+    },
+    {
+      "name": "",
+      "text": "Tôi bèn kể lại đầu đuôi và hỏi ý kiến hai người về món quà đáp lễ cho Eishin Flash.",
+      "jpname": "モノローグ",
+      "jptext": "事情を話し、エイシンフラッシュへの\nお返しの相談をしてみることにした。"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Nếu vậy anh thử ghé tiệm phụ kiện gần đây xem sao ạ. Em nghĩ ở đó có nhiều món dễ thương lắm đấy!",
+      "jpname": "ニシノフラワー",
+      "jptext": "でしたら、近くの雑貨屋さんに\n行ってみるのはどうでしょうかっ。\nかわいいものも、いっぱいあると思いますし！"
+    },
+    {
+      "name": "Mihono Bourbon",
+      "text": "Có thông tin đó là cửa hàng được học sinh ưa chuộng. City-san từng bảo ngoài phụ kiện thì ở đó còn bán cả mỹ phẩm nữa.",
+      "jpname": "ミホノブルボン",
+      "jptext": "学生に人気の店との情報あり。\n雑貨以外にもコスメを扱っていると\n以前、シチーさんが仰っていました。"
+    },
+    {
+      "name": "Nishino Flower",
+      "text": "Mong là anh sẽ tìm được món quà thật đẹp nhé! À, có thêm tấm thiệp nhắn gửi nữa chắc sẽ vui lắm đấy ạ.",
+      "jpname": "ニシノフラワー",
+      "jptext": "素敵なプレゼントが見つかるといいですね！\nあ、メッセージカードなんかもあると\nうれしいかもしれませんよっ。"
+    },
+    {
+      "name": "",
+      "text": "Cảm ơn hai người xong, tôi tìm đến cửa hàng nổi tiếng ấy. Không ngờ ở đó lại bắt gặp Tosen Jordan——",
+      "jpname": "モノローグ",
+      "jptext": "2人にお礼を言い、\n人気と噂の店にやってきた。すると\nそこにはトーセンジョーダンがおり――"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Quà đáp lễ Valentine á? Mua ở đây hả? Hừm?",
+      "jpname": "トーセンジョーダン",
+      "jptext": "バレンタインのお返し？\nここで買うの？　ふーん？"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Cơ mà mấy đồ kiểu này kén gu lắm, khó chọn phết đúng không? Thật lòng mà nói, nhận thứ không hợp gu thì cũng hơi kỳ.",
+      "jpname": "トーセンジョーダン",
+      "jptext": "でもこーゆーのって好み出るし、ムズくね？\n正直、シュミじゃないのもらっても\nビミョーだし。"
+    },
+    {
+      "name": "Tosen Jordan",
+      "text": "Mà nếu là Flash-san chắc sẽ bảo chỉ cần anh chịu khó nghĩ giúp thôi là vui rồi đấy. Với lại, đáp lễ bánh kẹo thì cứ tặng bánh kẹo là ổn mà nhỉ?",
+      "jpname": "トーセンジョーダン",
+      "jptext": "ま、悩んでくれただけでいいしーとか、\nフラッシュさんなら言いそうだけどー。\nつか、お菓子の礼ならお菓子でよくね？"
+    },
+    {
+      "name": "",
+      "text": "Tôi cũng có dạo quanh xem đồ phụ kiện một lượt, nhưng nghe lời Tosen Jordan xong lại thôi. Rồi sau đó——",
+      "jpname": "モノローグ",
+      "jptext": "一応、雑貨は見て回ったが、\nトーセンジョーダンの言葉で\n思い留まった。そして――"
+    },
+    {
+      "name": "Sakura Bakushin O",
+      "text": "Ra vậy, ra vậy! Quà đáp lễ Valentine ạ! Trả lại lòng biết ơn cho lòng biết ơn thường ngày! Tuyệt vời quá!",
+      "jpname": "サクラバクシンオー",
+      "jptext": "なるほどなるほど！\nバレンタインのお返しですか！\n日頃の感謝に感謝を返す！　素晴らしいかと！"
+    },
+    {
+      "name": "Sakura Bakushin O",
+      "text": "Nhân tiện thì tôi có tặng cho các bạn cùng lớp, nhưng tôi chẳng mong chờ gì đáp lại đâu! Vì tôi là học sinh ưu tú mà!!",
+      "jpname": "サクラバクシンオー",
+      "jptext": "ちなみに私はクラスメイトに配りましたが、\n見返りを期待しているわけではありません！\n優等生ですから！！"
+    },
+    {
+      "name": "Sakura Bakushin O",
+      "text": "Chỉ một câu \"Cảm ơn nhé\" là quá đủ rồi! Đúng là tôi! Đúng là học sinh ưu tú!! Dù vậy, nếu được tặng thì tôi vẫn vui vẻ nhận lấy!",
+      "jpname": "サクラバクシンオー",
+      "jptext": "『ありがとう』その一言だけで充分なのです！\nさすが私！　さすが優等生！！\nとはいえ、渡されたら快く受け取りますが！"
+    },
+    {
+      "name": "",
+      "text": "......Chưa quyết được. Lời của Sakura Bakushin O cũng có lý. Nhưng chỉ vậy thôi thì......",
+      "jpname": "モノローグ",
+      "jptext": "……決まらない。サクラバクシンオーの\n言葉にも一理ある。だが、それだけでは……。"
+    },
+    {
+      "name": "",
+      "text": "Đắn đo mãi, kết luận tôi đưa ra là——",
+      "jpname": "モノローグ",
+      "jptext": "悩みに悩み、出した結論は――",
+      "choice_data_list": [
+        "Viết một bức thư",
+        "Tự làm bánh kem!"
+      ],
+      "jpchoice_data_list": [
+        "手紙を書こう",
+        "ケーキを作ろう！"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Tôi nghĩ không chỉ cảm ơn về món quà Valentine, mà còn muốn viết cả niềm khâm phục trước sự nỗ lực của em ấy và lời tri ân thường ngày.",
+      "jpname": "モノローグ",
+      "jptext": "バレンタインへのお礼だけでなく、\n努力している姿に感銘を受けていることや、\n日頃の感謝も書いてみようと思った。"
+    },
+    {
+      "name": "",
+      "text": "Viết đi viết lại bao nhiêu lần, trời đã tối mịt từ lúc nào. Nhưng rốt cuộc tôi cũng viết xong.",
+      "jpname": "モノローグ",
+      "jptext": "何度も何度も書き直していたら、\nすっかり夜になってしまった。\nだが、なんとか書き上げることができた。"
+    },
+    {
+      "name": "",
+      "text": "Cơ mà, chỉ đưa mỗi lá thư thì có hơi nhạt nhẽo không nhỉ. Hay là thử——",
+      "jpname": "モノローグ",
+      "jptext": "しかし、手紙だけでは\nやはり味気ないだろうか。\nここはひとつ――",
+      "choice_data_list": [
+        "Kèm thêm hoa chẳng hạn......"
+      ],
+      "jpchoice_data_list": [
+        "花を添えたりとか……"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Tiệm hoa đóng cửa từ 2 tiếng trước rồi ạ. Thế nên chuyện đó để dịp khác đi anh.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "花屋さんは2時間も前に閉まっています。\nですので、それはまた次回にでも。",
+      "choice_data_list": [
+        "Úi chà——!?"
+      ],
+      "jpchoice_data_list": [
+        "うわー！？"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Hì hì. Hôm nay là lần thứ 2 em làm anh giật mình rồi đấy.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ふふ。驚かれるのは、本日2回目ですね。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Anh lẩm bẩm thành tiếng hơi nhiều đấy ạ. Hóa ra anh đang bận tâm chọn quà đáp lễ cho em sao.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……色々と、声に出ていましたよ。\n私へのお返しで悩んでいたのですね。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đó là...... thư ạ? Cho em sao?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "それは……手紙ですか？　私に？",
+      "choice_data_list": [
+        "Ừ......"
+      ],
+      "jpchoice_data_list": [
+        "はい……"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Em cũng biết có văn hóa White Day, nhưng thật không ngờ lại có ngày mình được nhận quà.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……ホワイトデーという文化があることは\n知っていましたが、まさかもらえるとは\n思ってもいませんでした。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nhìn trên bàn thì anh đã viết đi viết lại rất nhiều lần phải không ạ. Tốn bao nhiêu thời gian, sửa bao nhiêu lần......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "机の上を見る限り、何度も書き直して\nくださったのですね。\n時間をかけて、何度も……。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nhưng nếu ngay từ đầu anh phác thảo nhạt trước thì đâu cần dùng nhiều giấy đến——",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "しかしまず最初に\n薄く下書きをすれば、何枚も使う必要は――"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "............. Không, ý em là...... điều em muốn nói không phải chuyện đó ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "…………。\nいえ、その……言いたかったことは、\nそういうことではなく。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "....... Em cảm ơn anh nhiều. Em sẽ trân trọng, thật sự trân trọng đọc nó ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……。ありがとうございます。\n大切に、大切に読みますね。"
+    },
+    {
+      "name": "",
+      "text": "Tuy cách trao tặng chẳng ra dáng chút nào—— nhưng Eishin Flash vẫn nâng niu ôm lấy bức thư vào lòng.",
+      "jpname": "モノローグ",
+      "jptext": "何ともかっこのつかない渡し方になって\nしまったが――エイシンフラッシュは、\n大切そうに手紙を抱えてくれたのだった。"
+    },
+    {
+      "name": "",
+      "text": "Mấy món bánh đẹp đẽ như Eishin Flash làm thì tôi chịu thua, nhưng cỡ bánh cupcake thì chắc......",
+      "jpname": "モノローグ",
+      "jptext": "エイシンフラッシュが作るような\n綺麗なお菓子は無理だが、\nカップケーキくらいなら……。"
+    },
+    {
+      "name": "",
+      "text": "Nghĩ vậy, tôi lập tức tra công thức rồi đi mua nguyên liệu.",
+      "jpname": "モノローグ",
+      "jptext": "そう思い、さっそくレシピを調べ\n材料を買いに行くことにした。"
+    },
+    {
+      "name": "",
+      "text": "......Sau một hồi đi đi lại lại ngắm nghía.",
+      "jpname": "モノローグ",
+      "jptext": "……あちらこちらと見て回った結果。",
+      "choice_data_list": [
+        "Làm bánh kem thì nên chọn loại nào nhỉ......"
+      ],
+      "jpchoice_data_list": [
+        "ケーキにはどれがいいんだろう……"
+      ]
+    },
+    {
+      "name": "",
+      "text": "Cùng là kem tươi nhưng có bao nhiêu là loại. Cứ chọn loại đắt nhất là được sao?",
+      "jpname": "モノローグ",
+      "jptext": "生クリームと一言で言っても、\nたくさんの種類がある。\n高いものを選べばいいのだろうか？"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Anh định làm món gì ạ? Nếu muốn vị béo ngậy thì loại ở kệ bên phải sẽ hợp hơn đấy.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "なにを作るのですか？\n濃厚さを求めるのであれば、\n右の棚にあるものがよいかと。",
+      "choice_data_list": [
+        "Hả!?"
+      ],
+      "jpchoice_data_list": [
+        "え！？"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Thật tình......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "まったく……。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nếu anh định làm bánh kem thì cứ bảo em là được mà. Anh ngại gì thế ạ?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ケーキを作るのなら、\n言ってくださればいいのに。\n遠慮しているんですか？"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Hay là có chuyện gì khó nói sao?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "それともなにか言えない事情でも？",
+      "choice_data_list": [
+        "......Thật ra là......"
+      ],
+      "jpchoice_data_list": [
+        "……実は……"
+      ]
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Anh định đáp lễ Valentine cho em sao......? À...... ra vậy ạ. Quả thật, ở Nhật có văn hóa White Day nhỉ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "私にバレンタインのお返しを……？\nあ……そう、でしたか。確かに、\n日本にはホワイトデーの文化がありましたね。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nhưng bây giờ đã chiều muộn rồi. Nếu giờ mới bắt đầu làm thì......",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ですが、もう夕方です。\n今から作るとなると……。"
+    },
+    {
+      "name": "",
+      "text": "Đúng là làm việc chưa quen tay thật. Cũng chẳng biết đến bao giờ mới xong. Chắc không kịp White Day rồi.",
+      "jpname": "モノローグ",
+      "jptext": "確かに、慣れないことをするのだ。\n完成がいつになるかも、わからない。\nホワイトデーには間に合いそうもない。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "......Anh đừng buồn như vậy mà. Chỉ cần tấm lòng của anh là quá đủ rồi ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……そのように落ち込まないでください。\n気持ちだけでも充分です。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nhưng mà...... đúng rồi. Hôm nào rảnh rỗi, anh có muốn cùng em làm thử không ạ? Em sẽ chỉ anh.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ですが……そうですね。また今度、\n時間のある時に一緒に作りませんか。\n私が教えますから。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Như thế có thể tận hưởng cả niềm vui khi dạy, niềm vui khi làm, lẫn niềm vui khi cùng nhau thưởng thức thành quả.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "教える楽しさも、作る楽しさも、\n完成したものを一緒に食べる楽しさも\n味わえる。"
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Dù không đúng ngày White Day, niềm vui cảm nhận được chắc chắn vẫn giống nhau thôi. ......Đúng không anh?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ホワイトデーでなくとも、\nきっと感じられる喜びは同じです。\n……ね？"
+    },
+    {
+      "name": "",
+      "text": "Eishin Flash vừa an ủi tôi, vừa khẽ bật cười.",
+      "jpname": "モノローグ",
+      "jptext": "こちらを慰めつつも、\nクスクスと笑うエイシンフラッシュ。"
+    },
+    {
+      "name": "",
+      "text": "Mấy ngày sau, chúng tôi đã tận hưởng White Day cùng chiếc bánh kem do cả hai cùng làm.",
+      "jpname": "モノローグ",
+      "jptext": "後日、2人で作ったケーキを食べながら、\nホワイトデーを楽しんだのだった。"
+    }
+  ]
+}

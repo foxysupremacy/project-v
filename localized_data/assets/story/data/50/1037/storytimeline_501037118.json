@@ -1,0 +1,719 @@
+{
+  "title": "Die Frage",
+  "jptitle": "Die Frage",
+  "text_block_list": [
+    {
+      "name": "Eishin Flash",
+      "text": "—...",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "――……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Ái chà, biển kìa~☆ Bãi biển lấp lánh đẹp quá đi mất Trainer-san ơi!",
+      "jpname": "スマートファルコン",
+      "jptext": "いやんっ、海だ～☆\nキラキラのビーチ、素敵だねトレーナーさん！",
+      "choice_data_list": [
+        "Đúng thật đấy!",
+        "Đẹp thật nhỉ!"
+      ],
+      "jpchoice_data_list": [
+        "そうだな！",
+        "そうだね！"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Tự dưng thấy... sang chảnh ghê á! Cảm giác như đang ở Dubai☆ luôn ấy!",
+      "jpname": "スマートファルコン",
+      "jptext": "なんとなく……ラグジュアリーだよねっ！\n気分だけドバイ☆みたいな！",
+      "choice_data_list": [
+        "Hoàn toàn là trong nước đấy nhé!",
+        "Rõ ràng là trong nước mà em!"
+      ],
+      "jpchoice_data_list": [
+        "思い切り国内だけどな！",
+        "思い切り国内だけどね！"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...À, xin hãy giải thích ạ. Trước hết làm ơn giải thích cho em hiểu đi.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……あの、説明を。\nまずは説明をお願いします。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Việc luyện tập đâu? Lịch trình đâu? Tại sao Falcon-san lại ở đây?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "トレーニングは？　スケジュールは？\nなぜファルコンさんが？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Trainer-san. Xin anh... hãy giải thích đi ạ...!",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "トレーナーさん。\n説明を……お願いします……！",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Đúng là nhắc tới xả hơi thì phải đi du lịch rồi! Như kiểu Dubai giàu có ấy♪",
+      "jpname": "スマートファルコン",
+      "jptext": "やっぱり息抜きって言ったら旅行だよ！\nリッチなドバイみたいな♪",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Nghe theo đề xuất của Smart Falcon, đi Dubai... thì hơi quá tầm, nên tôi đã lên kế hoạch một chuyến đi biển trong nước—",
+      "jpname": "モノローグ",
+      "jptext": "スマートファルコンの提案を受け、\nドバイ……は無理だったが、\n国内のビーチへ旅行を計画し――",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Falco đã dùng sức mạnh Umadol☆ để lôi Flash-san tới tận đây đấy♪",
+      "jpname": "スマートファルコン",
+      "jptext": "ファル子がフラッシュさんを、\nウマドルパワー☆でここまで連れてきたの♪",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Sức mạnh Umadol? Ý cậu là cái sức tay kéo người đầy cưỡng ép đó sao?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……ウマドルパワー？\nあの強引な腕力が、ですか？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Thôi bỏ qua chuyện đó đi! Khó khăn lắm mới tới được đây rồi, cứ tận hưởng nào!",
+      "jpname": "スマートファルコン",
+      "jptext": "まあそれは置いといてっ！\nせっかく来たんだもん、楽しもうよ！",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Mình đi uống nước xinh xắn ha~, hay nằm dài ngoài bãi biển cho thong thả ha~. À, bị cháy nắng là điều cấm kỵ với Umadol cơ mà—",
+      "jpname": "スマートファルコン",
+      "jptext": "かわいいドリンクを飲むか～、\nビーチでのんびりするか～。\nあ、日焼けはウマドル的にNGなんだけど――",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Cảm ơn cậu đã quan tâm đến tôi. Tấm lòng đó tôi thật sự rất vui.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……気を使ってくれてありがとうございます。\nそのお気持ちは、本当に嬉しいです。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nhưng mà... lúc này tôi không có thời gian để vui chơi đâu. Tôi phải quay về luyện tập ngay—",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "けれど……今の私は、\n遊んでいる場合ではありません。\nトレーニングに戻らなければ――",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Không cho về đâu.",
+      "jpname": "スマートファルコン",
+      "jptext": "帰さないよ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Falcon-san...?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ファルコンさん……？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Bởi vì dạo gần đây trông Flash-san lúc nào cũng khổ sở lắm mà.",
+      "jpname": "スマートファルコン",
+      "jptext": "だってフラッシュさん、\n最近ずっと苦しそうだったもん。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Mọi khi cậu toàn về phòng đúng một giờ cố định, thế mà dạo này giờ giấc cứ lộn xộn hết cả lên... Ở trong phòng cho tới tận lúc ngủ cũng thấy cậu vật vã nữa.",
+      "jpname": "スマートファルコン",
+      "jptext": "いつも帰ってくる時間は同じだったのに、\n最近バラバラだし……。\nお部屋でも寝るまで大変そうにしてた。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Mình nghĩ là do Flash-san không làm được theo ý mình muốn đấy.",
+      "jpname": "スマートファルコン",
+      "jptext": "フラッシュさんのやりたいように、\nできてないんだって思ったの。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Trong khi Falco lúc nào cũng được làm điều mình thích, lại còn được mọi người cổ vũ nữa...",
+      "jpname": "スマートファルコン",
+      "jptext": "ファル子はいつも、好きなことして、\n応援してもらってるのに……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Falco cứ tự hỏi chẳng lẽ mình không thể làm được gì cho Flash-san hay sao...?",
+      "jpname": "スマートファルコン",
+      "jptext": "ファル子はフラッシュさんに\nなんにもできないのかな？　って……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Falcon-san...",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ファルコンさん……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "—Nhưng mà, chắc chắn không có chuyện đó đâu! Bởi vì Falco là Umadol cơ mà!",
+      "jpname": "スマートファルコン",
+      "jptext": "――けどっ、絶対そんなコトはないの！\nだってファル子は、ウマドルだから！",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Umadol có thể khiến cả những bạn đang buồn bã phải nở nụ cười☆ Thế nên chỉ cần đi chơi với Falco là Flash-san sẽ vui lên thôi!",
+      "jpname": "スマートファルコン",
+      "jptext": "ウマドルは元気のない子も笑顔にできる☆\nだからファル子と遊べば、\nフラッシュさんは元気になる！",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Thật là một lập luận đáng kinh ngạc.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……。\n凄まじい理屈ですね。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Nhưng mà sự thật là vậy đó☆ Thế nên hôm nay tạm quên hết mọi chuyện đi! Quẩy tới bến với Falco nào!",
+      "jpname": "スマートファルコン",
+      "jptext": "でも、ほんとのことだもんっ☆\nだから今日は一旦全部忘れて！\nファル子とぱ～っと遊ぼっ！",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Cứ đi bộ loanh quanh chắc thế nào cũng tìm thấy gì hay thôi! Cứ đi dạo đại—",
+      "jpname": "スマートファルコン",
+      "jptext": "歩けばなにか見つかるはず！\n適当にブラつこ――",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đi dạo đại sao?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "適当に？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Á.",
+      "jpname": "スマートファルコン",
+      "jptext": "あっ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Ngoài việc nằm thư giãn ở bãi biển, cậu hãy nói những việc cậu muốn làm đi.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……ビーチでのんびり以外に\nやりたいことを教えてください。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Tôi sẽ tìm hiểu các địa điểm lân cận và lập một kế hoạch thật hoàn hảo.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "近隣のスポットをリサーチして、\n完璧なプランを立てます。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Flash-san...! Vâng, nhờ cả vào cậu đó☆",
+      "jpname": "スマートファルコン",
+      "jptext": "フラッシュさん……！\nうんっ、お任せします☆",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Cứ thế, chuyến du lịch xả hơi của chúng tôi bắt đầu một cách đầy bất đắc dĩ.",
+      "jpname": "モノローグ",
+      "jptext": "こうして、なし崩し的に\n息抜き旅行が始まった。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Woa~! Nhà thờ lớn quá trời luôn nè.",
+      "jpname": "スマートファルコン",
+      "jptext": "わぁ～！\n教会、おっきいねぇ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Có vẻ họ đang trưng bày những bức kính màu có bề dày lịch sử. Cậu có muốn vào xem không?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "歴史あるステンドグラスを\n展示しているようです。見に行きませんか？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Tất nhiên rồi! ...Ê hê hê♪",
+      "jpname": "スマートファルコン",
+      "jptext": "もちろんっ！\n……えへへっ♪",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...? Sao cậu lại cười thế?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……？\nなぜ笑っているんですか？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Tại mình vừa phát hiện ra thứ mà Flash-san thích rồi đó☆",
+      "jpname": "スマートファルコン",
+      "jptext": "フラッシュさんの好きなもの、\n見つけちゃったと思って☆",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Điều đó khiến cậu vui đến thế sao? Cậu thật là một người kỳ lạ quá đi.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……それが嬉しいんですか？\n変わった方ですね、本当に。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Và rồi, đến lúc tâm trạng của Eishin Flash cũng đã dần thả lỏng hơn—",
+      "jpname": "モノローグ",
+      "jptext": "そして、エイシンフラッシュの気持ちも\nほぐれてきた頃――",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "—Haa~ phù~... Ăn nhiều quá rồi... ợ nóng rát hết cả ngực luôn~...",
+      "jpname": "スマートファルコン",
+      "jptext": "――は～ふぅ～……。\n食べ過ぎた……胸がやけやけ～……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Tôi đã bảo là không nên thêm kem nữa rồi mà...",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "だからクリームの追加はしないほうがいいと\n伝えたでしょう……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Hừm. Chẳng phải Flash-san cũng cực kỳ thích đồ ngọt sao?",
+      "jpname": "スマートファルコン",
+      "jptext": "むうっ。フラッシュさんだって、\n甘いものだ～いすきでしょっ？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Tôi thích chứ. Chính vì thế nên tôi mới tiết chế để có thể thưởng thức thật ngon và trọn vẹn.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "好きです。だからこそ、心ゆくまで\n美味しく味わうために調整するんです。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "...Nhưng thật ra cậu vẫn muốn xịt thêm thật nhiều~ đúng không nào?",
+      "jpname": "スマートファルコン",
+      "jptext": "……でもほんとは、\nた～っぷりかけたいんだよね？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Ngày xưa vì làm thế mà tôi bị ợ nóng dữ dội lắm. Nên giờ không làm nữa đâu.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……昔、それでひどい胸やけを起こしました。\nだからもうやりません。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "...Flash-san đúng là giỏi thật đấy nhỉ.",
+      "jpname": "スマートファルコン",
+      "jptext": "……フラッシュさんって、\nやっぱりすごいねぇ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...? Cậu đang nói chuyện gì vậy?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……？\nなんのことですか？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Còn Falco nhé, lần nào cũng xịt kem ngập kín cả bánh pancake rồi sau đó mới ngồi hối hận.",
+      "jpname": "スマートファルコン",
+      "jptext": "ファル子はね、パンケーキが隠れるくらい\nクリーム追加して、いつも後悔するの。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Rồi cứ lướt điện thoại lề mề~ quá tay thế là ngủ quên luôn. Điểm kém cũng dính, bài tập cũng chẳng làm xong. Biết rõ rồi mà vẫn cứ mắc lỗi... hì.",
+      "jpname": "スマートファルコン",
+      "jptext": "スマホをだら～って見すぎて、寝坊しちゃう。\n赤点だってとっちゃうし宿題も終わらない。\nわかってるのに失敗しちゃうの……てへ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Nhưng mà Flash-san thì khác đúng không? Cậu đặt mục tiêu, lên kế hoạch rồi chăm chỉ làm từng chút một.",
+      "jpname": "スマートファルコン",
+      "jptext": "けどね、フラッシュさんは違うでしょ？\n目標を立てて、予定を立てて、コツコツやる。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Những thất bại từng gặp cậu cũng chẳng bao giờ quên. Không lòng vòng qua lại, cậu luôn tiến thẳng về phía trước.",
+      "jpname": "スマートファルコン",
+      "jptext": "失敗したことは絶対忘れない。\n行ったり来たりしないで、前に進んでる。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Thế nên cậu cứ làm theo cách mình muốn là được rồi♪ Nếu là Flash-san thì làm gì cũng được hết mà!",
+      "jpname": "スマートファルコン",
+      "jptext": "だから、やりたいようにやっちゃえばいいよ♪\nフラッシュさんなら、なんだってできるもん！",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Ư.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……っ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "\"Có giữ trọn được niềm kiêu hãnh của một Mã Nương hay không\" — tức là thế giới đỉnh cao, đấu trường G1.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "『ウマ娘として誇りを貫けるか否か』――\nつまりトップの世界、GⅠです。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Lịch trình đã điều chỉnh chính là \"lựa chọn tốt nhất\" em có thể nghĩ ra.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "調整したスケジュールが、\n考え得る“最善”です。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Không, em...",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……いえ、私は……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Trước những lời chân thành thẳng thắn của Smart Falcon, lòng Eishin Flash đang dao động. Nếu là em ấy lúc này—",
+      "jpname": "モノローグ",
+      "jptext": "スマートファルコンの真っすぐな言葉に、\nエイシンフラッシュは揺れている。\n今の彼女になら――",
+      "choice_data_list": [
+        "Flash này, anh có một đề xuất"
+      ],
+      "jpchoice_data_list": [
+        "フラッシュ、提案があるんだけど"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Gì vậy ạ?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……なんですか？",
+      "choice_data_list": [
+        "Em thi chạy với anh không?",
+        "Cùng chạy thi với anh một ván nhé?"
+      ],
+      "jpchoice_data_list": [
+        "俺と競走しないか？",
+        "私と競走しない？"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Hả?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……はい？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "—Em thay đồ xong rồi đây... nhưng anh định làm thật sao ạ?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "――着替えましたが……本当にやるんですか？",
+      "choice_data_list": [
+        "Tất nhiên rồi!"
+      ],
+      "jpchoice_data_list": [
+        "もちろん！"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Em không hiểu nổi. Làm sao con người có thể thắng được Mã Nương chứ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……理解できません。\nウマ娘に人間が勝てるわけがない。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Ở đây đâu phải đường cỏ mà là bãi cát... biết đâu bất ngờ đấy? Trainer-san, cố lên nhé♪",
+      "jpname": "スマートファルコン",
+      "jptext": "芝じゃなくて砂だし……あるかもよっ？\nトレーナーさん、頑張ってね♪",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "Nào, vào vị trí—",
+      "jpname": "スマートファルコン",
+      "jptext": "それじゃ、位置について――",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Đương nhiên là kết cục đã ngã ngũ ngay lập tức.",
+      "jpname": "モノローグ",
+      "jptext": "その決着は、当然すぐについた。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Anh có sao không ạ, Trainer-san?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……大丈夫ですか、トレーナーさん？",
+      "choice_data_list": [
+        "Anh thua tận 100 thân ngựa rồi..."
+      ],
+      "jpchoice_data_list": [
+        "100バ身差で負けた……"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Anh nói quá rồi đấy. Vậy, đến lúc anh nói lý do rồi chứ ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "言い過ぎです。では、\nそろそろ理由を教えてください。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Tại sao anh lại đề xuất một chuyện ngớ ngẩn như thế này?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "なぜこのような\nばかげたことを提案したんですか？",
+      "choice_data_list": [
+        "Thắng rồi nhưng em chẳng vui chút nào đúng không?"
+      ],
+      "jpchoice_data_list": [
+        "勝ったけど嬉しくない？"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đương nhiên rồi ạ. Thắng một đối thủ chắc chắn mình thắng được thì có gì đáng vui chứ?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "当然です。勝てる相手に勝って、\nなにが嬉しいんですか？",
+      "choice_data_list": [
+        "Đề xuất mà em đưa ra chính là như vậy đấy",
+        "Thứ em vừa đề nghị cũng y hệt chuyện này thôi"
+      ],
+      "jpchoice_data_list": [
+        "君が提案してきたのはこういうこと",
+        "貴方が提案してきたのはこういうこと"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...!",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……！",
+      "choice_data_list": [
+        "Không có niềm kiêu hãnh nào trong chiến thắng đạt được sau khi chạy trốn đâu"
+      ],
+      "jpchoice_data_list": [
+        "逃げた先で掴む勝利に誇りはない"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Lịch trình hoàn hảo — chính vì dấn thân thách thức lý tưởng, chiến thắng giành được mới mang ý nghĩa. \"Thắng\" vì \"biết chắc mình thắng được\" thì chẳng có giá trị gì.",
+      "jpname": "モノローグ",
+      "jptext": "完璧なスケジュール――理想に挑むから、\n掴んだ勝利に価値が生まれる。\n『勝てる』から『勝つ』のでは意味がない。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Nói đúng hơn là, đối với \"em ấy\" thì chẳng có ý nghĩa gì. Một người xưa nay luôn tích lũy nỗ lực như em ấy, điều cần thiết lúc này chính là—",
+      "jpname": "モノローグ",
+      "jptext": "正しくは、『彼女にとって』意味がない。\nこれまで常に努力を積み重ねてきた彼女。\nであれば、今必要なのは――",
+      "choice_data_list": [
+        "Hãy đi trọn cuộc so tài mà chính em mong muốn",
+        "Cứ giữ vững cuộc đua mà bản thân em khao khát đi"
+      ],
+      "jpchoice_data_list": [
+        "君自身が望む勝負を貫こう",
+        "貴方自身が望む勝負を貫こう"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Ư.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……っ。",
+      "choice_data_list": [
+        "Flash không muốn thắng ở G1 sao?"
+      ],
+      "jpchoice_data_list": [
+        "フラッシュはGⅠで勝ちたくない？"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Em muốn thắng ạ. Em muốn được chạy giữa đẳng cấp đỉnh cao... và giành chiến thắng.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "勝ちたい、です。高いレベルの中で、\n走って……勝ちたいです。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đó là một hành động đầy kiêu hãnh... bản thân em cũng nghĩ vậy.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "それが誇り高い行いだと……\n私も、思います。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Thế nhưng... dù biết có thể sẽ thua, việc lao vào thách thức liệu có ý nghĩa gì không ạ?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "けれど……負けるかもしれないのに、\n挑むことに意味はあるのでしょうか。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nếu vậy thì ít nhất hãy điều chỉnh để có thể chiến thắng trước mặt cha mẹ mình... chẳng lẽ điều đó lại kỳ lạ sao ạ?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "ならばせめて、両親の前で勝利できるように、\n調整するのは……おかしなことでしょうか。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Cuối cùng Eishin Flash cũng chịu bộc lộ tiếng lòng thật sự. Tôi muốn tiếp thêm động lực cho cô bé đang sợ hãi thất bại này.",
+      "jpname": "モノローグ",
+      "jptext": "エイシンフラッシュはようやく、\n本音を零しだした。失敗を恐れる\n彼女の背中を押してあげたい。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Phần tiếp theo của cú chạy này... tùy thuộc vào em đấy nhé.",
+      "jpname": "ミスターシービー",
+      "jptext": "この走りの続きは……キミ次第かな。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Nếu vậy thì—",
+      "jpname": "モノローグ",
+      "jptext": "ならば――",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    }
+  ]
+}

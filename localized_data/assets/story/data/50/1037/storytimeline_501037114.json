@@ -1,0 +1,709 @@
+{
+  "title": "Das Erlebnis",
+  "jptitle": "Das Erlebnis",
+  "text_block_list": [
+    {
+      "name": "Eishin Flash",
+      "text": "Về chuyện trận đua mô phỏng, 2 ngày nữa em sẽ qua hỏi lại ạ. Mong anh giúp đỡ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "模擬レースの件は、2日後に再度伺います。\nよろしくお願いします。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Ngày hôm sau kể từ lúc hẹn như vậy với Eishin Flash. Để giúp em ấy tích lũy \"kinh nghiệm\" mà em đang tìm kiếm...",
+      "jpname": "モノローグ",
+      "jptext": "エイシンフラッシュとそう約束した次の日。\n彼女の求める『経験』を積ませるため……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Tôi đã đứng đối diện với Symboli Rudolf — hội trưởng hội học sinh Học viện Tracen, đồng thời là \"Tam Miện Mã Nương\".",
+      "jpname": "モノローグ",
+      "jptext": "トレセン学園生徒会長にして“三冠ウマ娘”\nシンボリルドルフと対峙していた。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "...Xin lỗi, nhưng cậu có thể nói lại lần nữa được không?",
+      "jpname": "シンボリルドルフ",
+      "jptext": "……すまないが、もう1度言ってくれないか？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Cậu đến tìm tôi — \"Hoàng Đế\" Symboli Rudolf này, là để nhờ chuyện gì cơ?",
+      "jpname": "シンボリルドルフ",
+      "jptext": "君はこの私――“皇帝”シンボリルドルフに、\n何を頼みにきたって？",
+      "choice_data_list": [
+        "Tôi muốn cậu chạy cùng Eishin Flash"
+      ],
+      "jpchoice_data_list": [
+        "エイシンフラッシュと走ってほしい"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Quả nhiên tôi không nghe nhầm. Không, đây đúng là một lời đề nghị hơi bất ngờ đấy.",
+      "jpname": "シンボリルドルフ",
+      "jptext": "やはり聞き間違いではなかったか。\nいや、少し意外な申し出でね。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Tuy có nhiều Mã Nương muốn chạy với tôi, nhưng chưa từng có Trainer nào muốn \"để học trò chạy\" với tôi cả.",
+      "jpname": "シンボリルドルフ",
+      "jptext": "私と走りたがるウマ娘はいても、\n私と“走らせたい”トレーナーはいない。",
+      "choice_data_list": [
+        "Ít Mã Nương nào chịu nổi áp lực khi đua với Hoàng Đế lắm"
+      ],
+      "jpchoice_data_list": [
+        "皇帝と競う重圧に耐えられるウマ娘は少ない"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "...Cậu bảo em ấy thuộc nhóm số ít đó sao?",
+      "jpname": "シンボリルドルフ",
+      "jptext": "……彼女は、その少ないほうのウマ娘だと？",
+      "choice_data_list": [
+        "Tôi cần \"kinh nghiệm\" của cậu",
+        "Tôi cần \"kinh nghiệm\" của cậu đấy"
+      ],
+      "jpchoice_data_list": [
+        "君の『経験』が必要なんだ",
+        "貴方の『経験』が必要なの"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Ồ? Nói rõ hơn xem nào.",
+      "jpname": "シンボリルドルフ",
+      "jptext": "ほう？　詳しく聞こうか。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Phương án tích lũy các trận đua mô phỏng do Eishin Flash đề xuất cũng không tệ, nhưng rốt cuộc thứ làm được cũng chỉ là \"luyện tập\".",
+      "jpname": "モノローグ",
+      "jptext": "エイシンフラッシュの提案した、\n模擬レースを積み重ねる方法も悪くないが、\n結局行えるのは『練習』だけだ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Thế nhưng nếu chạy cùng một Mã Nương từng thắng Derby — em ấy có thể trực tiếp cảm nhận thứ người đó sở hữu. Chỉ thứ khắc sâu bằng trải nghiệm thực tế mới đáng gọi là \"kinh nghiệm\".",
+      "jpname": "モノローグ",
+      "jptext": "けれどダービーを勝ったウマ娘と走れば――\nその子が持っているものを実感できる。\n肌で覚えたものこそ、『経験』と呼べる。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Ha ha, ra là vậy. Cậu định bắt tôi làm việc sức một địch ngàn đây mà.",
+      "jpname": "シンボリルドルフ",
+      "jptext": "ははっ、なるほど。\n君はこの私に以一当千の働きをさせようと。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Ý cậu là muốn đánh cắp \"kinh nghiệm vô địch Derby\" từ tôi chứ gì. Quả là một Trainer gan dạ vô song đấy.",
+      "jpname": "シンボリルドルフ",
+      "jptext": "私から『ダービーの勝利経験』を\n盗もうと考えているわけだ。\nなかなか豪胆無比なトレーナーだね。",
+      "choice_data_list": [
+        "Vì đó là điều cần thiết để thắng Derby"
+      ],
+      "jpchoice_data_list": [
+        "ダービーで勝つために必要なことだから"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "...Ra thế. Tôi hiểu tâm ý cậu dành cho Mã Nương mình phụ trách rồi.",
+      "jpname": "シンボリルドルフ",
+      "jptext": "……なるほど。\n君の担当ウマ娘への想いは理解した。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Và cũng có một điều tôi nhận ra. Eishin Flash — không hiểu sao, có vẻ em ấy đang nóng ruột đấy.",
+      "jpname": "シンボリルドルフ",
+      "jptext": "そしてわかったこともある。\nエイシンフラッシュ――\n彼女は、何故か焦っているようだね。",
+      "choice_data_list": [
+        "...!"
+      ],
+      "jpchoice_data_list": [
+        "……！"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Chẳng biết là do tính cách nghiêm cẩn, ngay thẳng ấy, hay là...",
+      "jpname": "シンボリルドルフ",
+      "jptext": "それは謹厳実直な性格故か、\nあるいは……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Này, tôi có một đề xuất nhé. Đối thủ để chạy cùng là tôi cũng được, nhưng—",
+      "jpname": "シンボリルドルフ",
+      "jptext": "君、ひとつ提案があるんだけれどね。\n走る相手は私でもいいんだが――",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Thứ \"kinh nghiệm\" mà em ấy cần có lẽ mang một sắc màu rực rỡ hơn nữa.",
+      "jpname": "シンボリルドルフ",
+      "jptext": "彼女に必要な“経験”は、\nもっと鮮やかな色をしているかもしれない。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "—Ví dụ như một mảng xanh mướt của đường cỏ chẳng hạn.",
+      "jpname": "シンボリルドルフ",
+      "jptext": "――例えば青々とした、ターフのように。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Sau đó, làm theo lời chỉ dẫn của Symboli Rudolf, tôi tìm đến trường đua vừa kết thúc một Trận đua Trọng Thưởng—",
+      "jpname": "モノローグ",
+      "jptext": "その後、シンボリルドルフに指示され、\n重賞終わりのレース場へ向かうと――",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "???",
+      "text": "Haa~, trận đua hôm nay cũng tuyệt đỉnh thật! Tự do hết mức luôn... làm người tôi rạo rực cả lên rồi.",
+      "jpname": "？？？",
+      "jptext": "はぁ～、今日のレースも最高だった！\n最高に自由で……ウズウズしてきたよ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "???",
+      "text": "Tiếng bước chân, hơi thở, tiếng hò reo... tất cả những gì tôi muốn cảm nhận đều nằm hết ở đây.",
+      "jpname": "？？？",
+      "jptext": "足音、息遣い、声援……\n感じたいなにもかもがココにはある。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "—Cậu không thấy vậy sao?",
+      "jpname": "ミスターシービー",
+      "jptext": "――そう思わない？",
+      "choice_data_list": [
+        "Cậu là...",
+        "Cậu là..."
+      ],
+      "jpchoice_data_list": [
+        "君は……",
+        "貴方は……"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Một Mã Nương chỉ đơn thuần mê đua thôi... cơ mà nói vậy thì mặt tôi lộ quá rồi nhỉ.",
+      "jpname": "ミスターシービー",
+      "jptext": "ただのレース好きのウマ娘……\nっていうには、顔がバレすぎてるね。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "—Mã Nương ấy từng giành lấy danh hiệu \"Tam Miện Mã Nương\" vốn bấy lâu chưa ai chạm tới, bằng lối chạy đầy kích thích mê hoặc lòng người.",
+      "jpname": "モノローグ",
+      "jptext": "――そのウマ娘は、長らく現れなかった\n“三冠ウマ娘”の称号を、人々を魅了する\n刺激的な走りで勝ち取った。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Tôi là Mr. C.B. Chừng đó thôi là đủ rồi nhỉ?",
+      "jpname": "ミスターシービー",
+      "jptext": "アタシはミスターシービー。\nそれで十分でしょ？",
+      "color_text_info_list": [
+        "Mr. C.B."
+      ],
+      "jpcolor_text_info_list": [
+        "ミスターシービー"
+      ],
+      "choice_data_list": []
+    },
+    {
+      "name": "",
+      "text": "Mã Nương huyền thoại sánh ngang với Symboli Rudolf ấy, Mr. C.B. Cô ấy chính là — \"kinh nghiệm\" mà tôi được chỉ lối.",
+      "jpname": "モノローグ",
+      "jptext": "あのシンボリルドルフと並ぶ、\n伝説のウマ娘、ミスターシービー。\n彼女が――示された“経験”だった。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Tới lượt cậu rồi đấy, Mr. Trainer. Nếu là chuyện thú vị thì tôi vui lắm nhỉ?",
+      "jpname": "ミスターシービー",
+      "jptext": "次はキミの番だよ、ミスター・トレーナー。\n楽しい話だと嬉しいな？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Tới lượt cậu rồi đấy, Ms. Trainer. Nếu là chuyện thú vị thì tôi vui lắm nhỉ?",
+      "jpname": "ミスターシービー",
+      "jptext": "次はキミの番だよ、ミズ・トレーナー。\n楽しい話だと嬉しいな？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "—Chạy song song à? Được thôi~.",
+      "jpname": "ミスターシービー",
+      "jptext": "――併走？\nいいよー。",
+      "choice_data_list": [
+        "(Đồng ý gọn lẹ ghê!)"
+      ],
+      "jpchoice_data_list": [
+        "（あっさり！）"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Được so tài với một cô bé sắp chạy Derby nghe vui quá trời luôn.",
+      "jpname": "ミスターシービー",
+      "jptext": "これからダービーを走る子と\n勝負できるなんてさ、楽しそうだし。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ừ, miễn là chịu cho tôi một cuộc chạy \"vui vẻ\" thì bao nhiêu lần tôi cũng chiều hết.",
+      "jpname": "ミスターシービー",
+      "jptext": "うん、“楽しい”走りをさせてくれるなら、\nいくらでも相手をするよ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "—Và rồi buổi sáng đã hẹn với Eishin Flash cũng đến.",
+      "jpname": "モノローグ",
+      "jptext": "――そして迎えた、\nエイシンフラッシュとの約束の朝。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Vậy, chị đi chuẩn bị đây nhé.",
+      "jpname": "ミスターシービー",
+      "jptext": "じゃ、準備してくるね。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Vâng. Em xin chờ chị ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "はい。お待ちしております。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Vì được so tài học hỏi từ một tiền bối vĩ đại nên Eishin Flash cũng rất hào hứng. Không hề bị áp lực đè nặng chính là điểm tốt của em ấy.",
+      "jpname": "モノローグ",
+      "jptext": "偉大な先輩の胸を借りられるということで、\nエイシンフラッシュも張り切っている。\nここで気負わないのが、彼女の良さだ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Thật ra em vẫn chưa hoàn toàn thông suốt đâu ạ. \"Chạy một cuộc đua để cảm nhận ý nghĩa của Derby\"... tại sao điều đó lại trở thành kinh nghiệm được chứ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……まだ完全に納得はしていません。\n『ダービーの意味を感じるレースをする』\n……それがなぜ、経験に繋がるのか。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nhưng việc được thi đấu cùng một Tam Miện Mã Nương chắc chắn sẽ là kinh nghiệm quý giá trước thềm Derby ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "けれど三冠ウマ娘を相手に走ることは、\nダービー前によい経験になるでしょう。",
+      "choice_data_list": [
+        "Đừng e dè, cứ chạy hết sức đi em!"
+      ],
+      "jpchoice_data_list": [
+        "臆さず走っておいで！"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "—Vâng ạ!",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "――はいっ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Rồi trận đua mô phỏng chỉ giữa hai người bắt đầu — và kết quả ngã ngũ chỉ trong chớp mắt.",
+      "jpname": "モノローグ",
+      "jptext": "そして2人だけの模擬レースが始まり――\nその勝敗は、あっという間についた。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "(...Còn 300m nữa. C.B.-san vẫn còn ở khúc cua... mình thắng được—!)",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "（……残り300m。シービーさんは\nまだコーナー……勝てる――！）",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...Ừm~... —Chắc được rồi nhỉ?",
+      "jpname": "ミスターシービー",
+      "jptext": "……ん～……。\n――もういいかな？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Tôi thấy Mr. C.B. dường như khẽ lẩm bẩm điều gì đó. Ngay khoảnh khắc tiếp theo—",
+      "jpname": "モノローグ",
+      "jptext": "ミスターシービーが何か呟いたように見えた。\nすると次の瞬間――",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Ư!?",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……っ！？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "—Rồi, chị thắng nhé.",
+      "jpname": "ミスターシービー",
+      "jptext": "――はい、アタシの勝ち。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Mr. C.B., người vốn ở tuốt phía sau Eishin Flash, đã tung cú nước rút bứt tốc không thể tin nổi để cán đích trước.",
+      "jpname": "モノローグ",
+      "jptext": "エイシンフラッシュの遥か後方にいた\nミスターシービーが、信じられない\n追い込みをかけて先着した。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Haa... haa...",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "はぁっ……はぁっ……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……。",
+      "choice_data_list": [
+        "(Em ấy đang run sao...?)"
+      ],
+      "jpchoice_data_list": [
+        "（震えてる……？）"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Này, Flash. Em có thích chạy không?",
+      "jpname": "ミスターシービー",
+      "jptext": "ねぇ、フラッシュ。\n走るのは好き？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Xin lỗi chị, em không hiểu ý của câu hỏi đó ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……すみません、\n質問の意図がわかりません。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Đúng nghĩa đen thôi mà. Em có thích chạy không?",
+      "jpname": "ミスターシービー",
+      "jptext": "そのままの意味だよ。\n走るのは好き？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Việc chạy không phụ thuộc vào cảm xúc ạ. Em chạy vì đó là điều em cần phải làm.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……走ることは、感情に依りません。\nそうすべきだから走っています。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Vậy còn Derby thì sao?",
+      "jpname": "ミスターシービー",
+      "jptext": "じゃあダービーは？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Chị nghe nói em muốn trở thành Mã Nương vô địch Derby, em không có cảm xúc đặc biệt gì với Derby à?",
+      "jpname": "ミスターシービー",
+      "jptext": "ダービーウマ娘になりたいって聞いたけど、\nダービーに特別な感情はないの？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Chuyện đó thì...",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……。\nそれは……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Cuộc đua hôm nay, em đã nghĩ là mình thắng chắc rồi đúng không?",
+      "jpname": "ミスターシービー",
+      "jptext": "今日のレース、\n勝てると思ったでしょ？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...!",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……！",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Chị hiểu mà. Không hiểu mới lạ đấy. Vì em tập trung vào tất cả mọi thứ đến mức đó cơ mà.",
+      "jpname": "ミスターシービー",
+      "jptext": "わかるんだよ。わからなくちゃ変なんだ。\nだってそれくらい、全部に集中してるから。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Bí quyết để thắng Derby ấy nhé. —Chính là phải nghĩ \"mình sẽ thắng\" đấy.",
+      "jpname": "ミスターシービー",
+      "jptext": "ダービーで勝つコツはね。\n――“勝つ”って思うことだよ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Lấy chấp niệm muốn chiến thắng làm động cơ! Nuốt trọn cả tiếng hò reo, đối thủ, giới hạn lẫn vận may!",
+      "jpname": "ミスターシービー",
+      "jptext": "勝ちたいって執念をエンジンに！\n歓声も相手も限界も運だって飲み込んでやる！",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Bỏ lại tất cả ở đây cũng được — cứ chạy, chạy và chạy hết sức đến mức đó đi.",
+      "jpname": "ミスターシービー",
+      "jptext": "ここに全部置いてったっていい――\nそのくらい全力で走って、走って、走るんだ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "—Bởi vì Derby chỉ có duy nhất một lần thôi.",
+      "jpname": "ミスターシービー",
+      "jptext": "――だってダービーは、1回しかない。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...!",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……！",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Sao rồi, em hiểu chưa?",
+      "jpname": "ミスターシービー",
+      "jptext": "どう、わかった？",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Xin lỗi chị, nhưng em không hiểu ạ. Đó là cách diễn đạt cảm tính, mơ hồ và thiếu tính thực tế.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……すみませんが、わかりません。\n感覚的で曖昧で、実践的ではない表現です。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "A ha ha, thẳng thắn thật đấy. Thôi, cứ thử nghĩ về nó xem sao.",
+      "jpname": "ミスターシービー",
+      "jptext": "あははっ、素直だなぁ。\nま、考えてみてよ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Phần tiếp theo của cú chạy này... tùy thuộc vào em đấy nhé. Trong cuộc đua chỉ có một lần trong đời, em sẽ cảm nhận được gì và nắm bắt được gì—",
+      "jpname": "ミスターシービー",
+      "jptext": "この走りの続きは……キミ次第かな。\n一生に一度しかないレースで、\nキミがなにを感じてなにを掴むのか――",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Chị mong chờ lắm đấy.",
+      "jpname": "ミスターシービー",
+      "jptext": "楽しみにしてるよ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Trainer-san, hôm nay cảm ơn anh nhiều ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "トレーナーさん、\n今日はありがとうございました。",
+      "choice_data_list": [
+        "Có giúp ích được cho em không?"
+      ],
+      "jpchoice_data_list": [
+        "参考になった？"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Thật lòng thì em không rõ ạ. Về mặt thực tế thì em thu hoạch được rất nhiều.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……正直、わかりません。\n実践的な部分で、得たものは多くあります。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Nhưng ngoài điều đó ra... em cứ có cảm giác lạ lắm. Từ lúc bị C.B.-san vượt qua... tới giờ vẫn vậy.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "けれどそれ以外に……変な感じがするんです。\nシービーさんに追い抜かれてから……ずっと。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Dường như em ấy vẫn chưa thể diễn đạt thành lời, nhưng có lẽ em đã nắm được \"thứ gì đó\" thật sự cần thiết cho bản thân.",
+      "jpname": "モノローグ",
+      "jptext": "上手く言語化できないようだが、\n彼女にとって本当に必要な“何か”を\n掴んでくれたのかもしれない。",
+      "choice_data_list": [
+        "Lúc chạy Derby, em thử nhớ lại cảm giác đó xem"
+      ],
+      "jpchoice_data_list": [
+        "その感じをダービーで思い出してみて"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Em hiểu rồi ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……わかりました。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Mà nói đi cũng phải nói lại, không ngờ lại được chạy cùng một Tam Miện Mã Nương... Em chẳng bao giờ nghĩ ra cách này đâu ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "それにしても、三冠ウマ娘と走るなんて……。\n私ではこんな方法、思いつきませんでした。",
+      "choice_data_list": [
+        "Bởi vậy mới cần anh ở đây mà",
+        "Vì thế nên anh mới ở bên em chứ"
+      ],
+      "jpchoice_data_list": [
+        "そのために俺がいるからな",
+        "そのために私がいるからね"
+      ],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...!",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……！",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Đúng rồi nhỉ. Người đem lại cho em những góc nhìn mới để giúp em trưởng thành...",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "そうでしたね。私の成長のために、\n新たな視点をくれる人……。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "...Em đã nhận được sự giúp đỡ của cả anh lẫn C.B.-san rồi ạ.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "……貴方にも、シービーさんにも\nお世話になりました。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "Eishin Flash",
+      "text": "Em phải thể hiện một kết quả hoàn hảo tại \"Nippon Derby\" để đáp lại tấm lòng của mọi người mới được.",
+      "jpname": "エイシンフラッシュ",
+      "jptext": "『日本ダービー』で完璧な結果を見せて、\n皆さんの気持ちに報いなければ。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    },
+    {
+      "name": "",
+      "text": "Trong lời nói ấy không còn thấy sự nôn nóng nữa. Hướng về \"Nippon Derby\", dường như em ấy lại trưởng thành thêm một bước.",
+      "jpname": "モノローグ",
+      "jptext": "その言葉に焦りは見えない。\n『日本ダービー』に向け、彼女は\nまたひとつ成長できたようだった。",
+      "choice_data_list": [],
+      "color_text_info_list": []
+    }
+  ]
+}
